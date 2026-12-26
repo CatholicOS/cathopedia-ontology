@@ -86,10 +86,11 @@ class RuleChecker {
 	 * When an edit changes the P2 of $id, the items whose classes it reaches (its instances, and the instances and
 	 * subclasses of its subclasses) may break rules that the edit itself does not. This rechecks them with the P2 of $id
 	 * before and after the edit, and returns what the edit newly breaks in them.
-	 * @param callable $linksTo string $id => string[]: the entities that link to $id (candidates; any order)
+	 * @param callable $linksTo (string $id, int $max) => string[]: up to $max entities that link to $id (candidates; any order)
 	 * @param callable $statementsOf string $id => statements, as check() takes them; null if there is no such entity
 	 * @param callable $superclasses string $id => string[]: P2 values as they are before the edit
-	 * @param int $limit how many entities may be rechecked; beyond that the edit is refused, as it cannot be checked
+	 * @param int $limit how many linking entities may be loaded, dependents or not; beyond that the edit is refused,
+	 *   as it cannot be checked in one save
 	 * @return string[]
 	 */
 	public function dependentViolations( string $id, array $oldP2, array $newP2, callable $linksTo, callable $statementsOf,
@@ -108,9 +109,13 @@ class RuleChecker {
 		$n = 0;
 		while ( $queue ) {
 			$c = array_shift( $queue );
-			foreach ( $linksTo( $c ) as $y ) {
+			foreach ( $linksTo( $c, $limit - $n + 1 ) as $y ) {
 				if ( isset( $seen[$y] ) ) {
 					continue;
+				}
+				$seen[$y] = true;
+				if ( ++$n > $limit ) {
+					return [ "$id: this change of P2 reaches more than $limit items, too many to check in one save" ];
 				}
 				$st = $statementsOf( $y );
 				if ( $st === null ) {
@@ -120,10 +125,6 @@ class RuleChecker {
 				$p2 = array_column( $st['P2'] ?? [], 'v' );
 				if ( !in_array( $c, $p1, true ) && !in_array( $c, $p2, true ) ) {
 					continue;
-				}
-				$seen[$y] = true;
-				if ( ++$n > $limit ) {
-					return [ "$id: this change of P2 reaches more than $limit items, too many to check in one save" ];
 				}
 				if ( in_array( $c, $p2, true ) ) {
 					$queue[] = $y;

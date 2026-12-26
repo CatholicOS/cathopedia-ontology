@@ -73,10 +73,10 @@ class HookHandler implements EditFilterMergedContentHook {
 	}
 
 	/**
-	 * The entities whose pages link to the entity $id: Wikibase records a link for every item used as a value.
+	 * Up to $max entities whose pages link to the entity $id: Wikibase records a link for every item used as a value.
 	 * @return string[]
 	 */
-	public function linksTo( string $id ): array {
+	public function linksTo( string $id, int $max ): array {
 		$eid = $this->entityId( $id );
 		$title = $eid ? WikibaseRepo::getEntityTitleStoreLookup()->getTitleForId( $eid ) : null;
 		if ( !$title ) {
@@ -85,9 +85,9 @@ class HookHandler implements EditFilterMergedContentHook {
 		$ids = WikibaseRepo::getEntityIdLookup();
 		$out = [];
 		$cache = MediaWikiServices::getInstance()->getBacklinkCacheFactory()->getBacklinkCache( $title );
-		// the factory keeps its last cache, results included: a script saving several entities would read stale links
-		$cache->clear();
-		foreach ( $cache->getLinkPages( 'pagelinks' ) as $page ) {
+		// the factory keeps its last cache, and a cache keeps its full results: a script saving several entities would read
+		// stale links. A start ID bypasses those results, so this always reads the database, at most $max rows.
+		foreach ( $cache->getLinkPages( 'pagelinks', 1, false, $max ) as $page ) {
 			$eid = $ids->getEntityIdForTitle( Title::newFromPageIdentity( $page ) );
 			if ( $eid ) {
 				$out[] = $eid->getSerialization();

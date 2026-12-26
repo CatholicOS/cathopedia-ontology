@@ -109,6 +109,17 @@ $of2 = static fn ( string $x ) => $G2[$x] ?? $live[$x] ?? null;
 $gsup2 = static fn ( string $x ): array => array_column( ( $G2[$x] ?? $live[$x] ?? [] )['P2'] ?? [], 'v' );
 if ( $d = $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links2, $of2, $gsup2 ) ) { $fail( 'WRONG valid dependents: ' . json_encode( $d ) ); }
 if ( count( $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links2, $of2, $gsup2, 1 ) ) !== 1 ) { $fail( 'MISSED the limit with valid dependents' ); }
+// entities that only use the class as a value are not dependents, but loading them counts toward the limit; the lookup is told the most it may return
+$G3 = $G2 + [ 'Q9005' => [ 'P48' => [ $st( 'Q9000' ) ] ] ];
+$asked = [];
+$links3 = static function ( string $x, int $max ) use ( $G3, &$asked ): array {
+	$asked[] = $max;
+	return array_keys( array_filter( $G3, static fn ( $e ) => in_array( $x, array_column( array_merge( ...array_values( $e ) ), 'v' ), true ) ) );
+};
+$of3 = static fn ( string $x ) => $G3[$x] ?? $live[$x] ?? null;
+if ( $d = $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links3, $of3, $gsup2, 3 ) ) { $fail( 'WRONG valid dependents with a non-dependent linker: ' . json_encode( $d ) ); }
+if ( ( $asked[0] ?? null ) !== 4 ) { $fail( 'WRONG most links asked for: ' . json_encode( $asked ) ); }
+if ( count( $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links3, $of3, $gsup2, 2 ) ) !== 1 ) { $fail( 'MISSED a non-dependent linker counting toward the limit' ); }
 // removals
 $x = $live['Q54']; unset( $x['P1'] );
 if ( !$c->check( 'Q54', $x, $sup ) ) { $fail( 'MISSED removal' ); }
