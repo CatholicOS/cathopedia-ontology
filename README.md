@@ -58,3 +58,11 @@ copyrighted text: Catechism paragraphs, liturgical norms, dumps of Cathopedia
 articles, and names or passages extracted from the editions of the Roman
 Martyrology (the 2004 Latin edition and the Italian edition of the CEI). The
 scripts that read them are included. Caches and logs are left out too.
+
+## Licence
+
+- **Code** (`*.py`, the OntologyRules extension, the report builder):
+  GPL-2.0-or-later, see [`LICENSE`](LICENSE).
+- **Content** (the approved drafts and data tables, the rules' explanations,
+  the report): CC BY-SA 4.0, see [`LICENSE-content`](LICENSE-content). The same
+  content is published on data.cathopedia.org under CC BY-SA 3.0.

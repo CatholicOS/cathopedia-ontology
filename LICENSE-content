@@ -1,0 +1,16 @@
+The approved drafts and content of this repository are licensed under the
+Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+This covers foundation*.json, draft*.txt, doc*.md, defs.tsv, support*.tsv and
+the other data tables, the explanations ("why") in rules.json and
+OntologyRules/rules.json, and the report (report/tpl.html and report/index.html).
+
+The same content is published on data.cathopedia.org and it.cathopedia.org
+under CC BY-SA 3.0; CC BY-SA 3.0 allows adaptations under later versions.
+
+Data imported from Wikidata (identifiers, labels) is CC0 there and remains so.
+
+All code (*.py, *.php, the OntologyRules extension) is licensed under the
+GNU General Public License, version 2 or (at your option) any later version:
+see LICENSE.
