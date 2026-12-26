@@ -108,6 +108,17 @@
    ],
    "size": 4,
    "complete": true
+  },
+  {
+   "class": "Q7786",
+   "name": "archangel",
+   "members": [
+    "Q640",
+    "Q641",
+    "Q642"
+   ],
+   "size": 3,
+   "complete": true
   }
  ],
  "only_properties": {
@@ -261,6 +272,16 @@
   ],
   "P13": [
    "Q3"
+  ],
+  "P62": [
+   "Q719",
+   "Q720",
+   "Q721"
+  ],
+  "P44": [
+   "Q161",
+   "Q441",
+   "Q442"
   ]
  },
  "property_values": {
@@ -276,6 +297,11 @@
   ],
   "P44": [
    "Q93"
+  ],
+  "P62": [
+   "Q441",
+   "Q442",
+   "Q161"
   ]
  },
  "exact_values": {
@@ -385,9 +411,7 @@
    "class": "Q81"
   }
  ],
- "max_subjects": {
-  "P44": 3
- },
+ "max_subjects": {},
  "property_requires_class": [
   {
    "properties": [
@@ -397,7 +421,8 @@
    ],
    "classes": [
     "Q194",
-    "Q195"
+    "Q195",
+    "Q1093"
    ]
   },
   {
@@ -408,6 +433,43 @@
    "classes": [
     "Q262"
    ]
+  },
+  {
+   "properties": [
+    "P63"
+   ],
+   "classes": [
+    "Q514"
+   ]
+  },
+  {
+   "properties": [
+    "P66",
+    "P69",
+    "P70"
+   ],
+   "classes": [
+    "Q1093"
+   ]
+  },
+  {
+   "properties": [
+    "P75"
+   ],
+   "classes": [
+    "Q7570"
+   ]
+  },
+  {
+   "properties": [
+    "P78",
+    "P79",
+    "P80",
+    "P81"
+   ],
+   "classes": [
+    "Q32"
+   ]
   }
  ],
  "property_requires_property": [
@@ -415,5 +477,18 @@
    "property": "P49",
    "requires": "P48"
   }
- ]
+ ],
+ "qualifiers": {
+  "P77": {
+   "of": [
+    "P76"
+   ],
+   "values": [
+    "Q7942",
+    "Q7943"
+   ],
+   "exactly_one": true,
+   "why": "citato in: where the eulogy names the person (its text or its footnote)"
+  }
+ }
 }
