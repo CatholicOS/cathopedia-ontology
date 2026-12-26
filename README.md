@@ -10,7 +10,7 @@ every person commemorated in the 2004 Roman Martyrology, and every Roman Pontiff
 The persons carry their canonization status, step by step, each with its date,
 the conferring pope and the act as published in the *Acta Apostolicae Sedis*.
 
-**Report:** [`report/index.html`](report/index.html) describes what the
+**Report:** [Cathopedia in dati](https://catholicos.github.io/cathopedia-ontology/report/) (source: [`report/`](report/)) describes what the
 repository contains, the method, the sources and what remains to be done (in Italian).
 
 ## How the data were written
