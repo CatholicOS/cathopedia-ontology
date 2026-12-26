@@ -10,8 +10,9 @@ every person commemorated in the 2004 Roman Martyrology, and every Roman Pontiff
 The persons carry their canonization status, step by step, each with its date,
 the conferring pope and the act as published in the *Acta Apostolicae Sedis*.
 
-**Report:** [Cathopedia in dati](https://catholicos.github.io/cathopedia-ontology/report/) (source: [`report/`](report/)) describes what the
-repository contains, the method, the sources and what remains to be done (in Italian).
+**Report:** [Cathopedia as data](https://catholicos.github.io/cathopedia-ontology/report/en/) in English, and
+[Cathopedia in dati](https://catholicos.github.io/cathopedia-ontology/report/) in Italian (source: [`report/`](report/)),
+describes what the repository contains, the method, the sources and what remains to be done.
 
 ## How the data were written
 
@@ -38,7 +39,7 @@ Every write script:
 | `create_*.py`, `enter_*.py`, `link_*.py`, `fix_*.py` | The scripts that wrote each group, in the order of their creation |
 | `build_*.py` | Builders of the larger batches (Martyrology persons, canonization status, popes) |
 | `OntologyRules/` | A small MediaWiki extension that would apply the rules to every save, manual edits included. Not installed. Its `rules.json` is an older copy, and its checker does not yet know the newer rule kinds (for example `qualifiers`) |
-| `report/` | The public report: `fetch.py` downloads all entities, `build.py` computes every figure and fills `tpl.html` into `index.html` |
+| `report/` | The public report: `fetch.py` downloads all entities; `build.py` computes every figure and fills `tpl.html` into `index.html` (Italian), `build.py en` fills `tpl.en.html` into `en/index.html` (English) |
 
 ## Running
 
@@ -48,7 +49,7 @@ credentials read from `~/.config/cathopedia/bot.env`
 
 ```sh
 python3 check_rules.py                 # check the live repository
-cd report && python3 fetch.py && python3 build.py   # rebuild the report
+cd report && python3 fetch.py && python3 build.py && python3 build.py en   # rebuild both reports
 ```
 
 ## Not included

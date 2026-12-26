@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cathopedia as data</title>
+<meta name="description" content="Report on data.cathopedia.org, the Wikibase repository of Cathopedia: which items it holds, what they represent, the method and the sources, and how they link to Cathopedia’s articles.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="alternate" hreflang="it" href="../">
+{{STYLE}}
+</head><body>
+<header class="band red"><div class="hero"><div>
+<h1>Cathopedia as data: what is there so far</h1>
+
+<p><a href="https://data.cathopedia.org/wiki/Pagina_principale">data.cathopedia.org</a> is the Wikibase repository of <a href="https://it.cathopedia.org/">Cathopedia</a>, the Italian Catholic encyclopedia. Since November 2026 it has held the fundamental realities of the Catholic faith, the whole General Roman Calendar, every person of the Roman Martyrology and every Roman Pontiff.</p>
+
+<p>For each saint and blessed of the Martyrology, the canonization status is recorded with the act that conferred it. Each person is linked to their eulogy and, when they changed name, carries both the religious and the secular name.</p>
+
+<p>Report by Fr John D’Orazio. Data read from the repository on {{DATE}}. <a href="../" hreflang="it" lang="it">Anche in italiano</a>.</p>
+</div>
+<figure><svg viewBox="0 0 520 470" role="img" aria-label="Shield of the Trinity: Father, Son and Holy Spirit are each God and are really distinct from one another">
+<g fill="none" stroke="#fff" stroke-width="40" stroke-linejoin="round"><path d="M85 82H435L260 385Z"/><path d="M85 82L260 187L435 82M260 187V385"/></g>
+<g fill="#fff" stroke="#9c1426" stroke-width="3"><circle cx="85" cy="82" r="66"/><circle cx="435" cy="82" r="66"/><circle cx="260" cy="388" r="66"/></g><circle cx="260" cy="190" r="50" fill="#f3c63f" stroke="#9c1426" stroke-width="3"/>
+<g text-anchor="middle" font-family="Alegreya,Georgia,serif" font-weight="700" font-size="24" fill="#1d1516"><text x="85" y="84">Father</text><text x="435" y="84">Son</text><text x="260" y="382">Holy</text><text x="260" y="406">Spirit</text><text x="260" y="192">God</text></g>
+<g text-anchor="middle" font-family="'Alegreya Sans',Calibri,sans-serif" font-size="16" fill="#1d1516"><text x="85" y="106">Q2</text><text x="435" y="106">Q3</text><text x="260" y="428">Q4</text><text x="260" y="212">Q1</text>
+<text x="260" y="87">really distinct from</text><text transform="translate(167 235) rotate(60)" y="-1">really distinct from</text><text transform="translate(353 235) rotate(-60)" y="-1">really distinct from</text>
+<text transform="translate(181 140) rotate(31)" y="5">is God</text><text transform="translate(339 140) rotate(-31)" y="5">is God</text><text transform="translate(260 281) rotate(90)" y="5">is God</text></g></svg>
+<figcaption>The first four items created, with the properties that actually join them in the repository (CCC 253–254). None of the three Persons is said to be “part of” God.</figcaption></figure></div>
+<div class="k"><div><b>{{NITEMS}}</b><span>items</span></div><div><b>{{NPROPS}}</b><span>properties, defined in seven languages</span></div><div><b>{{NREF}}</b><span>statements with a cited source</span></div><div><b>{{NLINK}}</b><span>Cathopedia pages linked, {{NCATL}} of them categories</span></div></div></header>
+<nav aria-label="Sections"><a href="#cosa">What they represent</a><a href="#santi">Saints and blesseds</a><a href="#persone">Persons of the Martyrology</a><a href="#metodo">Method</a><a href="#fonti">Sources</a><a href="#voci">Cathopedia articles</a><a href="#coord">To do together</a><a href="#limiti">Limits</a><a href="#catalogo">Catalogue</a></nav>
+
+<section class="band" id="cosa"><h2>An item is a reality, not a page</h2>
+
+<div class="two"><p>A Cathopedia article explains a subject to a reader. An item identifies a single reality (a person, a feast, a sacrament, a document) and connects it to others with statements that a program can read as well. That is why many items have no article of their own, and need not always have one.</p>
+
+<p>The bars show how much of each group already has a linked article. The groups are made for this report; in the repository, what counts are the classes and the properties.</p>
+</div>
+<ul class="bars">{{BARS}}</ul></section>
+
+<section class="band tint"><h2>An example: Saint Augustine is two items and one article</h2>
+<div class="three"><div><h3>[[Q924|Augustine of Hippo]]</h3><p>The person.</p><ul><li>instance of: human person (Italian Roman Missal 2020, p. 625)</li><li>instance of: bishop, Doctor of the Church (General Roman Calendar, 28 August)</li><li>Wikidata identifier: Q8018</li></ul></div>
+<div><h3>[[Q960|Saint Augustine, Bishop and Doctor of the Church]]</h3><p>The celebration.</p><ul><li>celebrates: Augustine of Hippo</li><li>rank: obligatory memorial (Calendar, 28 August)</li><li>precedence: 10 (Universal Norms, no. 59)</li><li>colour: white (General Instruction, no. 346 a)</li><li>title in the Missal: Latin p. 818, Italian p. 625, English p. 938</li></ul></div>
+<div><h3>The Cathopedia article</h3><p>It is linked to the person, because the article is about him. The celebration remains without an article. When Cathopedia has a page of its own for the feast, such as [[w:Presentazione del Signore|Presentazione del Signore]] (the Presentation of the Lord), the celebration receives it instead.</p><p>The date in a given year is not written in the item: a key points to the <a href="https://litcal.johnromanodorazio.com/">Liturgical Calendar API</a>, which calculates it.</p></div></div></section>
+
+<section class="band" id="santi"><h2>Saints and blesseds: where each cause stands</h2>
+
+<div class="two">
+<div><h3>The 2004 status and the acts that followed</h3>
+<p>The 2004 Martyrology says of each person whether they are a saint or a blessed. It is a snapshot of that year: many blesseds have been canonized since. That is why the [[P72|canonization status]] is a series of steps, each with its date, the pope who [[P73|conferred]] it, and its source.</p>
+<p>For {{NP72P}} saints and blesseds, {{NP72}} steps are recorded. Today {{NSANTI}} are saints ({{NCANON}} of them with a formal canonization recorded) and {{NBEATI}} are blesseds. {{NHIST}} persons have more than one step; {{NRAISED}} were blesseds in 2004 and have been canonized since.</p>
+</div>
+<div><h3>An example: [[{{EXQ}}|Damien De Veuster]]</h3>
+<ul><li>blessed, beatified in {{EXB1}} (Acta Apostolicae Sedis 88, 1996, p. 233)</li>
+<li>blessed according to the Martyrology of {{EXB2}}</li>
+<li>canonized saint in {{EXC}} by {{EXCP}} (Acta Apostolicae Sedis 104, 2012, p. 623): the current status, marked as preferred</li></ul>
+<p>The 2004 step remains: it is what the book says, and it helps to understand its text.</p>
+</div>
+<div><h3>The sources of the acts</h3>
+<p>Beatifications and canonizations come from the [[Q7789|Acta Apostolicae Sedis]] and, before 1909, from the [[Q7790|Acta Sanctae Sedis]]. For the most recent canonizations, whose volume of the Acta has not yet appeared, the pope’s homily or the [[Q7941|Bulletin of the Holy See Press Office]] is cited; they will be replaced by the decree once it is published.</p>
+<p>There are six possible statuses: [[Q7533|Servant of God]], [[Q7534|Venerable]], [[Q7535|Blessed]], [[Q7536|Saint]], and two kinds of saint: [[Q7537|canonized]] and [[Q7538|pre-Congregation]], that is, venerated since before 1588.</p>
+</div>
+<div><h3>All the Roman Pontiffs</h3>
+<p>The repository now holds every pope of the [[Q7540|Holy See’s list]], up to Leo XIV: {{NPAPI}} persons for 267 pontificates, because Benedict IX was pope three times. Of these, {{NPAPINEW}} were added because they were not already among the persons of the Martyrology. So every beatification and canonization can say which pope celebrated it.</p>
+</div>
+</div></section>
+
+
+<section class="band tint" id="persone"><h2>The persons of the Martyrology: from the eulogy to the person</h2>
+
+<div class="three">
+<div><h3>Every person leads to their eulogy</h3>
+<p>An identifier of the eulogy ([[P71|commemorated in the eulogy]], {{NP71}} values) and one of the person ([[P76|person ID]], {{NP76}} values for {{NP76P}} persons) open the text on <a href="https://romanmartyrology.com/">romanmartyrology.com</a>, with the person’s name highlighted.</p>
+<p>A qualifier says whether the name is in the [[Q7942|text of the eulogy]] ({{NTEXT}}) or in the [[Q7943|footnote]] that lists the companions ({{NNOTE}}).</p>
+</div>
+<div><h3>Religious name and secular name</h3>
+<p>Many saints and blesseds are known by the name they took on entering religious life. The Martyrology prints the other one in brackets. For {{NNAMEP}} persons the repository records both, in Latin and Italian ({{NNAMEV}} values): for example, [[{{CER}}|Paola Elisabetta Cerioli]] has the [[P78|religious name]] “Paola Elisabetta” and the [[P79|secular name]] “Costanza Cerioli”.</p>
+<p>Other names in brackets, such as the form in the language of the country or a nickname, are recorded as [[P80|other name]] ({{NP80}} values for {{NP80P}} persons).</p>
+</div>
+<div><h3>Offices: the three martyrs of Quần Cống</h3>
+<p>The Martyrology names [[Q1288|Dominic Phạm Trọng (Án) Khảm]], [[Q1287|Joseph Phạm Trọng (Cai) Tả]] and [[Q1289|Luke (Cai) Thìn]], martyred at Nam Định in 1859. “Án” and “Cai” are titles of offices in the Nguyễn administration.</p>
+<p>According to the [[Q7947|lives of the martyrs]] by the Bishops’ Conference of Vietnam, Khảm was an [[Q7945|án sát]] (the province’s judicial commissioner); Tả and Thìn were [[Q7946|cai tổng]] (canton chiefs), Tả formerly. The property [[P81|office held]] records this with its source.</p>
+</div>
+</div></section>
+
+
+<section class="band" id="metodo"><h2>The method: doctrine first, then data</h2>
+<div class="two">
+<div><h3>Every group was approved before it went in</h3><p>For each group, texts and statements were prepared with their sources; Fr John reviewed and approved them; only then did the bot [[w:Utente:CRMEDRBot|CRMEDRBot]] write them and read them back. Drafts and programs were prepared with the help of an artificial intelligence model (Claude). For the persons of the Martyrology, the common format was approved rather than each record; doubtful cases were examined one by one.</p></div>
+<div><h3>Every cited statement says where and how</h3><p>The reference gives the source and the exact place: number, article, verse or page. A qualifier distinguishes what the source [[Q35|states]] ({{NAFF}} cases) from what is [[Q36|derived]] from it ({{NDER}} cases). For example, that Mary is a creature is stated; that she is a “human person” is derived from Lumen gentium 53 and 56 and from the Summa.</p></div>
+<div><h3>The properties respect the language of the faith</h3><p>Where Wikidata’s common vocabulary would be ambiguous, we defined properties of our own. Jesus Christ “[[P41|is the same Person as]]” God the Son: the events of his life are attributed to the Person. The Son is “[[P10|begotten by]]” the Father; the Holy Spirit “[[P11|proceeds from]]” the Father and the Son. The divine Persons are not human persons of another kind: “person” is said of them [[P23|by analogy]].</p></div>
+<div><h3>Automatic rules prevent serious errors</h3><p>Before every write, a check refuses whatever contradicts the model. The sacraments are seven and the divine Persons three. Begetting and proceeding are never said of the divine essence (Lateran IV). Anger is not said of God in the proper sense (Summa I, q. 19, a. 11). On {{DATE}} the whole repository keeps every rule. The rules and the program that checks them are public, in the <a href="https://github.com/CatholicOS/cathopedia-ontology">code repository</a>.</p></div>
+<div><h3>Wikidata is a pointer, not an authority</h3><p>{{NWD}} items carry a Wikidata identifier so that the same reality can be recognized elsewhere. Doctrine is not taken from there. For the persons of the Martyrology, however, names and translations come largely from Wikidata and need to be reread.</p></div>
+<div><h3>Similar things stay distinct</h3><p>The [[Q223|justice of God]], [[Q135|justice]] as a cardinal virtue, and [[Q224|justification]] are three items. So are the [[Q17|event]] of the Resurrection and the [[Q552|Sunday]] that celebrates it, or the [[Q1094|Missal]] as a book and each of its editions.</p></div>
+</div></section>
+
+
+<section class="band tint" id="fonti"><h2>The sources: liturgical books, the Martyrology, the Magisterium, Saint Thomas</h2>
+
+<p>Number of statements citing each source. One statement may cite more than one. The first bar is cut: to scale it would be about {{RATIO}} times longer.</p>
+
+<ul class="bars">{{SRC}}</ul>
+<p>Texts online: <a href="https://www.vatican.va/archive/ENG0015/_INDEX.HTM">Catechism</a>, <a href="https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html">Lumen gentium</a>, <a href="https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html">Dei Verbum</a>, <a href="https://www.vatican.va/archive/cod-iuris-canonici/cic_index_en.html">Code of Canon Law</a>, <a href="https://www.vatican.va/content/francesco/en/apost_constitutions/documents/papa-francesco_costituzione-ap_20171208_veritatis-gaudium.html">Veritatis gaudium</a>, <a href="https://www.corpusthomisticum.org/sth1001.html">Summa Theologiae</a>, <a href="https://www.vatican.va/archive/aas/index_sp.htm">Acta Apostolicae Sedis</a>, <a href="https://www.vatican.va/content/vatican/en/holy-father.html">The Roman Pontiffs</a>.</p>
+</section>
+
+
+<section class="band" id="voci"><h2>Cathopedia’s articles: {{NLINK}} linked, ten written for the occasion</h2>
+<div class="two"><div><h3>New articles</h3><p>While creating the items we found important realities without an article of their own. Fr John created: {{NEW}}.</p><p>Other editors have already revised some of them.</p></div>
+<div><h3>Redirects that became articles</h3><p>{{RED}}. The first pointed to “Giustizia (Bibbia)”, the second to “Dogmi mariani”.</p></div>
+<div><h3>Corrections made along the way</h3><ul><li>[[w:San Paolo Miki]]: a religious, not a priest (he was never ordained).</li><li>[[w:Santa Monica]]: died in 387, not in 397.</li><li>[[w:Martirologio Romano]]: approved in 1584, not in 1586.</li><li>[[w:Concilio di Perpignano]]: not ecumenical.</li><li>[[w:Teodicea]]: a philosophical discipline, part of natural theology.</li><li>[[w:Santa Felicita]]: the one of Carthage was a martyr, not a virgin.</li></ul></div>
+<div><h3>How we choose the right article</h3><p>An item is linked only to the article that treats exactly the same reality. So the article [[w:Vescovo]] (bishop) is linked to the person of the bishop, not to the grade of the episcopate, which for now has no article.</p></div></div></section>
+
+
+<section class="band tint" id="coord"><h2>What could be done together</h2>
+
+<p>These are proposals for those who write on Cathopedia or look after its data, not decisions already taken. The first three concern the content, the others the technical side.</p>
+
+<ol class="ask">
+<li><h3>Link {{NCAND}} existing articles on saints and blesseds</h3>
+<p>Comparing titles, as many persons of the Martyrology match a single Cathopedia article not yet linked. It is a match of names: namesakes must be checked before linking.</p>
+<details><summary>Matches to check <span>{{NCAND}}</span></summary><ul class="cat">{{CAND}}</ul></details></li>
+
+<li><h3>Decide which realities deserve an article</h3>
+<p>Of the {{NCON}} items on doctrine, liturgy, disciplines and sources, {{NNA}} have no article. Some are only tools of the model or decrees used as sources; others, such as the [[Q14|hypostatic union]], the [[Q53|communion of saints]] or [[Q57|eternal life]], could have one, or match an article with another title.</p>
+<details><summary>Items without an article <span>{{NNA}}</span></summary><ul class="cat">{{NOART}}</ul></details></li>
+
+<li><h3>Choose what comes next</h3>
+<p>9 of the 21 ecumenical councils are present; missing, among others, are Trent, Vatican I and Vatican II. For the persons of the Martyrology, the day and place of death, religious orders and other offices could be recorded. Dioceses and places are also to be discussed.</p>
+</li>
+
+<li><h3>The bot on it.cathopedia</h3>
+<p>The bot [[w:Utente:CRMEDRBot|CRMEDRBot]] is in the bot group on data.cathopedia.org but not on it.cathopedia.org. There a captcha stops it when it creates pages or adds external links. Adding it to the group would let it link the articles.</p>
+</li>
+
+<li><h3>Data edits in Cathopedia’s recent changes</h3>
+<p>The links work: all {{NLINK}} pages recognize their item. Edits made in the repository, however, do not appear among it.cathopedia’s recent changes. It remains to be seen whether the notifications arrive.</p>
+</li>
+
+<li><h3>Rules for manual edits too</h3>
+<p>Today the consistency rules protect only what our programs write. A small MediaWiki extension, <a href="https://github.com/CatholicOS/cathopedia-ontology/tree/main/OntologyRules">OntologyRules</a>, would apply them to anyone who saves. It is not installed and still has to be tried on a wiki.</p>
+</li>
+</ol></section>
+
+
+<section class="band" id="limiti"><h2>What is still incomplete</h2>
+
+<div class="two"><ul><li>The {{NMART}} persons added from the Martyrology have a Latin and an Italian name, a eulogy, a canonization status and the Wikidata identifier. Dates, places and religious orders are still missing. The translations into the other languages come largely from Wikidata and need to be reread.</li>
+<li>Of the {{NST}} statements in all, {{NEXT}} are identifiers, which need no source. Another {{NNOREF}} do not yet give a source: they are mostly structural, such as “is a human person” or “is a liturgical day”.</li>
+<li>For the most recent canonizations the source is provisional (homily or Bulletin) until the decree is published in the Acta Apostolicae Sedis.</li>
+</ul>
+<ul><li>{{NNOCL}} items have a name and a definition, but no statement.</li>
+<li>In the {{NPRE}} items curated one by one, names and definitions exist in Italian, English, Latin, Spanish, French, German and Portuguese. A review by native speakers would help.</li>
+<li>Corrections and objections are welcome, on the theological model too: they can be left on the repository’s talk pages or as an issue in the <a href="https://github.com/CatholicOS/cathopedia-ontology/issues">code repository</a>.</li>
+</ul></div></section>
+
+
+<section class="band tint" id="catalogo"><h2>Catalogue</h2>
+
+<p>Each name leads to the item in the repository. Listed one by one are the {{NPRE}} curated items, the popes, the groups of saints and the persons of the Martyrology already linked to an article: {{NLISTED}} in all. Names and descriptions are given in English where the item has them, otherwise in Italian; the articles are on the Italian Cathopedia.</p>
+
+<label for="cerca">Search the catalogue</label><input id="cerca" type="search" placeholder="For example: grace, Q924, Lent" autocomplete="off"><p id="esito" class="n" role="status"></p>
+
+<div id="lista">{{CAT}}</div></section>
+
+<section class="band"><h2>The {{NPROPS}} properties</h2>
+<p>They are the verbs of the repository: they say how two realities are connected.</p>
+<div>{{PROPS}}</div></section>
+
+{{SCRIPT}}
+</body></html>
