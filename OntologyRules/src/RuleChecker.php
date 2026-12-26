@@ -273,10 +273,14 @@ class RuleChecker {
 		}
 		foreach ( $this->rules['exact_values'][$id] ?? [] as $p => $s ) {
 			$v = array_values( array_unique( $get( $p ) ) );
-			if ( array_diff( $v, $s ) ) {
-				$add( "$name: $p may be only " . ( $s ? implode( ', ', $s ) : 'absent' ) );
-			} elseif ( in_array( $p, [ 'P9', 'P10', 'P11' ], true ) && array_diff( $s, $v ) ) {
-				$add( "$name: $p must be " . ( $s ? implode( ', ', $s ) : 'absent' ) );
+			// extra and missing values are told apart, so that removing an extra value is a repair even while one is missing
+			if ( $extra = array_values( array_diff( $v, $s ) ) ) {
+				$add( "$name: $p may be only " . ( $s ? implode( ', ', $s ) : 'absent' ) . ', not ' . implode( ', ', $extra ),
+					"$name: $p values beyond the exact ones", $extra );
+			}
+			if ( in_array( $p, [ 'P9', 'P10', 'P11' ], true ) && ( $missing = array_values( array_diff( $s, $v ) ) ) ) {
+				$add( "$name: $p must be " . implode( ', ', $s ) . ', missing ' . implode( ', ', $missing ),
+					"$name: $p values missing from the exact ones", $missing );
 			}
 		}
 		foreach ( $this->rules['qualifiers'] as $p => $q ) {

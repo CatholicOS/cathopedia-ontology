@@ -51,6 +51,15 @@ $x = $live['Q3']; $x['P12'] = [ $st( 'Q9' ) ];
 if ( $b = $c->check( 'Q3', $x, $sup ) ) { $fail( "WRONG Q3 P12 subset: $b[0]" ); }
 $x = $live['Q3']; unset( $x['P10'] );
 if ( !$c->check( 'Q3', $x, $sup ) ) { $fail( 'MISSED Q3 without P10' ); }
+// exact values, partial repair: Q4 with P11 = Q2, Q5 (Q3 missing, Q5 extra) may drop Q5, but may not drop Q2 or add Q9
+$nv4 = static fn ( array $after, array $before ) => RuleChecker::newViolations( $c->violations( 'Q4', $after, $sup ), $c->violations( 'Q4', $before, $sup ) );
+$b4 = $live['Q4']; $b4['P11'] = [ $st( 'Q2' ), $st( 'Q5' ) ];
+$a4 = $live['Q4']; $a4['P11'] = [ $st( 'Q2' ) ];
+if ( $b = $nv4( $a4, $b4 ) ) { $fail( "WRONG removal of an extra exact value: $b[0]" ); }
+$a4['P11'] = [ $st( 'Q5' ) ];
+if ( !$nv4( $a4, $b4 ) ) { $fail( 'MISSED a newly missing exact value' ); }
+$a4['P11'] = [ $st( 'Q2' ), $st( 'Q5' ), $st( 'Q9' ) ];
+if ( !$nv4( $a4, $b4 ) ) { $fail( 'MISSED a second extra exact value' ); }
 // a religious name only on a person
 if ( !$c->check( '', [ 'P1' => [ $st( 'Q7537' ) ], 'P78' => [ $st( 'x' ) ] ], $sup ) ) { $fail( 'MISSED P78 on a non-person' ); }
 // transitive classes, with two invented classes: QS a subclass of sacrament (closed), QP a subclass of person
@@ -91,7 +100,15 @@ if ( $b = $c->dependentViolations( 'Q9000', [ 'Q194' ], [ 'Q194', 'Q81' ], $link
 	if ( array_filter( $b, static fn ( $m ) => str_contains( $m, 'P48' ) ) ) { $fail( "WRONG P48 after adding a P2: $b[0]" ); }
 }
 if ( $c->dependentViolations( 'Q9000', [ 'Q194' ], [ 'Q194' ], $links, $of, $gsup ) ) { $fail( 'WRONG dependents when P2 is unchanged' ); }
-if ( !$c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links, $of, $gsup, 1 ) ) { $fail( 'MISSED the limit on dependents' ); }
+$d = $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links, $of, $gsup, 1 );
+if ( $d !== [ 'Q9000: this change of P2 reaches more than 1 items, too many to check in one save' ] ) { $fail( 'MISSED the limit on dependents: ' . json_encode( $d ) ); }
+// a dependent that stays valid: the limit alone refuses the edit
+$G2 = [ 'Q9000' => [ 'P2' => [ $st( 'Q194' ) ] ], 'Q9002' => [ 'P2' => [ $st( 'Q9000' ) ] ], 'Q9004' => [ 'P2' => [ $st( 'Q9000' ) ] ] ];
+$links2 = static fn ( string $x ): array => array_keys( array_filter( $G2, static fn ( $e ) => in_array( $x, array_column( $e['P2'] ?? [], 'v' ), true ) ) );
+$of2 = static fn ( string $x ) => $G2[$x] ?? $live[$x] ?? null;
+$gsup2 = static fn ( string $x ): array => array_column( ( $G2[$x] ?? $live[$x] ?? [] )['P2'] ?? [], 'v' );
+if ( $d = $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links2, $of2, $gsup2 ) ) { $fail( 'WRONG valid dependents: ' . json_encode( $d ) ); }
+if ( count( $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links2, $of2, $gsup2, 1 ) ) !== 1 ) { $fail( 'MISSED the limit with valid dependents' ); }
 // removals
 $x = $live['Q54']; unset( $x['P1'] );
 if ( !$c->check( 'Q54', $x, $sup ) ) { $fail( 'MISSED removal' ); }

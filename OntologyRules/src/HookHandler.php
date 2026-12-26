@@ -10,7 +10,8 @@ use MediaWiki\Title\Title;
 use MediaWiki\User\User;
 use Wikibase\DataModel\Entity\EntityDocument;
 use Wikibase\DataModel\Entity\EntityIdValue;
-use Wikibase\DataModel\Entity\ItemId;
+use Wikibase\DataModel\Entity\EntityId;
+use Wikibase\DataModel\Entity\EntityIdParsingException;
 use Wikibase\DataModel\Snak\PropertyValueSnak;
 use Wikibase\DataModel\Snak\Snak;
 use Wikibase\DataModel\Statement\Statement;
@@ -56,17 +57,14 @@ class HookHandler implements EditFilterMergedContentHook {
 	}
 
 	/**
-	 * The P2 (subclass of) values of an item, read from the repository; [] for anything that is not an existing item.
+	 * The P2 (subclass of) values of an entity, read from the repository; [] for anything that does not exist.
 	 * @return string[]
 	 */
 	public function superclassesOf( string $id ): array {
 		if ( !isset( $this->superclasses[$id] ) ) {
 			$this->superclasses[$id] = [];
-			try {
-				$entity = WikibaseRepo::getEntityLookup()->getEntity( new ItemId( $id ) );
-			} catch ( \InvalidArgumentException $e ) {
-				$entity = null;
-			}
+			$eid = $this->entityId( $id );
+			$entity = $eid ? WikibaseRepo::getEntityLookup()->getEntity( $eid ) : null;
 			if ( $entity ) {
 				$this->superclasses[$id] = array_column( $this->statements( $entity )['P2'] ?? [], 'v' );
 			}
@@ -79,13 +77,16 @@ class HookHandler implements EditFilterMergedContentHook {
 	 * @return string[]
 	 */
 	public function linksTo( string $id ): array {
-		$title = WikibaseRepo::getEntityTitleStoreLookup()->getTitleForId( new ItemId( $id ) );
+		$eid = $this->entityId( $id );
+		$title = $eid ? WikibaseRepo::getEntityTitleStoreLookup()->getTitleForId( $eid ) : null;
 		if ( !$title ) {
 			return [];
 		}
 		$ids = WikibaseRepo::getEntityIdLookup();
 		$out = [];
 		$cache = MediaWikiServices::getInstance()->getBacklinkCacheFactory()->getBacklinkCache( $title );
+		// the factory keeps its last cache, results included: a script saving several entities would read stale links
+		$cache->clear();
 		foreach ( $cache->getLinkPages( 'pagelinks' ) as $page ) {
 			$eid = $ids->getEntityIdForTitle( Title::newFromPageIdentity( $page ) );
 			if ( $eid ) {
@@ -95,14 +96,20 @@ class HookHandler implements EditFilterMergedContentHook {
 		return $out;
 	}
 
-	/** The current statements of an item, as RuleChecker takes them; null if there is no such item. */
+	/** The current statements of an entity (item or property), as RuleChecker takes them; null if there is no such entity. */
 	public function statementsOf( string $id ): ?array {
+		$eid = $this->entityId( $id );
+		$entity = $eid ? WikibaseRepo::getEntityLookup()->getEntity( $eid ) : null;
+		return $entity ? $this->statements( $entity ) : null;
+	}
+
+	/** The ID of an item or a property; null for anything else. */
+	private function entityId( string $id ): ?EntityId {
 		try {
-			$entity = WikibaseRepo::getEntityLookup()->getEntity( new ItemId( $id ) );
-		} catch ( \InvalidArgumentException $e ) {
+			return WikibaseRepo::getEntityIdParser()->parse( $id );
+		} catch ( EntityIdParsingException $e ) {
 			return null;
 		}
-		return $entity ? $this->statements( $entity ) : null;
 	}
 
 	private function value( Snak $snak ): string {
