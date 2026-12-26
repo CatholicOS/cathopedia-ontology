@@ -154,7 +154,9 @@ d = datetime.date.today(); V['DATE'] = f'{d.day} {MESI[d.month-1]} {d.year}'
 script = open('script.part').read()
 if EN: script = script.replace("'1 elemento trovato'", "'1 item found'").replace("' elementi trovati'", "' items found'")
 t = open(tr('tpl.html', 'tpl.en.html')).read().replace('{{STYLE}}', open('style.part').read()).replace('{{SCRIPT}}', script)
-for k, v in V.items(): t = t.replace('{{%s}}' % k, v)
+# the values built as HTML go in as they are; every other value is text, from the data or not, and is escaped
+HTML = {'BARS', 'SRC', 'PROPS', 'CAT', 'CAND', 'NOART', 'NEW', 'RED'}
+for k, v in V.items(): t = t.replace('{{%s}}' % k, v if k in HTML else e(v))
 t = re.sub(r'\[\[([QP]\d+)\|([^\]]+)\]\]', lambda m: q(m[1], m[2]), t); t = re.sub(r'\[\[w:([^\]|]+)(?:\|([^\]]+))?\]\]', lambda m: w(m[1], m[2]), t)
 assert '{{' not in t and '[[' not in t, re.findall(r'\{\{\w+\}\}|\[\[[^\]]*\]\]', t)[:5]
 import os; out = tr('index.html', 'en/index.html'); os.makedirs(os.path.dirname(out) or '.', exist_ok=True); open(out, 'w').write(t)
