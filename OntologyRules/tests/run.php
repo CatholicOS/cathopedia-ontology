@@ -145,6 +145,14 @@ if ( !$about( $dep( $G5 ), 'Q9001' ) ) { $fail( 'MISSED an instance first met as
 $G6 = $E + [ 'Q9010' => [ 'P1' => [ $st( 'Q9000' ) ], 'P2' => [ $st( 'Q9011' ) ] ], 'Q9011' => [ 'P2' => [ $st( 'Q9000' ) ] ],
 	'Q9012' => [ 'P1' => [ $st( 'Q9010' ) ], 'P48' => [ $st( 'Q5' ) ] ] ];
 if ( !$about( $dep( $G6 ), 'Q9012' ) ) { $fail( 'MISSED the instances of a subclass first met as an instance' ); }
+// a P2 change that gains or loses no class a rule names cannot change a dependent: no lookup at all, whatever the links.
+// «santo» (Q7536) is used as a value by thousands of items: giving it an invented superclass Q9020 must pass at limit 0
+$noLinks = static function ( string $x, int $max ) use ( $fail ): array { $fail( "WRONG lookup of $x" ); return [ 'ids' => [], 'rows' => 0, 'complete' => true ]; };
+$liveOf = static fn ( string $x ) => $live[$x] ?? null;
+if ( $d = $c->dependentViolations( 'Q7536', [], [ 'Q9020' ], $noLinks, $liveOf, $sup, 0 ) ) { $fail( 'WRONG scan of an unruled P2 change: ' . json_encode( $d ) ); }
+// the dependent cases above gain or lose Q194, which a rule names, so they are scanned; and the rule classes are collected
+$ruled = ( new ReflectionMethod( $c, 'ruleClasses' ) )->invoke( $c );
+if ( !in_array( 'Q32', $ruled, true ) || !in_array( 'Q87', $ruled, true ) ) { $fail( 'MISSED rule classes: ' . json_encode( $ruled ) ); }
 // removals
 $x = $live['Q54']; unset( $x['P1'] );
 if ( !$c->check( 'Q54', $x, $sup ) ) { $fail( 'MISSED removal' ); }

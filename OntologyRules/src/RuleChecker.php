@@ -105,6 +105,27 @@ class RuleChecker {
 		}
 		$before = static fn ( string $x ): array => $x === $id ? $oldP2 : $superclasses( $x );
 		$after = static fn ( string $x ): array => $x === $id ? $newP2 : $superclasses( $x );
+		// a dependent's classes change only by the ancestors that $id gains or loses, and the rules look at classes only
+		// through the classes they name: if none of those is gained or lost, no dependent can change, and nothing need
+		// be looked up. A cycle through $id is the edit's own violation, found by check() on $id.
+		$ancestors = static function ( callable $up ) use ( $id ): array {
+			$seen = [];
+			$stack = [ $id ];
+			while ( $stack ) {
+				foreach ( $up( array_pop( $stack ) ) as $z ) {
+					if ( !isset( $seen[$z] ) ) {
+						$seen[$z] = true;
+						$stack[] = $z;
+					}
+				}
+			}
+			return array_keys( $seen );
+		};
+		$a0 = $ancestors( $before );
+		$a1 = $ancestors( $after );
+		if ( !array_intersect( array_merge( array_diff( $a0, $a1 ), array_diff( $a1, $a0 ) ), $this->ruleClasses() ) ) {
+			return [];
+		}
 		$tooMany = [ "$id: this change of P2 reaches more than $limit links, too many to check in one save" ];
 		$out = [];
 		// an entity can link to a class before it turns out to be its instance or subclass, and can be reached through
@@ -145,6 +166,21 @@ class RuleChecker {
 					$queued[$y] = true;
 					$queue[] = $y;
 				}
+			}
+		}
+		return array_values( array_unique( $out ) );
+	}
+
+	/** The classes that some rule names, the only ones whose membership the rules look at. @return string[] */
+	private function ruleClasses(): array {
+		$r = $this->rules;
+		$out = array_merge( array_column( $r['closed_classes'], 'class' ), array_column( $r['property_excludes_class'], 'class' ) );
+		foreach ( array_merge( $r['class_requires'], $r['property_requires_class'] ) as $x ) {
+			$out = array_merge( $out, $x['classes'] );
+		}
+		foreach ( $r['forbidden'] as $f ) {
+			if ( in_array( 'P1', (array)$f['property'], true ) ) {
+				$out = array_merge( $out, $f['not'] ?? [] );
 			}
 		}
 		return array_values( array_unique( $out ) );
