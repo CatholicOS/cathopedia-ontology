@@ -1,15 +1,24 @@
-"""Build index.html, the public report on data.cathopedia.org, from cache/entities.json (written by fetch.py).
-Run fetch.py first, then this. Every figure in the page is computed here; the prose is in tpl.html."""
+"""Build the public report on data.cathopedia.org from cache/entities.json (written by fetch.py).
+`build.py` writes the Italian report, index.html, from tpl.html; `build.py en` the English one, en/index.html, from
+tpl.en.html. Run fetch.py first. Every figure in the page is computed here; the prose is in the templates."""
 import html, json, re, sys, urllib.parse, datetime
 from collections import Counter
 from fam import E, L, ids, S, n, pre, mart, fam
-e = html.escape
+LANG = sys.argv[1] if len(sys.argv) > 1 else 'it'
+assert LANG in ('it', 'en'), 'usage: build.py [en]'
+EN = LANG == 'en'
+tr = lambda it, en: en if EN else it
+# text from the data, escaped as HTML and as this builder's own notation ([[...]] links, {{...}} placeholders), so that
+# no later step can expand it
+e = lambda s: html.escape(s).replace('[', '&#91;').replace('{', '&#123;')
 D = "https://data.cathopedia.org/wiki/"; I = "https://it.cathopedia.org/wiki/"
-f = lambda x: f"{x:,}".replace(',', '.')
-q = lambda i, t=None: f'<a href="{D}{"Property" if i[0] == "P" else "Item"}:{i}">{e(t or L(i))}</a>'
+f = lambda x: f"{x:,}" if EN else f"{x:,}".replace(',', '.')
+def LB(i):  # label shown in the page: in the page's language, else Italian
+    ls = E.get(i, {}).get('labels', {}); return (ls.get(LANG) or ls.get('it') or ls.get('la') or {}).get('value', i)
+q = lambda i, t=None: f'<a href="{D}{"Property" if i[0] == "P" else "Item"}:{i}">{e(t or LB(i))}</a>'
 w = lambda t, s=None: f'<a href="{I}{urllib.parse.quote(t.replace(" ", "_"))}">{e(s or t)}</a>'
 art = lambda i: (E[i].get('sitelinks') or {}).get('itcathopedia', {}).get('title')
-desc = lambda i: E[i].get('descriptions', {}).get('it', {}).get('value', '')
+desc = lambda i: (E[i].get('descriptions', {}).get(LANG) or E[i].get('descriptions', {}).get('it') or {}).get('value', '')
 cl = lambda i: E[i].get('claims') or {}
 val = lambda s: s.get('mainsnak', s).get('datavalue', {}).get('value', {})
 Q = sorted([i for i in E if i[0] == 'Q'], key=n); P = sorted([i for i in E if i[0] == 'P'], key=n)
@@ -31,44 +40,44 @@ for i in mart:
     elif any(L(x).startswith('gruppo di') for x in p1): k = 'gruppi'
     else: sys.exit(f"no group for {i} {L(i)}")
     G[k].append(i)
-FAM = [('mart', 'Persone del Martirologio Romano', 'Le persone commemorate nell’edizione del 2004: nome, elogio, identificativo, stato di canonizzazione; per alcune, nome religioso e secolare.'),
- ('papi', 'Romani Pontefici', 'Tutti i papi dell’elenco della Santa Sede che non erano già tra le persone del Martirologio.'),
- ('gruppi', 'Gruppi di santi e di martiri', 'I gruppi commemorati in un solo elogio, come i martiri di una stessa persecuzione, con i loro membri.'),
- ('cel', 'Celebrazioni e giorni liturgici', 'Domeniche, solennità, feste, memorie e ferie proprie, con grado, precedenza, colore e titolo nel Messale.'),
- ('persone', 'Apostoli, santi del Calendario, classi di persone', 'Le persone celebrate nel Calendario romano generale; classi come vescovo, vergine, dottore della Chiesa; gli stati di canonizzazione; alcune cariche.'),
- ('morale', 'Grazia, vita morale, preghiera', 'Virtù, peccati, Decalogo, giustificazione, forme di preghiera.'),
- ('cat', 'Categorie di Cathopedia', 'Ogni pagina di categoria, con l’argomento di cui tratta e la classe di cose che contiene.'),
- ('sacr', 'Sacramenti e liturgia', 'I sette sacramenti, i gradi dell’Ordine, tempi, gradi e colori liturgici, i libri liturgici come concetto.'),
- ('dio', 'Dio, la Trinità, Gesù Cristo', 'Le tre Persone, relazioni e missioni divine, attributi, titoli e misteri della vita di Cristo.'),
- ('fonti', 'Fonti, concili, documenti, codici', 'Le opere citate come fonte sono anch’esse elementi: così ogni riferimento è un collegamento.'),
- ('chiesa', 'Chiesa, Rivelazione, Bibbia', 'Note della Chiesa, Magistero, Tradizione, stati di vita, nozioni bibliche, basiliche.'),
- ('disc', 'Discipline teologiche e filosofiche', 'Teologia, filosofia, diritto canonico e le loro parti.'),
- ('uomo', 'Creazione, uomo, novissimi', 'Natura e persona, angeli, morte, giudizio, vita eterna.'),
- ('maria', 'Maria', 'La Madre di Dio, i dogmi mariani, misteri della sua vita, titoli e apparizioni.'),
- ('eresie', 'Eresie e dottrine condannate', 'Ciascuna con l’atto del Magistero che la condanna, quando è registrato; non giudica le persone.'),
- ('mod', 'Elementi di servizio', '«Affermato», «derivato», la classe delle categorie, testo e nota dell’elogio.')]
+FAM = [('mart', tr('Persone del Martirologio Romano', 'Persons of the Roman Martyrology'), tr('Le persone commemorate nell’edizione del 2004: nome, elogio, identificativo, stato di canonizzazione; per alcune, nome religioso e secolare.', 'The persons commemorated in the 2004 edition: name, eulogy, identifier, canonization status; for some, religious and secular name.')),
+ ('papi', tr('Romani Pontefici', 'Roman Pontiffs'), tr('Tutti i papi dell’elenco della Santa Sede che non erano già tra le persone del Martirologio.', 'All the popes of the Holy See’s list who were not already among the persons of the Martyrology.')),
+ ('gruppi', tr('Gruppi di santi e di martiri', 'Groups of saints and martyrs'), tr('I gruppi commemorati in un solo elogio, come i martiri di una stessa persecuzione, con i loro membri.', 'The groups commemorated in a single eulogy, such as the martyrs of one persecution, with their members.')),
+ ('cel', tr('Celebrazioni e giorni liturgici', 'Celebrations and liturgical days'), tr('Domeniche, solennità, feste, memorie e ferie proprie, con grado, precedenza, colore e titolo nel Messale.', 'Sundays, solemnities, feasts, memorials and proper weekdays, with rank, precedence, colour and title in the Missal.')),
+ ('persone', tr('Apostoli, santi del Calendario, classi di persone', 'Apostles, saints of the Calendar, classes of persons'), tr('Le persone celebrate nel Calendario romano generale; classi come vescovo, vergine, dottore della Chiesa; gli stati di canonizzazione; alcune cariche.', 'The persons celebrated in the General Roman Calendar; classes such as bishop, virgin, Doctor of the Church; the canonization statuses; some offices.')),
+ ('morale', tr('Grazia, vita morale, preghiera', 'Grace, moral life, prayer'), tr('Virtù, peccati, Decalogo, giustificazione, forme di preghiera.', 'Virtues, sins, the Decalogue, justification, forms of prayer.')),
+ ('cat', tr('Categorie di Cathopedia', 'Cathopedia categories'), tr('Ogni pagina di categoria, con l’argomento di cui tratta e la classe di cose che contiene.', 'Every category page, with the subject it treats and the class of things it contains.')),
+ ('sacr', tr('Sacramenti e liturgia', 'Sacraments and liturgy'), tr('I sette sacramenti, i gradi dell’Ordine, tempi, gradi e colori liturgici, i libri liturgici come concetto.', 'The seven sacraments, the grades of Holy Orders, liturgical seasons, ranks and colours, liturgical books as a concept.')),
+ ('dio', tr('Dio, la Trinità, Gesù Cristo', 'God, the Trinity, Jesus Christ'), tr('Le tre Persone, relazioni e missioni divine, attributi, titoli e misteri della vita di Cristo.', 'The three Persons, divine relations and missions, attributes, titles and mysteries of the life of Christ.')),
+ ('fonti', tr('Fonti, concili, documenti, codici', 'Sources, councils, documents, codes'), tr('Le opere citate come fonte sono anch’esse elementi: così ogni riferimento è un collegamento.', 'The works cited as sources are items too, so every reference is a link.')),
+ ('chiesa', tr('Chiesa, Rivelazione, Bibbia', 'Church, Revelation, Bible'), tr('Note della Chiesa, Magistero, Tradizione, stati di vita, nozioni bibliche, basiliche.', 'Marks of the Church, Magisterium, Tradition, states of life, biblical notions, basilicas.')),
+ ('disc', tr('Discipline teologiche e filosofiche', 'Theological and philosophical disciplines'), tr('Teologia, filosofia, diritto canonico e le loro parti.', 'Theology, philosophy, canon law and their parts.')),
+ ('uomo', tr('Creazione, uomo, novissimi', 'Creation, man, the last things'), tr('Natura e persona, angeli, morte, giudizio, vita eterna.', 'Nature and person, angels, death, judgment, eternal life.')),
+ ('maria', tr('Maria', 'Mary'), tr('La Madre di Dio, i dogmi mariani, misteri della sua vita, titoli e apparizioni.', 'The Mother of God, the Marian dogmas, mysteries of her life, titles and apparitions.')),
+ ('eresie', tr('Eresie e dottrine condannate', 'Heresies and condemned doctrines'), tr('Ciascuna con l’atto del Magistero che la condanna, quando è registrato; non giudica le persone.', 'Each with the act of the Magisterium that condemns it, when recorded; it does not judge persons.')),
+ ('mod', tr('Elementi di servizio', 'Service items'), tr('«Affermato», «derivato», la classe delle categorie, testo e nota dell’elogio.', '“Stated”, “derived”, the class of categories, text and footnote of the eulogy.'))]
 assert set(G) == {k for k, _, _ in FAM}, set(G) ^ {k for k, _, _ in FAM}
 assert sum(len(G[k]) for k, _, _ in FAM) == len(Q)
 
 def bar(k, t, d):
     n_ = len(G[k]); a = sum(bool(art(i)) for i in G[k])
-    return f'<li><div><h3><a href=#c-{k}>{t}</a></h3><p>{d}</p></div><div class=m><b>{f(n_)}</b><span class=t><i style="width:{100*a/n_:.1f}%"></i></span><small>{f(a)} con voce su Cathopedia</small></div></li>'
+    return f'<li><div><h3><a href=#c-{k}>{t}</a></h3><p>{d}</p></div><div class=m><b>{f(n_)}</b><span class=t><i style="width:{100*a/n_:.1f}%"></i></span><small>{f(a)} {tr("con voce su Cathopedia", "with a Cathopedia article")}</small></div></li>'
 
-SRC = [('Martirologio Romano, 2004', {'Q962'}, 'Il giorno e l’elogio di ogni persona, il nome latino, lo stato di santo o beato nel 2004.'),
- ('Martirologio Romano, edizione italiana della CEI', {'Q7944'}, 'I nomi italiani, religiosi e secolari, delle persone commemorate.'),
- ('Acta Apostolicae Sedis e Acta Sanctae Sedis', {'Q7789', 'Q7790'}, 'Beatificazioni e canonizzazioni, con la data e il papa che le ha celebrate.'),
- ('Bollettino della Sala Stampa della Santa Sede', {'Q7941'}, 'Le canonizzazioni più recenti, finché il volume degli Acta non è pubblicato.'),
- ('I Romani Pontefici, elenco della Santa Sede', {'Q7540'}, 'Ogni papa, con le date del pontificato.'),
- ('Calendario romano generale e decreti di aggiornamento', {'Q534', 'Q567', 'Q694', 'Q729', 'Q824', 'Q963', 'Q964', 'Q965'}, 'Grado delle celebrazioni, titolo dei santi, giorno.'),
- ('Messale Romano: latino 2002, italiano 2020, inglese 2011', {'Q635', 'Q1095', 'Q1096'}, 'Titolo stampato di ogni celebrazione, con la pagina; note storiche sui santi.'),
- ('Norme generali per l’ordinamento dell’anno liturgico', {'Q511'}, 'Precedenza (tabella del n. 59), tempi liturgici.'),
- ('Ordinamento generale del Messale Romano', {'Q533'}, 'Colori liturgici (n. 346).'),
- ('Catechismo della Chiesa Cattolica', {'Q19'}, 'Fonte principale per la dottrina; citato per numero.'),
- ('Sacra Scrittura', {'Q18'}, 'Citata per capitolo e versetto.'),
- ('Concili, documenti pontifici, codici canonici', {'Q24', 'Q25', 'Q27', 'Q28', 'Q30', 'Q34', 'Q76', 'Q77', 'Q156', 'Q157', 'Q158', 'Q159', 'Q160', 'Q187', 'Q190', 'Q197', 'Q198', 'Q202', 'Q203', 'Q240', 'Q261', 'Q427', 'Q512', 'Q60'}, 'Da Efeso a Dei Verbum e Lumen gentium; Veritatis gaudium per le discipline; i Codici del 1917, 1983 e delle Chiese orientali.'),
- ('Summa Theologiae', {'Q20'}, 'Relazioni e nozioni divine, linguaggio analogico, virtù.'),
- ('Denzinger, Enchiridion symbolorum', {'Q21', 'Q22'}, 'Indicato accanto al concilio o al documento, con il numero DB o DS.'),
- ('Hạnh các Thánh Tử đạo Việt Nam', {'Q7947'}, 'Le vite dei martiri del Vietnam della Conferenza episcopale vietnamita: le cariche civili di alcuni di loro.')]
+SRC = [(tr('Martirologio Romano, 2004', 'Roman Martyrology, 2004'), {'Q962'}, tr('Il giorno e l’elogio di ogni persona, il nome latino, lo stato di santo o beato nel 2004.', 'The day and eulogy of each person, the Latin name, the status of saint or blessed in 2004.')),
+ (tr('Martirologio Romano, edizione italiana della CEI', 'Roman Martyrology, Italian edition of the CEI'), {'Q7944'}, tr('I nomi italiani, religiosi e secolari, delle persone commemorate.', 'The Italian names, religious and secular, of the persons commemorated.')),
+ (tr('Acta Apostolicae Sedis e Acta Sanctae Sedis', 'Acta Apostolicae Sedis and Acta Sanctae Sedis'), {'Q7789', 'Q7790'}, tr('Beatificazioni e canonizzazioni, con la data e il papa che le ha celebrate.', 'Beatifications and canonizations, with the date and the pope who celebrated them.')),
+ (tr('Bollettino della Sala Stampa della Santa Sede', 'Bulletin of the Holy See Press Office'), {'Q7941'}, tr('Le canonizzazioni più recenti, finché il volume degli Acta non è pubblicato.', 'The most recent canonizations, until the volume of the Acta is published.')),
+ (tr('I Romani Pontefici, elenco della Santa Sede', 'The Roman Pontiffs, list of the Holy See'), {'Q7540'}, tr('Ogni papa, con le date del pontificato.', 'Every pope, with the dates of the pontificate.')),
+ (tr('Calendario romano generale e decreti di aggiornamento', 'General Roman Calendar and decrees updating it'), {'Q534', 'Q567', 'Q694', 'Q729', 'Q824', 'Q963', 'Q964', 'Q965'}, tr('Grado delle celebrazioni, titolo dei santi, giorno.', 'Rank of the celebrations, title of the saints, day.')),
+ (tr('Messale Romano: latino 2002, italiano 2020, inglese 2011', 'Roman Missal: Latin 2002, Italian 2020, English 2011'), {'Q635', 'Q1095', 'Q1096'}, tr('Titolo stampato di ogni celebrazione, con la pagina; note storiche sui santi.', 'Printed title of each celebration, with the page; historical notes on the saints.')),
+ (tr('Norme generali per l’ordinamento dell’anno liturgico', 'Universal Norms on the Liturgical Year'), {'Q511'}, tr('Precedenza (tabella del n. 59), tempi liturgici.', 'Precedence (table of no. 59), liturgical seasons.')),
+ (tr('Ordinamento generale del Messale Romano', 'General Instruction of the Roman Missal'), {'Q533'}, tr('Colori liturgici (n. 346).', 'Liturgical colours (no. 346).')),
+ (tr('Catechismo della Chiesa Cattolica', 'Catechism of the Catholic Church'), {'Q19'}, tr('Fonte principale per la dottrina; citato per numero.', 'Main source for doctrine; cited by paragraph number.')),
+ (tr('Sacra Scrittura', 'Sacred Scripture'), {'Q18'}, tr('Citata per capitolo e versetto.', 'Cited by chapter and verse.')),
+ (tr('Concili, documenti pontifici, codici canonici', 'Councils, papal documents, canonical codes'), {'Q24', 'Q25', 'Q27', 'Q28', 'Q30', 'Q34', 'Q76', 'Q77', 'Q156', 'Q157', 'Q158', 'Q159', 'Q160', 'Q187', 'Q190', 'Q197', 'Q198', 'Q202', 'Q203', 'Q240', 'Q261', 'Q427', 'Q512', 'Q60'}, tr('Da Efeso a Dei Verbum e Lumen gentium; Veritatis gaudium per le discipline; i Codici del 1917, 1983 e delle Chiese orientali.', 'From Ephesus to Dei Verbum and Lumen gentium; Veritatis gaudium for the disciplines; the Codes of 1917, 1983 and of the Eastern Churches.')),
+ (tr('Summa Theologiae', 'Summa Theologiae'), {'Q20'}, tr('Relazioni e nozioni divine, linguaggio analogico, virtù.', 'Divine relations and notions, analogical language, virtues.')),
+ (tr('Denzinger, Enchiridion symbolorum', 'Denzinger, Enchiridion symbolorum'), {'Q21', 'Q22'}, tr('Indicato accanto al concilio o al documento, con il numero DB o DS.', 'Given beside the council or document, with the DB or DS number.')),
+ (tr('Hạnh các Thánh Tử đạo Việt Nam', 'Hạnh các Thánh Tử đạo Việt Nam'), {'Q7947'}, tr('Le vite dei martiri del Vietnam della Conferenza episcopale vietnamita: le cariche civili di alcuni di loro.', 'The lives of the martyrs of Vietnam by the Vietnamese Bishops’ Conference: the civil offices of some of them.'))]
 used = set().union(*(refd(s) for _, _, s in ST)); listed = set().union(*[s for _, s, _ in SRC])
 assert used <= listed, used - listed
 srcs = lambda S_: sum(bool(refd(s) & S_) for _, _, s in ST)
@@ -76,26 +85,27 @@ sv = sorted([(srcs(s), t, d) for t, s, d in SRC], reverse=True); mx = sv[1][0]
 src = ''.join(f'<li><div><h3>{t}</h3><p>{d}</p></div><div class=m><b>{f(c)}</b><span class="t s{" cut" if c > mx else ""}"><i style="width:{min(100, 100*c/mx):.1f}%"></i></span></div></li>' for c, t, d in sv if c)
 RATIO = round(sv[0][0] / sv[1][0])
 
-PG = [('Modello generale', S('1-4,24,28,29,39,40,45,55,56,64,74')), ('Dio, le Persone divine, la creazione', S('5-23,33-36,41')),
-      ('Vita di Cristo ed eventi', S('25-27,30-32,38')), ('Chiesa, sacramenti, dottrina', S('37,42-44,52,62,75')),
-      ('Santi, papi e persone del Martirologio', S('71-73,76-81')), ('Diritto e documenti', S('46-51,67,68')),
-      ('Celebrazioni e libri liturgici', S('57-61,63,65,66,69,70')), ('Categorie', S('53,54'))]
+PG = [(tr('Modello generale', 'General model'), S('1-4,24,28,29,39,40,45,55,56,64,74')), (tr('Dio, le Persone divine, la creazione', 'God, the divine Persons, creation'), S('5-23,33-36,41')),
+      (tr('Vita di Cristo ed eventi', 'Life of Christ and events'), S('25-27,30-32,38')), (tr('Chiesa, sacramenti, dottrina', 'Church, sacraments, doctrine'), S('37,42-44,52,62,75')),
+      (tr('Santi, papi e persone del Martirologio', 'Saints, popes and persons of the Martyrology'), S('71-73,76-81')), (tr('Diritto e documenti', 'Law and documents'), S('46-51,67,68')),
+      (tr('Celebrazioni e libri liturgici', 'Celebrations and liturgical books'), S('57-61,63,65,66,69,70')), (tr('Categorie', 'Categories'), S('53,54'))]
 assert sorted(x for _, s in PG for x in s) == [n(i) for i in P], set(n(i) for i in P) ^ {x for _, s in PG for x in s}
 props = ''.join(f'<details><summary>{t} <span>{len(s)}</span></summary><ul class=cat>' + ''.join(f'<li>{q("P%d" % x)} <small>P{x}</small> {e(desc("P%d" % x))}</li>' for x in sorted(s)) + '</ul></details>' for t, s in PG)
-def row(i): a = art(i); return f'<li>{q(i)} <small>{i}</small> {e(desc(i))}' + (f' <em>Voce: {w(a)}</em>' if a else '') + '</li>'
+def row(i): a = art(i); return f'<li>{q(i)} <small>{i}</small> {e(desc(i))}' + (f' <em>{tr("Voce", "Cathopedia article")}: {w(a)}</em>' if a else '') + '</li>'
 cat = ''
 for k, t, _ in FAM:
     v = G[k]; extra = ''
     if k == 'mart':
         v = [i for i in G[k] if art(i)]
-        extra = f'<p class=n>Sono elencate qui le sole {f(len(v))} persone già collegate a una voce. Tutte le altre si trovano con la ricerca del <a href="https://data.cathopedia.org/wiki/Special:Search">repository</a>.</p>'
+        extra = '<p class=n>' + tr(f'Sono elencate qui le sole {f(len(v))} persone già collegate a una voce. Tutte le altre si trovano con la ricerca del <a href="https://data.cathopedia.org/wiki/Special:Search">repository</a>.',
+                                   f'Only the {f(len(v))} persons already linked to an article are listed here. All the others can be found with the <a href="https://data.cathopedia.org/wiki/Special:Search">repository’s search</a>.') + '</p>'
     cat += f'<details id=c-{k}><summary>{t} <span>{f(len(G[k]))}</span></summary>{extra}<ul class=cat>' + ''.join(map(row, v)) + '</ul></details>'
 
 linked = {art(i) for i in Q if art(i)}
 cand = {i: h for i, h in json.load(open('cand.json')).items()
         if i in E and not art(i) and h not in linked and re.match(r"(San |Santa |Sant'|Santo |Beato |Beata |Papa )", h)}
 C = sorted(cand, key=n)
-cl_ = ''.join(f'<li>{q(i)} <small>{i}, {e(desc(i).replace("Martirologio Romano, ", ""))}</small> → {w(cand[i])}</li>' for i in C)
+cl_ = ''.join(f'<li>{q(i)} <small>{i}, {e(re.sub(r"^(Martirologio Romano|Roman Martyrology), ", "", desc(i)))}</small> → {w(cand[i])}</li>' for i in C)
 con = ['dio', 'maria', 'chiesa', 'sacr', 'uomo', 'disc', 'morale', 'eresie', 'fonti']
 na = [i for k in con for i in G[k] if not art(i)]; conc = sum(len(G[k]) for k in con)
 new = [('Peccato originale', 'Q132'), ('Sacra Tradizione', 'Q131'), ('Carità (virtù)', 'Q130'), ('Fortezza', 'Q133'), ('Temperanza', 'Q134'), ('Giustificazione', 'Q224'), ('Misericordia', 'Q225'), ('Attributi di Dio', 'Q331'), ('Dogmi mariani', 'Q330'), ('Vita consacrata', 'Q436')]
@@ -115,6 +125,7 @@ NRAISED = sum(map(raised, P72))
 ex = next(i for i in P72 if L(i) == 'Damiano de Veuster' and raised(i))
 exs = sorted(((L(val(s)['id']), yr(s), [L(x['datavalue']['value']['id']) for x in s.get('qualifiers', {}).get('P73', [])]) for s in P72[ex]), key=lambda x: x[1])
 assert [a for a, _, _ in exs] == ['beato', 'beato', 'santo canonizzato'] and exs[2][2], exs
+EXPOPE = next(x['datavalue']['value']['id'] for s in P72[ex] if s['rank'] == 'preferred' for x in s.get('qualifiers', {}).get('P73', []))
 exr = sorted(((yr(s), [y['datavalue']['value'] for r in s.get('references', []) for y in r['snaks'].get('P28', [])]) for s in P72[ex]))
 assert exr[0][1][0].startswith('88 (1996)') and exr[2][1][0].startswith('104 (2012)'), exr
 cnt = lambda p: sum(p_ == p for _, p_, _ in ST); ppl = lambda *ps: len({i for i, p_, _ in ST if p_ in ps})
@@ -133,17 +144,22 @@ V = dict(DATE=datetime.date.today().strftime('%-d %B %Y'), NITEMS=f(len(Q)), NPR
     NMART=f(len(G['mart'])), NPAPI=f(sum(POPE in ids(i, 'P1') for i in Q)), NPAPINEW=f(len(G['papi'])), NGRUPPI=f(len(G['gruppi'])),
     NP72=f(sum(map(len, P72.values()))), NP72P=f(len(P72)), NSANTI=f(cur['santo'] + cur['santo canonizzato']), NCANON=f(cur['santo canonizzato']),
     NBEATI=f(cur['beato']), NHIST=f(len(hist)), NRAISED=f(NRAISED), NBULL=f(srcs({'Q7941'})),
-    EXB1=exs[0][1][0], EXB2=exs[1][1][0], EXC=exs[2][1][0], EXCP=re.sub(r'^(.*) papa$', r'papa \1', exs[2][2][0]), EXQ=ex,
+    EXB1=exs[0][1][0], EXB2=exs[1][1][0], EXC=exs[2][1][0], EXCP=LB(EXPOPE) if EN else re.sub(r'^(.*) papa$', r'papa \1', exs[2][2][0]), EXQ=ex,
     NP71=f(cnt('P71')), NP76=f(cnt('P76')), NP76P=f(ppl('P76')), NTEXT=f(P77["testo dell'elogio"]), NNOTE=f(P77["nota dell'elogio"]),
     NNAMEP=f(ppl('P78', 'P79')), NNAMEV=f(cnt('P78') + cnt('P79')), NP80=f(cnt('P80')), NP80P=f(ppl('P80')), CER=cer,
     NHUM=f(sum('Q32' in ids(i, 'P1') for i in Q)), NCUR=f(len(G['mart']) + len(G['gruppi'])), NPRE=f(len(pre)),
     BARS=''.join(bar(*x) for x in FAM), SRC=src, RATIO=str(RATIO), PROPS=props, CAT=cat, CAND=cl_, NCAND=f(len(C)), NOART=''.join(row(i) for i in na),
     NNA=f(len(na)), NCON=f(conc), NEW=wl(new), RED=wl(red), NLISTED=f(len(pre) + sum(bool(art(i)) for i in G['mart']) + len(G['papi']) + len(G['gruppi'])))
-MESI = 'gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre'.split()
+MESI = tr('gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre',
+           'January February March April May June July August September October November December').split()
 d = datetime.date.today(); V['DATE'] = f'{d.day} {MESI[d.month-1]} {d.year}'
-t = open('tpl.html').read().replace('{{STYLE}}', open('style.part').read()).replace('{{SCRIPT}}', open('script.part').read())
-for k, v in V.items(): t = t.replace('{{%s}}' % k, v)
-t = re.sub(r'\[\[([QP]\d+)\|([^\]]+)\]\]', lambda m: q(m[1], m[2]), t); t = re.sub(r'\[\[w:([^\]]+)\]\]', lambda m: w(m[1]), t)
+script = open('script.part').read()
+if EN: script = script.replace("'1 elemento trovato'", "'1 item found'").replace("' elementi trovati'", "' items found'")
+t = open(tr('tpl.html', 'tpl.en.html')).read().replace('{{STYLE}}', open('style.part').read()).replace('{{SCRIPT}}', script)
+# the values built as HTML go in as they are; every other value is text, from the data or not, and is escaped
+HTML = {'BARS', 'SRC', 'PROPS', 'CAT', 'CAND', 'NOART', 'NEW', 'RED'}
+t = re.sub(r'\{\{(\w+)\}\}', lambda m: V[m[1]] if m[1] in HTML else e(V[m[1]]), t)  # one pass: what goes in is not scanned again
+t = re.sub(r'\[\[([QP]\d+)\|([^\]]+)\]\]', lambda m: q(m[1], m[2]), t); t = re.sub(r'\[\[w:([^\]|]+)(?:\|([^\]]+))?\]\]', lambda m: w(m[1], m[2]), t)
 assert '{{' not in t and '[[' not in t, re.findall(r'\{\{\w+\}\}|\[\[[^\]]*\]\]', t)[:5]
-open('index.html', 'w').write(t)
+import os; out = tr('index.html', 'en/index.html'); os.makedirs(os.path.dirname(out) or '.', exist_ok=True); open(out, 'w').write(t)
 print(len(t), {k: v for k, v in V.items() if len(v) < 40})

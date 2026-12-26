@@ -1,4 +1,4 @@
-import json,urllib.request,urllib.parse,time
+import json,os,urllib.request,urllib.parse,time
 A="https://data.cathopedia.org/w/api.php"
 def get(**p):
     p.update(format="json",formatversion="2",maxlag="5")
@@ -21,5 +21,6 @@ print(len(ids))
 out={}
 for i in range(0,len(ids),50):
     out.update(get(action="wbgetentities",ids="|".join(ids[i:i+50]))['entities']); time.sleep(.3)
+os.makedirs("cache",exist_ok=True)
 json.dump(out,open("cache/entities.json","w"))
 print(len(out))
