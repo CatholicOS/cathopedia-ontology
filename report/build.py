@@ -8,7 +8,9 @@ LANG = sys.argv[1] if len(sys.argv) > 1 else 'it'
 assert LANG in ('it', 'en'), 'usage: build.py [en]'
 EN = LANG == 'en'
 tr = lambda it, en: en if EN else it
-e = html.escape
+# text from the data, escaped as HTML and as this builder's own notation ([[...]] links, {{...}} placeholders), so that
+# no later step can expand it
+e = lambda s: html.escape(s).replace('[', '&#91;').replace('{', '&#123;')
 D = "https://data.cathopedia.org/wiki/"; I = "https://it.cathopedia.org/wiki/"
 f = lambda x: f"{x:,}" if EN else f"{x:,}".replace(',', '.')
 def LB(i):  # label shown in the page: in the page's language, else Italian
@@ -156,7 +158,7 @@ if EN: script = script.replace("'1 elemento trovato'", "'1 item found'").replace
 t = open(tr('tpl.html', 'tpl.en.html')).read().replace('{{STYLE}}', open('style.part').read()).replace('{{SCRIPT}}', script)
 # the values built as HTML go in as they are; every other value is text, from the data or not, and is escaped
 HTML = {'BARS', 'SRC', 'PROPS', 'CAT', 'CAND', 'NOART', 'NEW', 'RED'}
-for k, v in V.items(): t = t.replace('{{%s}}' % k, v if k in HTML else e(v))
+t = re.sub(r'\{\{(\w+)\}\}', lambda m: V[m[1]] if m[1] in HTML else e(V[m[1]]), t)  # one pass: what goes in is not scanned again
 t = re.sub(r'\[\[([QP]\d+)\|([^\]]+)\]\]', lambda m: q(m[1], m[2]), t); t = re.sub(r'\[\[w:([^\]|]+)(?:\|([^\]]+))?\]\]', lambda m: w(m[1], m[2]), t)
 assert '{{' not in t and '[[' not in t, re.findall(r'\{\{\w+\}\}|\[\[[^\]]*\]\]', t)[:5]
 import os; out = tr('index.html', 'en/index.html'); os.makedirs(os.path.dirname(out) or '.', exist_ok=True); open(out, 'w').write(t)
