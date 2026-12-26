@@ -4,7 +4,9 @@ namespace OntologyRules;
 use MediaWiki\Content\Content;
 use MediaWiki\Context\IContextSource;
 use MediaWiki\Hook\EditFilterMergedContentHook;
+use MediaWiki\MediaWikiServices;
 use MediaWiki\Status\Status;
+use MediaWiki\Title\Title;
 use MediaWiki\User\User;
 use Wikibase\DataModel\Entity\EntityDocument;
 use Wikibase\DataModel\Entity\EntityIdValue;
@@ -26,21 +28,25 @@ class HookHandler implements EditFilterMergedContentHook {
 		if ( !$content instanceof EntityContent ) {
 			return true;
 		}
+		$this->superclasses = [];
 		$checker = RuleChecker::fromFile( __DIR__ . '/../rules.json' );
+		$sup = [ $this, 'superclassesOf' ];
 		if ( $content->isRedirect() ) {
-			$id = $content->getEntityRedirect()->getEntityId()->getSerialization();
-			$bad = $checker->check( $id, [], [ $this, 'superclassesOf' ] );
+			$entityId = $content->getEntityRedirect()->getEntityId();
+			$new = [];
 		} else {
 			$entity = $content->getEntity();
-			$id = $entity->getId() ? $entity->getId()->getSerialization() : '';
-			$bad = $checker->check( $id, $this->statements( $entity ), [ $this, 'superclassesOf' ] );
-			if ( $bad && $id !== '' ) {
-				// what is already broken does not block a later edit, only what this edit breaks
-				$old = WikibaseRepo::getEntityLookup()->getEntity( $entity->getId() );
-				if ( $old ) {
-					$bad = array_diff( $bad, $checker->check( $id, $this->statements( $old ), [ $this, 'superclassesOf' ] ) );
-				}
-			}
+			$entityId = $entity->getId();
+			$new = $this->statements( $entity );
+		}
+		$id = $entityId ? $entityId->getSerialization() : '';
+		$old = $entityId ? WikibaseRepo::getEntityLookup()->getEntity( $entityId ) : null;
+		$oldStatements = $old ? $this->statements( $old ) : [];
+		// what is already broken does not block a later edit, only what this edit breaks
+		$bad = RuleChecker::newViolations( $checker->violations( $id, $new, $sup ), $old ? $checker->violations( $id, $oldStatements, $sup ) : [] );
+		if ( $old ) {
+			$bad = array_merge( $bad, $checker->dependentViolations( $id, array_column( $oldStatements['P2'] ?? [], 'v' ),
+				array_column( $new['P2'] ?? [], 'v' ), [ $this, 'linksTo' ], [ $this, 'statementsOf' ], $sup ) );
 		}
 		if ( $bad ) {
 			$status->fatal( 'ontologyrules-refused', wfEscapeWikiText( implode( '; ', $bad ) ) );
@@ -66,6 +72,37 @@ class HookHandler implements EditFilterMergedContentHook {
 			}
 		}
 		return $this->superclasses[$id];
+	}
+
+	/**
+	 * The entities whose pages link to the entity $id: Wikibase records a link for every item used as a value.
+	 * @return string[]
+	 */
+	public function linksTo( string $id ): array {
+		$title = WikibaseRepo::getEntityTitleStoreLookup()->getTitleForId( new ItemId( $id ) );
+		if ( !$title ) {
+			return [];
+		}
+		$ids = WikibaseRepo::getEntityIdLookup();
+		$out = [];
+		$cache = MediaWikiServices::getInstance()->getBacklinkCacheFactory()->getBacklinkCache( $title );
+		foreach ( $cache->getLinkPages( 'pagelinks' ) as $page ) {
+			$eid = $ids->getEntityIdForTitle( Title::newFromPageIdentity( $page ) );
+			if ( $eid ) {
+				$out[] = $eid->getSerialization();
+			}
+		}
+		return $out;
+	}
+
+	/** The current statements of an item, as RuleChecker takes them; null if there is no such item. */
+	public function statementsOf( string $id ): ?array {
+		try {
+			$entity = WikibaseRepo::getEntityLookup()->getEntity( new ItemId( $id ) );
+		} catch ( \InvalidArgumentException $e ) {
+			return null;
+		}
+		return $entity ? $this->statements( $entity ) : null;
 	}
 
 	private function value( Snak $snak ): string {

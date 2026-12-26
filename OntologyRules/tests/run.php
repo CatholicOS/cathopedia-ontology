@@ -65,6 +65,33 @@ foreach ( [ 'none' => [], 'two' => [ 'P77' => [ 'Q7942', 'Q7943' ] ], 'wrong val
 	if ( !$c->check( '', $p76( $q ), $sup ) ) { $fail( "MISSED P77 $k" ); }
 }
 if ( !$c->check( '', [ 'P71' => [ $st( 'mr:x', [ 'P77' => [ 'Q7942' ] ] ) ] ], $sup ) ) { $fail( 'MISSED P77 on P71' ); }
+// repairs: an edit may fix part of what was already broken, but not break more
+$q76 = static fn ( array $q ) => [ 'P1' => [ $st( 'Q32' ) ], 'P76' => [ $st( 'a/b', [ 'P77' => $q ] ) ] ];
+$nv = static fn ( array $after, array $before ) => RuleChecker::newViolations( $c->violations( 'Q1', $after, $sup ), $c->violations( 'Q1', $before, $sup ) );
+if ( $b = $nv( $q76( [ 'Q7942', 'Q7943' ] ), $q76( [ 'Q7942', 'Q7943', 'Q5' ] ) ) ) { $fail( "WRONG partial qualifier repair: $b[0]" ); }
+if ( !$nv( $q76( [ 'Q7942', 'Q7943', 'Q5' ] ), $q76( [ 'Q7942', 'Q7943' ] ) ) ) { $fail( 'MISSED a qualifier added to a broken statement' ); }
+if ( !$nv( $q76( [ 'Q7942', 'Q7943' ] ), $q76( [] ) ) ) { $fail( 'MISSED two qualifiers where there were none' ); }
+if ( !$nv( $q76( [ 'Q5' ] ), $q76( [ 'Q6' ] ) ) ) { $fail( 'MISSED a different wrong qualifier' ); }
+$q33 = static fn ( array $p1 ) => [ 'P1' => array_map( $st, $p1 ) ];
+$nv33 = static fn ( array $after, array $before ) => RuleChecker::newViolations( $c->violations( 'Q33', $after, $sup ), $c->violations( 'Q33', $before, $sup ) );
+if ( $b = $nv33( $q33( [ 'Q32' ] ), $q33( [ 'Q32', 'Q6' ] ) ) ) { $fail( "WRONG partial repair of a forbidden class: $b[0]" ); }
+if ( !$nv33( $q33( [ 'Q32', 'Q6' ] ), $q33( [ 'Q32' ] ) ) ) { $fail( 'MISSED a second forbidden class' ); }
+// dependents: removing a class's P2 must not leave its instances breaking a rule (CodeRabbit's example, invented IDs)
+$G = [ 'Q9000' => [ 'P2' => [ $st( 'Q194' ) ] ], 'Q9001' => [ 'P1' => [ $st( 'Q9000' ) ], 'P48' => [ $st( 'Q5' ) ] ],
+	'Q9002' => [ 'P2' => [ $st( 'Q9000' ) ] ], 'Q9003' => [ 'P1' => [ $st( 'Q9002' ) ], 'P48' => [ $st( 'Q5' ) ] ] ];
+$links = static function ( string $x ) use ( $G ): array {
+	return array_keys( array_filter( $G, static fn ( $st ) => in_array( $x, array_column( array_merge( ...array_values( $st ) ), 'v' ), true ) ) );
+};
+$of = static fn ( string $x ) => $G[$x] ?? $live[$x] ?? null;
+$gsup = static fn ( string $x ): array => array_column( ( $G[$x] ?? $live[$x] ?? [] )['P2'] ?? [], 'v' );
+if ( $b = $c->check( 'Q9001', $G['Q9001'], $gsup ) ) { $fail( "WRONG instance of a subclass of Q194 with P48: $b[0]" ); }
+$d = $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links, $of, $gsup );
+if ( count( $d ) !== 2 ) { $fail( 'MISSED dependents of a removed P2: ' . json_encode( $d ) ); }
+if ( $b = $c->dependentViolations( 'Q9000', [ 'Q194' ], [ 'Q194', 'Q81' ], $links, $of, $gsup ) ) {
+	if ( array_filter( $b, static fn ( $m ) => str_contains( $m, 'P48' ) ) ) { $fail( "WRONG P48 after adding a P2: $b[0]" ); }
+}
+if ( $c->dependentViolations( 'Q9000', [ 'Q194' ], [ 'Q194' ], $links, $of, $gsup ) ) { $fail( 'WRONG dependents when P2 is unchanged' ); }
+if ( !$c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links, $of, $gsup, 1 ) ) { $fail( 'MISSED the limit on dependents' ); }
 // removals
 $x = $live['Q54']; unset( $x['P1'] );
 if ( !$c->check( 'Q54', $x, $sup ) ) { $fail( 'MISSED removal' ); }

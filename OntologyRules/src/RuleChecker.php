@@ -56,13 +56,106 @@ class RuleChecker {
 	}
 
 	/**
+	 * The messages of the violations in $new that were not already in $old: a violation counts as already there when $old has
+	 * one with the same key whose offending values include all of the new ones, and whose count is on the same side of the
+	 * rule and no closer to it. So an edit may repair part of what was broken, but not break more.
+	 * @param list<array{key:string,msg:string,vals:string[],count:?int}> $new
+	 * @param list<array{key:string,msg:string,vals:string[],count:?int}> $old
+	 * @return string[]
+	 */
+	public static function newViolations( array $new, array $old ): array {
+		$out = [];
+		foreach ( $new as $v ) {
+			$known = false;
+			foreach ( $old as $o ) {
+				if ( $o['key'] === $v['key'] && !array_diff( $v['vals'], $o['vals'] )
+					&& ( $v['count'] === null || ( $o['count'] !== null && $v['count'] * $o['count'] > 0 && abs( $v['count'] ) <= abs( $o['count'] ) ) )
+				) {
+					$known = true;
+					break;
+				}
+			}
+			if ( !$known ) {
+				$out[] = $v['msg'];
+			}
+		}
+		return array_values( array_unique( $out ) );
+	}
+
+	/**
+	 * When an edit changes the P2 of $id, the items whose classes it reaches (its instances, and the instances and
+	 * subclasses of its subclasses) may break rules that the edit itself does not. This rechecks them with the P2 of $id
+	 * before and after the edit, and returns what the edit newly breaks in them.
+	 * @param callable $linksTo string $id => string[]: the entities that link to $id (candidates; any order)
+	 * @param callable $statementsOf string $id => statements, as check() takes them; null if there is no such entity
+	 * @param callable $superclasses string $id => string[]: P2 values as they are before the edit
+	 * @param int $limit how many entities may be rechecked; beyond that the edit is refused, as it cannot be checked
+	 * @return string[]
+	 */
+	public function dependentViolations( string $id, array $oldP2, array $newP2, callable $linksTo, callable $statementsOf,
+		callable $superclasses, int $limit = 2000
+	): array {
+		sort( $oldP2 );
+		sort( $newP2 );
+		if ( $oldP2 === $newP2 ) {
+			return [];
+		}
+		$before = static fn ( string $x ): array => $x === $id ? $oldP2 : $superclasses( $x );
+		$after = static fn ( string $x ): array => $x === $id ? $newP2 : $superclasses( $x );
+		$out = [];
+		$seen = [ $id => true ];
+		$queue = [ $id ];
+		$n = 0;
+		while ( $queue ) {
+			$c = array_shift( $queue );
+			foreach ( $linksTo( $c ) as $y ) {
+				if ( isset( $seen[$y] ) ) {
+					continue;
+				}
+				$st = $statementsOf( $y );
+				if ( $st === null ) {
+					continue;
+				}
+				$p1 = array_column( $st['P1'] ?? [], 'v' );
+				$p2 = array_column( $st['P2'] ?? [], 'v' );
+				if ( !in_array( $c, $p1, true ) && !in_array( $c, $p2, true ) ) {
+					continue;
+				}
+				$seen[$y] = true;
+				if ( ++$n > $limit ) {
+					return [ "$id: this change of P2 reaches more than $limit items, too many to check in one save" ];
+				}
+				if ( in_array( $c, $p2, true ) ) {
+					$queue[] = $y;
+				}
+				$out = array_merge( $out, self::newViolations( $this->violations( $y, $st, $after ), $this->violations( $y, $st, $before ) ) );
+			}
+		}
+		return array_values( array_unique( $out ) );
+	}
+
+	/**
 	 * @param string $id the entity's ID, or '' for a new entity
 	 * @param array<string,list<array{v:string,q:array<string,string[]>}>> $statements
 	 * @param callable|null $superclasses string $id => string[]: the P2 values of another entity
 	 * @return string[] the rules that are broken
 	 */
 	public function check( string $id, array $statements, ?callable $superclasses = null ): array {
-		$bad = [];
+		return array_values( array_unique( array_column( $this->violations( $id, $statements, $superclasses ), 'msg' ) ) );
+	}
+
+	/**
+	 * The broken rules, each with a key that stays the same while the violation is the same, so that an edit can be
+	 * compared with the state before it (newViolations()): 'vals' are the offending values, 'count' how far a count is
+	 * from what the rule wants.
+	 * @return list<array{key:string,msg:string,vals:string[],count:?int}>
+	 */
+	public function violations( string $id, array $statements, ?callable $superclasses = null ): array {
+		$out = [];
+		$add = static function ( string $msg, ?string $key = null, array $vals = [], ?int $count = null ) use ( &$out ): void {
+			$out[] = [ 'key' => $key ?? $msg, 'msg' => $msg, 'vals' => array_values( array_unique( $vals ) ), 'count' => $count ];
+		};
+
 		$name = $id === '' ? 'new item' : $id;
 		$get = static fn ( string $p ): array => array_column( $statements[$p] ?? [], 'v' );
 		$up = function ( string $x ) use ( $id, $get, $superclasses ): array {
@@ -95,54 +188,55 @@ class RuleChecker {
 		foreach ( $this->rules['closed_classes'] as $c ) {
 			$member = in_array( $id, $c['members'], true );
 			if ( in_array( $c['class'], $classes, true ) && !$member ) {
-				$bad[] = "$name: instance of {$c['class']} {$c['name']}, which is closed to " . implode( ', ', $c['members'] );
+				$add( "$name: instance of {$c['class']} {$c['name']}, which is closed to " . implode( ', ', $c['members'] ) );
 			} elseif ( $member && $c['complete'] && !in_array( $c['class'], $p1, true ) ) {
-				$bad[] = "$name: must stay an instance of {$c['class']} {$c['name']}";
+				$add( "$name: must stay an instance of {$c['class']} {$c['name']}" );
 			}
 		}
 		foreach ( array_intersect( $get( 'P2' ), $this->rules['no_subclass_of'] ) as $x ) {
-			$bad[] = "$name: subclass of $x is forbidden";
+			$add( "$name: subclass of $x is forbidden" );
 		}
 		if ( count( $p1 ) !== count( array_unique( $p1 ) ) ) {
-			$bad[] = "$name: the same class twice";
+			$add( "$name: the same class twice" );
 		}
 		if ( $id !== '' && in_array( $id, $anc( $id ), true ) ) {
-			$bad[] = "$name: subclass of itself";
+			$add( "$name: subclass of itself" );
 		}
 		foreach ( $this->rules['closed_parts'] as $w ) {
 			if ( in_array( $w['whole'], $get( 'P39' ), true ) && !in_array( $id, $w['members'], true ) ) {
-				$bad[] = "$name: parts of {$w['name']} ({$w['whole']}) are closed";
+				$add( "$name: parts of {$w['name']} ({$w['whole']}) are closed" );
 			}
 		}
 		foreach ( $this->rules['class_requires'] as $r ) {
 			if ( $has( $classes, $r['classes'] ) && !$get( $r['property'] ) ) {
-				$bad[] = "$name: class " . implode( ', ', array_intersect( $r['classes'], $classes ) ) . " requires {$r['property']}";
+				$cs = array_values( array_intersect( $r['classes'], $classes ) );
+				$add( "$name: class " . implode( ', ', $cs ) . " requires {$r['property']}", "$name: class requires {$r['property']}", $cs );
 			}
 		}
 		foreach ( $this->rules['property_requires_class'] as $r ) {
 			foreach ( $r['properties'] as $p ) {
 				if ( $get( $p ) && !$has( $classes, $r['classes'] ) ) {
-					$bad[] = "$name: $p requires an instance of " . implode( ', ', $r['classes'] );
+					$add( "$name: $p requires an instance of " . implode( ', ', $r['classes'] ) );
 				}
 			}
 		}
 		foreach ( $this->rules['property_requires_property'] as $r ) {
 			if ( $get( $r['property'] ) && !$get( $r['requires'] ) ) {
-				$bad[] = "$name: {$r['property']} requires {$r['requires']}";
+				$add( "$name: {$r['property']} requires {$r['requires']}" );
 			}
 		}
 		foreach ( $this->rules['property_excludes_class'] as $r ) {
 			if ( $get( $r['property'] ) && in_array( $r['class'], $classes, true ) ) {
-				$bad[] = "$name: {$r['property']} excludes instance of {$r['class']}";
+				$add( "$name: {$r['property']} excludes instance of {$r['class']}" );
 			}
 		}
 		$only = $this->rules['only_properties'][$id] ?? null;
 		if ( $only !== null ) {
 			foreach ( array_keys( $statements ) as $p ) {
 				if ( !array_key_exists( $p, $only ) ) {
-					$bad[] = "$name: property $p is not allowed (only " . implode( ', ', array_keys( $only ) ) . ')';
+					$add( "$name: property $p is not allowed (only " . implode( ', ', array_keys( $only ) ) . ')' );
 				} elseif ( $only[$p] && array_diff( $get( $p ), $only[$p] ) ) {
-					$bad[] = "$name: $p may only have " . implode( ', ', $only[$p] );
+					$add( "$name: $p may only have " . implode( ', ', $only[$p] ) );
 				}
 			}
 		}
@@ -163,49 +257,51 @@ class RuleChecker {
 				if ( $v ) {
 					$v = array_values( array_unique( $v ) );
 					sort( $v );
-					$bad[] = "$name: $p " . implode( ', ', $v ) . ": {$f['why']}";
+					$add( "$name: $p " . implode( ', ', $v ) . ": {$f['why']}", "$name: $p forbidden: {$f['why']}", $v );
 				}
 			}
 		}
 		foreach ( $this->rules['property_subjects'] as $p => $s ) {
 			if ( $get( $p ) && !in_array( $id, $s, true ) ) {
-				$bad[] = "$name: $p may be used only on " . implode( ', ', $s );
+				$add( "$name: $p may be used only on " . implode( ', ', $s ) );
 			}
 		}
 		foreach ( $this->rules['property_values'] as $p => $s ) {
 			if ( array_diff( $get( $p ), $s ) ) {
-				$bad[] = "$name: $p may have only " . implode( ', ', $s );
+				$add( "$name: $p may have only " . implode( ', ', $s ) );
 			}
 		}
 		foreach ( $this->rules['exact_values'][$id] ?? [] as $p => $s ) {
 			$v = array_values( array_unique( $get( $p ) ) );
 			if ( array_diff( $v, $s ) ) {
-				$bad[] = "$name: $p may be only " . ( $s ? implode( ', ', $s ) : 'absent' );
+				$add( "$name: $p may be only " . ( $s ? implode( ', ', $s ) : 'absent' ) );
 			} elseif ( in_array( $p, [ 'P9', 'P10', 'P11' ], true ) && array_diff( $s, $v ) ) {
-				$bad[] = "$name: $p must be " . ( $s ? implode( ', ', $s ) : 'absent' );
+				$add( "$name: $p must be " . ( $s ? implode( ', ', $s ) : 'absent' ) );
 			}
 		}
 		foreach ( $this->rules['qualifiers'] as $p => $q ) {
 			if ( $get( $p ) ) {
-				$bad[] = "$name: $p is a qualifier only (of " . implode( ', ', $q['of'] ) . ')';
+				$add( "$name: $p is a qualifier only (of " . implode( ', ', $q['of'] ) . ')' );
 			}
 			foreach ( $statements as $sp => $list ) {
 				foreach ( $list as $s ) {
 					$qv = $s['q'][$p] ?? [];
 					if ( $qv && !in_array( $sp, $q['of'], true ) ) {
-						$bad[] = "$name: $p qualifies only " . implode( ', ', $q['of'] ) . ", not $sp";
+						$add( "$name: $p qualifies only " . implode( ', ', $q['of'] ) . ", not $sp" );
 					} elseif ( in_array( $sp, $q['of'], true ) ) {
 						$wrong = array_values( array_unique( array_diff( $qv, $q['values'] ) ) );
 						if ( $wrong ) {
-							$bad[] = "$name: $p on $sp may be only " . implode( ', ', $q['values'] ) . ', not ' . implode( ', ', $wrong );
+							$add( "$name: $p on $sp may be only " . implode( ', ', $q['values'] ) . ', not ' . implode( ', ', $wrong ),
+								"$name: $p values on $sp {$s['v']}", $wrong );
 						}
 						if ( !empty( $q['exactly_one'] ) && count( $qv ) !== 1 ) {
-							$bad[] = "$name: each $sp needs exactly one $p (" . count( $qv ) . " on {$s['v']})";
+							$add( "$name: each $sp needs exactly one $p (" . count( $qv ) . " on {$s['v']})",
+								"$name: one $p on $sp {$s['v']}", [], count( $qv ) - 1 );
 						}
 					}
 				}
 			}
 		}
-		return array_values( array_unique( $bad ) );
+		return $out;
 	}
 }
