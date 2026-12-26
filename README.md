@@ -37,7 +37,7 @@ Every write script:
 | `foundation*.json`, `draft*.txt`, `doc*.md`, `defs.tsv`, `support*.tsv` | Approved drafts: labels and descriptions in seven languages, statements and their sources |
 | `create_*.py`, `enter_*.py`, `link_*.py`, `fix_*.py` | The scripts that wrote each group, in the order of their creation |
 | `build_*.py` | Builders of the larger batches (Martyrology persons, canonization status, popes) |
-| `OntologyRules/` | A small MediaWiki extension that would apply the rules to every save, manual edits included. Not installed. Its `rules.json` is an older copy, and its checker does not yet know the newer rule kinds (for example `qualifiers`) |
+| `OntologyRules/` | A small MediaWiki extension that applies the same rules to every save, manual edits included. Not installed yet. Its `rules.json` must be a copy of the root `rules.json` (the tests fail otherwise); it checks every rule kind except `max_subjects`, which needs a count over the whole repository. `php OntologyRules/tests/run.php report/cache/entities.json` runs its tests against a dump |
 | `report/` | The public report: `fetch.py` downloads all entities, `build.py` computes every figure and fills `tpl.html` into `index.html` |
 
 ## Running

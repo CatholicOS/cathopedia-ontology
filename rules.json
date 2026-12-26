@@ -277,6 +277,11 @@
    "Q719",
    "Q720",
    "Q721"
+  ],
+  "P44": [
+   "Q161",
+   "Q441",
+   "Q442"
   ]
  },
  "property_values": {
@@ -406,9 +411,7 @@
    "class": "Q81"
   }
  ],
- "max_subjects": {
-  "P44": 3
- },
+ "max_subjects": {},
  "property_requires_class": [
   {
    "properties": [

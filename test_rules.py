@@ -14,7 +14,7 @@ assert refused("Q109",("P1","Q32")) and refused("Q5",("P1","Q6")) and not refuse
 for q,c in [("NEW",("P1","Q168")),("Q183",("P39","Q167")),("Q184",("P39","Q169")),("Q3",("P1","Q166")),("Q109",("P1","Q166"))]:
     r=t(q,c); print("caught" if r else "MISSED",q,c,r[:1]); assert r
 assert not t("NEW",("P1","Q166")); print("apostle stays open")
-for q,c in [("NEW",("P48","Q5")),("Q196",("P50","Q190")),("Q227",("P53","Q1")),("Q1",("P17","Q130")),("Q9",("P17","Q222")),("Q3",("P17","Q222")),("Q246",("P24","Q9")),("Q246",("P23","Q135")),("Q252",("P39","Q227")),("Q252",("P1","Q87")),("Q227",("P52","Q249"))]:
+for q,c in [("NEW",("P44","Q93")),("NEW",("P48","Q5")),("Q196",("P50","Q190")),("Q227",("P53","Q1")),("Q1",("P17","Q130")),("Q9",("P17","Q222")),("Q3",("P17","Q222")),("Q246",("P24","Q9")),("Q246",("P23","Q135")),("Q252",("P39","Q227")),("Q252",("P1","Q87")),("Q227",("P52","Q249"))]:
     r=[x for x in t(q,c)]; print("caught" if r else "not caught",q,c,r[:1]); assert r
 # P77 «citato in» qualifies each P76 exactly once, with Q7942 (text) or Q7943 (footnote).
 def qst(p,v,quals=None):
