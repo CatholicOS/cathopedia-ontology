@@ -22,12 +22,12 @@ for q, e in sorted(E.items(), key=lambda kv: (kv[0][0], int(kv[0][1:]))):
     else:
         unclear.append(q)
 print(f"to set preferred: {len(fix)} {sorted(fix)}; several P72 and none preferred: {unclear}")
-base = set(C.check(E)); X = E
+base = set(C.check(E)); print(f"rules: {len(base)} already broken in the repository"); X = E
 for q, s in fix.items():
     X = C.overlay(X, q, {"claims": [s]})
 new = [b for b in C.check(X) if b not in base]
 if new: sys.exit("refused by the consistency rules: " + "; ".join(new[:10]))
-print("rules: all pass")
+print("rules: the repair breaks no new rule")
 if "--apply" not in sys.argv:
     print("Dry run: nothing written."); sys.exit(0)
 payload = {q: json.dumps({"claims": [s]}, ensure_ascii=False) for q, s in fix.items()}
@@ -40,6 +40,7 @@ for q, d in payload.items():
     time.sleep(0.5)
 time.sleep(3)
 got = api.call(action="wbgetentities", ids="|".join(fix), props="claims")["entities"] if fix else {}
-bad = [q for q in fix if [s["rank"] for s in got[q]["claims"]["P72"]] != ["preferred"]]
+bad = [q for q in fix if [s["rank"] for s in got[q]["claims"]["P72"] if s.get("rank") != "deprecated"] != ["preferred"]]
 print(f"read back: {len(fix)} items, {len(bad)} wrong", bad)
 b = C.check(C.load(api)); print(len(b), "rules broken"); [print("BROKEN", x) for x in b]
+if bad or b: sys.exit(1)

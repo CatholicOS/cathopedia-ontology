@@ -53,11 +53,11 @@ def p3map(E): return {c["mainsnak"]["datavalue"]["value"]: k for k, e in E.items
 api = Api(); E = C.load(api); have = p3map(E)
 todo = [p for p in PERSONS if p[0] not in have]
 print(f"{len(PERSONS) - len(todo)} already created, {len(todo)} to create")
-base = set(C.check(E)); X = E
+base = set(C.check(E)); print(f"rules: {len(base)} already broken in the repository"); X = E
 for i, p in enumerate(todo): X = C.overlay(X, f"NEW{i}", payload(*p))
 new = [b for b in C.check(X) if b not in base]
 if new: sys.exit("refused by the consistency rules: " + "; ".join(new[:10]))
-print("rules: all pass")
+print("rules: the new items break no new rule")
 for p in todo: print("  ", p[0], p[1]["it"], "|", descriptions(p[2])["it"], "| P71", p[3], "| P72", p[4])
 if "--apply" not in sys.argv:
     print("Dry run: nothing written."); sys.exit(0)
@@ -73,3 +73,4 @@ time.sleep(3); E = C.load(api); have = p3map(E)
 missing = [p[0] for p in PERSONS if p[0] not in have]
 print("missing:", missing or "none")
 b = C.check(E); print(len(E), "entities;", len(b), "rules broken"); [print("BROKEN", x) for x in b]
+if missing or b: sys.exit(1)
