@@ -4,7 +4,7 @@ request, recorded in crmedr data/person_items.json): Melanippus of Nicaea, Bless
 martyred with Babylas, and John and Arcadius, sons of Xenophon and Maria. Each item has the shape of its companions'
 items (create_martyrology_persons2.py, then the eulogy and status scripts): labels, the formulaic descriptions
 («Martirologio Romano, 18 gennaio»), P1 Q32 stated (ref Q962|day), P3, P71 (the eulogy) and P72 (the status in the
-2004 Martyrology, P32 2004, stated, ref Q962|day). P76 is left to create_person_ids.py, which finds them by P3.
+2004 Martyrology, P32 2004, stated, ref Q962|day; preferred, as the current status: see fix_status_rank.py). P76 is left to create_person_ids.py, which finds them by P3.
 Dry run unless --apply. Resumable: a person whose Wikidata ID is already some item's P3 is skipped. The rules are
 checked once, on every new item overlaid on the live repository; only payloads that passed are sent.
 
@@ -37,8 +37,8 @@ def string(s): return {"type": "string", "value": s}
 def snak(p, dv): return {"snaktype": "value", "property": p, "datavalue": dv}
 YEAR_2004 = {"type": "time", "value": {"time": "+2004-00-00T00:00:00Z", "timezone": 0, "before": 0, "after": 0, "precision": 9,
                                        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"}}
-def statement(p, dv, qualifiers=None, day=None):
-    s = {"mainsnak": snak(p, dv), "type": "statement", "rank": "normal", "qualifiers": qualifiers or {}, "references": []}
+def statement(p, dv, qualifiers=None, day=None, rank="normal"):
+    s = {"mainsnak": snak(p, dv), "type": "statement", "rank": rank, "qualifiers": qualifiers or {}, "references": []}
     if qualifiers: s["qualifiers-order"] = list(qualifiers)
     if day: s["references"] = [{"snaks": {"P4": [snak("P4", item("Q962"))], "P28": [snak("P28", string(day))]}, "snaks-order": ["P4", "P28"]}]
     return s
@@ -47,7 +47,7 @@ def payload(wd, labels, d, eulogy, status):
     return {"labels": {l: {"language": l, "value": v} for l, v in labels.items()},
             "descriptions": {l: {"language": l, "value": v} for l, v in descriptions(d).items()},
             "claims": [statement("P1", item("Q32"), stated, day), statement("P3", string(wd)), statement("P71", string(eulogy)),
-                       statement("P72", item(status), {"P32": [snak("P32", YEAR_2004)], **stated}, day)]}
+                       statement("P72", item(status), {"P32": [snak("P32", YEAR_2004)], **stated}, day, "preferred")]}
 
 def p3map(E): return {c["mainsnak"]["datavalue"]["value"]: k for k, e in E.items() for c in e.get("claims", {}).get("P3", []) if "datavalue" in c["mainsnak"]}
 api = Api(); E = C.load(api); have = p3map(E)
@@ -59,7 +59,8 @@ new = [b for b in C.check(X) if b not in base]
 if new: sys.exit("refused by the consistency rules: " + "; ".join(new[:10]))
 print("rules: all pass")
 for p in todo: print("  ", p[0], p[1]["it"], "|", descriptions(p[2])["it"], "| P71", p[3], "| P72", p[4])
-if "--apply" not in sys.argv: sys.exit("Dry run: nothing written." if todo else 0)
+if "--apply" not in sys.argv:
+    print("Dry run: nothing written."); sys.exit(0)
 ok = {hashlib.sha256(json.dumps(payload(*p), ensure_ascii=False).encode()).hexdigest() for p in todo}
 guard = api.guard
 api.guard = lambda k: None if k.get("action") == "wbeditentity" and k.get("new") == "item" and hashlib.sha256(k["data"].encode()).hexdigest() in ok else guard(k)

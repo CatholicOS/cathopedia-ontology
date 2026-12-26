@@ -1,7 +1,8 @@
 import json,os,urllib.request,urllib.parse,time
 A="https://data.cathopedia.org/w/api.php"
+RUN=str(int(time.time()))  # a cache in front of the API serves a repeated URL as it was: each run asks with its own
 def get(**p):
-    p.update(format="json",formatversion="2",maxlag="5")
+    p.update(format="json",formatversion="2",maxlag="5",_=RUN)
     for i in range(6):
         try:
             d=json.load(urllib.request.urlopen(urllib.request.Request(A+"?"+urllib.parse.urlencode(p),headers={"User-Agent":"cathopedia-report/1.0"}),timeout=90))
