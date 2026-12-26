@@ -1,0 +1,801 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P42",
+   "head": "property (item)",
+   "labels": {
+    "it": "condannato da",
+    "en": "condemned by",
+    "la": "damnatum ab",
+    "es": "condenado por",
+    "fr": "condamné par",
+    "de": "verurteilt durch",
+    "pt": "condenado por"
+   },
+   "descriptions": {
+    "it": "atto del Magistero che respinge la dottrina o il movimento; non giudica le persone",
+    "en": "act of the Magisterium that rejects the doctrine or movement; it does not judge persons",
+    "la": "actus Magisterii quo doctrina vel motus reicitur; personas non iudicat",
+    "es": "acto del Magisterio que rechaza la doctrina o el movimiento; no juzga a las personas",
+    "fr": "acte du Magistère qui rejette la doctrine ou le mouvement ; il ne juge pas les personnes",
+    "de": "Akt des Lehramts, der die Lehre oder Bewegung verwirft; er richtet nicht über Personen",
+    "pt": "ato do Magistério que rejeita a doutrina ou o movimento; não julga as pessoas"
+   },
+   "datatype": "wikibase-item",
+   "article": null
+  },
+  {
+   "id": "P43",
+   "head": "property (item)",
+   "labels": {
+    "it": "relativo al sacramento",
+    "en": "related to the sacrament",
+    "la": "pertinens ad sacramentum",
+    "es": "relativo al sacramento",
+    "fr": "relatif au sacrement",
+    "de": "auf das Sakrament bezogen",
+    "pt": "relativo ao sacramento"
+   },
+   "descriptions": {
+    "it": "sacramento a cui ciò si riferisce; non per questo è esso stesso un sacramento",
+    "en": "sacrament to which this relates; it is not thereby itself a sacrament",
+    "la": "sacramentum ad quod hoc refertur; non ideo ipsum sacramentum est",
+    "es": "sacramento al que esto se refiere; no por ello es él mismo un sacramento",
+    "fr": "sacrement auquel ceci se rapporte ; ce n’est pas pour autant un sacrement",
+    "de": "Sakrament, auf das sich dies bezieht; es ist dadurch nicht selbst ein Sakrament",
+    "pt": "sacramento a que isto se refere; não é por isso um sacramento"
+   },
+   "datatype": "wikibase-item",
+   "article": null
+  },
+  {
+   "id": "P44",
+   "head": "property (item)",
+   "labels": {
+    "it": "grado di",
+    "en": "degree of",
+    "la": "gradus (sacramenti)",
+    "es": "grado de",
+    "fr": "degré de",
+    "de": "Stufe von",
+    "pt": "grau de"
+   },
+   "descriptions": {
+    "it": "grado del sacramento dell’Ordine; solo per episcopato, presbiterato e diaconato",
+    "en": "degree of the sacrament of Holy Orders; only for episcopate, presbyterate and diaconate",
+    "la": "gradus sacramenti Ordinis; tantum de episcopatu, presbyteratu et diaconatu",
+    "es": "grado del sacramento del Orden; solo para episcopado, presbiterado y diaconado",
+    "fr": "degré du sacrement de l’Ordre ; seulement pour l’épiscopat, le presbytérat et le diaconat",
+    "de": "Stufe des Weihesakraments; nur für Episkopat, Presbyterat und Diakonat",
+    "pt": "grau do sacramento da Ordem; só para episcopado, presbiterado e diaconado"
+   },
+   "datatype": "wikibase-item",
+   "article": null
+  },
+  {
+   "id": "P45",
+   "head": "qualifier (text in a language)",
+   "labels": {
+    "it": "nel senso",
+    "en": "in the sense",
+    "la": "eo sensu",
+    "es": "en el sentido",
+    "fr": "au sens",
+    "de": "in dem Sinn",
+    "pt": "no sentido"
+   },
+   "descriptions": {
+    "it": "senso preciso in cui l’affermazione vale",
+    "en": "precise sense in which the statement holds",
+    "la": "sensus quo praecise asseritur",
+    "es": "sentido preciso en que vale la afirmación",
+    "fr": "sens précis dans lequel l’affirmation vaut",
+    "de": "genauer Sinn, in dem die Aussage gilt",
+    "pt": "sentido preciso em que vale a afirmação"
+   },
+   "datatype": "monolingualtext",
+   "article": null
+  }
+ ],
+ "items": [
+  {
+   "id": "Q136",
+   "head": "*Decalogo* · CCC 2056; CCC 2069",
+   "labels": {
+    "it": "Decalogo",
+    "en": "Decalogue",
+    "la": "Decalogus",
+    "es": "Decálogo",
+    "fr": "Décalogue",
+    "de": "Dekalog",
+    "pt": "Decálogo"
+   },
+   "descriptions": {
+    "it": "le «dieci parole» rivelate da Dio al suo popolo, che formano un’unità organica",
+    "en": "the “ten words” revealed by God to his people, forming an organic unity",
+    "la": "«decem verba» a Deo populo suo revelata, quae unitatem organicam efficiunt",
+    "es": "las «diez palabras» reveladas por Dios a su pueblo, que forman una unidad orgánica",
+    "fr": "les « dix paroles » révélées par Dieu à son peuple, qui forment une unité organique",
+    "de": "die „zehn Worte“, von Gott seinem Volk geoffenbart, die eine organische Einheit bilden",
+    "pt": "as «dez palavras» reveladas por Deus ao seu povo, que formam uma unidade orgânica"
+   },
+   "article": "Decalogo"
+  },
+  {
+   "id": "Q137",
+   "head": "no article · CCC 2066; CCC 2072",
+   "labels": {
+    "it": "comandamento del Decalogo",
+    "en": "commandment of the Decalogue",
+    "la": "praeceptum Decalogi",
+    "es": "mandamiento del Decálogo",
+    "fr": "commandement du Décalogue",
+    "de": "Gebot des Dekalogs",
+    "pt": "mandamento do Decálogo"
+   },
+   "descriptions": {
+    "it": "ciascuno dei dieci, secondo la divisione di sant’Agostino, tradizionale nella Chiesa cattolica",
+    "en": "each of the ten, in St Augustine’s division, traditional in the Catholic Church",
+    "la": "unumquodque ex decem, secundum sancti Augustini divisionem in Ecclesia catholica traditam",
+    "es": "cada uno de los diez, según la división de san Agustín, tradicional en la Iglesia católica",
+    "fr": "chacun des dix, selon la division de saint Augustin, traditionnelle dans l’Église catholique",
+    "de": "jedes der zehn, nach der in der katholischen Kirche überlieferten Einteilung des hl. Augustinus",
+    "pt": "cada um dos dez, segundo a divisão de santo Agostinho, tradicional na Igreja católica"
+   },
+   "article": null
+  },
+  {
+   "id": "Q138",
+   "head": "*Primo comandamento* · CCC 2134",
+   "labels": {
+    "it": "primo comandamento",
+    "en": "first commandment",
+    "la": "primum praeceptum",
+    "es": "primer mandamiento",
+    "fr": "premier commandement",
+    "de": "erstes Gebot",
+    "pt": "primeiro mandamento"
+   },
+   "descriptions": {
+    "it": "chiama a credere in Dio, a sperare in lui e ad amarlo sopra ogni cosa",
+    "en": "summons to believe in God, to hope in him and to love him above all else",
+    "la": "vocat ad credendum in Deum, ad sperandum in Eum et ad Eum super omnia diligendum",
+    "es": "llama a creer en Dios, a esperar en él y a amarlo sobre todas las cosas",
+    "fr": "appelle à croire en Dieu, à espérer en lui et à l’aimer par-dessus tout",
+    "de": "ruft dazu auf, an Gott zu glauben, auf ihn zu hoffen und ihn über alles zu lieben",
+    "pt": "chama a crer em Deus, a esperar nele e a amá-lo acima de tudo"
+   },
+   "article": "Primo comandamento"
+  },
+  {
+   "id": "Q139",
+   "head": "*Secondo comandamento* · CCC 2161",
+   "labels": {
+    "it": "secondo comandamento",
+    "en": "second commandment",
+    "la": "secundum praeceptum",
+    "es": "segundo mandamiento",
+    "fr": "deuxième commandement",
+    "de": "zweites Gebot",
+    "pt": "segundo mandamento"
+   },
+   "descriptions": {
+    "it": "prescrive il rispetto del nome del Signore",
+    "en": "enjoins respect for the Lord’s name",
+    "la": "reverentiam nominis Domini praescribit",
+    "es": "prescribe respetar el nombre del Señor",
+    "fr": "prescrit de respecter le nom du Seigneur",
+    "de": "gebietet, den Namen des Herrn zu achten",
+    "pt": "prescreve o respeito pelo nome do Senhor"
+   },
+   "article": "Secondo comandamento"
+  },
+  {
+   "id": "Q140",
+   "head": "*Terzo comandamento* · CCC 2168; CCC 2190",
+   "labels": {
+    "it": "terzo comandamento",
+    "en": "third commandment",
+    "la": "tertium praeceptum",
+    "es": "tercer mandamiento",
+    "fr": "troisième commandement",
+    "de": "drittes Gebot",
+    "pt": "terceiro mandamento"
+   },
+   "descriptions": {
+    "it": "prescrive di santificare il sabato, sostituito per i cristiani dalla domenica",
+    "en": "enjoins keeping the sabbath holy, replaced for Christians by Sunday",
+    "la": "sabbatum sanctificandum praescribit, pro quo christianis est dies Dominica",
+    "es": "prescribe santificar el sábado, sustituido para los cristianos por el domingo",
+    "fr": "prescrit de sanctifier le sabbat, remplacé pour les chrétiens par le dimanche",
+    "de": "gebietet, den Sabbat zu heiligen, der für die Christen durch den Sonntag ersetzt ist",
+    "pt": "prescreve santificar o sábado, substituído para os cristãos pelo domingo"
+   },
+   "article": "Terzo comandamento"
+  },
+  {
+   "id": "Q141",
+   "head": "*Quarto comandamento* · CCC 2248",
+   "labels": {
+    "it": "quarto comandamento",
+    "en": "fourth commandment",
+    "la": "quartum praeceptum",
+    "es": "cuarto mandamiento",
+    "fr": "quatrième commandement",
+    "de": "viertes Gebot",
+    "pt": "quarto mandamento"
+   },
+   "descriptions": {
+    "it": "prescrive di onorare i genitori e coloro che Dio ha rivestito di autorità",
+    "en": "enjoins honoring our parents and those whom God has vested with authority",
+    "la": "parentes honorandos praescribit et eos quibus Deus auctoritatem tribuit",
+    "es": "prescribe honrar a los padres y a quienes Dios ha investido de autoridad",
+    "fr": "prescrit d’honorer les parents et ceux que Dieu a investis d’autorité",
+    "de": "gebietet, die Eltern zu ehren und jene, denen Gott Autorität verliehen hat",
+    "pt": "prescreve honrar os pais e aqueles que Deus investiu de autoridade"
+   },
+   "article": "Quarto comandamento"
+  },
+  {
+   "id": "Q142",
+   "head": "*Quinto comandamento* · CCC 2258; CCC 2319",
+   "labels": {
+    "it": "quinto comandamento",
+    "en": "fifth commandment",
+    "la": "quintum praeceptum",
+    "es": "quinto mandamiento",
+    "fr": "cinquième commandement",
+    "de": "fünftes Gebot",
+    "pt": "quinto mandamento"
+   },
+   "descriptions": {
+    "it": "«Non ucciderai»: la vita umana è sacra dal concepimento alla morte",
+    "en": "“You shall not kill”: human life is sacred from conception until death",
+    "la": "«Non occides»: vita humana sacra est a conceptione usque ad mortem",
+    "es": "«No matarás»: la vida humana es sagrada desde la concepción hasta la muerte",
+    "fr": "« Tu ne tueras pas » : la vie humaine est sacrée de la conception à la mort",
+    "de": "„Du sollst nicht töten“: das menschliche Leben ist von der Empfängnis bis zum Tod heilig",
+    "pt": "«Não matarás»: a vida humana é sagrada desde a conceção até à morte"
+   },
+   "article": "Quinto comandamento"
+  },
+  {
+   "id": "Q143",
+   "head": "*Sesto comandamento* · CCC 2394",
+   "labels": {
+    "it": "sesto comandamento",
+    "en": "sixth commandment",
+    "la": "sextum praeceptum",
+    "es": "sexto mandamiento",
+    "fr": "sixième commandement",
+    "de": "sechstes Gebot",
+    "pt": "sexto mandamento"
+   },
+   "descriptions": {
+    "it": "«Non commetterai adulterio»: chiama alla castità, ciascuno secondo il proprio stato di vita",
+    "en": "“You shall not commit adultery”: calls to chastity, each according to one’s state of life",
+    "la": "«Non moechaberis»: ad castitatem vocat, unumquemque secundum suum vitae statum",
+    "es": "«No cometerás adulterio»: llama a la castidad, a cada uno según su estado de vida",
+    "fr": "« Tu ne commettras pas d’adultère » : appelle à la chasteté, chacun selon son état de vie",
+    "de": "„Du sollst nicht die Ehe brechen“: ruft zur Keuschheit, jeden nach seinem Lebensstand",
+    "pt": "«Não cometerás adultério»: chama à castidade, cada um segundo o seu estado de vida"
+   },
+   "article": "Sesto comandamento"
+  },
+  {
+   "id": "Q144",
+   "head": "*Settimo comandamento* · CCC 2401",
+   "labels": {
+    "it": "settimo comandamento",
+    "en": "seventh commandment",
+    "la": "septimum praeceptum",
+    "es": "séptimo mandamiento",
+    "fr": "septième commandement",
+    "de": "siebtes Gebot",
+    "pt": "sétimo mandamento"
+   },
+   "descriptions": {
+    "it": "proibisce di prendere o tenere ingiustamente i beni del prossimo e di recargli danno in essi",
+    "en": "forbids unjustly taking or keeping one’s neighbor’s goods and wronging him in them",
+    "la": "vetat bona proximi iniuste capere vel retinere eique in illis nocere",
+    "es": "prohíbe tomar o retener injustamente los bienes del prójimo y perjudicarlo en ellos",
+    "fr": "défend de prendre ou de retenir injustement le bien du prochain et de lui faire tort en ses biens",
+    "de": "verbietet, das Gut des Nächsten ungerecht zu nehmen oder zu behalten und ihm daran zu schaden",
+    "pt": "proíbe tomar ou reter injustamente os bens do próximo e prejudicá-lo neles"
+   },
+   "article": "Settimo comandamento"
+  },
+  {
+   "id": "Q145",
+   "head": "*Ottavo comandamento* · CCC 2464",
+   "labels": {
+    "it": "ottavo comandamento",
+    "en": "eighth commandment",
+    "la": "octavum praeceptum",
+    "es": "octavo mandamiento",
+    "fr": "huitième commandement",
+    "de": "achtes Gebot",
+    "pt": "oitavo mandamento"
+   },
+   "descriptions": {
+    "it": "proibisce di falsare la verità nei rapporti con gli altri",
+    "en": "forbids misrepresenting the truth in our relations with others",
+    "la": "vetat veritatem in relationibus cum aliis falsare",
+    "es": "prohíbe falsear la verdad en las relaciones con los demás",
+    "fr": "défend de travestir la vérité dans les relations avec autrui",
+    "de": "verbietet, in den Beziehungen zu anderen die Wahrheit zu verfälschen",
+    "pt": "proíbe falsear a verdade nas relações com os outros"
+   },
+   "article": "Ottavo comandamento"
+  },
+  {
+   "id": "Q146",
+   "head": "*Nono comandamento* · CCC 2514; CCC 2529",
+   "labels": {
+    "it": "nono comandamento",
+    "en": "ninth commandment",
+    "la": "nonum praeceptum",
+    "es": "noveno mandamiento",
+    "fr": "neuvième commandement",
+    "de": "neuntes Gebot",
+    "pt": "nono mandamento"
+   },
+   "descriptions": {
+    "it": "proibisce la concupiscenza carnale",
+    "en": "forbids carnal concupiscence",
+    "la": "concupiscentiam carnalem vetat",
+    "es": "prohíbe la concupiscencia carnal",
+    "fr": "défend la convoitise charnelle",
+    "de": "verbietet die fleischliche Begierde",
+    "pt": "proíbe a concupiscência carnal"
+   },
+   "article": "Nono comandamento"
+  },
+  {
+   "id": "Q147",
+   "head": "*Decimo comandamento* · CCC 2514; CCC 2534",
+   "labels": {
+    "it": "decimo comandamento",
+    "en": "tenth commandment",
+    "la": "decimum praeceptum",
+    "es": "décimo mandamiento",
+    "fr": "dixième commandement",
+    "de": "zehntes Gebot",
+    "pt": "décimo mandamento"
+   },
+   "descriptions": {
+    "it": "proibisce la cupidigia dei beni altrui; sviluppa e completa il nono",
+    "en": "forbids coveting another’s goods; it unfolds and completes the ninth",
+    "la": "cupiditatem bonorum alienorum vetat; nonum explicat et complet",
+    "es": "prohíbe la codicia del bien ajeno; desarrolla y completa el noveno",
+    "fr": "défend la convoitise du bien d’autrui ; il développe et complète le neuvième",
+    "de": "verbietet die Begierde nach fremdem Gut; es entfaltet und vollendet das neunte",
+    "pt": "proíbe a cobiça dos bens alheios; desenvolve e completa o nono"
+   },
+   "article": "Decimo comandamento"
+  },
+  {
+   "id": "Q148",
+   "head": "*Eresia* · CCC 2089",
+   "labels": {
+    "it": "eresia",
+    "en": "heresy",
+    "la": "haeresis",
+    "es": "herejía",
+    "fr": "hérésie",
+    "de": "Häresie",
+    "pt": "heresia"
+   },
+   "descriptions": {
+    "it": "ostinata negazione o dubbio, dopo il Battesimo, di una verità da credere per fede divina e cattolica",
+    "en": "obstinate denial or doubt, after Baptism, of a truth to be believed with divine and catholic faith",
+    "la": "pertinax, post Baptismum, denegatio vel dubitatio veritatis fide divina et catholica credendae",
+    "es": "negación o duda pertinaz, después del Bautismo, de una verdad que ha de creerse con fe divina y católica",
+    "fr": "négation ou doute obstinés, après le Baptême, d’une vérité à croire de foi divine et catholique",
+    "de": "nach der Taufe beharrliche Leugnung oder Bezweiflung einer mit göttlichem und katholischem Glauben zu glaubenden Wahrheit",
+    "pt": "negação ou dúvida pertinaz, depois do Batismo, de uma verdade a crer com fé divina e católica"
+   },
+   "article": "Eresia"
+  },
+  {
+   "id": "Q149",
+   "head": "no article · editorial",
+   "labels": {
+    "it": "dottrina condannata",
+    "en": "condemned doctrine",
+    "la": "doctrina damnata",
+    "es": "doctrina condenada",
+    "fr": "doctrine condamnée",
+    "de": "verurteilte Lehre",
+    "pt": "doutrina condenada"
+   },
+   "descriptions": {
+    "it": "dottrina respinta da un atto del Magistero, qualunque sia la censura",
+    "en": "doctrine rejected by an act of the Magisterium, whatever the censure",
+    "la": "doctrina actu Magisterii reiecta, quaecumque est censura",
+    "es": "doctrina rechazada por un acto del Magisterio, cualquiera que sea la censura",
+    "fr": "doctrine rejetée par un acte du Magistère, quelle que soit la censure",
+    "de": "durch einen Akt des Lehramts verworfene Lehre, gleich mit welcher Zensur",
+    "pt": "doutrina rejeitada por um ato do Magistério, qualquer que seja a censura"
+   },
+   "article": null
+  },
+  {
+   "id": "Q150",
+   "head": "no article · cf. CCC 2089",
+   "labels": {
+    "it": "dottrina eretica",
+    "en": "heretical doctrine",
+    "la": "doctrina haeretica",
+    "es": "doctrina herética",
+    "fr": "doctrine hérétique",
+    "de": "häretische Lehre",
+    "pt": "doutrina herética"
+   },
+   "descriptions": {
+    "it": "dottrina condannata come contraria a una verità da credere per fede divina e cattolica",
+    "en": "doctrine condemned as contrary to a truth to be believed with divine and catholic faith",
+    "la": "doctrina damnata ut contraria veritati fide divina et catholica credendae",
+    "es": "doctrina condenada como contraria a una verdad que ha de creerse con fe divina y católica",
+    "fr": "doctrine condamnée comme contraire à une vérité à croire de foi divine et catholique",
+    "de": "Lehre, verurteilt als Widerspruch zu einer mit göttlichem und katholischem Glauben zu glaubenden Wahrheit",
+    "pt": "doutrina condenada como contrária a uma verdade a crer com fé divina e católica"
+   },
+   "article": null
+  },
+  {
+   "id": "Q151",
+   "head": "no article · cf. CCC 817–818",
+   "labels": {
+    "it": "movimento ereticale",
+    "en": "heretical movement",
+    "la": "motus haereticus",
+    "es": "movimiento herético",
+    "fr": "mouvement hérétique",
+    "de": "häretische Bewegung",
+    "pt": "movimento herético"
+   },
+   "descriptions": {
+    "it": "gruppo formatosi attorno a una dottrina eretica; non giudica la colpa delle persone",
+    "en": "group formed around a heretical doctrine; it does not judge the guilt of persons",
+    "la": "coetus circa doctrinam haereticam ortus; de personarum culpa non iudicatur",
+    "es": "grupo formado en torno a una doctrina herética; no juzga la culpa de las personas",
+    "fr": "groupe formé autour d’une doctrine hérétique ; il ne juge pas la faute des personnes",
+    "de": "um eine häretische Lehre entstandene Gruppe; über die Schuld der Personen wird nicht geurteilt",
+    "pt": "grupo formado em torno de uma doutrina herética; não julga a culpa das pessoas"
+   },
+   "article": null
+  },
+  {
+   "id": "Q152",
+   "head": "*Monotelismo* · cf. CCC 475",
+   "labels": {
+    "it": "monotelismo",
+    "en": "Monothelitism",
+    "la": "monotheletismus",
+    "es": "monotelismo",
+    "fr": "monothélisme",
+    "de": "Monotheletismus",
+    "pt": "monotelismo"
+   },
+   "descriptions": {
+    "it": "dottrina di una sola volontà in Cristo, contraria alle sue due volontà, divina e umana",
+    "en": "doctrine of a single will in Christ, contrary to his two wills, divine and human",
+    "la": "doctrina unius voluntatis in Christo, duabus eius voluntatibus, divinae et humanae, contraria",
+    "es": "doctrina de una sola voluntad en Cristo, contraria a sus dos voluntades, divina y humana",
+    "fr": "doctrine d’une seule volonté dans le Christ, contraire à ses deux volontés, divine et humaine",
+    "de": "Lehre von einem einzigen Willen in Christus, im Widerspruch zu seinen zwei Willen, dem göttlichen und dem menschlichen",
+    "pt": "doutrina de uma só vontade em Cristo, contrária às suas duas vontades, divina e humana"
+   },
+   "article": "Monotelismo"
+  },
+  {
+   "id": "Q153",
+   "head": "*Panteismo* · CCC 285; DB 1803",
+   "labels": {
+    "it": "panteismo",
+    "en": "pantheism",
+    "la": "pantheismus",
+    "es": "panteísmo",
+    "fr": "panthéisme",
+    "de": "Pantheismus",
+    "pt": "panteísmo"
+   },
+   "descriptions": {
+    "it": "dottrina per cui tutto è Dio, o Dio e il mondo hanno una sola e medesima sostanza",
+    "en": "doctrine that everything is God, or that God and the world have one and the same substance",
+    "la": "doctrina secundum quam omnia Deus sunt, vel Dei et mundi una eademque substantia est",
+    "es": "doctrina según la cual todo es Dios, o Dios y el mundo tienen una sola y misma sustancia",
+    "fr": "doctrine selon laquelle tout est Dieu, ou Dieu et le monde ont une seule et même substance",
+    "de": "Lehre, dass alles Gott sei oder Gott und die Welt ein und dieselbe Substanz hätten",
+    "pt": "doutrina segundo a qual tudo é Deus, ou Deus e o mundo têm uma só e mesma substância"
+   },
+   "article": "Panteismo"
+  },
+  {
+   "id": "Q154",
+   "head": "*Apocatastasi* · At 3, 21; DB 211",
+   "labels": {
+    "it": "apocatastasi",
+    "en": "apocatastasis",
+    "la": "apocatastasis",
+    "es": "apocatástasis",
+    "fr": "apocatastase",
+    "de": "Apokatastasis",
+    "pt": "apocatástase"
+   },
+   "descriptions": {
+    "it": "dottrina della restaurazione finale di tutte le creature, compresi dannati e, per alcuni, demoni",
+    "en": "doctrine of the final restoration of all creatures, including the damned and, for some, the demons",
+    "la": "doctrina de finali omnium creaturarum restitutione, damnatis et, secundum quosdam, daemonibus inclusis",
+    "es": "doctrina de la restauración final de todas las criaturas, incluidos los condenados y, para algunos, los demonios",
+    "fr": "doctrine de la restauration finale de toutes les créatures, y compris les damnés et, pour certains, les démons",
+    "de": "Lehre von der endgültigen Wiederherstellung aller Geschöpfe, auch der Verdammten und, für manche, der Dämonen",
+    "pt": "doutrina da restauração final de todas as criaturas, incluindo os condenados e, para alguns, os demónios"
+   },
+   "article": "Apocatastasi"
+  },
+  {
+   "id": "Q155",
+   "head": "*Quietismo* · DB 1221–1288",
+   "labels": {
+    "it": "quietismo",
+    "en": "Quietism",
+    "la": "quietismus",
+    "es": "quietismo",
+    "fr": "quiétisme",
+    "de": "Quietismus",
+    "pt": "quietismo"
+   },
+   "descriptions": {
+    "it": "dottrina spirituale della totale passività dell’anima, condannata nelle proposizioni di Molinos (1687)",
+    "en": "spiritual doctrine of the soul’s total passivity, condemned in the propositions of Molinos (1687)",
+    "la": "doctrina spiritualis de omnimoda animae passivitate, in propositionibus Michaelis de Molinos damnata (1687)",
+    "es": "doctrina espiritual de la total pasividad del alma, condenada en las proposiciones de Molinos (1687)",
+    "fr": "doctrine spirituelle de la passivité totale de l’âme, condamnée dans les propositions de Molinos (1687)",
+    "de": "geistliche Lehre von der völligen Passivität der Seele, verurteilt in den Sätzen des Molinos (1687)",
+    "pt": "doutrina espiritual da total passividade da alma, condenada nas proposições de Molinos (1687)"
+   },
+   "article": "Quietismo"
+  },
+  {
+   "id": "Q156",
+   "head": "*Concilio di Costantinopoli III* · editorial",
+   "labels": {
+    "it": "Concilio di Costantinopoli III",
+    "en": "Third Council of Constantinople",
+    "la": "Concilium Constantinopolitanum III",
+    "es": "III Concilio de Constantinopla",
+    "fr": "troisième concile de Constantinople",
+    "de": "Drittes Konzil von Konstantinopel",
+    "pt": "III Concílio de Constantinopla"
+   },
+   "descriptions": {
+    "it": "sesto concilio ecumenico, 680-681",
+    "en": "sixth ecumenical council, 680–681",
+    "la": "sextum concilium oecumenicum, 680-681",
+    "es": "sexto concilio ecuménico, 680-681",
+    "fr": "sixième concile œcuménique, 680-681",
+    "de": "sechstes ökumenisches Konzil, 680–681",
+    "pt": "sexto concílio ecuménico, 680-681"
+   },
+   "article": "Concilio di Costantinopoli III"
+  },
+  {
+   "id": "Q157",
+   "head": "*Concilio Lateranense (649)* · editorial",
+   "labels": {
+    "it": "Concilio Lateranense del 649",
+    "en": "Lateran Council of 649",
+    "la": "Concilium Lateranense anni 649",
+    "es": "Concilio de Letrán de 649",
+    "fr": "concile du Latran de 649",
+    "de": "Laterankonzil von 649",
+    "pt": "Concílio de Latrão de 649"
+   },
+   "descriptions": {
+    "it": "concilio romano sotto papa Martino I, contro il monotelismo",
+    "en": "Roman council under Pope Martin I, against Monothelitism",
+    "la": "concilium Romanum sub Martino I papa, contra monotheletas",
+    "es": "concilio romano bajo el papa Martín I, contra el monotelismo",
+    "fr": "concile romain sous le pape Martin Ier, contre le monothélisme",
+    "de": "römisches Konzil unter Papst Martin I., gegen den Monotheletismus",
+    "pt": "concílio romano sob o papa Martinho I, contra o monotelismo"
+   },
+   "article": "Concilio Lateranense (649)"
+  },
+  {
+   "id": "Q158",
+   "head": "*Dei Filius* · editorial",
+   "labels": {
+    "it": "Dei Filius",
+    "en": "Dei Filius",
+    "la": "Dei Filius",
+    "es": "Dei Filius",
+    "fr": "Dei Filius",
+    "de": "Dei Filius",
+    "pt": "Dei Filius"
+   },
+   "descriptions": {
+    "it": "costituzione dogmatica del Concilio Vaticano I sulla fede cattolica, 1870",
+    "en": "dogmatic constitution of the First Vatican Council on the Catholic faith, 1870",
+    "la": "constitutio dogmatica Concilii Vaticani I de fide catholica, 1870",
+    "es": "constitución dogmática del Concilio Vaticano I sobre la fe católica, 1870",
+    "fr": "constitution dogmatique du concile Vatican I sur la foi catholique, 1870",
+    "de": "dogmatische Konstitution des Ersten Vatikanischen Konzils über den katholischen Glauben, 1870",
+    "pt": "constituição dogmática do Concílio Vaticano I sobre a fé católica, 1870"
+   },
+   "article": "Dei Filius"
+  },
+  {
+   "id": "Q159",
+   "head": "*Concilio di Costantinopoli (543)* (to be checked when linked) · editorial",
+   "labels": {
+    "it": "Canoni contro Origene del 543",
+    "en": "Canons against Origen of 543",
+    "la": "Canones adversus Origenem anni 543",
+    "es": "Cánones contra Orígenes de 543",
+    "fr": "Canons contre Origène de 543",
+    "de": "Kanones gegen Origenes von 543",
+    "pt": "Cânones contra Orígenes de 543"
+   },
+   "descriptions": {
+    "it": "canoni del sinodo di Costantinopoli, dal libro dell’imperatore Giustiniano",
+    "en": "canons of the synod of Constantinople, from the book of the Emperor Justinian",
+    "la": "canones synodi Constantinopolitanae, ex libro Iustiniani imperatoris",
+    "es": "cánones del sínodo de Constantinopla, del libro del emperador Justiniano",
+    "fr": "canons du synode de Constantinople, tirés du livre de l’empereur Justinien",
+    "de": "Kanones der Synode von Konstantinopel, aus dem Buch des Kaisers Justinian",
+    "pt": "cânones do sínodo de Constantinopla, do livro do imperador Justiniano"
+   },
+   "article": null
+  },
+  {
+   "id": "Q160",
+   "head": "no article · editorial",
+   "labels": {
+    "it": "Coelestis Pastor",
+    "en": "Coelestis Pastor",
+    "la": "Coelestis Pastor",
+    "es": "Coelestis Pastor",
+    "fr": "Coelestis Pastor",
+    "de": "Coelestis Pastor",
+    "pt": "Coelestis Pastor"
+   },
+   "descriptions": {
+    "it": "costituzione di Innocenzo XI contro gli errori di Molinos, 20 novembre 1687",
+    "en": "constitution of Innocent XI against the errors of Molinos, 20 November 1687",
+    "la": "constitutio Innocentii XI contra errores Michaelis de Molinos, die 20 Novembris 1687",
+    "es": "constitución de Inocencio XI contra los errores de Molinos, 20 de noviembre de 1687",
+    "fr": "constitution d’Innocent XI contre les erreurs de Molinos, 20 novembre 1687",
+    "de": "Konstitution Innozenz’ XI. gegen die Irrtümer des Molinos, 20. November 1687",
+    "pt": "constituição de Inocêncio XI contra os erros de Molinos, 20 de novembro de 1687"
+   },
+   "article": null
+  },
+  {
+   "id": "Q161",
+   "head": "*Diaconato* · CCC 1569–1570",
+   "labels": {
+    "it": "diaconato",
+    "en": "diaconate",
+    "la": "diaconatus",
+    "es": "diaconado",
+    "fr": "diaconat",
+    "de": "Diakonat",
+    "pt": "diaconado"
+   },
+   "descriptions": {
+    "it": "grado dell’Ordine conferito non per il sacerdozio ma per il servizio",
+    "en": "degree of Holy Orders conferred not unto the priesthood but unto the ministry",
+    "la": "gradus Ordinis non ad sacerdotium, sed ad ministerium collatus",
+    "es": "grado del Orden conferido no para el sacerdocio sino para el servicio",
+    "fr": "degré de l’Ordre conféré non en vue du sacerdoce mais en vue du service",
+    "de": "Stufe des Weihesakraments, nicht zum Priestertum, sondern zum Dienst verliehen",
+    "pt": "grau da Ordem conferido não para o sacerdócio mas para o serviço"
+   },
+   "article": "Diaconato"
+  },
+  {
+   "id": "Q162",
+   "head": "*Matrimonio* · CCC 1603",
+   "labels": {
+    "it": "matrimonio (istituzione naturale)",
+    "en": "marriage (natural institution)",
+    "la": "matrimonium (institutio naturalis)",
+    "es": "matrimonio (institución natural)",
+    "fr": "mariage (institution naturelle)",
+    "de": "Ehe (natürliche Einrichtung)",
+    "pt": "matrimónio (instituição natural)"
+   },
+   "descriptions": {
+    "it": "intima comunità di vita e d’amore tra uomo e donna, fondata dal Creatore",
+    "en": "intimate community of life and love between man and woman, established by the Creator",
+    "la": "intima communitas vitae et amoris inter virum et mulierem, a Creatore condita",
+    "es": "íntima comunidad de vida y amor entre varón y mujer, fundada por el Creador",
+    "fr": "communauté intime de vie et d’amour entre homme et femme, fondée par le Créateur",
+    "de": "innige Gemeinschaft des Lebens und der Liebe von Mann und Frau, vom Schöpfer gegründet",
+    "pt": "íntima comunidade de vida e amor entre homem e mulher, fundada pelo Criador"
+   },
+   "article": "Matrimonio"
+  },
+  {
+   "id": "Q163",
+   "head": "*Viatico* · CCC 1524",
+   "labels": {
+    "it": "Viatico",
+    "en": "Viaticum",
+    "la": "Viaticum",
+    "es": "Viático",
+    "fr": "Viatique",
+    "de": "Wegzehrung",
+    "pt": "Viático"
+   },
+   "descriptions": {
+    "it": "l’Eucaristia data a chi sta per lasciare questa vita",
+    "en": "the Eucharist given to those about to leave this life",
+    "la": "Eucharistia iis data qui ex hac vita egressuri sunt",
+    "es": "la Eucaristía dada a quienes están para salir de esta vida",
+    "fr": "l’Eucharistie donnée à ceux qui vont quitter cette vie",
+    "de": "die Eucharistie, die denen gereicht wird, die vor dem Ende dieses Lebens stehen",
+    "pt": "a Eucaristia dada aos que estão para deixar esta vida"
+   },
+   "article": "Viatico"
+  },
+  {
+   "id": "Q164",
+   "head": "*Oli santi* · CCC 1183; CCC 1294",
+   "labels": {
+    "it": "oli santi",
+    "en": "holy oils",
+    "la": "olea sacra",
+    "es": "santos óleos",
+    "fr": "saintes huiles",
+    "de": "heilige Öle",
+    "pt": "santos óleos"
+   },
+   "descriptions": {
+    "it": "il sacro crisma, l’olio dei catecumeni e l’olio degli infermi",
+    "en": "sacred chrism, the oil of catechumens and the oil of the sick",
+    "la": "sacrum chrisma, oleum catechumenorum et oleum infirmorum",
+    "es": "el santo crisma, el óleo de los catecúmenos y el óleo de los enfermos",
+    "fr": "le saint chrême, l’huile des catéchumènes et l’huile des malades",
+    "de": "der heilige Chrisam, das Katechumenenöl und das Krankenöl",
+    "pt": "o santo crisma, o óleo dos catecúmenos e o óleo dos enfermos"
+   },
+   "article": "Oli santi"
+  },
+  {
+   "id": "Q165",
+   "head": "*Prima Comunione* · CCC 1244",
+   "labels": {
+    "it": "Prima Comunione",
+    "en": "First Communion",
+    "la": "prima Communio",
+    "es": "primera Comunión",
+    "fr": "première Communion",
+    "de": "Erstkommunion",
+    "pt": "primeira Comunhão"
+   },
+   "descriptions": {
+    "it": "prima ricezione del Corpo e del Sangue di Cristo",
+    "en": "first reception of the Body and Blood of Christ",
+    "la": "prima Corporis et Sanguinis Christi susceptio",
+    "es": "primera recepción del Cuerpo y la Sangre de Cristo",
+    "fr": "première réception du Corps et du Sang du Christ",
+    "de": "erster Empfang des Leibes und Blutes Christi",
+    "pt": "primeira receção do Corpo e do Sangue de Cristo"
+   },
+   "article": "Prima Comunione"
+  }
+ ]
+}

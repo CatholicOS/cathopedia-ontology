@@ -1,0 +1,257 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P62",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "grado dell’Ordine ricevuto",
+    "en": "degree of Holy Orders received",
+    "la": "gradus Ordinis receptus",
+    "es": "grado del Orden recibido",
+    "fr": "degré de l’Ordre reçu",
+    "de": "empfangene Weihestufe",
+    "pt": "grau da Ordem recebido"
+   },
+   "descriptions": {
+    "it": "grado del sacramento dell’Ordine che ha ricevuto chi appartiene a questa classe di persone: episcopato, presbiterato o diaconato",
+    "en": "the degree of the sacrament of Holy Orders received by those who belong to this class of persons: episcopate, presbyterate or diaconate",
+    "la": "gradus sacramenti Ordinis quem receperunt qui ad hanc classem personarum pertinent: episcopatus, presbyteratus vel diaconatus",
+    "es": "grado del sacramento del Orden que ha recibido quien pertenece a esta clase de personas: episcopado, presbiterado o diaconado",
+    "fr": "degré du sacrement de l’Ordre reçu par ceux qui appartiennent à cette classe de personnes : épiscopat, presbytérat ou diaconat",
+    "de": "Stufe des Weihesakraments, die empfangen hat, wer zu dieser Klasse von Personen gehört: Episkopat, Presbyterat oder Diakonat",
+    "pt": "grau do sacramento da Ordem recebido por quem pertence a esta classe de pessoas: episcopado, presbiterado ou diaconado"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "Q719",
+   "article": null,
+   "labels": {
+    "it": "vescovo",
+    "en": "bishop",
+    "la": "episcopus",
+    "es": "obispo",
+    "fr": "évêque",
+    "de": "Bischof",
+    "pt": "bispo"
+   },
+   "descriptions": {
+    "it": "chi ha ricevuto la pienezza del sacramento dell’Ordine: successore degli apostoli e membro del collegio episcopale, insegna, santifica e governa",
+    "en": "one who has received the fullness of the sacrament of Holy Orders: a successor of the apostles and member of the episcopal college, who teaches, sanctifies and governs",
+    "la": "qui plenitudinem sacramenti Ordinis recepit: successor apostolorum et membrum collegii episcopalis, qui docet, sanctificat et regit",
+    "es": "quien ha recibido la plenitud del sacramento del Orden: sucesor de los apóstoles y miembro del colegio episcopal, enseña, santifica y gobierna",
+    "fr": "celui qui a reçu la plénitude du sacrement de l’Ordre : successeur des apôtres et membre du collège épiscopal, il enseigne, sanctifie et gouverne",
+    "de": "wer die Fülle des Weihesakraments empfangen hat: Nachfolger der Apostel und Glied des Bischofskollegiums, der lehrt, heiligt und leitet",
+    "pt": "quem recebeu a plenitude do sacramento da Ordem: sucessor dos apóstolos e membro do colégio episcopal, ensina, santifica e governa"
+   }
+  },
+  {
+   "id": "Q720",
+   "article": null,
+   "labels": {
+    "it": "presbitero",
+    "en": "priest",
+    "la": "presbyter",
+    "es": "presbítero",
+    "fr": "prêtre",
+    "de": "Priester",
+    "pt": "presbítero"
+   },
+   "descriptions": {
+    "it": "chi ha ricevuto il presbiterato: cooperatore dei vescovi, consacrato per predicare il Vangelo, pascere i fedeli e celebrare il culto divino",
+    "en": "one who has received the presbyterate: a co-worker of the bishops, consecrated to preach the Gospel, shepherd the faithful and celebrate divine worship",
+    "la": "qui presbyteratum recepit: cooperator episcoporum, consecratus ad Evangelium praedicandum, fideles pascendos et divinum cultum celebrandum",
+    "es": "quien ha recibido el presbiterado: cooperador de los obispos, consagrado para predicar el Evangelio, apacentar a los fieles y celebrar el culto divino",
+    "fr": "celui qui a reçu le presbytérat : coopérateur des évêques, consacré pour prêcher l’Évangile, paître les fidèles et célébrer le culte divin",
+    "de": "wer das Presbyterat empfangen hat: Mitarbeiter der Bischöfe, geweiht, um das Evangelium zu verkünden, die Gläubigen zu weiden und den Gottesdienst zu feiern",
+    "pt": "quem recebeu o presbiterado: cooperador dos bispos, consagrado para pregar o Evangelho, apascentar os fiéis e celebrar o culto divino"
+   }
+  },
+  {
+   "id": "Q721",
+   "article": null,
+   "labels": {
+    "it": "diacono",
+    "en": "deacon",
+    "la": "diaconus",
+    "es": "diácono",
+    "fr": "diacre",
+    "de": "Diakon",
+    "pt": "diácono"
+   },
+   "descriptions": {
+    "it": "chi ha ricevuto il diaconato, ordinato non per il sacerdozio ma per il servizio della liturgia, della Parola e della carità",
+    "en": "one who has received the diaconate, ordained not for the priesthood but for the service of the liturgy, of the Word and of charity",
+    "la": "qui diaconatum recepit, non ad sacerdotium sed ad ministerium liturgiae, verbi et caritatis ordinatus",
+    "es": "quien ha recibido el diaconado, ordenado no para el sacerdocio sino para el servicio de la liturgia, de la Palabra y de la caridad",
+    "fr": "celui qui a reçu le diaconat, ordonné non pour le sacerdoce mais pour le service de la liturgie, de la Parole et de la charité",
+    "de": "wer das Diakonat empfangen hat, geweiht nicht zum Priestertum, sondern zum Dienst an der Liturgie, am Wort und an der Liebe",
+    "pt": "quem recebeu o diaconado, ordenado não para o sacerdócio mas para o serviço da liturgia, da Palavra e da caridade"
+   }
+  },
+  {
+   "id": "Q722",
+   "article": "Papa",
+   "labels": {
+    "it": "Romano Pontefice",
+    "en": "Roman Pontiff",
+    "la": "Romanus Pontifex",
+    "es": "Romano Pontífice",
+    "fr": "Pontife romain",
+    "de": "Römischer Pontifex",
+    "pt": "Romano Pontífice"
+   },
+   "descriptions": {
+    "it": "il vescovo di Roma, successore di Pietro, perpetuo e visibile principio e fondamento dell’unità dei vescovi e dei fedeli; detto anche papa",
+    "en": "the bishop of Rome, successor of Peter, the perpetual and visible source and foundation of the unity of the bishops and of the faithful; also called the pope",
+    "la": "episcopus Romanus, Petri successor, perpetuum ac visibile unitatis tum episcoporum tum fidelium principium et fundamentum; etiam papa appellatur",
+    "es": "el obispo de Roma, sucesor de Pedro, principio y fundamento perpetuo y visible de la unidad de los obispos y de los fieles; llamado también papa",
+    "fr": "l’évêque de Rome, successeur de Pierre, principe perpétuel et visible et fondement de l’unité des évêques et des fidèles ; appelé aussi pape",
+    "de": "der Bischof von Rom, Nachfolger des Petrus, immerwährendes, sichtbares Prinzip und Fundament der Einheit der Bischöfe und der Gläubigen; auch Papst genannt",
+    "pt": "o bispo de Roma, sucessor de Pedro, princípio e fundamento perpétuo e visível da unidade dos bispos e dos fiéis; chamado também papa"
+   }
+  },
+  {
+   "id": "Q723",
+   "article": "Dottore della Chiesa",
+   "labels": {
+    "it": "dottore della Chiesa",
+    "en": "Doctor of the Church",
+    "la": "Doctor Ecclesiae",
+    "es": "doctor de la Iglesia",
+    "fr": "docteur de l’Église",
+    "de": "Kirchenlehrer",
+    "pt": "doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "santo che la Chiesa, per dichiarazione del Papa o di un concilio ecumenico, riconosce maestro della fede per l’eminenza della sua dottrina",
+    "en": "a saint whom the Church, by declaration of the Pope or of an ecumenical council, recognises as a teacher of the faith for the eminence of his or her doctrine",
+    "la": "sanctus quem Ecclesia, declaratione Summi Pontificis vel concilii oecumenici, ob eminentem doctrinam magistrum fidei agnoscit",
+    "es": "santo a quien la Iglesia, por declaración del Papa o de un concilio ecuménico, reconoce como maestro de la fe por la eminencia de su doctrina",
+    "fr": "saint que l’Église, par déclaration du pape ou d’un concile œcuménique, reconnaît comme maître de la foi pour l’éminence de sa doctrine",
+    "de": "Heiliger, den die Kirche durch Erklärung des Papstes oder eines ökumenischen Konzils wegen seiner herausragenden Lehre als Lehrer des Glaubens anerkennt",
+    "pt": "santo que a Igreja, por declaração do Papa ou de um concílio ecuménico, reconhece como mestre da fé pela eminência da sua doutrina"
+   }
+  },
+  {
+   "id": "Q724",
+   "article": null,
+   "labels": {
+    "it": "vergine",
+    "en": "virgin",
+    "la": "virgo",
+    "es": "virgen",
+    "fr": "vierge",
+    "de": "Jungfrau",
+    "pt": "virgem"
+   },
+   "descriptions": {
+    "it": "donna che ha consacrato a Cristo la sua verginità per il Regno dei cieli; con questo titolo la liturgia venera le sante del Comune delle vergini",
+    "en": "a woman who has consecrated her virginity to Christ for the sake of the Kingdom of heaven; by this title the liturgy honours the saints of the Common of Virgins",
+    "la": "mulier quae virginitatem suam propter regnum caelorum Christo consecravit; hoc titulo liturgia sanctas de Communi virginum veneratur",
+    "es": "mujer que ha consagrado a Cristo su virginidad por el Reino de los cielos; con este título la liturgia venera a las santas del Común de vírgenes",
+    "fr": "femme qui a consacré à Christ sa virginité pour le Royaume des cieux ; sous ce titre la liturgie vénère les saintes du Commun des vierges",
+    "de": "Frau, die ihre Jungfräulichkeit um des Himmelreiches willen Christus geweiht hat; unter diesem Titel ehrt die Liturgie die Heiligen des Commune der Jungfrauen",
+    "pt": "mulher que consagrou a Cristo a sua virgindade pelo Reino dos céus; com este título a liturgia venera as santas do Comum das virgens"
+   }
+  },
+  {
+   "id": "Q725",
+   "article": null,
+   "labels": {
+    "it": "religioso",
+    "en": "religious",
+    "la": "religiosus",
+    "es": "religioso",
+    "fr": "religieux",
+    "de": "Ordensangehöriger",
+    "pt": "religioso"
+   },
+   "descriptions": {
+    "it": "chi, in un istituto religioso, professa pubblicamente con voti i consigli evangelici e conduce vita fraterna in comune",
+    "en": "one who, in a religious institute, publicly professes the evangelical counsels by vows and leads a fraternal life in common",
+    "la": "qui in instituto religioso consilia evangelica votis publice profitetur et vitam fraternam in communi ducit",
+    "es": "quien, en un instituto religioso, profesa públicamente con votos los consejos evangélicos y lleva vida fraterna en común",
+    "fr": "celui qui, dans un institut religieux, professe publiquement par des vœux les conseils évangéliques et mène une vie fraternelle en commun",
+    "de": "wer in einem Ordensinstitut die evangelischen Räte öffentlich durch Gelübde bekennt und ein brüderliches Leben in Gemeinschaft führt",
+    "pt": "quem, num instituto religioso, professa publicamente por votos os conselhos evangélicos e leva vida fraterna em comum"
+   }
+  },
+  {
+   "id": "Q726",
+   "article": null,
+   "labels": {
+    "it": "monaco",
+    "en": "monk",
+    "la": "monachus",
+    "es": "monje",
+    "fr": "moine",
+    "de": "Mönch",
+    "pt": "monge"
+   },
+   "descriptions": {
+    "it": "religioso che vive in un monastero sotto una regola e un abate, nella ricerca di Dio con la preghiera e il lavoro",
+    "en": "a religious who lives in a monastery under a rule and an abbot, seeking God through prayer and work",
+    "la": "religiosus qui in monasterio sub regula et abbate vivit, Deum oratione et labore quaerens",
+    "es": "religioso que vive en un monasterio bajo una regla y un abad, en la búsqueda de Dios con la oración y el trabajo",
+    "fr": "religieux qui vit dans un monastère sous une règle et un abbé, cherchant Dieu par la prière et le travail",
+    "de": "Ordensmann, der in einem Kloster unter einer Regel und einem Abt lebt und Gott in Gebet und Arbeit sucht",
+    "pt": "religioso que vive num mosteiro sob uma regra e um abade, na busca de Deus com a oração e o trabalho"
+   }
+  },
+  {
+   "id": "Q727",
+   "article": "Abate",
+   "labels": {
+    "it": "abate",
+    "en": "abbot",
+    "la": "abbas",
+    "es": "abad",
+    "fr": "abbé",
+    "de": "Abt",
+    "pt": "abade"
+   },
+   "descriptions": {
+    "it": "monaco eletto a guidare come padre un monastero sui iuris e la sua comunità, secondo la regola",
+    "en": "a monk elected to lead a monastery sui iuris and its community as a father, according to the rule",
+    "la": "monachus electus ut monasterium sui iuris eiusque communitatem ut pater secundum regulam regat",
+    "es": "monje elegido para guiar como padre un monasterio sui iuris y su comunidad, según la regla",
+    "fr": "moine élu pour guider comme un père un monastère sui iuris et sa communauté, selon la règle",
+    "de": "Mönch, der gewählt ist, ein selbständiges Kloster und seine Gemeinschaft nach der Regel als Vater zu leiten",
+    "pt": "monge eleito para guiar como pai um mosteiro sui iuris e a sua comunidade, segundo a regra"
+   }
+  },
+  {
+   "id": "Q728",
+   "article": "Eremita",
+   "labels": {
+    "it": "eremita",
+    "en": "hermit",
+    "la": "eremita",
+    "es": "ermitaño",
+    "fr": "ermite",
+    "de": "Einsiedler",
+    "pt": "eremita"
+   },
+   "descriptions": {
+    "it": "chi, in più rigorosa separazione dal mondo, nel silenzio della solitudine, nella preghiera e nella penitenza, dedica la vita alla lode di Dio",
+    "en": "one who, in stricter separation from the world, in the silence of solitude, in prayer and penance, devotes his life to the praise of God",
+    "la": "qui, arctiore a mundo secessu, solitudinis silentio, oratione et paenitentia, vitam suam laudi Dei devovet",
+    "es": "quien, con un apartamiento más estricto del mundo, en el silencio de la soledad, la oración y la penitencia, dedica su vida a la alabanza de Dios",
+    "fr": "celui qui, dans une séparation plus stricte du monde, dans le silence de la solitude, la prière et la pénitence, voue sa vie à la louange de Dieu",
+    "de": "wer in strengerer Trennung von der Welt, in der Stille der Einsamkeit, in Gebet und Buße sein Leben dem Lob Gottes weiht",
+    "pt": "quem, numa separação mais estrita do mundo, no silêncio da solidão, na oração e na penitência, dedica a vida ao louvor de Deus"
+   }
+  }
+ ]
+}

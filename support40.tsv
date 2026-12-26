@@ -1,0 +1,426 @@
+Q963	P1	Q85				
+Q964	P1	Q85				
+Q965	P1	Q85				
+Q966	P3	s:Q379564				
+Q969	P3	s:Q2653872				
+Q970	P1	Q32	stated	Q635|p. 628		
+Q970	P1	Q722	stated	Q534|3 settembre		
+Q970	P1	Q723	stated	Q534|3 settembre		
+Q970	P1	Q727	stated	Q635|p. 628 ; Q962|3 settembre		
+Q970	P3	s:Q42827				
+Q971	P1	Q32	stated	Q964		
+Q971	P1	Q724	stated	Q534|5 settembre ; Q964		
+Q971	P1	Q725	derived	Q962|5 settembre		
+Q971	P3	s:Q30547				
+Q972	P1	Q32	stated	Q635|p. 630		
+Q972	P1	Q720	stated	Q534|9 settembre		
+Q972	P1	Q725	stated	Q962|9 settembre ; Q635|p. 630		
+Q972	P3	s:Q167458				
+Q973	P1	Q32	stated	Q635|p. 631		
+Q973	P1	Q719	stated	Q534|13 settembre		
+Q973	P1	Q723	stated	Q534|13 settembre		
+Q973	P1	Q728	derived	Q635|p. 631		
+Q973	P3	s:Q43706				
+Q974	P1	Q32	stated	Q635|p. 635		
+Q974	P1	Q722	stated	Q534|16 settembre		
+Q974	P1	Q692	stated	Q534|16 settembre		
+Q974	P3	s:Q54798				
+Q975	P1	Q32	stated	Q635|p. 635		
+Q975	P1	Q719	stated	Q534|16 settembre		
+Q975	P1	Q692	stated	Q534|16 settembre		
+Q975	P3	s:Q190240				
+Q976	P1	Q32	stated	Q635|p. 636		
+Q976	P1	Q719	stated	Q534|17 settembre		
+Q976	P1	Q723	stated	Q534|17 settembre		
+Q976	P1	Q725	stated	Q962|17 settembre ; Q635|p. 636		
+Q976	P3	s:Q298664				
+Q977	P1	Q32	stated	Q729		
+Q977	P1	Q724	stated	Q534|17 settembre ; Q729		
+Q977	P1	Q723	stated	Q534|17 settembre ; Q729		
+Q977	P1	Q725	derived	Q962|17 settembre		
+Q977	P3	s:Q70991				
+Q978	P1	Q32	stated	Q635|p. 636		
+Q978	P1	Q719	stated	Q534|19 settembre		
+Q978	P1	Q692	stated	Q534|19 settembre		
+Q978	P3	s:Q315312				
+Q979	P1	Q32	stated	Q635|p. 637		
+Q979	P1	Q720	stated	Q534|20 settembre		
+Q979	P1	Q692	stated	Q534|20 settembre		
+Q979	P39	Q966	stated	Q534|20 settembre ; Q635|p. 637		
+Q979	P3	s:Q343569				
+Q980	P1	Q32	stated	Q635|p. 637		
+Q980	P1	Q692	stated	Q534|20 settembre		
+Q980	P39	Q966	stated	Q534|20 settembre ; Q635|p. 637		
+Q980	P3	s:Q179935				
+Q981	P1	Q32	stated	Q635|p. 639		
+Q981	P1	Q720	stated	Q534|23 settembre		
+Q981	P1	Q725	stated	Q962|23 settembre		
+Q981	P3	s:Q193754				
+Q982	P1	Q32	stated	Q635|p. 639		
+Q982	P1	Q692	stated	Q534|26 settembre		
+Q982	P3	s:Q11841156				
+Q983	P1	Q32	stated	Q635|p. 639		
+Q983	P1	Q692	stated	Q534|26 settembre		
+Q983	P3	s:Q11841130				
+Q984	P1	Q32	stated	Q635|p. 640		
+Q984	P1	Q720	stated	Q534|27 settembre		
+Q984	P3	s:Q244413				
+Q985	P1	Q32	stated	Q635|p. 641		
+Q985	P1	Q692	stated	Q534|28 settembre		
+Q985	P3	s:Q196527				
+Q986	P1	Q32	stated	Q635|p. 641		
+Q986	P1	Q692	stated	Q534|28 settembre		
+Q986	P39	Q967	stated	Q534|28 settembre ; Q635|p. 641		
+Q986	P3	s:Q369793				
+Q987	P1	Q32	stated	Q635|p. 643		
+Q987	P1	Q720	stated	Q534|30 settembre		
+Q987	P1	Q723	stated	Q534|30 settembre		
+Q987	P1	Q726	stated	Q962|30 settembre		
+Q987	P1	Q728	stated	Q635|p. 643		
+Q987	P3	s:Q44248				
+Q988	P1	Q32	stated	Q635|p. 645		
+Q988	P1	Q724	stated	Q534|1 ottobre		
+Q988	P1	Q723	stated	Q534|1 ottobre		
+Q988	P1	Q725	stated	Q962|1 ottobre ; Q635|p. 645		
+Q988	P3	s:Q181715				
+Q989	P1	Q32	stated	Q635|p. 647		
+Q989	P1	Q725	derived	Q962|4 ottobre		
+Q989	P3	s:Q676555				
+Q990	P1	Q32	stated	Q963		
+Q990	P1	Q724	stated	Q534|5 ottobre ; Q963		
+Q990	P1	Q725	stated	Q962|5 ottobre		
+Q990	P3	s:Q18978				
+Q991	P1	Q32	stated	Q635|p. 648		
+Q991	P1	Q720	stated	Q534|6 ottobre		
+Q991	P1	Q728	stated	Q635|p. 648 ; Q962|6 ottobre		
+Q991	P1	Q726	derived	Q962|6 ottobre		
+Q991	P3	s:Q312314				
+Q992	P1	Q32	stated	Q635|p. 649		
+Q992	P1	Q719	stated	Q534|9 ottobre		
+Q992	P1	Q692	stated	Q534|9 ottobre		
+Q992	P39	Q968	stated	Q534|9 ottobre ; Q635|p. 649		
+Q992	P3	s:Q244380				
+Q993	P1	Q32	stated	Q635|p. 650		
+Q993	P1	Q720	stated	Q534|9 ottobre		
+Q993	P1	Q725	derived	Q962|9 ottobre		
+Q993	P3	s:Q1355472				
+Q994	P1	Q32	stated	Q965		
+Q994	P1	Q720	stated	Q534|9 ottobre ; Q965		
+Q994	P1	Q723	stated	Q534|9 ottobre ; Q965		
+Q994	P3	s:Q44490				
+Q995	P1	Q32	stated	Q635|p. 650		
+Q995	P1	Q722	stated	Q534|11 ottobre		
+Q995	P3	s:Q23873				
+Q996	P1	Q32	stated	Q635|p. 651		
+Q996	P1	Q722	stated	Q534|14 ottobre		
+Q996	P1	Q692	stated	Q534|14 ottobre		
+Q996	P3	s:Q122376				
+Q997	P1	Q32	stated	Q635|p. 651		
+Q997	P1	Q724	stated	Q534|15 ottobre		
+Q997	P1	Q723	stated	Q534|15 ottobre		
+Q997	P1	Q725	stated	Q962|15 ottobre ; Q635|p. 651		
+Q997	P3	s:Q174880				
+Q998	P1	Q32	stated	Q635|p. 652		
+Q998	P1	Q725	stated	Q534|16 ottobre		
+Q998	P3	s:Q57520				
+Q999	P1	Q32	stated	Q635|p. 653		
+Q999	P1	Q724	stated	Q534|16 ottobre		
+Q999	P1	Q725	stated	Q962|16 ottobre		
+Q999	P3	s:Q235853				
+Q1000	P1	Q32	stated	Q635|p. 653		
+Q1000	P1	Q719	stated	Q534|17 ottobre		
+Q1000	P1	Q692	stated	Q534|17 ottobre		
+Q1000	P3	s:Q44170				
+Q1001	P1	Q32	stated	Q635|p. 655		
+Q1001	P1	Q720	stated	Q534|19 ottobre		
+Q1001	P1	Q692	stated	Q534|19 ottobre		
+Q1001	P1	Q725	stated	Q962|19 ottobre ; Q635|p. 655		
+Q1001	P39	Q969	stated	Q534|19 ottobre ; Q635|p. 655		
+Q1001	P3	s:Q713402				
+Q1002	P1	Q32	stated	Q635|p. 655		
+Q1002	P1	Q720	stated	Q534|19 ottobre		
+Q1002	P1	Q692	stated	Q534|19 ottobre		
+Q1002	P1	Q725	stated	Q962|19 ottobre ; Q635|p. 655		
+Q1002	P39	Q969	stated	Q534|19 ottobre ; Q635|p. 655		
+Q1002	P3	s:Q588832				
+Q1003	P1	Q32	stated	Q635|p. 656		
+Q1003	P1	Q720	stated	Q534|19 ottobre		
+Q1003	P1	Q725	derived	Q962|19 ottobre		
+Q1003	P3	s:Q370261				
+Q1004	P1	Q32	stated	Q635|p. 657		
+Q1004	P1	Q722	stated	Q534|22 ottobre		
+Q1004	P3	s:Q989				
+Q1005	P1	Q32	stated	Q635|p. 657		
+Q1005	P1	Q720	stated	Q534|23 ottobre		
+Q1005	P1	Q725	stated	Q962|23 ottobre		
+Q1005	P3	s:Q310359				
+Q1006	P1	Q32	stated	Q635|p. 658		
+Q1006	P1	Q719	stated	Q534|24 ottobre		
+Q1006	P1	Q725	derived	Q962|24 ottobre		
+Q1006	P3	s:Q162973				
+Q1007	P1	Q514				
+Q1007	P57	Q520	stated	Q534|3 settembre		
+Q1007	P39	Q530	derived	Q511|n. 44		
+Q1007	P39	Q532				
+Q1007	P58	Q970	derived	Q534|3 settembre		
+Q1007	P59	s:StGregoryGreat				
+Q1007	P60	s:10	derived	Q511|n. 59 ; Q534|3 settembre		
+Q1007	P61	Q536	stated	Q533|n. 346 a		
+Q1008	P1	Q514				
+Q1008	P57	Q521	derived	Q534|5 settembre ; Q964		
+Q1008	P39	Q530	derived	Q511|n. 44		
+Q1008	P39	Q532				
+Q1008	P58	Q971	derived	Q534|5 settembre ; Q964		
+Q1008	P59	s:StMotherTeresa				
+Q1008	P60	s:12	derived	Q511|n. 59 ; Q534|5 settembre ; Q964		
+Q1008	P61	Q536	stated	Q533|n. 346 a		
+Q1009	P1	Q514				
+Q1009	P57	Q521	derived	Q534|9 settembre		
+Q1009	P39	Q530	derived	Q511|n. 44		
+Q1009	P39	Q532				
+Q1009	P58	Q972	derived	Q534|9 settembre		
+Q1009	P59	s:StPeterClaver				
+Q1009	P60	s:12	derived	Q511|n. 59 ; Q534|9 settembre		
+Q1009	P61	Q536	stated	Q533|n. 346 a		
+Q1010	P1	Q514				
+Q1010	P57	Q520	stated	Q534|13 settembre		
+Q1010	P39	Q530	derived	Q511|n. 44		
+Q1010	P39	Q532				
+Q1010	P58	Q973	derived	Q534|13 settembre		
+Q1010	P59	s:StJohnChrysostom				
+Q1010	P60	s:10	derived	Q511|n. 59 ; Q534|13 settembre		
+Q1010	P61	Q536	stated	Q533|n. 346 a		
+Q1011	P1	Q514				
+Q1011	P57	Q520	stated	Q534|16 settembre		
+Q1011	P39	Q530	derived	Q511|n. 44		
+Q1011	P39	Q532				
+Q1011	P58	Q974	derived	Q534|16 settembre		
+Q1011	P58	Q975	derived	Q534|16 settembre		
+Q1011	P59	s:StsCorneliusCyprian				
+Q1011	P60	s:10	derived	Q511|n. 59 ; Q534|16 settembre		
+Q1011	P61	Q537	stated	Q533|n. 346 b		
+Q1012	P1	Q514				
+Q1012	P57	Q521	derived	Q534|17 settembre		
+Q1012	P39	Q530	derived	Q511|n. 44		
+Q1012	P39	Q532				
+Q1012	P58	Q976	derived	Q534|17 settembre		
+Q1012	P59	s:StRobertBellarmine				
+Q1012	P60	s:12	derived	Q511|n. 59 ; Q534|17 settembre		
+Q1012	P61	Q536	stated	Q533|n. 346 a		
+Q1013	P1	Q514				
+Q1013	P57	Q521	derived	Q534|17 settembre ; Q729		
+Q1013	P39	Q530	derived	Q511|n. 44		
+Q1013	P39	Q532				
+Q1013	P58	Q977	derived	Q534|17 settembre ; Q729		
+Q1013	P59	s:StHildegardBingen				
+Q1013	P60	s:12	derived	Q511|n. 59 ; Q534|17 settembre ; Q729		
+Q1013	P61	Q536	stated	Q533|n. 346 a		
+Q1014	P1	Q514				
+Q1014	P57	Q521	derived	Q534|19 settembre		
+Q1014	P39	Q530	derived	Q511|n. 44		
+Q1014	P39	Q532				
+Q1014	P58	Q978	derived	Q534|19 settembre		
+Q1014	P59	s:StJanuarius				
+Q1014	P60	s:12	derived	Q511|n. 59 ; Q534|19 settembre		
+Q1014	P61	Q537	stated	Q533|n. 346 b		
+Q1015	P1	Q514				
+Q1015	P57	Q520	stated	Q534|20 settembre		
+Q1015	P39	Q530	derived	Q511|n. 44		
+Q1015	P39	Q532				
+Q1015	P58	Q966	derived	Q534|20 settembre		
+Q1015	P59	s:StAndrewKimTaegon				
+Q1015	P60	s:10	derived	Q511|n. 59 ; Q534|20 settembre		
+Q1015	P61	Q537	stated	Q533|n. 346 b		
+Q1016	P1	Q514				
+Q1016	P57	Q520	stated	Q534|23 settembre		
+Q1016	P39	Q530	derived	Q511|n. 44		
+Q1016	P39	Q532				
+Q1016	P58	Q981	derived	Q534|23 settembre		
+Q1016	P59	s:StPioPietrelcina				
+Q1016	P60	s:10	derived	Q511|n. 59 ; Q534|23 settembre		
+Q1016	P61	Q536	stated	Q533|n. 346 a		
+Q1017	P1	Q514				
+Q1017	P57	Q521	derived	Q534|26 settembre		
+Q1017	P39	Q530	derived	Q511|n. 44		
+Q1017	P39	Q532				
+Q1017	P58	Q982	derived	Q534|26 settembre		
+Q1017	P58	Q983	derived	Q534|26 settembre		
+Q1017	P59	s:StsCosmasDamian				
+Q1017	P60	s:12	derived	Q511|n. 59 ; Q534|26 settembre		
+Q1017	P61	Q537	stated	Q533|n. 346 b		
+Q1018	P1	Q514				
+Q1018	P57	Q520	stated	Q534|27 settembre		
+Q1018	P39	Q530	derived	Q511|n. 44		
+Q1018	P39	Q532				
+Q1018	P58	Q984	derived	Q534|27 settembre		
+Q1018	P59	s:StVincentDePaul				
+Q1018	P60	s:10	derived	Q511|n. 59 ; Q534|27 settembre		
+Q1018	P61	Q536	stated	Q533|n. 346 a		
+Q1019	P1	Q514				
+Q1019	P57	Q521	derived	Q534|28 settembre		
+Q1019	P39	Q530	derived	Q511|n. 44		
+Q1019	P39	Q532				
+Q1019	P58	Q985	derived	Q534|28 settembre		
+Q1019	P59	s:StWenceslaus				
+Q1019	P60	s:12	derived	Q511|n. 59 ; Q534|28 settembre		
+Q1019	P61	Q537	stated	Q533|n. 346 b		
+Q1020	P1	Q514				
+Q1020	P57	Q521	derived	Q534|28 settembre		
+Q1020	P39	Q530	derived	Q511|n. 44		
+Q1020	P39	Q532				
+Q1020	P58	Q967	derived	Q534|28 settembre		
+Q1020	P59	s:StsLawrenceRuiz				
+Q1020	P60	s:12	derived	Q511|n. 59 ; Q534|28 settembre		
+Q1020	P61	Q537	stated	Q533|n. 346 b		
+Q1021	P1	Q514				
+Q1021	P57	Q520	stated	Q534|30 settembre		
+Q1021	P39	Q530	derived	Q511|n. 44		
+Q1021	P39	Q532				
+Q1021	P58	Q987	derived	Q534|30 settembre		
+Q1021	P59	s:StJerome				
+Q1021	P60	s:10	derived	Q511|n. 59 ; Q534|30 settembre		
+Q1021	P61	Q536	stated	Q533|n. 346 a		
+Q1022	P1	Q514				
+Q1022	P57	Q520	stated	Q534|1 ottobre		
+Q1022	P39	Q530	derived	Q511|n. 44		
+Q1022	P39	Q532				
+Q1022	P58	Q988	derived	Q534|1 ottobre		
+Q1022	P59	s:StThereseChildJesus				
+Q1022	P60	s:10	derived	Q511|n. 59 ; Q534|1 ottobre		
+Q1022	P61	Q536	stated	Q533|n. 346 a		
+Q1023	P1	Q514				
+Q1023	P57	Q520	stated	Q534|4 ottobre		
+Q1023	P39	Q530	derived	Q511|n. 44		
+Q1023	P39	Q532				
+Q1023	P58	Q989	derived	Q534|4 ottobre		
+Q1023	P59	s:StFrancisAssisi				
+Q1023	P60	s:10	derived	Q511|n. 59 ; Q534|4 ottobre		
+Q1023	P61	Q536	stated	Q533|n. 346 a		
+Q1024	P1	Q514				
+Q1024	P57	Q521	derived	Q534|5 ottobre ; Q963		
+Q1024	P39	Q530	derived	Q511|n. 44		
+Q1024	P39	Q532				
+Q1024	P58	Q990	derived	Q534|5 ottobre ; Q963		
+Q1024	P59	s:StFaustinaKowalska				
+Q1024	P60	s:12	derived	Q511|n. 59 ; Q534|5 ottobre ; Q963		
+Q1024	P61	Q536	stated	Q533|n. 346 a		
+Q1025	P1	Q514				
+Q1025	P57	Q521	derived	Q534|6 ottobre		
+Q1025	P39	Q530	derived	Q511|n. 44		
+Q1025	P39	Q532				
+Q1025	P58	Q991	derived	Q534|6 ottobre		
+Q1025	P59	s:StBruno				
+Q1025	P60	s:12	derived	Q511|n. 59 ; Q534|6 ottobre		
+Q1025	P61	Q536	stated	Q533|n. 346 a		
+Q1026	P1	Q514				
+Q1026	P57	Q521	derived	Q534|9 ottobre		
+Q1026	P39	Q530	derived	Q511|n. 44		
+Q1026	P39	Q532				
+Q1026	P58	Q968	derived	Q534|9 ottobre		
+Q1026	P59	s:StDenis				
+Q1026	P60	s:12	derived	Q511|n. 59 ; Q534|9 ottobre		
+Q1026	P61	Q537	stated	Q533|n. 346 b		
+Q1027	P1	Q514				
+Q1027	P57	Q521	derived	Q534|9 ottobre		
+Q1027	P39	Q530	derived	Q511|n. 44		
+Q1027	P39	Q532				
+Q1027	P58	Q993	derived	Q534|9 ottobre		
+Q1027	P59	s:StJohnLeonardi				
+Q1027	P60	s:12	derived	Q511|n. 59 ; Q534|9 ottobre		
+Q1027	P61	Q536	stated	Q533|n. 346 a		
+Q1028	P1	Q514				
+Q1028	P57	Q521	derived	Q534|9 ottobre ; Q965		
+Q1028	P39	Q530	derived	Q511|n. 44		
+Q1028	P39	Q532				
+Q1028	P58	Q994	derived	Q534|9 ottobre ; Q965		
+Q1028	P59	s:StJohnNewman				
+Q1028	P60	s:12	derived	Q511|n. 59 ; Q534|9 ottobre ; Q965		
+Q1028	P61	Q536	stated	Q533|n. 346 a		
+Q1029	P1	Q514				
+Q1029	P57	Q521	derived	Q534|11 ottobre		
+Q1029	P39	Q530	derived	Q511|n. 44		
+Q1029	P39	Q532				
+Q1029	P58	Q995	derived	Q534|11 ottobre		
+Q1029	P59	s:StJohnXXIII				
+Q1029	P60	s:12	derived	Q511|n. 59 ; Q534|11 ottobre		
+Q1029	P61	Q536	stated	Q533|n. 346 a		
+Q1030	P1	Q514				
+Q1030	P57	Q521	derived	Q534|14 ottobre		
+Q1030	P39	Q530	derived	Q511|n. 44		
+Q1030	P39	Q532				
+Q1030	P58	Q996	derived	Q534|14 ottobre		
+Q1030	P59	s:StCallistusIPope				
+Q1030	P60	s:12	derived	Q511|n. 59 ; Q534|14 ottobre		
+Q1030	P61	Q537	stated	Q533|n. 346 b		
+Q1031	P1	Q514				
+Q1031	P57	Q520	stated	Q534|15 ottobre		
+Q1031	P39	Q530	derived	Q511|n. 44		
+Q1031	P39	Q532				
+Q1031	P58	Q997	derived	Q534|15 ottobre		
+Q1031	P59	s:StTeresaJesus				
+Q1031	P60	s:10	derived	Q511|n. 59 ; Q534|15 ottobre		
+Q1031	P61	Q536	stated	Q533|n. 346 a		
+Q1032	P1	Q514				
+Q1032	P57	Q521	derived	Q534|16 ottobre		
+Q1032	P39	Q530	derived	Q511|n. 44		
+Q1032	P39	Q532				
+Q1032	P58	Q998	derived	Q534|16 ottobre		
+Q1032	P59	s:StHedwig				
+Q1032	P60	s:12	derived	Q511|n. 59 ; Q534|16 ottobre		
+Q1032	P61	Q536	stated	Q533|n. 346 a		
+Q1033	P1	Q514				
+Q1033	P57	Q521	derived	Q534|16 ottobre		
+Q1033	P39	Q530	derived	Q511|n. 44		
+Q1033	P39	Q532				
+Q1033	P58	Q999	derived	Q534|16 ottobre		
+Q1033	P59	s:StMargaretAlacoque				
+Q1033	P60	s:12	derived	Q511|n. 59 ; Q534|16 ottobre		
+Q1033	P61	Q536	stated	Q533|n. 346 a		
+Q1034	P1	Q514				
+Q1034	P57	Q520	stated	Q534|17 ottobre		
+Q1034	P39	Q530	derived	Q511|n. 44		
+Q1034	P39	Q532				
+Q1034	P58	Q1000	derived	Q534|17 ottobre		
+Q1034	P59	s:StIgnatiusAntioch				
+Q1034	P60	s:10	derived	Q511|n. 59 ; Q534|17 ottobre		
+Q1034	P61	Q537	stated	Q533|n. 346 b		
+Q1035	P1	Q514				
+Q1035	P57	Q521	derived	Q534|19 ottobre		
+Q1035	P39	Q530	derived	Q511|n. 44		
+Q1035	P39	Q532				
+Q1035	P58	Q969	derived	Q534|19 ottobre		
+Q1035	P59	s:StsJeanBrebeuf				
+Q1035	P60	s:12	derived	Q511|n. 59 ; Q534|19 ottobre		
+Q1035	P61	Q537	stated	Q533|n. 346 b		
+Q1036	P1	Q514				
+Q1036	P57	Q521	derived	Q534|19 ottobre		
+Q1036	P39	Q530	derived	Q511|n. 44		
+Q1036	P39	Q532				
+Q1036	P58	Q1003	derived	Q534|19 ottobre		
+Q1036	P59	s:StPaulCross				
+Q1036	P60	s:12	derived	Q511|n. 59 ; Q534|19 ottobre		
+Q1036	P61	Q536	stated	Q533|n. 346 a		
+Q1037	P1	Q514				
+Q1037	P57	Q521	derived	Q534|22 ottobre		
+Q1037	P39	Q530	derived	Q511|n. 44		
+Q1037	P39	Q532				
+Q1037	P58	Q1004	derived	Q534|22 ottobre		
+Q1037	P59	s:StJohnPaulII				
+Q1037	P60	s:12	derived	Q511|n. 59 ; Q534|22 ottobre		
+Q1037	P61	Q536	stated	Q533|n. 346 a		
+Q1038	P1	Q514				
+Q1038	P57	Q521	derived	Q534|23 ottobre		
+Q1038	P39	Q530	derived	Q511|n. 44		
+Q1038	P39	Q532				
+Q1038	P58	Q1005	derived	Q534|23 ottobre		
+Q1038	P59	s:StJohnCapistrano				
+Q1038	P60	s:12	derived	Q511|n. 59 ; Q534|23 ottobre		
+Q1038	P61	Q536	stated	Q533|n. 346 a		
+Q1039	P1	Q514				
+Q1039	P57	Q521	derived	Q534|24 ottobre		
+Q1039	P39	Q530	derived	Q511|n. 44		
+Q1039	P39	Q532				
+Q1039	P58	Q1006	derived	Q534|24 ottobre		
+Q1039	P59	s:StAnthonyMaryClaret				
+Q1039	P60	s:12	derived	Q511|n. 59 ; Q534|24 ottobre		
+Q1039	P61	Q536	stated	Q533|n. 346 a		

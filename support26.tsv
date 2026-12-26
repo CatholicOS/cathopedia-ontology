@@ -1,0 +1,203 @@
+Q533	P1	Q85				
+Q534	P1	Q85				
+Q536	P1	Q535	stated	Q533|n. 346 a		
+Q537	P1	Q535	stated	Q533|n. 346 b		
+Q538	P1	Q535	stated	Q533|n. 346 c		
+Q539	P1	Q535	stated	Q533|n. 346 d		
+Q541	P1	Q535	stated	Q533|n. 346 e		
+Q540	P1	Q535	stated	Q533|n. 346 f		
+Q525	P61	Q539	stated	Q533|n. 346 d		
+Q526	P61	Q536	stated	Q533|n. 346 a		
+Q527	P61	Q539	stated	Q533|n. 346 d		
+Q529	P61	Q536	stated	Q533|n. 346 a		
+Q530	P61	Q538	stated	Q533|n. 346 c		
+Q542	P1	Q514				
+Q542	P57	Q516	stated	Q534|25 dicembre		
+Q542	P39	Q526	stated	Q511|n. 33		
+Q542	P39	Q531				
+Q542	P58	Q450	derived	Q534|25 dicembre		
+Q542	P59	s:Christmas				
+Q542	P60	s:2	stated	Q511|n. 59		
+Q542	P61	Q536	stated	Q533|n. 346 a		
+Q543	P1	Q514				
+Q543	P57	Q516	stated	Q534|1 gennaio		
+Q543	P39	Q526	derived	Q511|n. 33 ; Q511|n. 35 f		
+Q543	P39	Q531				
+Q543	P58	Q126	derived	Q511|n. 35 f		
+Q543	P59	s:MaryMotherOfGod				
+Q543	P60	s:3	derived	Q511|n. 59 ; Q534|1 gennaio		
+Q543	P61	Q536	stated	Q533|n. 346 a		
+Q544	P1	Q514				
+Q544	P57	Q516	stated	Q534|6 gennaio		
+Q544	P39	Q526	derived	Q511|n. 33		
+Q544	P39	Q531				
+Q544	P59	s:Epiphany				
+Q544	P60	s:2	stated	Q511|n. 59		
+Q544	P61	Q536	stated	Q533|n. 346 a		
+Q545	P1	Q514				
+Q545	P57	Q518	derived	Q534|domenica dopo il 6 gennaio ; Q511|n. 59		
+Q545	P39	Q526	stated	Q511|n. 33		
+Q545	P39	Q531				
+Q545	P58	Q451	derived	Q534|domenica dopo il 6 gennaio		
+Q545	P59	s:BaptismLord				
+Q545	P60	s:5	derived	Q511|n. 59 ; Q534|domenica dopo il 6 gennaio		
+Q545	P61	Q536	stated	Q533|n. 346 a		
+Q546	P1	Q514				
+Q546	P57	Q518	derived	Q511|n. 35 a ; Q511|n. 59		
+Q546	P39	Q526	derived	Q511|n. 33 ; Q511|n. 35 a		
+Q546	P39	Q531				
+Q546	P59	s:HolyFamily				
+Q546	P60	s:5	derived	Q511|n. 59 ; Q511|n. 35 a		
+Q546	P61	Q536	stated	Q533|n. 346 a		
+Q547	P1	Q514				
+Q547	P57	Q522	stated	Q511|n. 16 a		
+Q547	P39	Q527	stated	Q511|n. 28		
+Q547	P39	Q531				
+Q547	P59	s:AshWednesday				
+Q547	P60	s:2	stated	Q511|n. 59		
+Q547	P61	Q539	stated	Q533|n. 346 d		
+Q548	P1	Q514				
+Q548	P39	Q527	stated	Q511|n. 30		
+Q548	P39	Q531				
+Q548	P58	Q38	derived	Q511|n. 31		
+Q548	P59	s:PalmSun				
+Q548	P60	s:2	stated	Q511|n. 59 ; Q511|n. 30		
+Q548	P61	Q537	stated	Q533|n. 346 b		
+Q549	P1	Q514				
+Q549	P39	Q528	stated	Q511|n. 19		
+Q549	P39	Q531				
+Q549	P58	Q470	derived	Q511|n. 19		
+Q549	P59	s:HolyThurs				
+Q549	P60	s:1	derived	Q511|n. 19 ; Q511|n. 59		
+Q549	P61	Q536	derived	Q533|n. 346 a		
+Q550	P1	Q514				
+Q550	P39	Q528	derived	Q511|n. 19 ; Q511|n. 20		
+Q550	P39	Q531				
+Q550	P58	Q38	derived	Q511|n. 20		
+Q550	P59	s:GoodFri				
+Q550	P60	s:1	derived	Q511|n. 19 ; Q511|n. 59		
+Q550	P61	Q537	stated	Q533|n. 346 b		
+Q551	P1	Q514				
+Q551	P39	Q528	stated	Q511|n. 19		
+Q551	P39	Q531				
+Q551	P58	Q17	derived	Q511|n. 21		
+Q551	P59	s:EasterVigil				
+Q551	P60	s:1	derived	Q511|n. 19 ; Q511|n. 59		
+Q551	P61	Q536	derived	Q533|n. 346 a		
+Q552	P1	Q514				
+Q552	P57	Q516	stated	Q511|n. 18		
+Q552	P39	Q528	stated	Q511|n. 19		
+Q552	P39	Q529	stated	Q511|n. 22		
+Q552	P39	Q531				
+Q552	P58	Q17	derived	Q511|n. 18		
+Q552	P59	s:Easter				
+Q552	P60	s:1	derived	Q511|n. 19 ; Q511|n. 59		
+Q552	P61	Q536	stated	Q533|n. 346 a		
+Q553	P1	Q514				
+Q553	P57	Q516	stated	Q511|n. 7		
+Q553	P39	Q529	derived	Q511|n. 22 ; Q511|n. 25		
+Q553	P39	Q531				
+Q553	P58	Q41	derived	Q511|n. 25		
+Q553	P59	s:Ascension				
+Q553	P60	s:2	stated	Q511|n. 59		
+Q553	P61	Q536	stated	Q533|n. 346 a		
+Q554	P1	Q514				
+Q554	P57	Q516	derived	Q511|n. 59		
+Q554	P39	Q529	stated	Q511|n. 23		
+Q554	P39	Q531				
+Q554	P58	Q46	derived	Q511|n. 23		
+Q554	P59	s:Pentecost				
+Q554	P60	s:2	stated	Q511|n. 59		
+Q554	P61	Q537	stated	Q533|n. 346 b		
+Q555	P1	Q514				
+Q555	P57	Q516	stated	Q511|n. 6 c ; Q534|prima domenica dopo Pentecoste		
+Q555	P39	Q530	derived	Q511|n. 44		
+Q555	P39	Q531				
+Q555	P58	Q88	derived	Q511|n. 6 c		
+Q555	P59	s:Trinity				
+Q555	P60	s:3	derived	Q511|n. 59 ; Q534|prima domenica dopo Pentecoste		
+Q555	P61	Q536	stated	Q533|n. 346 a		
+Q556	P1	Q514				
+Q556	P57	Q516	stated	Q534|giovedì dopo la Santissima Trinità		
+Q556	P39	Q530	derived	Q511|n. 44		
+Q556	P39	Q531				
+Q556	P58	Q90	derived	Q534|giovedì dopo la Santissima Trinità		
+Q556	P59	s:CorpusChristi				
+Q556	P60	s:3	derived	Q511|n. 59 ; Q534|giovedì dopo la Santissima Trinità		
+Q556	P61	Q536	stated	Q533|n. 346 a		
+Q557	P1	Q514				
+Q557	P57	Q516	stated	Q511|n. 6 d ; Q534|ultima domenica del tempo ordinario		
+Q557	P39	Q530	stated	Q511|n. 6 d		
+Q557	P39	Q531				
+Q557	P58	Q211	derived	Q511|n. 6 d		
+Q557	P59	s:ChristKing				
+Q557	P60	s:3	derived	Q511|n. 59 ; Q534|ultima domenica del tempo ordinario		
+Q557	P61	Q536	stated	Q533|n. 346 a		
+Q558	P1	Q514				
+Q558	P57	Q518	derived	Q534|2 febbraio ; Q511|n. 59		
+Q558	P39	Q530	derived	Q511|n. 44		
+Q558	P39	Q532				
+Q558	P59	s:Presentation				
+Q558	P60	s:5	derived	Q511|n. 59 ; Q534|2 febbraio		
+Q558	P61	Q536	stated	Q533|n. 346 a		
+Q559	P1	Q514				
+Q559	P57	Q516	stated	Q534|25 marzo		
+Q559	P39	Q532				
+Q559	P58	Q15	derived	Q534|25 marzo		
+Q559	P59	s:Annunciation				
+Q559	P60	s:3	derived	Q511|n. 59 ; Q534|25 marzo		
+Q559	P61	Q536	stated	Q533|n. 346 a		
+Q560	P1	Q514				
+Q560	P57	Q518	derived	Q534|6 agosto ; Q511|n. 59		
+Q560	P39	Q530	derived	Q511|n. 44		
+Q560	P39	Q532				
+Q560	P58	Q453	derived	Q534|6 agosto		
+Q560	P59	s:Transfiguration				
+Q560	P60	s:5	derived	Q511|n. 59 ; Q534|6 agosto		
+Q560	P61	Q536	stated	Q533|n. 346 a		
+Q561	P1	Q514				
+Q561	P57	Q516	stated	Q534|15 agosto		
+Q561	P39	Q530	derived	Q511|n. 44		
+Q561	P39	Q532				
+Q561	P58	Q108	derived	Q534|15 agosto		
+Q561	P59	s:Assumption				
+Q561	P60	s:3	derived	Q511|n. 59 ; Q534|15 agosto		
+Q561	P61	Q536	stated	Q533|n. 346 a		
+Q562	P1	Q514				
+Q562	P57	Q518	derived	Q534|14 settembre ; Q511|n. 59		
+Q562	P39	Q530	derived	Q511|n. 44		
+Q562	P39	Q532				
+Q562	P58	Q16	derived	Q534|14 settembre		
+Q562	P59	s:ExaltationCross				
+Q562	P60	s:5	derived	Q511|n. 59 ; Q534|14 settembre		
+Q562	P61	Q537	derived	Q533|n. 346 b		
+Q563	P1	Q514				
+Q563	P57	Q517	stated	Q534|8 settembre		
+Q563	P39	Q530	derived	Q511|n. 44		
+Q563	P39	Q532				
+Q563	P58	Q5	derived	Q534|8 settembre		
+Q563	P59	s:NativityVirginMary				
+Q563	P60	s:7	derived	Q511|n. 59 ; Q534|8 settembre		
+Q563	P61	Q536	stated	Q533|n. 346 a		
+Q564	P1	Q514				
+Q564	P57	Q516	stated	Q534|1 novembre		
+Q564	P39	Q530	derived	Q511|n. 44		
+Q564	P39	Q532				
+Q564	P58	Q53	derived	Q534|1 novembre		
+Q564	P59	s:AllSaints				
+Q564	P60	s:3	derived	Q511|n. 59 ; Q534|1 novembre		
+Q564	P61	Q536	stated	Q533|n. 346 a		
+Q565	P1	Q514				
+Q565	P39	Q530	derived	Q511|n. 44		
+Q565	P39	Q532				
+Q565	P59	s:AllSouls				
+Q565	P60	s:3	stated	Q511|n. 59		
+Q565	P61	Q539	stated	Q533|n. 346 d		
+Q566	P1	Q514				
+Q566	P57	Q516	stated	Q534|8 dicembre		
+Q566	P39	Q525	derived	Q511|n. 40		
+Q566	P39	Q532				
+Q566	P58	Q124	derived	Q534|8 dicembre		
+Q566	P59	s:ImmaculateConception				
+Q566	P60	s:3	derived	Q511|n. 59 ; Q534|8 dicembre		
+Q566	P61	Q536	stated	Q533|n. 346 a		

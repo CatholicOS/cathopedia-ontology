@@ -1,0 +1,1183 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P5",
+   "kind": "item",
+   "labels": {
+    "it": "è Dio",
+    "en": "is God",
+    "la": "est Deus",
+    "es": "es Dios",
+    "fr": "est Dieu",
+    "de": "ist Gott",
+    "pt": "é Deus"
+   },
+   "descriptions": {
+    "it": "la Persona divina è Dio, tutto intero; non è «uguale a» e non si trasmette",
+    "en": "the divine Person is God, whole and entire; not \"same as\", and not passed along",
+    "la": "Persona divina est totus Deus; hoc non significat «idem esse ac», nec ad alias Personas transfertur",
+    "es": "la Persona divina es Dios, todo entero; no significa «igual a» ni se transmite",
+    "fr": "la Personne divine est Dieu tout entier ; ne signifie pas « identique à » et ne se transmet pas",
+    "de": "die göttliche Person ist Gott ganz und ungeteilt; bedeutet nicht „dasselbe wie“ und wird nicht übertragen",
+    "pt": "a Pessoa divina é Deus por inteiro; não significa «igual a» nem se transmite"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P6",
+   "kind": "item",
+   "labels": {
+    "it": "Persona divina di",
+    "en": "divine Person of",
+    "la": "Persona divina",
+    "es": "Persona divina de",
+    "fr": "Personne divine de",
+    "de": "göttliche Person von",
+    "pt": "Pessoa divina de"
+   },
+   "descriptions": {
+    "it": "la Persona è una delle tre Persone dell’unico Dio; non «parte di»",
+    "en": "the Person is one of the three Persons of the one God; not \"part of\"",
+    "la": "Persona est una ex tribus Personis unius Dei; non «pars»",
+    "es": "la Persona es una de las tres Personas del único Dios; no «parte de»",
+    "fr": "la Personne est l’une des trois Personnes du Dieu unique ; non « partie de »",
+    "de": "die Person ist eine der drei Personen des einen Gottes; nicht „Teil von“",
+    "pt": "a Pessoa é uma das três Pessoas do único Deus; não «parte de»"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P7",
+   "kind": "item",
+   "labels": {
+    "it": "realmente distinto da",
+    "en": "really distinct from",
+    "la": "realiter distinctus a",
+    "es": "realmente distinto de",
+    "fr": "réellement distinct de",
+    "de": "wirklich verschieden von",
+    "pt": "realmente distinto de"
+   },
+   "descriptions": {
+    "it": "distinzione reale tra le Persone, per le relazioni di origine",
+    "en": "real distinction between the Persons, by their relations of origin",
+    "la": "distinctio realis inter Personas, per relationes originis",
+    "es": "distinción real entre las Personas, por sus relaciones de origen",
+    "fr": "distinction réelle entre les Personnes, par leurs relations d’origine",
+    "de": "wirklicher Unterschied der Personen durch ihre Ursprungsbeziehungen",
+    "pt": "distinção real entre as Pessoas, pelas suas relações de origem"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P8",
+   "kind": "item",
+   "labels": {
+    "it": "consustanziale a",
+    "en": "consubstantial with",
+    "la": "consubstantialis",
+    "es": "consustancial con",
+    "fr": "consubstantiel à",
+    "de": "wesensgleich mit",
+    "pt": "consubstancial a"
+   },
+   "descriptions": {
+    "it": "della stessa sostanza o natura",
+    "en": "of the same substance or nature",
+    "la": "eiusdem substantiae seu naturae",
+    "es": "de la misma sustancia o naturaleza",
+    "fr": "de la même substance ou nature",
+    "de": "von derselben Substanz oder Natur",
+    "pt": "da mesma substância ou natureza"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P9",
+   "kind": "item",
+   "labels": {
+    "it": "genera",
+    "en": "begets",
+    "la": "generat",
+    "es": "engendra",
+    "fr": "engendre",
+    "de": "zeugt",
+    "pt": "gera"
+   },
+   "descriptions": {
+    "it": "il Padre genera eternamente il Figlio; mai riferito all’essenza divina",
+    "en": "the Father eternally begets the Son; never said of the divine essence",
+    "la": "Pater Filium ab aeterno generat; numquam de essentia divina dicitur",
+    "es": "el Padre engendra eternamente al Hijo; nunca se dice de la esencia divina",
+    "fr": "le Père engendre éternellement le Fils ; ne se dit jamais de l’essence divine",
+    "de": "der Vater zeugt ewig den Sohn; nie vom göttlichen Wesen gesagt",
+    "pt": "o Pai gera eternamente o Filho; nunca se diz da essência divina"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P10",
+   "kind": "item",
+   "labels": {
+    "it": "generato da",
+    "en": "begotten by",
+    "la": "genitus ab",
+    "es": "engendrado por",
+    "fr": "engendré par",
+    "de": "gezeugt von",
+    "pt": "gerado por"
+   },
+   "descriptions": {
+    "it": "il Figlio è generato eternamente dal Padre, non creato",
+    "en": "the Son is eternally begotten by the Father, not made",
+    "la": "Filius ab aeterno a Patre genitus est, non factus",
+    "es": "el Hijo es engendrado eternamente por el Padre, no creado",
+    "fr": "le Fils est engendré éternellement par le Père, non pas créé",
+    "de": "der Sohn ist ewig vom Vater gezeugt, nicht geschaffen",
+    "pt": "o Filho é gerado eternamente pelo Pai, não criado"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P11",
+   "kind": "item",
+   "labels": {
+    "it": "procede da",
+    "en": "proceeds from",
+    "la": "procedit ab",
+    "es": "procede de",
+    "fr": "procède de",
+    "de": "geht hervor aus",
+    "pt": "procede de"
+   },
+   "descriptions": {
+    "it": "lo Spirito Santo procede eternamente dal Padre e dal Figlio, come da un solo principio",
+    "en": "the Holy Spirit proceeds eternally from the Father and the Son, as from one principle",
+    "la": "Spiritus Sanctus ab aeterno ex Patre Filioque procedit, tamquam ab uno principio",
+    "es": "el Espíritu Santo procede eternamente del Padre y del Hijo, como de un solo principio",
+    "fr": "l’Esprit Saint procède éternellement du Père et du Fils, comme d’un seul principe",
+    "de": "der Heilige Geist geht ewig aus dem Vater und dem Sohn hervor, wie aus einem einzigen Prinzip",
+    "pt": "o Espírito Santo procede eternamente do Pai e do Filho, como de um só princípio"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P12",
+   "kind": "item",
+   "labels": {
+    "it": "ha natura",
+    "en": "has nature",
+    "la": "habet naturam",
+    "es": "tiene naturaleza",
+    "fr": "a pour nature",
+    "de": "hat die Natur",
+    "pt": "tem natureza"
+   },
+   "descriptions": {
+    "it": "natura in cui la persona sussiste",
+    "en": "nature in which the person subsists",
+    "la": "natura in qua persona subsistit",
+    "es": "naturaleza en la que la persona subsiste",
+    "fr": "nature dans laquelle la personne subsiste",
+    "de": "Natur, in der die Person subsistiert",
+    "pt": "natureza na qual a pessoa subsiste"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P13",
+   "kind": "item",
+   "labels": {
+    "it": "ha assunto",
+    "en": "assumed",
+    "la": "assumpsit",
+    "es": "asumió",
+    "fr": "a assumé",
+    "de": "nahm an",
+    "pt": "assumiu"
+   },
+   "descriptions": {
+    "it": "natura assunta dalla Persona nell’unità della sua ipostasi",
+    "en": "nature assumed by the Person into the unity of his hypostasis",
+    "la": "natura a Persona in unitatem suae hypostasis assumpta",
+    "es": "naturaleza asumida por la Persona en la unidad de su hipóstasis",
+    "fr": "nature assumée par la Personne dans l’unité de son hypostase",
+    "de": "von der Person in die Einheit ihrer Hypostase angenommene Natur",
+    "pt": "natureza assumida pela Pessoa na unidade da sua hipóstase"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P14",
+   "kind": "item (qualifier)",
+   "labels": {
+    "it": "secondo la natura",
+    "en": "according to nature",
+    "la": "secundum naturam",
+    "es": "según la naturaleza",
+    "fr": "selon la nature",
+    "de": "der Natur nach",
+    "pt": "segundo a natureza"
+   },
+   "descriptions": {
+    "it": "natura secondo la quale l’affermazione è vera; il soggetto resta la Persona",
+    "en": "nature according to which the statement is true; the subject remains the Person",
+    "la": "natura secundum quam affirmatio vera est; subiectum manet Persona",
+    "es": "naturaleza según la cual la afirmación es verdadera; el sujeto sigue siendo la Persona",
+    "fr": "nature selon laquelle l’affirmation est vraie ; le sujet reste la Personne",
+    "de": "Natur, der nach die Aussage wahr ist; Subjekt bleibt die Person",
+    "pt": "natureza segundo a qual a afirmação é verdadeira; o sujeito continua a ser a Pessoa"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P15",
+   "kind": "item",
+   "labels": {
+    "it": "realmente identico a",
+    "en": "really identical with",
+    "la": "realiter idem cum",
+    "es": "realmente idéntico a",
+    "fr": "réellement identique à",
+    "de": "wirklich identisch mit",
+    "pt": "realmente idêntico a"
+   },
+   "descriptions": {
+    "it": "identità reale, con distinzione solo di ragione",
+    "en": "real identity, distinct only in our way of thinking",
+    "la": "identitas realis, cum distinctione rationis tantum",
+    "es": "identidad real, con distinción solo de razón",
+    "fr": "identité réelle, avec une distinction de raison seulement",
+    "de": "wirkliche Identität mit einem bloß gedanklichen Unterschied",
+    "pt": "identidade real, com distinção apenas de razão"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P16",
+   "kind": "item",
+   "labels": {
+    "it": "è per essenza",
+    "en": "is by essence",
+    "la": "est per essentiam",
+    "es": "es por esencia",
+    "fr": "est par essence",
+    "de": "ist durch sein Wesen",
+    "pt": "é por essência"
+   },
+   "descriptions": {
+    "it": "detto solo di Dio: è il suo stesso essere",
+    "en": "said of God alone: he is his very being",
+    "la": "de solo Deo dicitur: est suum ipsum esse",
+    "es": "se dice solo de Dios: él es su mismo ser",
+    "fr": "se dit de Dieu seul : il est son être même",
+    "de": "nur von Gott gesagt: er ist sein Sein selbst",
+    "pt": "diz-se apenas de Deus: ele é o seu próprio ser"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P17",
+   "kind": "item",
+   "labels": {
+    "it": "è per partecipazione",
+    "en": "is by participation",
+    "la": "est per participationem",
+    "es": "es por participación",
+    "fr": "est par participation",
+    "de": "ist durch Teilhabe",
+    "pt": "é por participação"
+   },
+   "descriptions": {
+    "it": "detto delle creature: hanno l’essere ricevuto",
+    "en": "said of creatures: their being is received",
+    "la": "de creaturis dicitur: esse receptum habent",
+    "es": "se dice de las criaturas: tienen el ser recibido",
+    "fr": "se dit des créatures : leur être est reçu",
+    "de": "von den Geschöpfen gesagt: ihr Sein ist empfangen",
+    "pt": "diz-se das criaturas: têm o ser recebido"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P18",
+   "kind": "item",
+   "labels": {
+    "it": "causa dell’essere di",
+    "en": "cause of being of",
+    "la": "causa essendi",
+    "es": "causa del ser de",
+    "fr": "cause de l’être de",
+    "de": "Ursache des Seins von",
+    "pt": "causa do ser de"
+   },
+   "descriptions": {
+    "it": "Dio è causa dell’essere di tutto ciò che non è Dio",
+    "en": "God is the cause of being of all that is not God",
+    "la": "Deus causa essendi est omnium quae non sunt Deus",
+    "es": "Dios es causa del ser de todo lo que no es Dios",
+    "fr": "Dieu est cause de l’être de tout ce qui n’est pas Dieu",
+    "de": "Gott ist Ursache des Seins von allem, was nicht Gott ist",
+    "pt": "Deus é causa do ser de tudo o que não é Deus"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P19",
+   "kind": "item",
+   "labels": {
+    "it": "appropriato a",
+    "en": "appropriated to",
+    "la": "appropriatur",
+    "es": "apropiado a",
+    "fr": "approprié à",
+    "de": "appropriiert",
+    "pt": "apropriado a"
+   },
+   "descriptions": {
+    "it": "opera o attributo comune attribuito in modo speciale a una Persona",
+    "en": "common work or attribute specially attributed to one Person",
+    "la": "opus vel attributum commune uni Personae peculiariter attributum",
+    "es": "obra o atributo común atribuido de modo especial a una Persona",
+    "fr": "œuvre ou attribut commun attribué spécialement à une Personne",
+    "de": "gemeinsames Werk oder Attribut, das einer Person besonders zugeschrieben wird",
+    "pt": "obra ou atributo comum atribuído de modo especial a uma Pessoa"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P20",
+   "kind": "item",
+   "labels": {
+    "it": "opera comune di",
+    "en": "common work of",
+    "la": "opus commune",
+    "es": "obra común de",
+    "fr": "œuvre commune de",
+    "de": "gemeinsames Werk von",
+    "pt": "obra comum de"
+   },
+   "descriptions": {
+    "it": "opera indivisa delle Persone divine",
+    "en": "undivided work of the divine Persons",
+    "la": "opus indivisum Personarum divinarum",
+    "es": "obra indivisa de las Personas divinas",
+    "fr": "œuvre indivise des Personnes divines",
+    "de": "ungeteiltes Werk der göttlichen Personen",
+    "pt": "obra indivisa das Pessoas divinas"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P21",
+   "kind": "item",
+   "labels": {
+    "it": "manifesta il proprio di",
+    "en": "manifests the proper characteristic of",
+    "la": "manifestat proprium",
+    "es": "manifiesta lo propio de",
+    "fr": "manifeste le propre de",
+    "de": "offenbart das Eigene von",
+    "pt": "manifesta o próprio de"
+   },
+   "descriptions": {
+    "it": "opera comune in cui si manifesta ciò che è proprio della Persona",
+    "en": "common work in which what is proper to the Person is shown",
+    "la": "opus commune in quo id quod Personae proprium est manifestatur",
+    "es": "obra común en la que se manifiesta lo propio de la Persona",
+    "fr": "œuvre commune où se manifeste ce qui est propre à la Personne",
+    "de": "gemeinsames Werk, in dem sich das der Person Eigene zeigt",
+    "pt": "obra comum em que se manifesta o que é próprio da Pessoa"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P22",
+   "kind": "monolingual text",
+   "labels": {
+    "it": "nome più proprio",
+    "en": "most proper name",
+    "la": "nomen maxime proprium",
+    "es": "nombre más propio",
+    "fr": "nom le plus propre",
+    "de": "eigentlichster Name",
+    "pt": "nome mais próprio"
+   },
+   "descriptions": {
+    "it": "nome che più propriamente indica Dio, senza esprimerlo pienamente",
+    "en": "name that most properly designates God, without expressing him fully",
+    "la": "nomen quo Deus maxime proprie significatur, quamquam eum non plene exprimit",
+    "es": "nombre que designa a Dios con más propiedad, sin expresarlo plenamente",
+    "fr": "nom qui désigne Dieu le plus proprement, sans l’exprimer pleinement",
+    "de": "Name, der Gott am eigentlichsten bezeichnet, ohne ihn ganz auszudrücken",
+    "pt": "nome que designa Deus com mais propriedade, sem o exprimir plenamente"
+   },
+   "datatype": "monolingualtext"
+  },
+  {
+   "id": "P23",
+   "kind": "item",
+   "labels": {
+    "it": "si dice analogicamente con",
+    "en": "said analogically with",
+    "la": "analogice dicitur cum",
+    "es": "se dice analógicamente con",
+    "fr": "se dit analogiquement avec",
+    "de": "analog ausgesagt mit",
+    "pt": "diz-se analogicamente com"
+   },
+   "descriptions": {
+    "it": "termini detti per analogia; non sottoclasse né stesso significato",
+    "en": "terms said by analogy; neither subclass nor the same meaning",
+    "la": "termini per analogiam dicti; neque subclassis neque eadem significatio",
+    "es": "términos dichos por analogía; ni subclase ni el mismo significado",
+    "fr": "termes dits par analogie ; ni sous-classe ni même sens",
+    "de": "analog ausgesagte Begriffe; weder Unterklasse noch gleiche Bedeutung",
+    "pt": "termos ditos por analogia; nem subclasse nem o mesmo significado"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P24",
+   "kind": "item",
+   "labels": {
+    "it": "aspetto di",
+    "en": "aspect of",
+    "la": "ratio sub qua consideratur",
+    "es": "aspecto de",
+    "fr": "aspect de",
+    "de": "Aspekt von",
+    "pt": "aspecto de"
+   },
+   "descriptions": {
+    "it": "ciò di cui la voce tratta un aspetto; l’aspetto non è un secondo soggetto",
+    "en": "what is treated under an aspect; the aspect is not a second subject",
+    "la": "id cuius haec res aspectum tractat; aspectus non est alterum subiectum",
+    "es": "aquello de lo que se trata un aspecto; el aspecto no es un segundo sujeto",
+    "fr": "ce dont un aspect est traité ; l’aspect n’est pas un second sujet",
+    "de": "das, wovon ein Aspekt behandelt wird; der Aspekt ist kein zweites Subjekt",
+    "pt": "aquilo de que se trata um aspecto; o aspecto não é um segundo sujeito"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P25",
+   "kind": "item",
+   "labels": {
+    "it": "nato da",
+    "en": "born of",
+    "la": "natus ex",
+    "es": "nacido de",
+    "fr": "né de",
+    "de": "geboren von",
+    "pt": "nascido de"
+   },
+   "descriptions": {
+    "it": "madre da cui la persona è nata",
+    "en": "mother of whom the person was born",
+    "la": "mater ex qua persona nata est",
+    "es": "madre de la que nació la persona",
+    "fr": "mère de qui la personne est née",
+    "de": "Mutter, von der die Person geboren wurde",
+    "pt": "mãe de quem a pessoa nasceu"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P26",
+   "kind": "item",
+   "labels": {
+    "it": "morte",
+    "en": "death",
+    "la": "mors",
+    "es": "muerte",
+    "fr": "mort",
+    "de": "Tod",
+    "pt": "morte"
+   },
+   "descriptions": {
+    "it": "evento della morte",
+    "en": "event of the death",
+    "la": "eventus mortis",
+    "es": "acontecimiento de la muerte",
+    "fr": "événement de la mort",
+    "de": "Ereignis des Todes",
+    "pt": "acontecimento da morte"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P27",
+   "kind": "item",
+   "labels": {
+    "it": "risurrezione",
+    "en": "resurrection",
+    "la": "resurrectio",
+    "es": "resurrección",
+    "fr": "résurrection",
+    "de": "Auferstehung",
+    "pt": "ressurreição"
+   },
+   "descriptions": {
+    "it": "evento della risurrezione",
+    "en": "event of the resurrection",
+    "la": "eventus resurrectionis",
+    "es": "acontecimiento de la resurrección",
+    "fr": "événement de la résurrection",
+    "de": "Ereignis der Auferstehung",
+    "pt": "acontecimento da ressurreição"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P28",
+   "kind": "string (reference)",
+   "labels": {
+    "it": "riferimento nella fonte",
+    "en": "locator in the source",
+    "la": "locus in fonte",
+    "es": "referencia en la fuente",
+    "fr": "référence dans la source",
+    "de": "Fundstelle in der Quelle",
+    "pt": "referência na fonte"
+   },
+   "descriptions": {
+    "it": "numero, articolo, capitolo o versetto nella fonte",
+    "en": "number, article, chapter or verse in the source",
+    "la": "numerus, articulus, caput vel versus in fonte",
+    "es": "número, artículo, capítulo o versículo en la fuente",
+    "fr": "numéro, article, chapitre ou verset dans la source",
+    "de": "Nummer, Artikel, Kapitel oder Vers in der Quelle",
+    "pt": "número, artigo, capítulo ou versículo na fonte"
+   },
+   "datatype": "string"
+  }
+ ],
+ "items": [
+  {
+   "id": "Q5",
+   "kind": "creature",
+   "labels": {
+    "it": "Maria",
+    "en": "Mary",
+    "la": "Maria",
+    "es": "María",
+    "fr": "Marie",
+    "de": "Maria",
+    "pt": "Maria"
+   },
+   "descriptions": {
+    "it": "Vergine Maria, Madre di Dio",
+    "en": "Virgin Mary, Mother of God",
+    "la": "Virgo Maria, Mater Dei",
+    "es": "Virgen María, Madre de Dios",
+    "fr": "Vierge Marie, Mère de Dieu",
+    "de": "Jungfrau Maria, Mutter Gottes",
+    "pt": "Virgem Maria, Mãe de Deus"
+   }
+  },
+  {
+   "id": "Q6",
+   "kind": "class",
+   "labels": {
+    "it": "Persona divina",
+    "en": "divine Person",
+    "la": "Persona divina",
+    "es": "Persona divina",
+    "fr": "Personne divine",
+    "de": "göttliche Person",
+    "pt": "Pessoa divina"
+   },
+   "descriptions": {
+    "it": "ciò che sono il Padre, il Figlio e lo Spirito Santo; non una sottoclasse di «persona»",
+    "en": "what the Father, the Son and the Holy Spirit each are; not a subclass of \"person\"",
+    "la": "id quod Pater, Filius et Spiritus Sanctus singuli sunt; non subclassis «personae»",
+    "es": "lo que son cada uno el Padre, el Hijo y el Espíritu Santo; no una subclase de «persona»",
+    "fr": "ce que sont chacun le Père, le Fils et l’Esprit Saint ; non une sous-classe de « personne »",
+    "de": "was der Vater, der Sohn und der Heilige Geist je sind; keine Unterklasse von „Person“",
+    "pt": "o que são cada um o Pai, o Filho e o Espírito Santo; não uma subclasse de «pessoa»"
+   }
+  },
+  {
+   "id": "Q7",
+   "kind": "concept",
+   "labels": {
+    "it": "persona",
+    "en": "person",
+    "la": "persona",
+    "es": "persona",
+    "fr": "personne",
+    "de": "Person",
+    "pt": "pessoa"
+   },
+   "descriptions": {
+    "it": "sostanza individuale di natura razionale (Boezio)",
+    "en": "individual substance of a rational nature (Boethius)",
+    "la": "rationalis naturae individua substantia (Boethius)",
+    "es": "sustancia individual de naturaleza racional (Boecio)",
+    "fr": "substance individuelle de nature rationnelle (Boèce)",
+    "de": "individuelle Substanz einer vernunftbegabten Natur (Boethius)",
+    "pt": "substância individual de natureza racional (Boécio)"
+   }
+  },
+  {
+   "id": "Q8",
+   "kind": "concept",
+   "labels": {
+    "it": "natura",
+    "en": "nature",
+    "la": "natura",
+    "es": "naturaleza",
+    "fr": "nature",
+    "de": "Natur",
+    "pt": "natureza"
+   },
+   "descriptions": {
+    "it": "ciò che una cosa è; detta anche essenza o sostanza",
+    "en": "what a thing is; also called essence or substance",
+    "la": "id quod res est; etiam essentia vel substantia dicitur",
+    "es": "lo que una cosa es; llamada también esencia o sustancia",
+    "fr": "ce qu’une chose est ; dite aussi essence ou substance",
+    "de": "das, was eine Sache ist; auch Wesen oder Substanz genannt",
+    "pt": "aquilo que uma coisa é; também chamada essência ou substância"
+   }
+  },
+  {
+   "id": "Q9",
+   "kind": "nature",
+   "labels": {
+    "it": "natura divina",
+    "en": "divine nature",
+    "la": "natura divina",
+    "es": "naturaleza divina",
+    "fr": "nature divine",
+    "de": "göttliche Natur",
+    "pt": "natureza divina"
+   },
+   "descriptions": {
+    "it": "l’essenza divina, realmente identica a Dio",
+    "en": "the divine essence, really identical with God",
+    "la": "essentia divina, realiter eadem ac Deus",
+    "es": "la esencia divina, realmente idéntica a Dios",
+    "fr": "l’essence divine, réellement identique à Dieu",
+    "de": "das göttliche Wesen, wirklich identisch mit Gott",
+    "pt": "a essência divina, realmente idêntica a Deus"
+   }
+  },
+  {
+   "id": "Q10",
+   "kind": "nature",
+   "labels": {
+    "it": "natura umana",
+    "en": "human nature",
+    "la": "natura humana",
+    "es": "naturaleza humana",
+    "fr": "nature humaine",
+    "de": "menschliche Natur",
+    "pt": "natureza humana"
+   },
+   "descriptions": {
+    "it": "la natura dell’uomo, composta di anima e corpo",
+    "en": "the nature of man, composed of soul and body",
+    "la": "natura hominis, ex anima et corpore constans",
+    "es": "la naturaleza del hombre, compuesta de alma y cuerpo",
+    "fr": "la nature de l’homme, composée d’une âme et d’un corps",
+    "de": "die Natur des Menschen, aus Seele und Leib",
+    "pt": "a natureza do homem, composta de alma e corpo"
+   }
+  },
+  {
+   "id": "Q11",
+   "kind": "concept",
+   "labels": {
+    "it": "ente",
+    "en": "being",
+    "la": "ens",
+    "es": "ente",
+    "fr": "étant",
+    "de": "Seiendes",
+    "pt": "ente"
+   },
+   "descriptions": {
+    "it": "ciò che è; detto per analogia, non è un genere",
+    "en": "that which is; said by analogy, not a genus",
+    "la": "id quod est; per analogiam dicitur, genus non est",
+    "es": "lo que es; se dice por analogía, no es un género",
+    "fr": "ce qui est ; se dit par analogie, n’est pas un genre",
+    "de": "das, was ist; analog ausgesagt, keine Gattung",
+    "pt": "aquilo que é; diz-se por analogia, não é um género"
+   }
+  },
+  {
+   "id": "Q12",
+   "kind": "concept",
+   "labels": {
+    "it": "atto d’essere",
+    "en": "act of being",
+    "la": "esse",
+    "es": "acto de ser",
+    "fr": "acte d’être",
+    "de": "Seinsakt",
+    "pt": "ato de ser"
+   },
+   "descriptions": {
+    "it": "atto per cui un ente è; in Dio è la sua stessa essenza",
+    "en": "act by which a being is; in God, his very essence",
+    "la": "actus quo ens est; in Deo est ipsa eius essentia",
+    "es": "acto por el que un ente es; en Dios es su misma esencia",
+    "fr": "acte par lequel un étant est ; en Dieu, son essence même",
+    "de": "Akt, durch den ein Seiendes ist; in Gott sein Wesen selbst",
+    "pt": "ato pelo qual um ente é; em Deus é a sua própria essência"
+   }
+  },
+  {
+   "id": "Q13",
+   "kind": "class",
+   "labels": {
+    "it": "creatura",
+    "en": "creature",
+    "la": "creatura",
+    "es": "criatura",
+    "fr": "créature",
+    "de": "Geschöpf",
+    "pt": "criatura"
+   },
+   "descriptions": {
+    "it": "tutto ciò che è stato creato da Dio",
+    "en": "all that was created by God",
+    "la": "omne quod a Deo creatum est",
+    "es": "todo lo que ha sido creado por Dios",
+    "fr": "tout ce qui a été créé par Dieu",
+    "de": "alles, was von Gott geschaffen ist",
+    "pt": "tudo o que foi criado por Deus"
+   }
+  },
+  {
+   "id": "Q14",
+   "kind": "concept",
+   "labels": {
+    "it": "unione ipostatica",
+    "en": "hypostatic union",
+    "la": "unio hypostatica",
+    "es": "unión hipostática",
+    "fr": "union hypostatique",
+    "de": "hypostatische Union",
+    "pt": "união hipostática"
+   },
+   "descriptions": {
+    "it": "unione della natura divina e della natura umana nell’unica Persona del Figlio",
+    "en": "union of the divine and human natures in the one Person of the Son",
+    "la": "unio naturae divinae et humanae in una Persona Filii",
+    "es": "unión de la naturaleza divina y de la humana en la única Persona del Hijo",
+    "fr": "union des natures divine et humaine dans l’unique Personne du Fils",
+    "de": "Vereinigung der göttlichen und der menschlichen Natur in der einen Person des Sohnes",
+    "pt": "união das naturezas divina e humana na única Pessoa do Filho"
+   }
+  },
+  {
+   "id": "Q15",
+   "kind": "event",
+   "labels": {
+    "it": "Incarnazione",
+    "en": "Incarnation",
+    "la": "Incarnatio",
+    "es": "Encarnación",
+    "fr": "Incarnation",
+    "de": "Menschwerdung Gottes",
+    "pt": "Encarnação"
+   },
+   "descriptions": {
+    "it": "il Figlio di Dio ha assunto una natura umana per la nostra salvezza",
+    "en": "the Son of God assumed a human nature for our salvation",
+    "la": "Filius Dei naturam humanam propter nostram salutem assumpsit",
+    "es": "el Hijo de Dios asumió una naturaleza humana por nuestra salvación",
+    "fr": "le Fils de Dieu a assumé une nature humaine pour notre salut",
+    "de": "der Sohn Gottes nahm zu unserem Heil eine menschliche Natur an",
+    "pt": "o Filho de Deus assumiu uma natureza humana para nossa salvação"
+   }
+  },
+  {
+   "id": "Q16",
+   "kind": "event",
+   "labels": {
+    "it": "Crocifissione di Gesù",
+    "en": "Crucifixion of Jesus",
+    "la": "Crucifixio Iesu",
+    "es": "Crucifixión de Jesús",
+    "fr": "Crucifixion de Jésus",
+    "de": "Kreuzigung Jesu",
+    "pt": "Crucificação de Jesus"
+   },
+   "descriptions": {
+    "it": "morte del Figlio di Dio nella sua natura umana",
+    "en": "death of the Son of God in his human nature",
+    "la": "mors Filii Dei in natura sua humana",
+    "es": "muerte del Hijo de Dios en su naturaleza humana",
+    "fr": "mort du Fils de Dieu dans sa nature humaine",
+    "de": "Tod des Sohnes Gottes in seiner menschlichen Natur",
+    "pt": "morte do Filho de Deus na sua natureza humana"
+   }
+  },
+  {
+   "id": "Q17",
+   "kind": "event",
+   "labels": {
+    "it": "Risurrezione di Gesù Cristo",
+    "en": "Resurrection of Jesus Christ",
+    "la": "Resurrectio Iesu Christi",
+    "es": "Resurrección de Jesucristo",
+    "fr": "Résurrection de Jésus-Christ",
+    "de": "Auferstehung Jesu Christi",
+    "pt": "Ressurreição de Jesus Cristo"
+   },
+   "descriptions": {
+    "it": "evento reale che trascende la storia; non ritorno alla vita terrena",
+    "en": "real event that transcends history; not a return to earthly life",
+    "la": "eventus realis qui historiam transcendit; non reditus ad vitam terrenam",
+    "es": "acontecimiento real que trasciende la historia; no un retorno a la vida terrena",
+    "fr": "événement réel qui transcende l’histoire ; non un retour à la vie terrestre",
+    "de": "wirkliches Ereignis, das die Geschichte übersteigt; keine Rückkehr ins irdische Leben",
+    "pt": "acontecimento real que transcende a história; não um regresso à vida terrena"
+   }
+  },
+  {
+   "id": "Q18",
+   "kind": "source",
+   "labels": {
+    "it": "Sacra Scrittura",
+    "en": "Sacred Scripture",
+    "la": "Sacra Scriptura",
+    "es": "Sagrada Escritura",
+    "fr": "Sainte Écriture",
+    "de": "Heilige Schrift",
+    "pt": "Sagrada Escritura"
+   },
+   "descriptions": {
+    "it": "i libri canonici dell’Antico e del Nuovo Testamento",
+    "en": "the canonical books of the Old and New Testaments",
+    "la": "libri canonici Veteris et Novi Testamenti",
+    "es": "los libros canónicos del Antiguo y del Nuevo Testamento",
+    "fr": "les livres canoniques de l’Ancien et du Nouveau Testament",
+    "de": "die kanonischen Bücher des Alten und des Neuen Testaments",
+    "pt": "os livros canónicos do Antigo e do Novo Testamento"
+   }
+  },
+  {
+   "id": "Q19",
+   "kind": "source",
+   "labels": {
+    "it": "Catechismo della Chiesa Cattolica",
+    "en": "Catechism of the Catholic Church",
+    "la": "Catechismus Catholicae Ecclesiae",
+    "es": "Catecismo de la Iglesia Católica",
+    "fr": "Catéchisme de l’Église catholique",
+    "de": "Katechismus der Katholischen Kirche",
+    "pt": "Catecismo da Igreja Católica"
+   },
+   "descriptions": {
+    "it": "catechismo promulgato da Giovanni Paolo II",
+    "en": "catechism promulgated by John Paul II",
+    "la": "catechismus a Ioanne Paulo II promulgatus",
+    "es": "catecismo promulgado por Juan Pablo II",
+    "fr": "catéchisme promulgué par Jean-Paul II",
+    "de": "von Johannes Paul II. promulgierter Katechismus",
+    "pt": "catecismo promulgado por João Paulo II"
+   }
+  },
+  {
+   "id": "Q20",
+   "kind": "source",
+   "labels": {
+    "it": "Summa Theologiae",
+    "en": "Summa Theologiae",
+    "la": "Summa Theologiae",
+    "es": "Suma teológica",
+    "fr": "Somme théologique",
+    "de": "Summa theologica",
+    "pt": "Suma Teológica"
+   },
+   "descriptions": {
+    "it": "opera di san Tommaso d’Aquino",
+    "en": "work of Saint Thomas Aquinas",
+    "la": "opus sancti Thomae Aquinatis",
+    "es": "obra de santo Tomás de Aquino",
+    "fr": "œuvre de saint Thomas d’Aquin",
+    "de": "Werk des heiligen Thomas von Aquin",
+    "pt": "obra de São Tomás de Aquino"
+   }
+  },
+  {
+   "id": "Q21",
+   "kind": "source",
+   "labels": {
+    "it": "Enchiridion symbolorum (numerazione DB)",
+    "en": "Enchiridion symbolorum (DB numbering)",
+    "la": "Enchiridion symbolorum (numeri DB)",
+    "es": "Enchiridion symbolorum (numeración DB)",
+    "fr": "Enchiridion symbolorum (numérotation DB)",
+    "de": "Enchiridion symbolorum (DB-Nummern)",
+    "pt": "Enchiridion symbolorum (numeração DB)"
+   },
+   "descriptions": {
+    "it": "raccolta di Denzinger secondo la numerazione antica, di Denzinger-Bannwart",
+    "en": "Denzinger’s collection in the older numbering, of Denzinger-Bannwart",
+    "la": "collectio a Denzinger confecta, secundum numeros antiquiores editionis Denzinger-Bannwart",
+    "es": "colección de Denzinger según la numeración antigua, de Denzinger-Bannwart",
+    "fr": "recueil de Denzinger selon l’ancienne numérotation, de Denzinger-Bannwart",
+    "de": "Sammlung Denzingers in der älteren Zählung von Denzinger-Bannwart",
+    "pt": "coleção de Denzinger segundo a numeração antiga, de Denzinger-Bannwart"
+   }
+  },
+  {
+   "id": "Q22",
+   "kind": "source",
+   "labels": {
+    "it": "Enchiridion symbolorum (numerazione DS)",
+    "en": "Enchiridion symbolorum (DS numbering)",
+    "la": "Enchiridion symbolorum (numeri DS)",
+    "es": "Enchiridion symbolorum (numeración DS)",
+    "fr": "Enchiridion symbolorum (numérotation DS)",
+    "de": "Enchiridion symbolorum (DS-Nummern)",
+    "pt": "Enchiridion symbolorum (numeração DS)"
+   },
+   "descriptions": {
+    "it": "raccolta di Denzinger secondo la numerazione di Denzinger-Schönmetzer",
+    "en": "Denzinger’s collection in the numbering of Denzinger-Schönmetzer",
+    "la": "collectio a Denzinger confecta, secundum numeros editionis Denzinger-Schönmetzer",
+    "es": "colección de Denzinger según la numeración de Denzinger-Schönmetzer",
+    "fr": "recueil de Denzinger selon la numérotation de Denzinger-Schönmetzer",
+    "de": "Sammlung Denzingers in der Zählung von Denzinger-Schönmetzer",
+    "pt": "coleção de Denzinger segundo a numeração de Denzinger-Schönmetzer"
+   }
+  },
+  {
+   "id": "Q23",
+   "kind": "council",
+   "labels": {
+    "it": "Concilio di Nicea I",
+    "en": "First Council of Nicaea",
+    "la": "Concilium Nicaenum I",
+    "es": "Concilio de Nicea I",
+    "fr": "Premier concile de Nicée",
+    "de": "Erstes Konzil von Nicäa",
+    "pt": "Primeiro Concílio de Niceia"
+   },
+   "descriptions": {
+    "it": "concilio ecumenico, 325",
+    "en": "ecumenical council, 325",
+    "la": "concilium oecumenicum anni 325",
+    "es": "concilio ecuménico, 325",
+    "fr": "concile œcuménique, 325",
+    "de": "ökumenisches Konzil, 325",
+    "pt": "concílio ecuménico, 325"
+   }
+  },
+  {
+   "id": "Q24",
+   "kind": "council",
+   "labels": {
+    "it": "Concilio di Costantinopoli I",
+    "en": "First Council of Constantinople",
+    "la": "Concilium Constantinopolitanum I",
+    "es": "Concilio de Constantinopla I",
+    "fr": "Premier concile de Constantinople",
+    "de": "Erstes Konzil von Konstantinopel",
+    "pt": "Primeiro Concílio de Constantinopla"
+   },
+   "descriptions": {
+    "it": "concilio ecumenico, 381",
+    "en": "ecumenical council, 381",
+    "la": "concilium oecumenicum anni 381",
+    "es": "concilio ecuménico, 381",
+    "fr": "concile œcuménique, 381",
+    "de": "ökumenisches Konzil, 381",
+    "pt": "concílio ecuménico, 381"
+   }
+  },
+  {
+   "id": "Q25",
+   "kind": "council",
+   "labels": {
+    "it": "Concilio di Efeso",
+    "en": "Council of Ephesus",
+    "la": "Concilium Ephesinum",
+    "es": "Concilio de Éfeso",
+    "fr": "Concile d’Éphèse",
+    "de": "Konzil von Ephesus",
+    "pt": "Concílio de Éfeso"
+   },
+   "descriptions": {
+    "it": "concilio ecumenico, 431",
+    "en": "ecumenical council, 431",
+    "la": "concilium oecumenicum anni 431",
+    "es": "concilio ecuménico, 431",
+    "fr": "concile œcuménique, 431",
+    "de": "ökumenisches Konzil, 431",
+    "pt": "concílio ecuménico, 431"
+   }
+  },
+  {
+   "id": "Q26",
+   "kind": "council",
+   "labels": {
+    "it": "Concilio di Calcedonia",
+    "en": "Council of Chalcedon",
+    "la": "Concilium Chalcedonense",
+    "es": "Concilio de Calcedonia",
+    "fr": "Concile de Chalcédoine",
+    "de": "Konzil von Chalcedon",
+    "pt": "Concílio de Calcedónia"
+   },
+   "descriptions": {
+    "it": "concilio ecumenico, 451",
+    "en": "ecumenical council, 451",
+    "la": "concilium oecumenicum anni 451",
+    "es": "concilio ecuménico, 451",
+    "fr": "concile œcuménique, 451",
+    "de": "ökumenisches Konzil, 451",
+    "pt": "concílio ecuménico, 451"
+   }
+  },
+  {
+   "id": "Q27",
+   "kind": "council",
+   "labels": {
+    "it": "Concilio di Costantinopoli II",
+    "en": "Second Council of Constantinople",
+    "la": "Concilium Constantinopolitanum II",
+    "es": "Concilio de Constantinopla II",
+    "fr": "Deuxième concile de Constantinople",
+    "de": "Zweites Konzil von Konstantinopel",
+    "pt": "Segundo Concílio de Constantinopla"
+   },
+   "descriptions": {
+    "it": "concilio ecumenico, 553",
+    "en": "ecumenical council, 553",
+    "la": "concilium oecumenicum anni 553",
+    "es": "concilio ecuménico, 553",
+    "fr": "concile œcuménique, 553",
+    "de": "ökumenisches Konzil, 553",
+    "pt": "concílio ecuménico, 553"
+   }
+  },
+  {
+   "id": "Q28",
+   "kind": "council",
+   "labels": {
+    "it": "Concilio Lateranense IV",
+    "en": "Fourth Lateran Council",
+    "la": "Concilium Lateranense IV",
+    "es": "Concilio de Letrán IV",
+    "fr": "Quatrième concile du Latran",
+    "de": "Viertes Laterankonzil",
+    "pt": "Quarto Concílio de Latrão"
+   },
+   "descriptions": {
+    "it": "concilio ecumenico, 1215",
+    "en": "ecumenical council, 1215",
+    "la": "concilium oecumenicum anni 1215",
+    "es": "concilio ecuménico, 1215",
+    "fr": "concile œcuménique, 1215",
+    "de": "ökumenisches Konzil, 1215",
+    "pt": "concílio ecuménico, 1215"
+   }
+  },
+  {
+   "id": "Q29",
+   "kind": "council",
+   "labels": {
+    "it": "Concilio di Lione II",
+    "en": "Second Council of Lyon",
+    "la": "Concilium Lugdunense II",
+    "es": "Concilio de Lyon II",
+    "fr": "Deuxième concile de Lyon",
+    "de": "Zweites Konzil von Lyon",
+    "pt": "Segundo Concílio de Lyon"
+   },
+   "descriptions": {
+    "it": "concilio ecumenico, 1274",
+    "en": "ecumenical council, 1274",
+    "la": "concilium oecumenicum anni 1274",
+    "es": "concilio ecuménico, 1274",
+    "fr": "concile œcuménique, 1274",
+    "de": "ökumenisches Konzil, 1274",
+    "pt": "concílio ecuménico, 1274"
+   }
+  },
+  {
+   "id": "Q30",
+   "kind": "council",
+   "labels": {
+    "it": "Concilio di Firenze",
+    "en": "Council of Florence",
+    "la": "Concilium Florentinum",
+    "es": "Concilio de Florencia",
+    "fr": "Concile de Florence",
+    "de": "Konzil von Florenz",
+    "pt": "Concílio de Florença"
+   },
+   "descriptions": {
+    "it": "concilio ecumenico, XV secolo",
+    "en": "ecumenical council, 15th century",
+    "la": "concilium oecumenicum saeculi XV",
+    "es": "concilio ecuménico, siglo XV",
+    "fr": "concile œcuménique, XVe siècle",
+    "de": "ökumenisches Konzil, 15. Jahrhundert",
+    "pt": "concílio ecuménico, século XV"
+   }
+  },
+  {
+   "id": "Q31",
+   "kind": "council",
+   "labels": {
+    "it": "Concilio di Toledo XI",
+    "en": "Eleventh Council of Toledo",
+    "la": "Concilium Toletanum XI",
+    "es": "XI Concilio de Toledo",
+    "fr": "Onzième concile de Tolède",
+    "de": "Elfte Synode von Toledo",
+    "pt": "XI Concílio de Toledo"
+   },
+   "descriptions": {
+    "it": "concilio particolare, 675",
+    "en": "particular council, 675",
+    "la": "concilium particulare anni 675",
+    "es": "concilio particular, 675",
+    "fr": "concile particulier, 675",
+    "de": "Partikularkonzil, 675",
+    "pt": "concílio particular, 675"
+   }
+  },
+  {
+   "id": "Q32",
+   "kind": "class",
+   "labels": {
+    "it": "persona umana",
+    "en": "human person",
+    "la": "persona humana",
+    "es": "persona humana",
+    "fr": "personne humaine",
+    "de": "menschliche Person",
+    "pt": "pessoa humana"
+   },
+   "descriptions": {
+    "it": "persona di natura umana; non si dice di Gesù Cristo, che è Persona divina",
+    "en": "person of human nature; not said of Jesus Christ, who is a divine Person",
+    "la": "persona naturae humanae; de Iesu Christo non dicitur, qui est Persona divina",
+    "es": "persona de naturaleza humana; no se dice de Jesucristo, que es Persona divina",
+    "fr": "personne de nature humaine ; ne se dit pas de Jésus-Christ, qui est une Personne divine",
+    "de": "Person menschlicher Natur; nicht von Jesus Christus gesagt, der eine göttliche Person ist",
+    "pt": "pessoa de natureza humana; não se diz de Jesus Cristo, que é Pessoa divina"
+   }
+  }
+ ]
+}

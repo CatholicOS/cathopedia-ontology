@@ -1,0 +1,624 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q378",
+   "article": "Alleanza",
+   "head": "CCC 62",
+   "labels": {
+    "it": "alleanza",
+    "en": "covenant",
+    "la": "foedus",
+    "es": "alianza",
+    "fr": "alliance",
+    "de": "Bund",
+    "pt": "aliança"
+   },
+   "descriptions": {
+    "it": "patto con cui Dio, nella storia della salvezza, chiama gli uomini alla comunione con sé; compiuto nella nuova ed eterna alleanza in Cristo",
+    "en": "pact by which God, in the history of salvation, calls human beings into communion with himself; fulfilled in the new and eternal covenant in Christ",
+    "la": "pactum quo Deus, in historia salutis, homines ad communionem secum vocat; in novo et aeterno foedere in Christo impletum",
+    "es": "pacto por el que Dios, en la historia de la salvación, llama a los hombres a la comunión consigo; cumplido en la nueva y eterna alianza en Cristo",
+    "fr": "pacte par lequel Dieu, dans l’histoire du salut, appelle les hommes à la communion avec lui ; accompli dans l’alliance nouvelle et éternelle dans le Christ",
+    "de": "Bund, durch den Gott in der Heilsgeschichte die Menschen zur Gemeinschaft mit sich ruft; erfüllt im neuen und ewigen Bund in Christus",
+    "pt": "pacto pelo qual Deus, na história da salvação, chama os homens à comunhão consigo; cumprido na nova e eterna aliança em Cristo"
+   }
+  },
+  {
+   "id": "Q379",
+   "article": "Anatema",
+   "head": "editorial",
+   "labels": {
+    "it": "anatema",
+    "en": "anathema",
+    "la": "anathema",
+    "es": "anatema",
+    "fr": "anathème",
+    "de": "Anathema",
+    "pt": "anátema"
+   },
+   "descriptions": {
+    "it": "nella Bibbia, ciò che è votato allo sterminio o maledetto; nella Chiesa, formula di condanna («anathema sit») di una dottrina e di chi la sostiene",
+    "en": "in the Bible, what is devoted to destruction or accursed; in the Church, the formula of condemnation (“anathema sit”) of a doctrine and of those who hold it",
+    "la": "in Scriptura, id quod exterminio devovetur vel maledictum est; in Ecclesia, formula damnationis («anathema sit») doctrinae eamque tenentium",
+    "es": "en la Biblia, lo consagrado al exterminio o maldito; en la Iglesia, fórmula de condena («anathema sit») de una doctrina y de quien la sostiene",
+    "fr": "dans la Bible, ce qui est voué à l’extermination ou maudit ; dans l’Église, formule de condamnation (« anathema sit ») d’une doctrine et de ceux qui la soutiennent",
+    "de": "in der Bibel das der Vernichtung Geweihte oder Verfluchte; in der Kirche die Verurteilungsformel („anathema sit“) einer Lehre und ihrer Vertreter",
+    "pt": "na Bíblia, o que é votado ao extermínio ou maldito; na Igreja, fórmula de condenação («anathema sit») de uma doutrina e de quem a sustenta"
+   }
+  },
+  {
+   "id": "Q380",
+   "article": "Autocoscienza di Gesù",
+   "head": "CCC 473",
+   "labels": {
+    "it": "autocoscienza di Gesù",
+    "en": "self-consciousness of Jesus",
+    "la": "conscientia sui Iesu",
+    "es": "autoconciencia de Jesús",
+    "fr": "conscience de soi de Jésus",
+    "de": "Selbstbewusstsein Jesu",
+    "pt": "autoconsciência de Jesus"
+   },
+   "descriptions": {
+    "it": "coscienza che Gesù, nella sua conoscenza umana, aveva di essere il Figlio di Dio e della sua missione",
+    "en": "the awareness Jesus had, in his human knowledge, of being the Son of God and of his mission",
+    "la": "conscientia qua Iesus, in sua cognitione humana, se Filium Dei esse eiusque missionem noverat",
+    "es": "conciencia que Jesús, en su conocimiento humano, tenía de ser el Hijo de Dios y de su misión",
+    "fr": "conscience que Jésus, dans sa connaissance humaine, avait d’être le Fils de Dieu et de sa mission",
+    "de": "das Bewusstsein, das Jesus in seinem menschlichen Wissen davon hatte, der Sohn Gottes zu sein, und von seiner Sendung",
+    "pt": "consciência que Jesus, no seu conhecimento humano, tinha de ser o Filho de Deus e da sua missão"
+   }
+  },
+  {
+   "id": "Q381",
+   "article": "Canone di Vincenzo di Lérins",
+   "head": "editorial",
+   "labels": {
+    "it": "canone di Vincenzo di Lérins",
+    "en": "Vincentian canon",
+    "la": "canon Vincentii Lirinensis",
+    "es": "canon de Vicente de Lerins",
+    "fr": "canon de Vincent de Lérins",
+    "de": "Vinzentinischer Kanon",
+    "pt": "cânone de Vicente de Lérins"
+   },
+   "descriptions": {
+    "it": "regola del Commonitorio (434) per riconoscere la fede cattolica: ciò che è stato creduto ovunque, sempre e da tutti",
+    "en": "rule of the Commonitorium (434) for recognising the Catholic faith: what has been believed everywhere, always and by all",
+    "la": "regula Commonitorii (434) ad fidem catholicam dignoscendam: quod ubique, quod semper, quod ab omnibus creditum est",
+    "es": "regla del Conmonitorio (434) para reconocer la fe católica: lo que ha sido creído en todas partes, siempre y por todos",
+    "fr": "règle du Commonitorium (434) pour reconnaître la foi catholique : ce qui a été cru partout, toujours et par tous",
+    "de": "Regel des Commonitorium (434) zur Erkenntnis des katholischen Glaubens: was überall, immer und von allen geglaubt worden ist",
+    "pt": "regra do Commonitorium (434) para reconhecer a fé católica: o que foi crido em toda parte, sempre e por todos"
+   }
+  },
+  {
+   "id": "Q382",
+   "article": "Casta meretrix",
+   "head": "CCC 827",
+   "labels": {
+    "it": "casta meretrix",
+    "en": "casta meretrix",
+    "la": "casta meretrix",
+    "es": "casta meretrix",
+    "fr": "casta meretrix",
+    "de": "casta meretrix",
+    "pt": "casta meretrix"
+   },
+   "descriptions": {
+    "it": "espressione di sant’Ambrogio usata per la Chiesa, santa e insieme formata da peccatori",
+    "en": "expression of Saint Ambrose used of the Church, holy and at the same time made up of sinners",
+    "la": "locutio sancti Ambrosii de Ecclesia adhibita, quae sancta est simulque ex peccatoribus constat",
+    "es": "expresión de san Ambrosio usada para la Iglesia, santa y a la vez formada por pecadores",
+    "fr": "expression de saint Ambroise employée pour l’Église, sainte et en même temps composée de pécheurs",
+    "de": "Ausdruck des heiligen Ambrosius für die Kirche, die heilig und zugleich aus Sündern gebildet ist",
+    "pt": "expressão de santo Ambrósio usada para a Igreja, santa e ao mesmo tempo formada por pecadores"
+   }
+  },
+  {
+   "id": "Q383",
+   "article": "Prove dell'esistenza di Dio",
+   "head": "CCC 31 · editorial",
+   "labels": {
+    "it": "prove dell’esistenza di Dio",
+    "en": "proofs of the existence of God",
+    "la": "argumenta exsistentiae Dei",
+    "es": "pruebas de la existencia de Dios",
+    "fr": "preuves de l’existence de Dieu",
+    "de": "Gottesbeweise",
+    "pt": "provas da existência de Deus"
+   },
+   "descriptions": {
+    "it": "argomenti convergenti e convincenti con cui la ragione, partendo dal mondo e dall’uomo, giunge alla certezza dell’esistenza di Dio",
+    "en": "converging and convincing arguments by which reason, starting from the world and the human person, attains certainty of God’s existence",
+    "la": "argumenta convergentia et persuadentia quibus ratio, a mundo et ab homine incipiens, ad certitudinem exsistentiae Dei pervenit",
+    "es": "argumentos convergentes y convincentes con los que la razón, partiendo del mundo y del hombre, llega a la certeza de la existencia de Dios",
+    "fr": "arguments convergents et convaincants par lesquels la raison, partant du monde et de l’homme, parvient à la certitude de l’existence de Dieu",
+    "de": "konvergierende und überzeugende Argumente, mit denen die Vernunft, von der Welt und vom Menschen ausgehend, zur Gewissheit der Existenz Gottes gelangt",
+    "pt": "argumentos convergentes e convincentes com que a razão, partindo do mundo e do homem, chega à certeza da existência de Deus"
+   }
+  },
+  {
+   "id": "Q384",
+   "article": "Cinque vie",
+   "head": "Summa I, q. 2, a. 3",
+   "labels": {
+    "it": "cinque vie",
+    "en": "five ways",
+    "la": "quinque viae",
+    "es": "cinco vías",
+    "fr": "cinq voies",
+    "de": "fünf Wege",
+    "pt": "cinco vias"
+   },
+   "descriptions": {
+    "it": "i cinque argomenti con cui san Tommaso d’Aquino prova l’esistenza di Dio a partire dagli effetti: moto, causa efficiente, contingenza, gradi di perfezione, ordine",
+    "en": "the five arguments by which Saint Thomas Aquinas proves God’s existence from his effects: motion, efficient cause, contingency, degrees of perfection, order",
+    "la": "quinque argumenta quibus sanctus Thomas Aquinas Deum esse ex effectibus probat: ex motu, ex causa efficiente, ex contingentia, ex gradibus, ex gubernatione",
+    "es": "los cinco argumentos con los que santo Tomás de Aquino prueba la existencia de Dios a partir de sus efectos: movimiento, causa eficiente, contingencia, grados de perfección, orden",
+    "fr": "les cinq arguments par lesquels saint Thomas d’Aquin prouve l’existence de Dieu à partir de ses effets : mouvement, cause efficiente, contingence, degrés de perfection, ordre",
+    "de": "die fünf Argumente, mit denen der heilige Thomas von Aquin die Existenz Gottes aus seinen Wirkungen beweist: Bewegung, Wirkursache, Kontingenz, Seinsstufen, Ordnung",
+    "pt": "os cinco argumentos com que são Tomás de Aquino prova a existência de Deus a partir dos efeitos: movimento, causa eficiente, contingência, graus de perfeição, ordem"
+   }
+  },
+  {
+   "id": "Q385",
+   "article": "Comunione trinitaria",
+   "head": "CCC 260",
+   "labels": {
+    "it": "comunione trinitaria",
+    "en": "Trinitarian communion",
+    "la": "communio trinitaria",
+    "es": "comunión trinitaria",
+    "fr": "communion trinitaire",
+    "de": "trinitarische Gemeinschaft",
+    "pt": "comunhão trinitária"
+   },
+   "descriptions": {
+    "it": "unità d’amore del Padre, del Figlio e dello Spirito Santo, alla quale Dio chiama le sue creature a partecipare",
+    "en": "the unity of love of the Father, the Son and the Holy Spirit, in which God calls his creatures to share",
+    "la": "unitas amoris Patris et Filii et Spiritus Sancti, cuius participes Deus creaturas suas fieri vocat",
+    "es": "unidad de amor del Padre, del Hijo y del Espíritu Santo, en la que Dios llama a participar a sus criaturas",
+    "fr": "unité d’amour du Père, du Fils et du Saint-Esprit, à laquelle Dieu appelle ses créatures à participer",
+    "de": "Liebeseinheit des Vaters, des Sohnes und des Heiligen Geistes, an der teilzuhaben Gott seine Geschöpfe beruft",
+    "pt": "unidade de amor do Pai, do Filho e do Espírito Santo, na qual Deus chama as suas criaturas a participar"
+   }
+  },
+  {
+   "id": "Q386",
+   "article": "Condiscendenza",
+   "head": "Dei Verbum 13",
+   "labels": {
+    "it": "condiscendenza divina",
+    "en": "divine condescension",
+    "la": "condescensio divina",
+    "es": "condescendencia divina",
+    "fr": "condescendance divine",
+    "de": "göttliche Herablassung",
+    "pt": "condescendência divina"
+   },
+   "descriptions": {
+    "it": "modo di agire con cui Dio, nella Rivelazione e nella Scrittura, si abbassa al livello degli uomini e parla in un linguaggio umano",
+    "en": "God’s way of acting by which, in Revelation and in Scripture, he comes down to the level of human beings and speaks in human language",
+    "la": "modus agendi quo Deus, in Revelatione et in Scriptura, se ad hominum mensuram demittit et humano sermone loquitur",
+    "es": "modo de obrar con el que Dios, en la Revelación y en la Escritura, se abaja al nivel de los hombres y habla en lenguaje humano",
+    "fr": "manière d’agir par laquelle Dieu, dans la Révélation et l’Écriture, s’abaisse au niveau des hommes et parle un langage humain",
+    "de": "Gottes Handeln, durch das er sich in der Offenbarung und in der Schrift auf die Ebene der Menschen herablässt und in menschlicher Sprache spricht",
+    "pt": "modo de agir pelo qual Deus, na Revelação e na Escritura, se abaixa ao nível dos homens e fala em linguagem humana"
+   }
+  },
+  {
+   "id": "Q387",
+   "article": "Gerarchia delle verità",
+   "head": "CCC 90",
+   "labels": {
+    "it": "gerarchia delle verità",
+    "en": "hierarchy of truths",
+    "la": "hierarchia veritatum",
+    "es": "jerarquía de las verdades",
+    "fr": "hiérarchie des vérités",
+    "de": "Hierarchie der Wahrheiten",
+    "pt": "hierarquia das verdades"
+   },
+   "descriptions": {
+    "it": "ordine delle verità della dottrina cattolica secondo il loro diverso nesso con il fondamento della fede cristiana",
+    "en": "the order of the truths of Catholic doctrine according to their differing relation to the foundation of the Christian faith",
+    "la": "ordo veritatum doctrinae catholicae secundum diversum earum nexum cum fundamento fidei christianae",
+    "es": "orden de las verdades de la doctrina católica según su diversa conexión con el fundamento de la fe cristiana",
+    "fr": "ordre des vérités de la doctrine catholique selon leur lien différent avec le fondement de la foi chrétienne",
+    "de": "Ordnung der Wahrheiten der katholischen Lehre nach ihrem unterschiedlichen Zusammenhang mit dem Fundament des christlichen Glaubens",
+    "pt": "ordem das verdades da doutrina católica segundo a sua diversa ligação com o fundamento da fé cristã"
+   }
+  },
+  {
+   "id": "Q388",
+   "article": "Già e non ancora",
+   "head": "CCC 671",
+   "labels": {
+    "it": "già e non ancora",
+    "en": "already and not yet",
+    "la": "iam et nondum",
+    "es": "ya pero todavía no",
+    "fr": "déjà et pas encore",
+    "de": "schon und noch nicht",
+    "pt": "já e ainda não"
+   },
+   "descriptions": {
+    "it": "tensione escatologica per cui la salvezza e il Regno sono già presenti in Cristo e nella Chiesa ma attendono il loro compimento",
+    "en": "the eschatological tension by which salvation and the Kingdom are already present in Christ and in the Church but await their fulfilment",
+    "la": "tensio eschatologica qua salus et Regnum iam in Christo et in Ecclesia adsunt, sed consummationem suam exspectant",
+    "es": "tensión escatológica por la que la salvación y el Reino ya están presentes en Cristo y en la Iglesia pero esperan su cumplimiento",
+    "fr": "tension eschatologique selon laquelle le salut et le Royaume sont déjà présents dans le Christ et l’Église mais attendent leur accomplissement",
+    "de": "eschatologische Spannung, nach der Heil und Reich Gottes in Christus und in der Kirche schon gegenwärtig sind, aber noch ihrer Vollendung harren",
+    "pt": "tensão escatológica pela qual a salvação e o Reino já estão presentes em Cristo e na Igreja, mas aguardam o seu cumprimento"
+   }
+  },
+  {
+   "id": "Q389",
+   "article": "Indurimento",
+   "head": "CCC 1859",
+   "labels": {
+    "it": "indurimento del cuore",
+    "en": "hardening of the heart",
+    "la": "induratio cordis",
+    "es": "endurecimiento del corazón",
+    "fr": "endurcissement du cœur",
+    "de": "Verhärtung des Herzens",
+    "pt": "endurecimento do coração"
+   },
+   "descriptions": {
+    "it": "condizione biblica di chi chiude la propria volontà ai richiami di Dio; non diminuisce ma accresce la volontarietà del peccato",
+    "en": "the biblical condition of one who closes his will to God’s call; it does not diminish but increases the voluntary character of sin",
+    "la": "condicio biblica eius qui voluntatem suam vocationi Dei claudit; voluntarium peccati non minuit sed auget",
+    "es": "condición bíblica de quien cierra su voluntad a las llamadas de Dios; no disminuye sino que aumenta el carácter voluntario del pecado",
+    "fr": "condition biblique de celui qui ferme sa volonté aux appels de Dieu ; elle ne diminue pas mais accroît le caractère volontaire du péché",
+    "de": "biblischer Zustand dessen, der seinen Willen dem Ruf Gottes verschließt; er mindert die Freiwilligkeit der Sünde nicht, sondern steigert sie",
+    "pt": "condição bíblica de quem fecha a sua vontade aos apelos de Deus; não diminui mas aumenta o carácter voluntário do pecado"
+   }
+  },
+  {
+   "id": "Q390",
+   "article": "Katéchon",
+   "head": "2 Thes 2, 6-7",
+   "labels": {
+    "it": "katéchon",
+    "en": "katechon",
+    "la": "katechon",
+    "es": "katéjon",
+    "fr": "katéchon",
+    "de": "Katechon",
+    "pt": "katéchon"
+   },
+   "descriptions": {
+    "it": "«ciò che trattiene» (2 Ts 2,6-7): realtà, non identificata con certezza, che ritarda la manifestazione dell’empio prima della venuta del Signore",
+    "en": "“what restrains” (2 Thess 2:6-7): a reality, not identified with certainty, that holds back the lawless one before the Lord’s coming",
+    "la": "«quod detinet» (2 Thes 2,6-7): res, non certo cognita, quae revelationem iniqui ante adventum Domini retardat",
+    "es": "«lo que retiene» (2 Tes 2,6-7): realidad, no identificada con certeza, que retrasa la manifestación del impío antes de la venida del Señor",
+    "fr": "« ce qui retient » (2 Th 2,6-7) : réalité, non identifiée avec certitude, qui retarde la manifestation de l’impie avant la venue du Seigneur",
+    "de": "„das, was zurückhält“ (2 Thess 2,6-7): eine nicht sicher bestimmte Wirklichkeit, die das Offenbarwerden des Gesetzlosen vor dem Kommen des Herrn aufhält",
+    "pt": "«o que retém» (2 Ts 2,6-7): realidade, não identificada com certeza, que retarda a manifestação do ímpio antes da vinda do Senhor"
+   }
+  },
+  {
+   "id": "Q391",
+   "article": "Kenosis",
+   "head": "CCC 461",
+   "labels": {
+    "it": "kenosi",
+    "en": "kenosis",
+    "la": "kenosis",
+    "es": "kénosis",
+    "fr": "kénose",
+    "de": "Kenosis",
+    "pt": "kénosis"
+   },
+   "descriptions": {
+    "it": "«svuotamento» con cui il Figlio di Dio, facendosi uomo, si abbassò assumendo la condizione di servo fino alla morte di croce (Fil 2,7)",
+    "en": "the “self-emptying” by which the Son of God, becoming man, humbled himself, taking the form of a servant even to death on a cross (Phil 2:7)",
+    "la": "«exinanitio» qua Filius Dei, homo factus, se humiliavit formam servi accipiens usque ad mortem crucis (Phil 2,7)",
+    "es": "«anonadamiento» con el que el Hijo de Dios, haciéndose hombre, se abajó tomando la condición de siervo hasta la muerte de cruz (Flp 2,7)",
+    "fr": "« dépouillement » par lequel le Fils de Dieu, se faisant homme, s’est abaissé en prenant la condition de serviteur jusqu’à la mort de la croix (Ph 2,7)",
+    "de": "„Entäußerung“, durch die der Sohn Gottes, Mensch werdend, sich erniedrigte und Knechtsgestalt annahm bis zum Tod am Kreuz (Phil 2,7)",
+    "pt": "«esvaziamento» com que o Filho de Deus, fazendo-se homem, se rebaixou tomando a condição de servo até à morte de cruz (Fl 2,7)"
+   }
+  },
+  {
+   "id": "Q392",
+   "article": "Loci theologici",
+   "head": "editorial",
+   "labels": {
+    "it": "loci theologici",
+    "en": "loci theologici",
+    "la": "loci theologici",
+    "es": "loci theologici",
+    "fr": "loci theologici",
+    "de": "loci theologici",
+    "pt": "loci theologici"
+   },
+   "descriptions": {
+    "it": "fonti da cui la teologia trae i suoi argomenti, elencate da Melchor Cano nel De locis theologicis (1563)",
+    "en": "the sources from which theology draws its arguments, listed by Melchior Cano in De locis theologicis (1563)",
+    "la": "fontes ex quibus theologia argumenta sua haurit, a Melchiore Cano in opere De locis theologicis (1563) enumerati",
+    "es": "fuentes de las que la teología saca sus argumentos, enumeradas por Melchor Cano en De locis theologicis (1563)",
+    "fr": "sources d’où la théologie tire ses arguments, énumérées par Melchior Cano dans le De locis theologicis (1563)",
+    "de": "Quellen, aus denen die Theologie ihre Argumente schöpft, aufgezählt von Melchior Cano in De locis theologicis (1563)",
+    "pt": "fontes de onde a teologia tira os seus argumentos, enumeradas por Melchior Cano no De locis theologicis (1563)"
+   }
+  },
+  {
+   "id": "Q393",
+   "article": "Miracolo",
+   "head": "CCC 156",
+   "labels": {
+    "it": "miracolo",
+    "en": "miracle",
+    "la": "miraculum",
+    "es": "milagro",
+    "fr": "miracle",
+    "de": "Wunder",
+    "pt": "milagre"
+   },
+   "descriptions": {
+    "it": "segno compiuto da Dio al di sopra dell’ordine della natura; i miracoli di Cristo e dei santi sono segni certissimi della Rivelazione",
+    "en": "a sign worked by God beyond the order of nature; the miracles of Christ and the saints are most certain signs of Revelation",
+    "la": "signum a Deo praeter ordinem naturae patratum; miracula Christi et sanctorum certissima signa Revelationis sunt",
+    "es": "signo realizado por Dios por encima del orden de la naturaleza; los milagros de Cristo y de los santos son signos ciertísimos de la Revelación",
+    "fr": "signe accompli par Dieu au-delà de l’ordre de la nature ; les miracles du Christ et des saints sont des signes très certains de la Révélation",
+    "de": "von Gott über die Ordnung der Natur hinaus gewirktes Zeichen; die Wunder Christi und der Heiligen sind ganz sichere Zeichen der Offenbarung",
+    "pt": "sinal realizado por Deus acima da ordem da natureza; os milagres de Cristo e dos santos são sinais certíssimos da Revelação"
+   }
+  },
+  {
+   "id": "Q394",
+   "article": "Mistero della Chiesa",
+   "head": "Lumen gentium, ch. I",
+   "labels": {
+    "it": "mistero della Chiesa",
+    "en": "mystery of the Church",
+    "la": "mysterium Ecclesiae",
+    "es": "misterio de la Iglesia",
+    "fr": "mystère de l’Église",
+    "de": "Mysterium der Kirche",
+    "pt": "mistério da Igreja"
+   },
+   "descriptions": {
+    "it": "la Chiesa in quanto realtà insieme visibile e spirituale, sacramento della comunione di Dio con gli uomini",
+    "en": "the Church as a reality at once visible and spiritual, the sacrament of God’s communion with human beings",
+    "la": "Ecclesia ut res simul visibilis et spiritualis, sacramentum communionis Dei cum hominibus",
+    "es": "la Iglesia en cuanto realidad a la vez visible y espiritual, sacramento de la comunión de Dios con los hombres",
+    "fr": "l’Église en tant que réalité à la fois visible et spirituelle, sacrement de la communion de Dieu avec les hommes",
+    "de": "die Kirche als zugleich sichtbare und geistliche Wirklichkeit, Sakrament der Gemeinschaft Gottes mit den Menschen",
+    "pt": "a Igreja enquanto realidade ao mesmo tempo visível e espiritual, sacramento da comunhão de Deus com os homens"
+   }
+  },
+  {
+   "id": "Q395",
+   "article": "Mistero della fede",
+   "head": "CCC 237",
+   "labels": {
+    "it": "mistero della fede",
+    "en": "mystery of faith",
+    "la": "mysterium fidei",
+    "es": "misterio de la fe",
+    "fr": "mystère de la foi",
+    "de": "Glaubensgeheimnis",
+    "pt": "mistério da fé"
+   },
+   "descriptions": {
+    "it": "verità rivelata che supera la ragione e non può essere conosciuta se non è rivelata da Dio",
+    "en": "a revealed truth that surpasses reason and cannot be known unless it is revealed by God",
+    "la": "veritas revelata quae rationem excedit nec cognosci potest nisi a Deo revelata",
+    "es": "verdad revelada que supera la razón y no puede ser conocida si no es revelada por Dios",
+    "fr": "vérité révélée qui dépasse la raison et ne peut être connue si elle n’est révélée par Dieu",
+    "de": "geoffenbarte Wahrheit, die die Vernunft übersteigt und nur erkannt werden kann, wenn Gott sie offenbart",
+    "pt": "verdade revelada que supera a razão e não pode ser conhecida se não for revelada por Deus"
+   }
+  },
+  {
+   "id": "Q396",
+   "article": "Mistero (paganesimo)",
+   "head": "no statement",
+   "labels": {
+    "it": "mistero (culti misterici)",
+    "en": "mystery (mystery cults)",
+    "la": "mysterium (cultus mysteriorum)",
+    "es": "misterio (cultos mistéricos)",
+    "fr": "mystère (cultes à mystères)",
+    "de": "Mysterium (Mysterienkulte)",
+    "pt": "mistério (cultos mistéricos)"
+   },
+   "descriptions": {
+    "it": "nei culti misterici pagani, rito o dottrina segreta riservata agli iniziati; da distinguere dal mistero cristiano",
+    "en": "in the pagan mystery cults, a secret rite or doctrine reserved to initiates; to be distinguished from the Christian mystery",
+    "la": "in cultibus mysteriorum paganis, ritus vel doctrina arcana initiatis reservata; a mysterio christiano distinguenda",
+    "es": "en los cultos mistéricos paganos, rito o doctrina secreta reservada a los iniciados; distinto del misterio cristiano",
+    "fr": "dans les cultes à mystères païens, rite ou doctrine secrète réservée aux initiés ; à distinguer du mystère chrétien",
+    "de": "in den heidnischen Mysterienkulten ein den Eingeweihten vorbehaltener geheimer Ritus oder eine geheime Lehre; vom christlichen Mysterium zu unterscheiden",
+    "pt": "nos cultos mistéricos pagãos, rito ou doutrina secreta reservada aos iniciados; a distinguir do mistério cristão"
+   }
+  },
+  {
+   "id": "Q397",
+   "article": "Monoteismo",
+   "head": "CCC 200",
+   "labels": {
+    "it": "monoteismo",
+    "en": "monotheism",
+    "la": "monotheismus",
+    "es": "monoteísmo",
+    "fr": "monothéisme",
+    "de": "Monotheismus",
+    "pt": "monoteísmo"
+   },
+   "descriptions": {
+    "it": "fede in un solo Dio, unico per natura, sostanza ed essenza",
+    "en": "faith in one God, one in nature, substance and essence",
+    "la": "fides in unum Deum, natura, substantia et essentia unum",
+    "es": "fe en un solo Dios, único por naturaleza, sustancia y esencia",
+    "fr": "foi en un seul Dieu, unique par nature, substance et essence",
+    "de": "Glaube an den einen Gott, einzig in Natur, Substanz und Wesen",
+    "pt": "fé num só Deus, único por natureza, substância e essência"
+   }
+  },
+  {
+   "id": "Q398",
+   "article": "Enoteismo",
+   "head": "no statement",
+   "labels": {
+    "it": "enoteismo",
+    "en": "henotheism",
+    "la": "henotheismus",
+    "es": "henoteísmo",
+    "fr": "hénothéisme",
+    "de": "Henotheismus",
+    "pt": "henoteísmo"
+   },
+   "descriptions": {
+    "it": "termine della storia delle religioni (Schelling, Müller) per il culto di un solo dio alla volta, senza negare l’esistenza di altri dèi",
+    "en": "term of the history of religions (Schelling, Müller) for the worship of one god at a time without denying that other gods exist",
+    "la": "vocabulum historiae religionum (Schelling, Müller) de cultu unius dei singillatim, aliis diis non negatis",
+    "es": "término de la historia de las religiones (Schelling, Müller) para el culto de un solo dios a la vez, sin negar la existencia de otros dioses",
+    "fr": "terme de l’histoire des religions (Schelling, Müller) pour le culte d’un seul dieu à la fois, sans nier l’existence d’autres dieux",
+    "de": "religionsgeschichtlicher Begriff (Schelling, Müller) für die Verehrung jeweils eines Gottes, ohne die Existenz anderer Götter zu leugnen",
+    "pt": "termo da história das religiões (Schelling, Müller) para o culto de um só deus de cada vez, sem negar a existência de outros deuses"
+   }
+  },
+  {
+   "id": "Q399",
+   "article": "Novissimi",
+   "head": "editorial",
+   "labels": {
+    "it": "novissimi",
+    "en": "four last things",
+    "la": "novissima",
+    "es": "novísimos",
+    "fr": "fins dernières",
+    "de": "die vier letzten Dinge",
+    "pt": "novíssimos"
+   },
+   "descriptions": {
+    "it": "le realtà ultime dell’uomo: morte, giudizio, inferno e paradiso",
+    "en": "the last realities of human life: death, judgement, hell and heaven",
+    "la": "res ultimae hominis: mors, iudicium, infernus et paradisus",
+    "es": "las realidades últimas del hombre: muerte, juicio, infierno y paraíso",
+    "fr": "les réalités dernières de l’homme : la mort, le jugement, l’enfer et le paradis",
+    "de": "die letzten Wirklichkeiten des Menschen: Tod, Gericht, Hölle und Himmel",
+    "pt": "as realidades últimas do homem: morte, juízo, inferno e paraíso"
+   }
+  },
+  {
+   "id": "Q400",
+   "article": "Salvezza",
+   "head": "CCC 571",
+   "labels": {
+    "it": "salvezza",
+    "en": "salvation",
+    "la": "salus",
+    "es": "salvación",
+    "fr": "salut",
+    "de": "Heil",
+    "pt": "salvação"
+   },
+   "descriptions": {
+    "it": "liberazione dal peccato e dalle sue conseguenze, donata dalla grazia di Dio e compiuta nel mistero pasquale di Cristo",
+    "en": "deliverance from sin and its consequences, given by God’s grace and accomplished in Christ’s Paschal mystery",
+    "la": "liberatio a peccato eiusque consequentiis, gratia Dei donata et in mysterio paschali Christi peracta",
+    "es": "liberación del pecado y de sus consecuencias, donada por la gracia de Dios y realizada en el misterio pascual de Cristo",
+    "fr": "libération du péché et de ses conséquences, donnée par la grâce de Dieu et accomplie dans le mystère pascal du Christ",
+    "de": "Befreiung von der Sünde und ihren Folgen, geschenkt durch Gottes Gnade und vollbracht im Pascha-Mysterium Christi",
+    "pt": "libertação do pecado e das suas consequências, dada pela graça de Deus e realizada no mistério pascal de Cristo"
+   }
+  },
+  {
+   "id": "Q401",
+   "article": "Teandrico",
+   "head": "Lateran 649, can. 15 (DB 268)",
+   "labels": {
+    "it": "teandrico",
+    "en": "theandric",
+    "la": "deivirilis",
+    "es": "teándrico",
+    "fr": "théandrique",
+    "de": "theandrisch",
+    "pt": "teândrico"
+   },
+   "descriptions": {
+    "it": "che è insieme divino e umano; detto di Cristo e del suo agire, che manifesta l’unione delle due nature senza confonderne le due operazioni",
+    "en": "at once divine and human; said of Christ and his action, which shows the union of the two natures without merging their two operations",
+    "la": "simul divinum et humanum; dicitur de Christo eiusque operatione, quae unionem duarum naturarum ostendit duabus operationibus non confusis",
+    "es": "a la vez divino y humano; dicho de Cristo y de su obrar, que manifiesta la unión de las dos naturalezas sin confundir sus dos operaciones",
+    "fr": "à la fois divin et humain ; se dit du Christ et de son agir, qui manifeste l’union des deux natures sans confondre leurs deux opérations",
+    "de": "zugleich göttlich und menschlich; gesagt von Christus und seinem Wirken, das die Einung der beiden Naturen zeigt, ohne ihre zwei Wirkweisen zu vermischen",
+    "pt": "ao mesmo tempo divino e humano; dito de Cristo e do seu agir, que manifesta a união das duas naturezas sem confundir as suas duas operações"
+   }
+  },
+  {
+   "id": "Q402",
+   "article": null,
+   "cat": "Categoria:Novissimi",
+   "labels": {
+    "it": "Categoria:Novissimi",
+    "en": "Categoria:Novissimi",
+    "la": "Categoria:Novissimi",
+    "es": "Categoria:Novissimi",
+    "fr": "Categoria:Novissimi",
+    "de": "Categoria:Novissimi",
+    "pt": "Categoria:Novissimi"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q399"
+    ]
+   ]
+  },
+  {
+   "id": "Q403",
+   "article": null,
+   "cat": "Categoria:Miracoli",
+   "labels": {
+    "it": "Categoria:Miracoli",
+    "en": "Categoria:Miracoli",
+    "la": "Categoria:Miracoli",
+    "es": "Categoria:Miracoli",
+    "fr": "Categoria:Miracoli",
+    "de": "Categoria:Miracoli",
+    "pt": "Categoria:Miracoli"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q393"
+    ]
+   ]
+  }
+ ]
+}

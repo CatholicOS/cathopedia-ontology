@@ -1,0 +1,773 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q428",
+   "article": "Popolo di Dio",
+   "head": "CCC 781-782",
+   "labels": {
+    "it": "popolo di Dio",
+    "en": "People of God",
+    "la": "populus Dei",
+    "es": "pueblo de Dios",
+    "fr": "peuple de Dieu",
+    "de": "Volk Gottes",
+    "pt": "povo de Deus"
+   },
+   "descriptions": {
+    "it": "la Chiesa in quanto popolo che Dio si è acquistato in Cristo: vi si entra non per nascita ma per la fede e il Battesimo",
+    "en": "the Church as the people God has acquired for himself in Christ: one enters it not by birth but by faith and Baptism",
+    "la": "Ecclesia ut populus quem Deus sibi in Christo acquisivit: in eum non nativitate sed fide et Baptismo intratur",
+    "es": "la Iglesia en cuanto pueblo que Dios se ha adquirido en Cristo: se entra en él no por nacimiento sino por la fe y el Bautismo",
+    "fr": "l’Église en tant que peuple que Dieu s’est acquis dans le Christ : on y entre non par la naissance mais par la foi et le Baptême",
+    "de": "die Kirche als das Volk, das Gott sich in Christus erworben hat: man gehört ihm nicht durch Geburt an, sondern durch Glauben und Taufe",
+    "pt": "a Igreja enquanto povo que Deus adquiriu para si em Cristo: nele se entra não pelo nascimento mas pela fé e pelo Batismo"
+   }
+  },
+  {
+   "id": "Q429",
+   "article": "Chiesa particolare",
+   "head": "CCC 833",
+   "labels": {
+    "it": "Chiesa particolare",
+    "en": "particular Church",
+    "la": "Ecclesia particularis",
+    "es": "Iglesia particular",
+    "fr": "Église particulière",
+    "de": "Teilkirche",
+    "pt": "Igreja particular"
+   },
+   "descriptions": {
+    "it": "comunità dei fedeli in comunione di fede e di sacramenti con il proprio vescovo ordinato nella successione apostolica; anzitutto la diocesi o eparchia",
+    "en": "a community of the Christian faithful in communion of faith and sacraments with their bishop ordained in apostolic succession; chiefly the diocese or eparchy",
+    "la": "communitas christifidelium in communione fidei et sacramentorum cum Episcopo suo in successione apostolica ordinato; praesertim dioecesis vel eparchia",
+    "es": "comunidad de los fieles en comunión de fe y de sacramentos con su obispo ordenado en la sucesión apostólica; sobre todo la diócesis o eparquía",
+    "fr": "communauté des fidèles en communion de foi et de sacrements avec leur évêque ordonné dans la succession apostolique ; d’abord le diocèse ou l’éparchie",
+    "de": "Gemeinschaft der Gläubigen in der Gemeinschaft des Glaubens und der Sakramente mit ihrem in apostolischer Nachfolge geweihten Bischof; vor allem die Diözese oder Eparchie",
+    "pt": "comunidade dos fiéis em comunhão de fé e de sacramentos com o seu bispo ordenado na sucessão apostólica; sobretudo a diocese ou eparquia"
+   }
+  },
+  {
+   "id": "Q430",
+   "article": "Costituzione gerarchica della Chiesa Cattolica",
+   "head": "CCC 874-896",
+   "labels": {
+    "it": "costituzione gerarchica della Chiesa",
+    "en": "hierarchical constitution of the Church",
+    "la": "constitutio hierarchica Ecclesiae",
+    "es": "constitución jerárquica de la Iglesia",
+    "fr": "constitution hiérarchique de l’Église",
+    "de": "hierarchische Verfassung der Kirche",
+    "pt": "constituição hierárquica da Igreja"
+   },
+   "descriptions": {
+    "it": "ordinamento della Chiesa per cui Cristo ha affidato agli apostoli e ai loro successori, i vescovi con il papa, l’ufficio di insegnare, santificare e governare",
+    "en": "the ordering of the Church by which Christ entrusted to the apostles and their successors, the bishops with the Pope, the office of teaching, sanctifying and governing",
+    "la": "ordinatio Ecclesiae qua Christus Apostolis eorumque successoribus, Episcopis cum Romano Pontifice, munus docendi, sanctificandi et regendi commisit",
+    "es": "ordenación de la Iglesia por la que Cristo confió a los apóstoles y a sus sucesores, los obispos con el papa, el oficio de enseñar, santificar y gobernar",
+    "fr": "ordonnance de l’Église par laquelle le Christ a confié aux apôtres et à leurs successeurs, les évêques avec le pape, la charge d’enseigner, de sanctifier et de gouverner",
+    "de": "die Ordnung der Kirche, durch die Christus den Aposteln und ihren Nachfolgern, den Bischöfen mit dem Papst, das Amt des Lehrens, Heiligens und Leitens übertragen hat",
+    "pt": "ordenação da Igreja pela qual Cristo confiou aos apóstolos e aos seus sucessores, os bispos com o papa, o ofício de ensinar, santificar e governar"
+   }
+  },
+  {
+   "id": "Q431",
+   "article": "Ecumenismo",
+   "head": "CCC 820-822",
+   "labels": {
+    "it": "ecumenismo",
+    "en": "ecumenism",
+    "la": "oecumenismus",
+    "es": "ecumenismo",
+    "fr": "œcuménisme",
+    "de": "Ökumene",
+    "pt": "ecumenismo"
+   },
+   "descriptions": {
+    "it": "impegno della Chiesa, con il rinnovamento, la conversione del cuore, la preghiera e il dialogo, per ristabilire l’unità di tutti i cristiani",
+    "en": "the Church’s commitment, through renewal, conversion of heart, prayer and dialogue, to restoring the unity of all Christians",
+    "la": "studium Ecclesiae, per renovationem, cordis conversionem, orationem et dialogum, ad omnium christianorum unitatem restaurandam",
+    "es": "compromiso de la Iglesia, mediante la renovación, la conversión del corazón, la oración y el diálogo, para restablecer la unidad de todos los cristianos",
+    "fr": "engagement de l’Église, par le renouveau, la conversion du cœur, la prière et le dialogue, pour rétablir l’unité de tous les chrétiens",
+    "de": "das Bemühen der Kirche, durch Erneuerung, Bekehrung des Herzens, Gebet und Dialog die Einheit aller Christen wiederherzustellen",
+    "pt": "empenho da Igreja, mediante a renovação, a conversão do coração, a oração e o diálogo, para restabelecer a unidade de todos os cristãos"
+   }
+  },
+  {
+   "id": "Q432",
+   "article": "Scisma",
+   "head": "CCC 2089",
+   "labels": {
+    "it": "scisma",
+    "en": "schism",
+    "la": "schisma",
+    "es": "cisma",
+    "fr": "schisme",
+    "de": "Schisma",
+    "pt": "cisma"
+   },
+   "descriptions": {
+    "it": "rifiuto della sottomissione al Sommo Pontefice o della comunione con i membri della Chiesa a lui soggetti",
+    "en": "refusal of submission to the Roman Pontiff or of communion with the members of the Church subject to him",
+    "la": "subiectionis Summo Pontifici aut communionis cum Ecclesiae membris eidem subditis detrectatio",
+    "es": "rechazo de la sujeción al Sumo Pontífice o de la comunión con los miembros de la Iglesia a él sometidos",
+    "fr": "refus de la soumission au Souverain Pontife ou de la communion avec les membres de l’Église qui lui sont soumis",
+    "de": "Verweigerung der Unterordnung unter den Papst oder der Gemeinschaft mit den ihm unterstehenden Gliedern der Kirche",
+    "pt": "recusa da submissão ao Sumo Pontífice ou da comunhão com os membros da Igreja a ele sujeitos"
+   }
+  },
+  {
+   "id": "Q433",
+   "article": "Apostasia",
+   "head": "CCC 2089",
+   "labels": {
+    "it": "apostasia",
+    "en": "apostasy",
+    "la": "apostasia",
+    "es": "apostasía",
+    "fr": "apostasie",
+    "de": "Apostasie",
+    "pt": "apostasia"
+   },
+   "descriptions": {
+    "it": "ripudio totale della fede cristiana",
+    "en": "the total repudiation of the Christian faith",
+    "la": "fidei christianae ex toto repudiatio",
+    "es": "rechazo total de la fe cristiana",
+    "fr": "rejet total de la foi chrétienne",
+    "de": "die völlige Ablehnung des christlichen Glaubens",
+    "pt": "repúdio total da fé cristã"
+   }
+  },
+  {
+   "id": "Q434",
+   "article": "Fedele",
+   "head": "CCC 871",
+   "labels": {
+    "it": "fedele",
+    "en": "Christian faithful",
+    "la": "christifidelis",
+    "es": "fiel cristiano",
+    "fr": "fidèle du Christ",
+    "de": "Christgläubiger",
+    "pt": "fiel cristão"
+   },
+   "descriptions": {
+    "it": "chi, incorporato a Cristo mediante il Battesimo, è costituito popolo di Dio e partecipa a suo modo all’ufficio sacerdotale, profetico e regale di Cristo",
+    "en": "one who, incorporated into Christ through Baptism, is constituted as the People of God and shares in his own way in Christ’s priestly, prophetic and royal office",
+    "la": "qui, per Baptismum Christo incorporatus, in populum Dei constituitur et munus Christi sacerdotale, propheticum et regale suo modo participat",
+    "es": "quien, incorporado a Cristo por el Bautismo, es constituido pueblo de Dios y participa a su modo de la función sacerdotal, profética y real de Cristo",
+    "fr": "celui qui, incorporé au Christ par le Baptême, est constitué en peuple de Dieu et participe à sa manière à la fonction sacerdotale, prophétique et royale du Christ",
+    "de": "wer, durch die Taufe Christus eingegliedert, zum Volk Gottes gemacht ist und auf seine Weise am priesterlichen, prophetischen und königlichen Amt Christi teilhat",
+    "pt": "quem, incorporado a Cristo pelo Batismo, é constituído povo de Deus e participa a seu modo do múnus sacerdotal, profético e real de Cristo"
+   }
+  },
+  {
+   "id": "Q435",
+   "article": "Laico",
+   "head": "CCC 897-898",
+   "labels": {
+    "it": "laico",
+    "en": "layperson",
+    "la": "laicus",
+    "es": "laico",
+    "fr": "laïc",
+    "de": "Laie",
+    "pt": "leigo"
+   },
+   "descriptions": {
+    "it": "fedele che non appartiene all’ordine sacro né allo stato religioso; cerca il Regno di Dio trattando le realtà temporali e ordinandole secondo Dio",
+    "en": "a member of the faithful who belongs neither to Holy Orders nor to the religious state; seeks the Kingdom of God by engaging in temporal affairs and directing them according to God",
+    "la": "christifidelis qui neque ordini sacro neque statui religioso pertinet; Regnum Dei quaerit res temporales gerendo et secundum Deum ordinando",
+    "es": "fiel que no pertenece al orden sagrado ni al estado religioso; busca el Reino de Dios gestionando los asuntos temporales y ordenándolos según Dios",
+    "fr": "fidèle qui n’appartient ni à l’ordre sacré ni à l’état religieux ; il cherche le Règne de Dieu en gérant les choses temporelles et en les ordonnant selon Dieu",
+    "de": "Gläubiger, der weder dem Weihestand noch dem Ordensstand angehört; sucht das Reich Gottes, indem er die zeitlichen Dinge besorgt und nach Gott ordnet",
+    "pt": "fiel que não pertence à ordem sacra nem ao estado religioso; procura o Reino de Deus tratando das realidades temporais e ordenando-as segundo Deus"
+   }
+  },
+  {
+   "id": "Q436",
+   "article": null,
+   "head": "CCC 914-933",
+   "labels": {
+    "it": "vita consacrata",
+    "en": "consecrated life",
+    "la": "vita consecrata",
+    "es": "vida consagrada",
+    "fr": "vie consacrée",
+    "de": "gottgeweihtes Leben",
+    "pt": "vida consagrada"
+   },
+   "descriptions": {
+    "it": "stato di vita costituito dalla professione dei consigli evangelici; non entra nella struttura gerarchica, ma appartiene alla vita e alla santità della Chiesa",
+    "en": "the state of life constituted by the profession of the evangelical counsels; not part of the hierarchical structure, but belonging to the life and holiness of the Church",
+    "la": "status vitae professione consiliorum evangelicorum constitutus; ad structuram hierarchicam non pertinet, sed ad vitam et sanctitatem Ecclesiae",
+    "es": "estado de vida constituido por la profesión de los consejos evangélicos; no entra en la estructura jerárquica, pero pertenece a la vida y a la santidad de la Iglesia",
+    "fr": "état de vie constitué par la profession des conseils évangéliques ; il n’appartient pas à la structure hiérarchique, mais à la vie et à la sainteté de l’Église",
+    "de": "durch das Gelöbnis der evangelischen Räte begründeter Lebensstand; gehört nicht zur hierarchischen Struktur, wohl aber zum Leben und zur Heiligkeit der Kirche",
+    "pt": "estado de vida constituído pela profissão dos conselhos evangélicos; não entra na estrutura hierárquica, mas pertence à vida e à santidade da Igreja"
+   }
+  },
+  {
+   "id": "Q437",
+   "article": "Religioso",
+   "head": "CCC 925-927",
+   "labels": {
+    "it": "vita religiosa",
+    "en": "religious life",
+    "la": "vita religiosa",
+    "es": "vida religiosa",
+    "fr": "vie religieuse",
+    "de": "Ordensleben",
+    "pt": "vida religiosa"
+   },
+   "descriptions": {
+    "it": "forma di vita consacrata vissuta in istituti eretti canonicamente, con la professione pubblica dei consigli evangelici e la vita fraterna in comune",
+    "en": "a form of consecrated life lived in canonically erected institutes, with public profession of the evangelical counsels and fraternal life in common",
+    "la": "forma vitae consecratae in institutis canonice erectis ducta, cum publica consiliorum evangelicorum professione et vita fraterna in communi",
+    "es": "forma de vida consagrada vivida en institutos erigidos canónicamente, con la profesión pública de los consejos evangélicos y la vida fraterna en común",
+    "fr": "forme de vie consacrée vécue dans des instituts canoniquement érigés, avec la profession publique des conseils évangéliques et la vie fraternelle en commun",
+    "de": "Form des gottgeweihten Lebens in kanonisch errichteten Instituten, mit öffentlichem Gelöbnis der evangelischen Räte und brüderlichem Leben in Gemeinschaft",
+    "pt": "forma de vida consagrada vivida em institutos canonicamente erigidos, com a profissão pública dos conselhos evangélicos e a vida fraterna em comum"
+   }
+  },
+  {
+   "id": "Q438",
+   "article": "Istituto di vita consacrata",
+   "head": "CIC can. 573",
+   "labels": {
+    "it": "istituto di vita consacrata",
+    "en": "institute of consecrated life",
+    "la": "institutum vitae consecratae",
+    "es": "instituto de vida consagrada",
+    "fr": "institut de vie consacrée",
+    "de": "Institut des gottgeweihten Lebens",
+    "pt": "instituto de vida consagrada"
+   },
+   "descriptions": {
+    "it": "istituto eretto dalla competente autorità della Chiesa in cui i fedeli professano i consigli evangelici; può essere religioso o secolare",
+    "en": "an institute erected by the competent authority of the Church in which the faithful profess the evangelical counsels; it is either religious or secular",
+    "la": "institutum a competenti Ecclesiae auctoritate erectum in quo christifideles consilia evangelica profitentur; est vel religiosum vel saeculare",
+    "es": "instituto erigido por la autoridad competente de la Iglesia en el que los fieles profesan los consejos evangélicos; puede ser religioso o secular",
+    "fr": "institut érigé par l’autorité compétente de l’Église dans lequel les fidèles professent les conseils évangéliques ; il est religieux ou séculier",
+    "de": "von der zuständigen kirchlichen Autorität errichtetes Institut, in dem Gläubige die evangelischen Räte geloben; es ist entweder ein Ordensinstitut oder ein Säkularinstitut",
+    "pt": "instituto erigido pela autoridade competente da Igreja no qual os fiéis professam os conselhos evangélicos; pode ser religioso ou secular"
+   }
+  },
+  {
+   "id": "Q439",
+   "article": "Istituto secolare",
+   "head": "CCC 928-929",
+   "labels": {
+    "it": "istituto secolare",
+    "en": "secular institute",
+    "la": "institutum saeculare",
+    "es": "instituto secular",
+    "fr": "institut séculier",
+    "de": "Säkularinstitut",
+    "pt": "instituto secular"
+   },
+   "descriptions": {
+    "it": "istituto di vita consacrata in cui i fedeli, vivendo nel mondo, tendono alla perfezione della carità e si adoperano per santificare il mondo dall’interno",
+    "en": "an institute of consecrated life in which the faithful, living in the world, strive for the perfection of charity and work for the sanctification of the world from within",
+    "la": "institutum vitae consecratae in quo christifideles, in saeculo viventes, ad caritatis perfectionem contendunt et ad mundi sanctificationem praesertim ab intus conferre student",
+    "es": "instituto de vida consagrada en el que los fieles, viviendo en el mundo, aspiran a la perfección de la caridad y procuran santificar el mundo desde dentro",
+    "fr": "institut de vie consacrée dans lequel les fidèles, vivant dans le monde, tendent à la perfection de la charité et travaillent à la sanctification du monde de l’intérieur",
+    "de": "Institut des gottgeweihten Lebens, in dem Gläubige, in der Welt lebend, nach vollkommener Liebe streben und an der Heiligung der Welt von innen her mitwirken",
+    "pt": "instituto de vida consagrada no qual os fiéis, vivendo no mundo, tendem à perfeição da caridade e procuram santificar o mundo a partir de dentro"
+   }
+  },
+  {
+   "id": "Q440",
+   "article": "Società di vita apostolica",
+   "head": "CCC 930",
+   "labels": {
+    "it": "società di vita apostolica",
+    "en": "society of apostolic life",
+    "la": "societas vitae apostolicae",
+    "es": "sociedad de vida apostólica",
+    "fr": "société de vie apostolique",
+    "de": "Gesellschaft des apostolischen Lebens",
+    "pt": "sociedade de vida apostólica"
+   },
+   "descriptions": {
+    "it": "società i cui membri, senza voti religiosi, perseguono il fine apostolico proprio e conducono vita fraterna in comune; accanto alle forme di vita consacrata",
+    "en": "a society whose members, without religious vows, pursue its particular apostolic purpose and lead a fraternal life in common; alongside the forms of consecrated life",
+    "la": "societas cuius sodales, sine votis religiosis, finem apostolicum proprium prosequuntur et vitam fraternam in communi ducunt; formis vitae consecratae accedit",
+    "es": "sociedad cuyos miembros, sin votos religiosos, buscan su fin apostólico propio y llevan vida fraterna en común; junto a las formas de vida consagrada",
+    "fr": "société dont les membres, sans vœux religieux, poursuivent le but apostolique propre et mènent une vie fraternelle en commun ; à côté des formes de vie consacrée",
+    "de": "Gesellschaft, deren Mitglieder ohne Ordensgelübde ihren eigenen apostolischen Zweck verfolgen und brüderlich in Gemeinschaft leben; neben den Formen des gottgeweihten Lebens",
+    "pt": "sociedade cujos membros, sem votos religiosos, prosseguem o fim apostólico próprio e levam vida fraterna em comum; ao lado das formas de vida consagrada"
+   }
+  },
+  {
+   "id": "Q441",
+   "article": "Vescovo",
+   "head": "CCC 1555-1561",
+   "labels": {
+    "it": "episcopato",
+    "en": "episcopate",
+    "la": "episcopatus",
+    "es": "episcopado",
+    "fr": "épiscopat",
+    "de": "Episkopat",
+    "pt": "episcopado"
+   },
+   "descriptions": {
+    "it": "grado dell’Ordine sacro che ne conferisce la pienezza; fa dei vescovi i successori degli apostoli e li inserisce nel collegio episcopale",
+    "en": "the degree of Holy Orders that confers its fullness; it makes bishops successors of the apostles and integrates them into the episcopal college",
+    "la": "gradus Ordinis sacri qui eius plenitudinem confert; Episcopos Apostolorum successores facit et in collegium episcopale inserit",
+    "es": "grado del Orden sagrado que confiere su plenitud; hace de los obispos sucesores de los apóstoles y los integra en el colegio episcopal",
+    "fr": "degré de l’Ordre qui en confère la plénitude ; il fait des évêques les successeurs des apôtres et les intègre au collège épiscopal",
+    "de": "Stufe des Weihesakraments, die dessen Fülle verleiht; macht die Bischöfe zu Nachfolgern der Apostel und gliedert sie in das Bischofskollegium ein",
+    "pt": "grau da Ordem que confere a sua plenitude; faz dos bispos sucessores dos apóstolos e insere-os no colégio episcopal"
+   }
+  },
+  {
+   "id": "Q442",
+   "article": "Presbitero",
+   "head": "CCC 1562-1568",
+   "labels": {
+    "it": "presbiterato",
+    "en": "presbyterate",
+    "la": "presbyteratus",
+    "es": "presbiterado",
+    "fr": "presbytérat",
+    "de": "Presbyterat",
+    "pt": "presbiterado"
+   },
+   "descriptions": {
+    "it": "grado dell’Ordine sacro per cui i presbiteri, cooperatori dei vescovi, sono consacrati per predicare il Vangelo, pascere i fedeli e celebrare il culto divino",
+    "en": "the degree of Holy Orders by which priests, co-workers of the bishops, are consecrated to preach the Gospel, shepherd the faithful and celebrate divine worship",
+    "la": "gradus Ordinis sacri quo presbyteri, Episcoporum cooperatores, consecrantur ad Evangelium praedicandum, fideles pascendos et cultum divinum celebrandum",
+    "es": "grado del Orden sagrado por el que los presbíteros, colaboradores de los obispos, son consagrados para predicar el Evangelio, apacentar a los fieles y celebrar el culto divino",
+    "fr": "degré de l’Ordre par lequel les prêtres, coopérateurs des évêques, sont consacrés pour prêcher l’Évangile, être les pasteurs des fidèles et célébrer le culte divin",
+    "de": "Stufe des Weihesakraments, durch die Priester als Mitarbeiter der Bischöfe geweiht werden, um das Evangelium zu verkünden, die Gläubigen zu weiden und den Gottesdienst zu feiern",
+    "pt": "grau da Ordem pelo qual os presbíteros, cooperadores dos bispos, são consagrados para pregar o Evangelho, apascentar os fiéis e celebrar o culto divino"
+   }
+  },
+  {
+   "id": "Q443",
+   "article": "Sacerdote",
+   "head": "CCC 1547",
+   "labels": {
+    "it": "sacerdozio ministeriale",
+    "en": "ministerial priesthood",
+    "la": "sacerdotium ministeriale",
+    "es": "sacerdocio ministerial",
+    "fr": "sacerdoce ministériel",
+    "de": "Amtspriestertum",
+    "pt": "sacerdócio ministerial"
+   },
+   "descriptions": {
+    "it": "sacerdozio dei vescovi e dei presbiteri, al servizio del sacerdozio comune dei fedeli, da cui differisce essenzialmente e non solo di grado",
+    "en": "the priesthood of bishops and priests, at the service of the common priesthood of the faithful, from which it differs in essence and not only in degree",
+    "la": "sacerdotium Episcoporum et presbyterorum, sacerdotio communi fidelium inserviens, a quo essentia et non gradu tantum differt",
+    "es": "sacerdocio de los obispos y de los presbíteros, al servicio del sacerdocio común de los fieles, del que difiere esencialmente y no solo en grado",
+    "fr": "sacerdoce des évêques et des prêtres, au service du sacerdoce commun des fidèles, dont il diffère essentiellement et non seulement en degré",
+    "de": "Priestertum der Bischöfe und Priester im Dienst des gemeinsamen Priestertums der Gläubigen, von dem es sich dem Wesen und nicht bloß dem Grade nach unterscheidet",
+    "pt": "sacerdócio dos bispos e dos presbíteros, ao serviço do sacerdócio comum dos fiéis, do qual difere essencialmente e não apenas em grau"
+   }
+  },
+  {
+   "id": "Q444",
+   "article": "Canone della Bibbia",
+   "head": "CCC 120",
+   "labels": {
+    "it": "canone biblico",
+    "en": "biblical canon",
+    "la": "canon Scripturae",
+    "es": "canon bíblico",
+    "fr": "canon biblique",
+    "de": "biblischer Kanon",
+    "pt": "cânon bíblico"
+   },
+   "descriptions": {
+    "it": "elenco completo dei libri sacri che la Chiesa ha riconosciuto per mezzo della Tradizione apostolica: 46 dell’Antico e 27 del Nuovo Testamento",
+    "en": "the complete list of the sacred books, discerned by the Church through the apostolic Tradition: 46 of the Old and 27 of the New Testament",
+    "la": "integer index librorum sacrorum quem Ecclesia per Traditionem apostolicam discrevit: 46 Veteris et 27 Novi Testamenti",
+    "es": "lista completa de los libros sagrados que la Iglesia ha discernido por medio de la Tradición apostólica: 46 del Antiguo y 27 del Nuevo Testamento",
+    "fr": "liste complète des livres saints que l’Église a discernée par la Tradition apostolique : 46 de l’Ancien et 27 du Nouveau Testament",
+    "de": "vollständiges Verzeichnis der heiligen Bücher, das die Kirche durch die apostolische Überlieferung erkannt hat: 46 des Alten und 27 des Neuen Testaments",
+    "pt": "lista completa dos livros sagrados que a Igreja discerniu por meio da Tradição apostólica: 46 do Antigo e 27 do Novo Testamento"
+   }
+  },
+  {
+   "id": "Q445",
+   "article": "Antico Testamento",
+   "head": "CCC 120-123",
+   "labels": {
+    "it": "Antico Testamento",
+    "en": "Old Testament",
+    "la": "Vetus Testamentum",
+    "es": "Antiguo Testamento",
+    "fr": "Ancien Testament",
+    "de": "Altes Testament",
+    "pt": "Antigo Testamento"
+   },
+   "descriptions": {
+    "it": "parte della Sacra Scrittura formata da 46 libri divinamente ispirati, che conservano un valore permanente perché l’Antica Alleanza non è mai stata revocata",
+    "en": "the part of Sacred Scripture formed by 46 divinely inspired books, which retain a permanent value, for the Old Covenant has never been revoked",
+    "la": "pars Sacrae Scripturae ex 46 libris divinitus inspiratis constans, qui valorem perpetuum retinent, quia Vetus Foedus numquam revocatum est",
+    "es": "parte de la Sagrada Escritura formada por 46 libros divinamente inspirados, que conservan un valor permanente porque la Antigua Alianza nunca ha sido revocada",
+    "fr": "partie de l’Écriture sainte formée de 46 livres divinement inspirés, qui gardent une valeur permanente car l’Ancienne Alliance n’a jamais été révoquée",
+    "de": "Teil der Heiligen Schrift aus 46 von Gott inspirierten Büchern, die bleibenden Wert behalten, denn der Alte Bund ist nie widerrufen worden",
+    "pt": "parte da Sagrada Escritura formada por 46 livros divinamente inspirados, que conservam valor permanente porque a Antiga Aliança nunca foi revogada"
+   }
+  },
+  {
+   "id": "Q446",
+   "article": "Nuovo Testamento",
+   "head": "CCC 124-127",
+   "labels": {
+    "it": "Nuovo Testamento",
+    "en": "New Testament",
+    "la": "Novum Testamentum",
+    "es": "Nuevo Testamento",
+    "fr": "Nouveau Testament",
+    "de": "Neues Testament",
+    "pt": "Novo Testamento"
+   },
+   "descriptions": {
+    "it": "parte della Sacra Scrittura formata da 27 libri, il cui oggetto centrale è Gesù Cristo: le sue opere, i suoi insegnamenti, la sua passione e glorificazione, e gli inizi della Chiesa",
+    "en": "the part of Sacred Scripture formed by 27 books, whose central object is Jesus Christ: his acts, teachings, Passion and glorification, and his Church’s beginnings",
+    "la": "pars Sacrae Scripturae ex 27 libris constans, quorum obiectum centrale est Iesus Christus: eius facta, doctrina, passio et glorificatio, atque Ecclesiae primordia",
+    "es": "parte de la Sagrada Escritura formada por 27 libros, cuyo objeto central es Jesucristo: sus obras, enseñanzas, pasión y glorificación, y los comienzos de la Iglesia",
+    "fr": "partie de l’Écriture sainte formée de 27 livres, dont l’objet central est Jésus-Christ : ses actes, ses enseignements, sa Passion et sa glorification, et les débuts de l’Église",
+    "de": "Teil der Heiligen Schrift aus 27 Büchern, deren zentraler Gegenstand Jesus Christus ist: seine Taten, Lehren, sein Leiden und seine Verherrlichung und die Anfänge der Kirche",
+    "pt": "parte da Sagrada Escritura formada por 27 livros, cujo objeto central é Jesus Cristo: as suas obras, ensinamentos, paixão e glorificação, e os inícios da Igreja"
+   }
+  },
+  {
+   "id": "Q447",
+   "article": "Libro dei Salmi",
+   "head": "CCC 2585-2589",
+   "labels": {
+    "it": "Libro dei Salmi",
+    "en": "Book of Psalms",
+    "la": "Liber Psalmorum",
+    "es": "Libro de los Salmos",
+    "fr": "Livre des Psaumes",
+    "de": "Buch der Psalmen",
+    "pt": "Livro dos Salmos"
+   },
+   "descriptions": {
+    "it": "libro dell’Antico Testamento che raccoglie i salmi in cinque libri; capolavoro della preghiera dell’Antico Testamento e preghiera della Chiesa",
+    "en": "book of the Old Testament collecting the psalms in five books; the masterwork of prayer in the Old Testament and the prayer of the Church",
+    "la": "liber Veteris Testamenti qui psalmos in quinque libros colligit; summum opus orationis Veteris Testamenti et oratio Ecclesiae",
+    "es": "libro del Antiguo Testamento que reúne los salmos en cinco libros; obra maestra de la oración del Antiguo Testamento y oración de la Iglesia",
+    "fr": "livre de l’Ancien Testament qui rassemble les psaumes en cinq livres ; chef-d’œuvre de la prière de l’Ancien Testament et prière de l’Église",
+    "de": "Buch des Alten Testaments, das die Psalmen in fünf Büchern sammelt; Meisterwerk des Gebets im Alten Testament und Gebet der Kirche",
+    "pt": "livro do Antigo Testamento que reúne os salmos em cinco livros; obra-prima da oração do Antigo Testamento e oração da Igreja"
+   }
+  },
+  {
+   "id": "Q448",
+   "article": "Protovangelo",
+   "head": "CCC 410-411",
+   "labels": {
+    "it": "protovangelo",
+    "en": "Protoevangelium",
+    "la": "protoevangelium",
+    "es": "protoevangelio",
+    "fr": "protévangile",
+    "de": "Protoevangelium",
+    "pt": "protoevangelho"
+   },
+   "descriptions": {
+    "it": "Gn 3,15: primo annuncio del Messia redentore, della lotta tra il serpente e la Donna e della vittoria finale di un discendente di lei",
+    "en": "Gen 3:15: the first announcement of the Messiah and Redeemer, of a battle between the serpent and the Woman, and of the final victory of a descendant of hers",
+    "la": "Gn 3,15: primum Messiae Redemptoris nuntium, pugnae inter serpentem et Mulierem et finalis victoriae ex eius progenie",
+    "es": "Gn 3,15: primer anuncio del Mesías redentor, de la lucha entre la serpiente y la Mujer y de la victoria final de un descendiente de ella",
+    "fr": "Gn 3,15 : première annonce du Messie rédempteur, du combat entre le serpent et la Femme et de la victoire finale d’un descendant de celle-ci",
+    "de": "Gen 3,15: erste Ankündigung des Messias und Erlösers, des Kampfes zwischen der Schlange und der Frau und des endgültigen Sieges eines ihrer Nachkommen",
+    "pt": "Gn 3,15: primeiro anúncio do Messias redentor, do combate entre a serpente e a Mulher e da vitória final de um descendente dela"
+   }
+  },
+  {
+   "id": "Q449",
+   "article": "Teofania",
+   "head": "CCC 707",
+   "labels": {
+    "it": "teofania",
+    "en": "theophany",
+    "la": "theophania",
+    "es": "teofanía",
+    "fr": "théophanie",
+    "de": "Theophanie",
+    "pt": "teofania"
+   },
+   "descriptions": {
+    "it": "manifestazione di Dio; le teofanie illuminano il cammino della promessa, dai patriarchi a Mosè e ai grandi profeti",
+    "en": "a manifestation of God; theophanies light up the way of the promise, from the patriarchs to Moses and the great prophets",
+    "la": "manifestatio Dei; theophaniae viam promissionis illuminant, a patriarchis ad Moysen et magnos prophetas",
+    "es": "manifestación de Dios; las teofanías iluminan el camino de la promesa, desde los patriarcas hasta Moisés y los grandes profetas",
+    "fr": "manifestation de Dieu ; les théophanies éclairent le chemin de la promesse, des patriarches à Moïse et aux grands prophètes",
+    "de": "Erscheinung Gottes; die Theophanien erhellen den Weg der Verheißung, von den Patriarchen bis zu Mose und den großen Propheten",
+    "pt": "manifestação de Deus; as teofanias iluminam o caminho da promessa, desde os patriarcas até Moisés e aos grandes profetas"
+   }
+  },
+  {
+   "id": "Q450",
+   "article": "Nascita di Gesù",
+   "head": "CCC 525-526",
+   "labels": {
+    "it": "nascita di Gesù",
+    "en": "Nativity of Jesus",
+    "la": "Nativitas Iesu",
+    "es": "Natividad de Jesús",
+    "fr": "Nativité de Jésus",
+    "de": "Geburt Jesu",
+    "pt": "Natividade de Jesus"
+   },
+   "descriptions": {
+    "it": "nascita di Gesù a Betlemme, in una povera stalla; i pastori ne furono i primi testimoni",
+    "en": "the birth of Jesus at Bethlehem, in a humble stable; shepherds were its first witnesses",
+    "la": "nativitas Iesu in Bethlehem, in humili stabulo; pastores primi eius testes fuerunt",
+    "es": "nacimiento de Jesús en Belén, en un humilde establo; los pastores fueron sus primeros testigos",
+    "fr": "naissance de Jésus à Bethléem, dans une humble étable ; les bergers en furent les premiers témoins",
+    "de": "die Geburt Jesu in Betlehem in einem armen Stall; Hirten waren ihre ersten Zeugen",
+    "pt": "nascimento de Jesus em Belém, num pobre estábulo; os pastores foram as suas primeiras testemunhas"
+   }
+  },
+  {
+   "id": "Q451",
+   "article": "Battesimo di Gesù",
+   "head": "CCC 535-537",
+   "labels": {
+    "it": "battesimo di Gesù",
+    "en": "Baptism of Jesus",
+    "la": "Baptismus Iesu",
+    "es": "Bautismo de Jesús",
+    "fr": "Baptême de Jésus",
+    "de": "Taufe Jesu",
+    "pt": "Batismo de Jesus"
+   },
+   "descriptions": {
+    "it": "inizio della vita pubblica di Gesù: battezzato da Giovanni nel Giordano, lo Spirito scende su di lui e il Padre lo proclama suo Figlio prediletto",
+    "en": "the beginning of Jesus’ public life: baptized by John in the Jordan, the Spirit descends on him and the Father proclaims him his beloved Son",
+    "la": "initium vitae publicae Iesu: a Ioanne in Iordane baptizato, Spiritus super eum descendit et Pater eum Filium suum dilectum proclamat",
+    "es": "comienzo de la vida pública de Jesús: bautizado por Juan en el Jordán, el Espíritu desciende sobre él y el Padre lo proclama su Hijo amado",
+    "fr": "début de la vie publique de Jésus : baptisé par Jean dans le Jourdain, l’Esprit descend sur lui et le Père le proclame son Fils bien-aimé",
+    "de": "Beginn des öffentlichen Lebens Jesu: von Johannes im Jordan getauft, kommt der Geist auf ihn herab, und der Vater erklärt ihn zu seinem geliebten Sohn",
+    "pt": "início da vida pública de Jesus: batizado por João no Jordão, o Espírito desce sobre ele e o Pai proclama-o seu Filho amado"
+   }
+  },
+  {
+   "id": "Q452",
+   "article": "Tentazioni di Gesù",
+   "head": "CCC 538-540",
+   "labels": {
+    "it": "tentazioni di Gesù",
+    "en": "temptations of Jesus",
+    "la": "tentationes Iesu",
+    "es": "tentaciones de Jesús",
+    "fr": "tentations de Jésus",
+    "de": "Versuchung Jesu",
+    "pt": "tentações de Jesus"
+   },
+   "descriptions": {
+    "it": "tempo di Gesù nel deserto dopo il battesimo, al termine del quale Satana lo tenta tre volte; Gesù vince il tentatore",
+    "en": "Jesus’ time in the desert after his baptism, at the end of which Satan tempts him three times; Jesus vanquishes the tempter",
+    "la": "tempus Iesu in deserto post baptismum, quo exacto Satanas eum ter tentat; Iesus tentatorem vincit",
+    "es": "tiempo de Jesús en el desierto después del bautismo, al final del cual Satanás lo tienta tres veces; Jesús vence al tentador",
+    "fr": "temps de Jésus au désert après son baptême, au terme duquel Satan le tente trois fois ; Jésus est vainqueur du tentateur",
+    "de": "die Zeit Jesu in der Wüste nach seiner Taufe, an deren Ende Satan ihn dreimal versucht; Jesus besiegt den Versucher",
+    "pt": "tempo de Jesus no deserto depois do batismo, no fim do qual Satanás o tenta três vezes; Jesus vence o tentador"
+   }
+  },
+  {
+   "id": "Q453",
+   "article": "Trasfigurazione di Gesù",
+   "head": "CCC 554-556",
+   "labels": {
+    "it": "trasfigurazione di Gesù",
+    "en": "Transfiguration of Jesus",
+    "la": "Transfiguratio Domini",
+    "es": "Transfiguración de Jesús",
+    "fr": "Transfiguration de Jésus",
+    "de": "Verklärung Jesu",
+    "pt": "Transfiguração de Jesus"
+   },
+   "descriptions": {
+    "it": "manifestazione della gloria divina di Gesù su un alto monte, davanti a Pietro, Giacomo e Giovanni, con Mosè ed Elia",
+    "en": "the manifestation of Jesus’ divine glory on a high mountain, before Peter, James and John, with Moses and Elijah",
+    "la": "manifestatio gloriae divinae Iesu in monte excelso, coram Petro, Iacobo et Ioanne, cum Moyse et Elia",
+    "es": "manifestación de la gloria divina de Jesús en un monte alto, ante Pedro, Santiago y Juan, con Moisés y Elías",
+    "fr": "manifestation de la gloire divine de Jésus sur une haute montagne, devant Pierre, Jacques et Jean, avec Moïse et Élie",
+    "de": "Offenbarung der göttlichen Herrlichkeit Jesu auf einem hohen Berg vor Petrus, Jakobus und Johannes, mit Mose und Elija",
+    "pt": "manifestação da glória divina de Jesus num alto monte, diante de Pedro, Tiago e João, com Moisés e Elias"
+   }
+  },
+  {
+   "id": "Q454",
+   "article": "Processo di Gesù",
+   "head": "CCC 595-598",
+   "labels": {
+    "it": "processo di Gesù",
+    "en": "trial of Jesus",
+    "la": "processus Iesu",
+    "es": "proceso de Jesús",
+    "fr": "procès de Jésus",
+    "de": "Prozess Jesu",
+    "pt": "processo de Jesus"
+   },
+   "descriptions": {
+    "it": "giudizio di Gesù davanti al sinedrio e a Pilato; la responsabilità della sua morte non si può attribuire agli Ebrei collettivamente",
+    "en": "Jesus’ trial before the Sanhedrin and Pilate; responsibility for his death cannot be attributed to the Jews collectively",
+    "la": "iudicium Iesu coram synedrio et Pilato; culpa mortis eius Iudaeis universis attribui non potest",
+    "es": "juicio de Jesús ante el sanedrín y Pilato; la responsabilidad de su muerte no puede atribuirse a los judíos colectivamente",
+    "fr": "jugement de Jésus devant le sanhédrin et Pilate ; la responsabilité de sa mort ne peut être imputée aux Juifs collectivement",
+    "de": "das Verfahren gegen Jesus vor dem Hohen Rat und Pilatus; die Verantwortung für seinen Tod kann nicht den Juden insgesamt angelastet werden",
+    "pt": "julgamento de Jesus perante o sinédrio e Pilatos; a responsabilidade da sua morte não pode ser atribuída aos judeus coletivamente"
+   }
+  },
+  {
+   "id": "Q455",
+   "article": "Tempio di Gerusalemme",
+   "head": "CCC 583-586",
+   "labels": {
+    "it": "Tempio di Gerusalemme",
+    "en": "Temple in Jerusalem",
+    "la": "Templum Hierosolymitanum",
+    "es": "Templo de Jerusalén",
+    "fr": "Temple de Jérusalem",
+    "de": "Jerusalemer Tempel",
+    "pt": "Templo de Jerusalém"
+   },
+   "descriptions": {
+    "it": "santuario del culto d’Israele a Gerusalemme; Gesù lo rispettò profondamente, ne annunciò la distruzione e si identificò con esso",
+    "en": "the sanctuary of Israel’s worship in Jerusalem; Jesus deeply respected it, foretold its destruction and identified himself with it",
+    "la": "sanctuarium cultus Israel in Ierusalem; Iesus illud summe reveritus est, eius destructionem praedixit et se cum eo identificavit",
+    "es": "santuario del culto de Israel en Jerusalén; Jesús lo respetó profundamente, anunció su destrucción y se identificó con él",
+    "fr": "sanctuaire du culte d’Israël à Jérusalem ; Jésus l’a profondément respecté, en a annoncé la destruction et s’est identifié à lui",
+    "de": "das Heiligtum des Gottesdienstes Israels in Jerusalem; Jesus achtete ihn zutiefst, sagte seine Zerstörung voraus und identifizierte sich mit ihm",
+    "pt": "santuário do culto de Israel em Jerusalém; Jesus respeitou-o profundamente, anunciou a sua destruição e identificou-se com ele"
+   }
+  },
+  {
+   "id": "Q456",
+   "article": "Sepolcro vuoto",
+   "head": "CCC 640",
+   "labels": {
+    "it": "sepolcro vuoto",
+    "en": "empty tomb",
+    "la": "sepulcrum vacuum",
+    "es": "sepulcro vacío",
+    "fr": "tombeau vide",
+    "de": "leeres Grab",
+    "pt": "sepulcro vazio"
+   },
+   "descriptions": {
+    "it": "primo elemento degli eventi pasquali: non è di per sé una prova diretta della risurrezione, ma è per tutti un segno essenziale",
+    "en": "the first element of the Easter events: not in itself a direct proof of the Resurrection, but an essential sign for all",
+    "la": "primum elementum eventuum paschalium: per se non est directum resurrectionis argumentum, sed omnibus signum essentiale",
+    "es": "primer elemento de los acontecimientos pascuales: no es en sí una prueba directa de la resurrección, pero es para todos un signo esencial",
+    "fr": "premier élément des événements pascals : il n’est pas en soi une preuve directe de la résurrection, mais il est pour tous un signe essentiel",
+    "de": "erstes Element der österlichen Ereignisse: an sich kein direkter Beweis der Auferstehung, aber für alle ein wesentliches Zeichen",
+    "pt": "primeiro elemento dos acontecimentos pascais: não é em si uma prova direta da ressurreição, mas é para todos um sinal essencial"
+   }
+  },
+  {
+   "id": "Q457",
+   "article": "Anticristo",
+   "head": "CCC 675-676",
+   "labels": {
+    "it": "Anticristo",
+    "en": "Antichrist",
+    "la": "Antichristus",
+    "es": "Anticristo",
+    "fr": "Antéchrist",
+    "de": "Antichrist",
+    "pt": "Anticristo"
+   },
+   "descriptions": {
+    "it": "suprema impostura religiosa prima della venuta di Cristo: uno pseudo-messianismo in cui l’uomo glorifica sé stesso al posto di Dio",
+    "en": "the supreme religious deception before Christ’s coming: a pseudo-messianism by which man glorifies himself in place of God",
+    "la": "suprema deceptio religiosa ante adventum Christi: pseudomessianismus quo homo se ipsum loco Dei glorificat",
+    "es": "suprema impostura religiosa antes de la venida de Cristo: un pseudomesianismo en el que el hombre se glorifica a sí mismo en lugar de Dios",
+    "fr": "suprême imposture religieuse avant la venue du Christ : un pseudo-messianisme où l’homme se glorifie lui-même à la place de Dieu",
+    "de": "der höchste religiöse Betrug vor dem Kommen Christi: ein Pseudomessianismus, in dem der Mensch sich selbst an Gottes Stelle verherrlicht",
+    "pt": "suprema impostura religiosa antes da vinda de Cristo: um pseudomessianismo em que o homem se glorifica a si mesmo em lugar de Deus"
+   }
+  },
+  {
+   "id": "Q458",
+   "article": "Morte",
+   "head": "CCC 1005-1014; GS 18; ST I-II q.85 a.6",
+   "labels": {
+    "it": "morte",
+    "en": "death",
+    "la": "mors",
+    "es": "muerte",
+    "fr": "mort",
+    "de": "Tod",
+    "pt": "morte"
+   },
+   "descriptions": {
+    "it": "separazione dell’anima dal corpo, che conclude la vita terrena; naturale per la materia del corpo, entrò nel mondo come conseguenza del peccato; vinta da Cristo, per chi crede è passaggio alla vita eterna",
+    "en": "separation of the soul from the body, ending earthly life; natural as to the body’s matter, it entered the world as a consequence of sin; conquered by Christ, for the believer it is a passage to eternal life",
+    "la": "separatio animae a corpore, quae vitam terrestrem concludit; ratione materiae corporis naturalis, propter peccatum in mundum intravit; a Christo devicta, credenti transitus est ad vitam aeternam",
+    "es": "separación del alma y del cuerpo, que concluye la vida terrena; natural por la materia del cuerpo, entró en el mundo como consecuencia del pecado; vencida por Cristo, para el creyente es paso a la vida eterna",
+    "fr": "séparation de l’âme et du corps, qui achève la vie terrestre ; naturelle quant à la matière du corps, elle est entrée dans le monde par le péché ; vaincue par le Christ, elle est pour le croyant passage à la vie éternelle",
+    "de": "Trennung der Seele vom Leib, die das irdische Leben beendet; von der Materie des Leibes her natürlich, kam sie als Folge der Sünde in die Welt; von Christus besiegt, ist sie für den Glaubenden Übergang zum ewigen Leben",
+    "pt": "separação da alma e do corpo, que conclui a vida terrena; natural pela matéria do corpo, entrou no mundo como consequência do pecado; vencida por Cristo, para o crente é passagem para a vida eterna"
+   }
+  },
+  {
+   "id": "Q459",
+   "article": "Amen",
+   "head": "CCC 1061-1065",
+   "labels": {
+    "it": "Amen",
+    "en": "Amen",
+    "la": "Amen",
+    "es": "Amén",
+    "fr": "Amen",
+    "de": "Amen",
+    "pt": "Amém"
+   },
+   "descriptions": {
+    "it": "parola ebraica della stessa radice di «credere», che esprime la fedeltà di Dio e la fiducia in lui; conclude il Credo",
+    "en": "a Hebrew word from the same root as “believe”, expressing God’s faithfulness and our trust in him; it concludes the Creed",
+    "la": "verbum hebraicum ex eadem radice ac «credere», quod fidelitatem Dei et fiduciam in eum exprimit; Symbolum concludit",
+    "es": "palabra hebrea de la misma raíz que «creer», que expresa la fidelidad de Dios y la confianza en él; concluye el Credo",
+    "fr": "mot hébreu de la même racine que « croire », qui exprime la fidélité de Dieu et la confiance en lui ; il conclut le Credo",
+    "de": "hebräisches Wort von derselben Wurzel wie „glauben“, das die Treue Gottes und das Vertrauen auf ihn ausdrückt; es schließt das Glaubensbekenntnis ab",
+    "pt": "palavra hebraica da mesma raiz que «crer», que exprime a fidelidade de Deus e a confiança nele; conclui o Credo"
+   }
+  },
+  {
+   "id": "Q460",
+   "article": null,
+   "head": "CCC 403, 1861",
+   "labels": {
+    "it": "morte spirituale",
+    "en": "spiritual death",
+    "la": "mors spiritualis",
+    "es": "muerte espiritual",
+    "fr": "mort spirituelle",
+    "de": "geistlicher Tod",
+    "pt": "morte espiritual"
+   },
+   "descriptions": {
+    "it": "privazione della vita della grazia nell’anima, per il peccato originale o mortale; se non è redenta dal pentimento e dal perdono di Dio, conduce alla morte eterna dell’inferno",
+    "en": "the privation of the life of grace in the soul, through original or mortal sin; unless redeemed by repentance and God’s forgiveness, it leads to the eternal death of hell",
+    "la": "privatio vitae gratiae in anima, per peccatum originale vel mortale; nisi paenitentia et venia Dei redimatur, ad mortem aeternam inferni ducit",
+    "es": "privación de la vida de la gracia en el alma, por el pecado original o mortal; si no es redimida por el arrepentimiento y el perdón de Dios, conduce a la muerte eterna del infierno",
+    "fr": "privation de la vie de la grâce dans l’âme, par le péché originel ou mortel ; si elle n’est pas rachetée par le repentir et le pardon de Dieu, elle conduit à la mort éternelle de l’enfer",
+    "de": "Verlust des Gnadenlebens in der Seele durch die Erbsünde oder eine Todsünde; wird er nicht durch Reue und Gottes Vergebung aufgehoben, führt er zum ewigen Tod der Hölle",
+    "pt": "privação da vida da graça na alma, pelo pecado original ou mortal; se não for redimida pelo arrependimento e pelo perdão de Deus, conduz à morte eterna do inferno"
+   }
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q636",
+   "article": null,
+   "labels": {
+    "it": "presentazione di Gesù al Tempio",
+    "en": "presentation of Jesus in the Temple",
+    "la": "praesentatio Iesu in Templo",
+    "es": "presentación de Jesús en el Templo",
+    "fr": "présentation de Jésus au Temple",
+    "de": "Darstellung Jesu im Tempel",
+    "pt": "apresentação de Jesus no Templo"
+   },
+   "descriptions": {
+    "it": "Maria e Giuseppe presentano al Signore nel Tempio Gesù, il primogenito che gli appartiene (Es 13,2), nel tempo della purificazione di Maria (Lv 12); Simeone e Anna lo riconoscono come il Salvatore atteso",
+    "en": "Mary and Joseph present Jesus to the Lord in the Temple, the firstborn who belongs to him (Ex 13:2), at the time of Mary’s purification (Lev 12); Simeon and Anna recognize him as the awaited Saviour",
+    "la": "Maria et Ioseph Iesum, primogenitum qui Domino pertinet (Ex 13,2), in Templo Domino sistunt, tempore purificationis Mariae (Lv 12); Simeon et Anna eum Salvatorem exspectatum agnoscunt",
+    "es": "María y José presentan al Señor en el Templo a Jesús, el primogénito que le pertenece (Ex 13,2), en el tiempo de la purificación de María (Lv 12); Simeón y Ana lo reconocen como el Salvador esperado",
+    "fr": "Marie et Joseph présentent au Seigneur dans le Temple Jésus, le premier-né qui lui appartient (Ex 13,2), au temps de la purification de Marie (Lv 12) ; Siméon et Anne le reconnaissent comme le Sauveur attendu",
+    "de": "Maria und Josef bringen Jesus, den Erstgeborenen, der dem Herrn gehört (Ex 13,2), zur Zeit der Reinigung Marias (Lev 12) in den Tempel; Simeon und Hanna erkennen in ihm den erwarteten Retter",
+    "pt": "Maria e José apresentam ao Senhor no Templo Jesus, o primogénito que lhe pertence (Ex 13,2), no tempo da purificação de Maria (Lv 12); Simeão e Ana reconhecem-no como o Salvador esperado"
+   }
+  }
+ ],
+ "redescribe": {
+  "Q547": {
+   "it": "giorno penitenziale che apre la Quaresima: si osserva ovunque il digiuno e si impongono le ceneri",
+   "en": "the penitential day that opens Lent: a fast is kept everywhere and ashes are distributed",
+   "la": "dies paenitentialis quo Quadragesima aperitur: ubique ieiunium servatur et cineres imponuntur",
+   "es": "día penitencial que abre la Cuaresma: se observa en todas partes el ayuno y se imponen las cenizas",
+   "fr": "jour pénitentiel qui ouvre le Carême : on observe partout le jeûne et l’on impose les cendres",
+   "de": "Bußtag, mit dem die Fastenzeit beginnt: überall wird gefastet und die Asche aufgelegt",
+   "pt": "dia penitencial que abre a Quaresma: observa-se em toda a parte o jejum e impõem-se as cinzas"
+  },
+  "Q565": {
+   "it": "giorno del 2 novembre in cui la Chiesa commemora tutti i fedeli defunti e prega perché, purificati, riposino in pace e giungano presto alla pienezza della gloria",
+   "en": "the day, 2 November, on which the Church commemorates all the faithful departed and prays that, purified, they may rest in peace and soon reach the fullness of glory",
+   "la": "dies 2 novembris quo Ecclesia omnium fidelium defunctorum memoriam agit et orat ut, purificati, in pace requiescant et mox ad plenitudinem gloriae perveniant",
+   "es": "día del 2 de noviembre en que la Iglesia conmemora a todos los fieles difuntos y ora para que, purificados, descansen en paz y lleguen pronto a la plenitud de la gloria",
+   "fr": "jour du 2 novembre où l’Église fait mémoire de tous les fidèles défunts et prie pour que, purifiés, ils reposent en paix et parviennent bientôt à la plénitude de la gloire",
+   "de": "Tag am 2. November, an dem die Kirche aller verstorbenen Gläubigen gedenkt und betet, dass sie, geläutert, in Frieden ruhen und bald zur Fülle der Herrlichkeit gelangen",
+   "pt": "dia 2 de novembro em que a Igreja comemora todos os fiéis defuntos e reza para que, purificados, descansem em paz e cheguem em breve à plenitude da glória"
+  }
+ }
+}

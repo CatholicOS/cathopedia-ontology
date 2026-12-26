@@ -1,0 +1,466 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q325",
+   "article": null,
+   "head": "no article · Optatam totius 16",
+   "labels": {
+    "it": "teologia biblica",
+    "en": "biblical theology",
+    "la": "theologia biblica",
+    "es": "teología bíblica",
+    "fr": "théologie biblique",
+    "de": "biblische Theologie",
+    "pt": "teologia bíblica"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che studia i grandi temi della Rivelazione come li presenta la Sacra Scrittura, che deve essere come l’anima di tutta la teologia",
+    "en": "theological discipline that studies the great themes of Revelation as Sacred Scripture presents them, Scripture being as it were the soul of all theology",
+    "la": "disciplina theologica quae praecipua revelationis themata considerat prout Sacra Scriptura ea exhibet, quae veluti anima totius theologiae esse debet",
+    "es": "disciplina teológica que estudia los grandes temas de la Revelación tal como los presenta la Sagrada Escritura, que debe ser como el alma de toda la teología",
+    "fr": "discipline théologique qui étudie les grands thèmes de la Révélation tels que les présente l’Écriture sainte, qui doit être comme l’âme de toute la théologie",
+    "de": "theologische Disziplin, die die großen Themen der Offenbarung so untersucht, wie die Heilige Schrift sie darlegt, die gleichsam die Seele aller Theologie sein soll",
+    "pt": "disciplina teológica que estuda os grandes temas da Revelação tal como os apresenta a Sagrada Escritura, que deve ser como a alma de toda a teologia"
+   }
+  },
+  {
+   "id": "Q326",
+   "article": null,
+   "head": "no article · the category; Optatam totius 16",
+   "labels": {
+    "it": "ecclesiologia",
+    "en": "ecclesiology",
+    "la": "ecclesiologia",
+    "es": "eclesiología",
+    "fr": "ecclésiologie",
+    "de": "Ekklesiologie",
+    "pt": "eclesiologia"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che studia il mistero della Chiesa: la sua origine, la sua natura, le sue proprietà e la sua missione",
+    "en": "theological discipline that studies the mystery of the Church: her origin, nature, properties and mission",
+    "la": "disciplina theologica quae mysterium Ecclesiae considerat: eius originem, naturam, proprietates et missionem",
+    "es": "disciplina teológica que estudia el misterio de la Iglesia: su origen, su naturaleza, sus propiedades y su misión",
+    "fr": "discipline théologique qui étudie le mystère de l’Église : son origine, sa nature, ses propriétés et sa mission",
+    "de": "theologische Disziplin, die das Geheimnis der Kirche untersucht: ihren Ursprung, ihr Wesen, ihre Eigenschaften und ihre Sendung",
+    "pt": "disciplina teológica que estuda o mistério da Igreja: a sua origem, a sua natureza, as suas propriedades e a sua missão"
+   }
+  },
+  {
+   "id": "Q327",
+   "article": null,
+   "head": "no article · Optatam totius 16; Veritatis gaudium, Norme applicative, art. 55",
+   "labels": {
+    "it": "teologia morale",
+    "en": "moral theology",
+    "la": "theologia moralis",
+    "es": "teología moral",
+    "fr": "théologie morale",
+    "de": "Moraltheologie",
+    "pt": "teologia moral"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che, nutrita della Sacra Scrittura, illustra la grandezza della vocazione dei fedeli in Cristo e il loro obbligo di portare frutto nella carità",
+    "en": "theological discipline that, nourished by Sacred Scripture, shows the nobility of the faithful’s vocation in Christ and their obligation to bear fruit in charity",
+    "la": "disciplina theologica quae, Sacrae Scripturae doctrina nutrita, celsitudinem vocationis fidelium in Christo eorumque obligationem fructum in caritate ferendi illustrat",
+    "es": "disciplina teológica que, nutrida de la Sagrada Escritura, muestra la grandeza de la vocación de los fieles en Cristo y su obligación de dar fruto en la caridad",
+    "fr": "discipline théologique qui, nourrie de l’Écriture sainte, met en lumière la grandeur de la vocation des fidèles dans le Christ et leur devoir de porter du fruit dans la charité",
+    "de": "theologische Disziplin, die, von der Heiligen Schrift genährt, die Erhabenheit der Berufung der Gläubigen in Christus und ihre Pflicht, in der Liebe Frucht zu bringen, darlegt",
+    "pt": "disciplina teológica que, alimentada pela Sagrada Escritura, mostra a grandeza da vocação dos fiéis em Cristo e o seu dever de dar fruto na caridade"
+   }
+  },
+  {
+   "id": "Q328",
+   "article": null,
+   "head": "no article · the category",
+   "labels": {
+    "it": "teologia morale fondamentale",
+    "en": "fundamental moral theology",
+    "la": "theologia moralis fundamentalis",
+    "es": "teología moral fundamental",
+    "fr": "théologie morale fondamentale",
+    "de": "Fundamentalmoral",
+    "pt": "teologia moral fundamental"
+   },
+   "descriptions": {
+    "it": "parte della teologia morale che studia i principi generali dell’agire cristiano: il fine ultimo, la libertà, la legge, la coscienza, il peccato e la virtù",
+    "en": "part of moral theology that studies the general principles of Christian action: the last end, freedom, law, conscience, sin and virtue",
+    "la": "pars theologiae moralis quae principia generalia actionis christianae considerat: finem ultimum, libertatem, legem, conscientiam, peccatum et virtutem",
+    "es": "parte de la teología moral que estudia los principios generales del obrar cristiano: el fin último, la libertad, la ley, la conciencia, el pecado y la virtud",
+    "fr": "partie de la théologie morale qui étudie les principes généraux de l’agir chrétien : la fin dernière, la liberté, la loi, la conscience, le péché et la vertu",
+    "de": "Teil der Moraltheologie, der die allgemeinen Prinzipien des christlichen Handelns untersucht: letztes Ziel, Freiheit, Gesetz, Gewissen, Sünde und Tugend",
+    "pt": "parte da teologia moral que estuda os princípios gerais do agir cristão: o fim último, a liberdade, a lei, a consciência, o pecado e a virtude"
+   }
+  },
+  {
+   "id": "Q329",
+   "article": null,
+   "head": "no article · Veritatis gaudium, Norme applicative, art. 55 (\"la Liturgia\")",
+   "labels": {
+    "it": "teologia liturgica",
+    "en": "liturgical theology",
+    "la": "theologia liturgica",
+    "es": "teología litúrgica",
+    "fr": "théologie liturgique",
+    "de": "Liturgiewissenschaft",
+    "pt": "teologia litúrgica"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che studia la liturgia, esercizio dell’ufficio sacerdotale di Gesù Cristo, nei suoi aspetti teologici, storici, spirituali e pastorali",
+    "en": "theological discipline that studies the liturgy, the exercise of the priestly office of Jesus Christ, in its theological, historical, spiritual and pastoral aspects",
+    "la": "disciplina theologica quae liturgiam, exercitium sacerdotalis muneris Iesu Christi, sub respectu theologico, historico, spirituali et pastorali considerat",
+    "es": "disciplina teológica que estudia la liturgia, ejercicio del oficio sacerdotal de Jesucristo, en sus aspectos teológicos, históricos, espirituales y pastorales",
+    "fr": "discipline théologique qui étudie la liturgie, exercice de la fonction sacerdotale de Jésus-Christ, dans ses aspects théologiques, historiques, spirituels et pastoraux",
+    "de": "theologische Disziplin, die die Liturgie, den Vollzug des Priesteramtes Jesu Christi, unter theologischem, geschichtlichem, spirituellem und pastoralem Gesichtspunkt untersucht",
+    "pt": "disciplina teológica que estuda a liturgia, exercício do múnus sacerdotal de Jesus Cristo, nos seus aspetos teológicos, históricos, espirituais e pastorais"
+   }
+  },
+  {
+   "id": "Q330",
+   "article": null,
+   "head": "no article · CCC 491, 495, 499, 966",
+   "labels": {
+    "it": "dogmi mariani",
+    "en": "Marian dogmas",
+    "la": "dogmata Mariana",
+    "es": "dogmas marianos",
+    "fr": "dogmes mariaux",
+    "de": "Mariendogmen",
+    "pt": "dogmas marianos"
+   },
+   "descriptions": {
+    "it": "le verità definite riguardanti la Beata Vergine Maria: la maternità divina, la verginità perpetua, l’Immacolata Concezione e l’Assunzione",
+    "en": "the defined truths concerning the Blessed Virgin Mary: her divine motherhood, perpetual virginity, Immaculate Conception and Assumption",
+    "la": "veritates definitae de Beata Maria Virgine: divina maternitas, perpetua virginitas, Immaculata Conceptio et Assumptio",
+    "es": "las verdades definidas acerca de la Bienaventurada Virgen María: la maternidad divina, la virginidad perpetua, la Inmaculada Concepción y la Asunción",
+    "fr": "les vérités définies concernant la bienheureuse Vierge Marie : la maternité divine, la virginité perpétuelle, l’Immaculée Conception et l’Assomption",
+    "de": "die definierten Wahrheiten über die selige Jungfrau Maria: göttliche Mutterschaft, immerwährende Jungfräulichkeit, Unbefleckte Empfängnis und Aufnahme in den Himmel",
+    "pt": "as verdades definidas acerca da Bem-aventurada Virgem Maria: a maternidade divina, a virgindade perpétua, a Imaculada Conceição e a Assunção"
+   }
+  },
+  {
+   "id": "Q331",
+   "article": null,
+   "head": "no article · Summa I, q. 13, a. 4",
+   "labels": {
+    "it": "attributi di Dio",
+    "en": "attributes of God",
+    "la": "attributa Dei",
+    "es": "atributos de Dios",
+    "fr": "attributs de Dieu",
+    "de": "Eigenschaften Gottes",
+    "pt": "atributos de Deus"
+   },
+   "descriptions": {
+    "it": "perfezioni di Dio, realmente identiche alla sua essenza semplice, che conosciamo e nominiamo in modo distinto a partire dalle creature",
+    "en": "perfections of God, really identical with his simple essence, which we know and name distinctly starting from creatures",
+    "la": "perfectiones Dei, cum eius simplici essentia re idem, quas ex creaturis distincte cognoscimus et nominamus",
+    "es": "perfecciones de Dios, realmente idénticas a su esencia simple, que conocemos y nombramos de modo distinto a partir de las criaturas",
+    "fr": "perfections de Dieu, réellement identiques à son essence simple, que nous connaissons et nommons de façon distincte à partir des créatures",
+    "de": "Vollkommenheiten Gottes, mit seinem einfachen Wesen real identisch, die wir von den Geschöpfen her unterschieden erkennen und benennen",
+    "pt": "perfeições de Deus, realmente idênticas à sua essência simples, que conhecemos e nomeamos de modo distinto a partir das criaturas"
+   }
+  },
+  {
+   "id": "Q332",
+   "article": null,
+   "cat": "Categoria:Teologia biblica",
+   "labels": {
+    "it": "Categoria:Teologia biblica",
+    "en": "Categoria:Teologia biblica",
+    "la": "Categoria:Teologia biblica",
+    "es": "Categoria:Teologia biblica",
+    "fr": "Categoria:Teologia biblica",
+    "de": "Categoria:Teologia biblica",
+    "pt": "Categoria:Teologia biblica"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q325"
+    ]
+   ]
+  },
+  {
+   "id": "Q333",
+   "article": null,
+   "cat": "Categoria:Ecclesiologia",
+   "labels": {
+    "it": "Categoria:Ecclesiologia",
+    "en": "Categoria:Ecclesiologia",
+    "la": "Categoria:Ecclesiologia",
+    "es": "Categoria:Ecclesiologia",
+    "fr": "Categoria:Ecclesiologia",
+    "de": "Categoria:Ecclesiologia",
+    "pt": "Categoria:Ecclesiologia"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q326"
+    ]
+   ]
+  },
+  {
+   "id": "Q334",
+   "article": null,
+   "cat": "Categoria:Teologia morale",
+   "labels": {
+    "it": "Categoria:Teologia morale",
+    "en": "Categoria:Teologia morale",
+    "la": "Categoria:Teologia morale",
+    "es": "Categoria:Teologia morale",
+    "fr": "Categoria:Teologia morale",
+    "de": "Categoria:Teologia morale",
+    "pt": "Categoria:Teologia morale"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q327"
+    ]
+   ]
+  },
+  {
+   "id": "Q335",
+   "article": null,
+   "cat": "Categoria:Teologia morale fondamentale",
+   "labels": {
+    "it": "Categoria:Teologia morale fondamentale",
+    "en": "Categoria:Teologia morale fondamentale",
+    "la": "Categoria:Teologia morale fondamentale",
+    "es": "Categoria:Teologia morale fondamentale",
+    "fr": "Categoria:Teologia morale fondamentale",
+    "de": "Categoria:Teologia morale fondamentale",
+    "pt": "Categoria:Teologia morale fondamentale"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q328"
+    ]
+   ]
+  },
+  {
+   "id": "Q336",
+   "article": null,
+   "cat": "Categoria:Teologia liturgica",
+   "labels": {
+    "it": "Categoria:Teologia liturgica",
+    "en": "Categoria:Teologia liturgica",
+    "la": "Categoria:Teologia liturgica",
+    "es": "Categoria:Teologia liturgica",
+    "fr": "Categoria:Teologia liturgica",
+    "de": "Categoria:Teologia liturgica",
+    "pt": "Categoria:Teologia liturgica"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q329"
+    ]
+   ]
+  },
+  {
+   "id": "Q337",
+   "article": null,
+   "cat": "Categoria:Dogmi mariani",
+   "labels": {
+    "it": "Categoria:Dogmi mariani",
+    "en": "Categoria:Dogmi mariani",
+    "la": "Categoria:Dogmi mariani",
+    "es": "Categoria:Dogmi mariani",
+    "fr": "Categoria:Dogmi mariani",
+    "de": "Categoria:Dogmi mariani",
+    "pt": "Categoria:Dogmi mariani"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q330"
+    ]
+   ]
+  },
+  {
+   "id": "Q338",
+   "article": null,
+   "cat": "Categoria:Attributi di Dio",
+   "labels": {
+    "it": "Categoria:Attributi di Dio",
+    "en": "Categoria:Attributi di Dio",
+    "la": "Categoria:Attributi di Dio",
+    "es": "Categoria:Attributi di Dio",
+    "fr": "Categoria:Attributi di Dio",
+    "de": "Categoria:Attributi di Dio",
+    "pt": "Categoria:Attributi di Dio"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q331"
+    ]
+   ]
+  },
+  {
+   "id": "Q339",
+   "article": null,
+   "cat": "Categoria:Credo",
+   "labels": {
+    "it": "Categoria:Credo",
+    "en": "Categoria:Credo",
+    "la": "Categoria:Credo",
+    "es": "Categoria:Credo",
+    "fr": "Categoria:Credo",
+    "de": "Categoria:Credo",
+    "pt": "Categoria:Credo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q59"
+    ]
+   ]
+  },
+  {
+   "id": "Q340",
+   "article": null,
+   "cat": "Categoria:Simboli di fede",
+   "labels": {
+    "it": "Categoria:Simboli di fede",
+    "en": "Categoria:Simboli di fede",
+    "la": "Categoria:Simboli di fede",
+    "es": "Categoria:Simboli di fede",
+    "fr": "Categoria:Simboli di fede",
+    "de": "Categoria:Simboli di fede",
+    "pt": "Categoria:Simboli di fede"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P54",
+    [
+     "Q82"
+    ]
+   ]
+  },
+  {
+   "id": "Q341",
+   "article": null,
+   "cat": "Categoria:Eresie",
+   "labels": {
+    "it": "Categoria:Eresie",
+    "en": "Categoria:Eresie",
+    "la": "Categoria:Eresie",
+    "es": "Categoria:Eresie",
+    "fr": "Categoria:Eresie",
+    "de": "Categoria:Eresie",
+    "pt": "Categoria:Eresie"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P54",
+    [
+     "Q150",
+     "Q151"
+    ]
+   ]
+  }
+ ]
+}

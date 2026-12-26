@@ -1,0 +1,1 @@
+{"@metadata":{"authors":["CRMEDR"]},"ontologyrules-desc":"Refuses edits of items that would break the consistency rules of the ontology (rules.json)","ontologyrules-refused":"This edit breaks a consistency rule of the ontology: $1"}

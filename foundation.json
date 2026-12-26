@@ -1,0 +1,268 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "items": [
+  {
+   "id": "Q1",
+   "labels": {
+    "it": "Dio",
+    "en": "God",
+    "la": "Deus",
+    "es": "Dios",
+    "fr": "Dieu",
+    "de": "Gott",
+    "pt": "Deus"
+   },
+   "descriptions": {
+    "it": "un solo Dio in tre Persone: Padre, Figlio e Spirito Santo",
+    "en": "one God in three Persons: Father, Son and Holy Spirit",
+    "la": "unus Deus in tribus Personis: Pater, Filius et Spiritus Sanctus",
+    "es": "un solo Dios en tres Personas: Padre, Hijo y Espíritu Santo",
+    "fr": "un seul Dieu en trois Personnes : Père, Fils et Saint-Esprit",
+    "de": "ein Gott in drei Personen: Vater, Sohn und Heiliger Geist",
+    "pt": "um só Deus em três Pessoas: Pai, Filho e Espírito Santo"
+   },
+   "aliases": {
+    "it": [
+     "Santissima Trinità"
+    ],
+    "en": [
+     "the Most Holy Trinity",
+     "the Triune God"
+    ],
+    "la": [
+     "Sanctissima Trinitas"
+    ],
+    "es": [
+     "Santísima Trinidad"
+    ],
+    "fr": [
+     "Très Sainte Trinité"
+    ],
+    "de": [
+     "Allerheiligste Dreifaltigkeit"
+    ],
+    "pt": [
+     "Santíssima Trindade"
+    ]
+   }
+  },
+  {
+   "id": "Q2",
+   "labels": {
+    "it": "Dio Padre",
+    "en": "God the Father",
+    "la": "Deus Pater",
+    "es": "Dios Padre",
+    "fr": "Dieu le Père",
+    "de": "Gott Vater",
+    "pt": "Deus Pai"
+   },
+   "descriptions": {
+    "it": "prima Persona della Santissima Trinità",
+    "en": "First Person of the Most Holy Trinity",
+    "la": "prima Persona Sanctissimae Trinitatis",
+    "es": "primera Persona de la Santísima Trinidad",
+    "fr": "première Personne de la Très Sainte Trinité",
+    "de": "erste Person der Allerheiligsten Dreifaltigkeit",
+    "pt": "primeira Pessoa da Santíssima Trindade"
+   },
+   "aliases": {}
+  },
+  {
+   "id": "Q3",
+   "labels": {
+    "it": "Gesù Cristo",
+    "en": "Jesus Christ",
+    "la": "Iesus Christus",
+    "es": "Jesucristo",
+    "fr": "Jésus-Christ",
+    "de": "Jesus Christus",
+    "pt": "Jesus Cristo"
+   },
+   "descriptions": {
+    "it": "Dio Figlio, seconda Persona della Santissima Trinità, vero Dio e vero uomo",
+    "en": "God the Son, Second Person of the Most Holy Trinity, true God and true man",
+    "la": "Deus Filius, secunda Persona Sanctissimae Trinitatis, verus Deus et verus homo",
+    "es": "Dios Hijo, segunda Persona de la Santísima Trinidad, verdadero Dios y verdadero hombre",
+    "fr": "Dieu le Fils, deuxième Personne de la Très Sainte Trinité, vrai Dieu et vrai homme",
+    "de": "Gott Sohn, zweite Person der Allerheiligsten Dreifaltigkeit, wahrer Gott und wahrer Mensch",
+    "pt": "Deus Filho, segunda Pessoa da Santíssima Trindade, verdadeiro Deus e verdadeiro homem"
+   },
+   "aliases": {
+    "it": [
+     "Dio Figlio",
+     "Verbo di Dio"
+    ],
+    "en": [
+     "God the Son",
+     "the Word of God"
+    ],
+    "la": [
+     "Deus Filius",
+     "Verbum Dei"
+    ],
+    "es": [
+     "Dios Hijo",
+     "Verbo de Dios"
+    ],
+    "fr": [
+     "Dieu le Fils",
+     "Verbe de Dieu"
+    ],
+    "de": [
+     "Gott Sohn",
+     "Wort Gottes"
+    ],
+    "pt": [
+     "Deus Filho",
+     "Verbo de Deus"
+    ]
+   }
+  },
+  {
+   "id": "Q4",
+   "labels": {
+    "it": "Spirito Santo",
+    "en": "God the Holy Spirit",
+    "la": "Spiritus Sanctus",
+    "es": "Espíritu Santo",
+    "fr": "Saint-Esprit",
+    "de": "Heiliger Geist",
+    "pt": "Espírito Santo"
+   },
+   "descriptions": {
+    "it": "terza Persona della Santissima Trinità",
+    "en": "Third Person of the Most Holy Trinity",
+    "la": "tertia Persona Sanctissimae Trinitatis",
+    "es": "tercera Persona de la Santísima Trinidad",
+    "fr": "troisième Personne de la Très Sainte Trinité",
+    "de": "dritte Person der Allerheiligsten Dreifaltigkeit",
+    "pt": "terceira Pessoa da Santíssima Trindade"
+   },
+   "aliases": {
+    "it": [
+     "Paraclito",
+     "Dio Spirito Santo"
+    ],
+    "en": [
+     "Holy Spirit",
+     "Paraclete"
+    ],
+    "la": [
+     "Paraclitus"
+    ],
+    "es": [
+     "Paráclito"
+    ],
+    "fr": [
+     "Esprit Saint",
+     "Paraclet"
+    ],
+    "de": [
+     "Paraklet"
+    ],
+    "pt": [
+     "Paráclito"
+    ]
+   }
+  }
+ ],
+ "properties": [
+  {
+   "id": "P1",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "istanza di",
+    "en": "instance of",
+    "la": "est",
+    "es": "instancia de",
+    "fr": "nature de l’élément",
+    "de": "ist ein(e)",
+    "pt": "instância de"
+   },
+   "descriptions": {
+    "it": "classe di cui l’elemento è un esempio",
+    "en": "class of which the item is an example",
+    "la": "classis cuius res exemplum est",
+    "es": "clase de la que el elemento es un ejemplo",
+    "fr": "classe dont l’élément est un exemple",
+    "de": "Klasse, für die das Objekt ein Beispiel ist",
+    "pt": "classe da qual o item é um exemplo"
+   }
+  },
+  {
+   "id": "P2",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "sottoclasse di",
+    "en": "subclass of",
+    "la": "subclassis",
+    "es": "subclase de",
+    "fr": "sous-classe de",
+    "de": "Unterklasse von",
+    "pt": "subclasse de"
+   },
+   "descriptions": {
+    "it": "classe più ampia che comprende tutta questa classe",
+    "en": "wider class that includes the whole of this class",
+    "la": "classis latior quae totam hanc classem continet",
+    "es": "clase más amplia que comprende toda esta clase",
+    "fr": "classe plus large qui comprend toute cette classe",
+    "de": "weitere Klasse, die diese Klasse ganz umfasst",
+    "pt": "classe mais ampla que abrange toda esta classe"
+   }
+  },
+  {
+   "id": "P3",
+   "datatype": "external-id",
+   "labels": {
+    "it": "identificativo Wikidata",
+    "en": "Wikidata ID",
+    "la": "identificator Wikidata",
+    "es": "identificador de Wikidata",
+    "fr": "identifiant Wikidata",
+    "de": "Wikidata-Kennung",
+    "pt": "identificador do Wikidata"
+   },
+   "descriptions": {
+    "it": "identificativo dell’elemento corrispondente in Wikidata",
+    "en": "identifier of the corresponding item in Wikidata",
+    "la": "identificator rei congruentis in Wikidata",
+    "es": "identificador del elemento correspondiente en Wikidata",
+    "fr": "identifiant de l’élément correspondant dans Wikidata",
+    "de": "Kennung des entsprechenden Objekts in Wikidata",
+    "pt": "identificador do item correspondente no Wikidata"
+   }
+  },
+  {
+   "id": "P4",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "affermato in",
+    "en": "stated in",
+    "la": "affirmatur in",
+    "es": "afirmado en",
+    "fr": "affirmé dans",
+    "de": "belegt in",
+    "pt": "afirmado em"
+   },
+   "descriptions": {
+    "it": "fonte in cui si trova l’affermazione (nei riferimenti)",
+    "en": "source in which the statement is found (used in references)",
+    "la": "fons in quo affirmatio invenitur",
+    "es": "fuente en la que se encuentra la afirmación (en las referencias)",
+    "fr": "source où se trouve l’affirmation (dans les références)",
+    "de": "Quelle, in der die Aussage steht (in Belegen)",
+    "pt": "fonte em que se encontra a afirmação (nas referências)"
+   }
+  }
+ ]
+}

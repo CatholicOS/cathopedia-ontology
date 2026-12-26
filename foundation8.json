@@ -1,0 +1,474 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q110",
+   "labels": {
+    "it": "virtù",
+    "en": "virtue",
+    "la": "virtus",
+    "es": "virtud",
+    "fr": "vertu",
+    "de": "Tugend",
+    "pt": "virtude"
+   },
+   "descriptions": {
+    "it": "disposizione abituale e ferma a fare il bene",
+    "en": "habitual and firm disposition to do the good",
+    "la": "habitualis et firma dispositio ad bonum faciendum",
+    "es": "disposición habitual y firme a hacer el bien",
+    "fr": "disposition habituelle et ferme à faire le bien",
+    "de": "beständige und feste Neigung, das Gute zu tun",
+    "pt": "disposição habitual e firme para fazer o bem"
+   },
+   "article": "Virtù",
+   "source": "CCC 1803"
+  },
+  {
+   "id": "Q111",
+   "labels": {
+    "it": "virtù teologale",
+    "en": "theological virtue",
+    "la": "virtus theologalis",
+    "es": "virtud teologal",
+    "fr": "vertu théologale",
+    "de": "göttliche Tugend",
+    "pt": "virtude teologal"
+   },
+   "descriptions": {
+    "it": "virtù infusa da Dio, che ha Dio stesso per origine, motivo e oggetto; sono tre",
+    "en": "virtue infused by God, with God himself as its origin, motive and object; there are three",
+    "la": "virtus a Deo infusa, quae Deum ipsum originem, motivum et obiectum habet; tres sunt",
+    "es": "virtud infundida por Dios, que tiene a Dios mismo por origen, motivo y objeto; son tres",
+    "fr": "vertu infusée par Dieu, qui a Dieu lui-même pour origine, motif et objet ; elles sont trois",
+    "de": "von Gott eingegossene Tugend, die Gott selbst zum Ursprung, Beweggrund und Gegenstand hat; es sind drei",
+    "pt": "virtude infundida por Deus, que tem o próprio Deus por origem, motivo e objeto; são três"
+   },
+   "article": "Virtù teologali",
+   "source": "CCC 1812–1813"
+  },
+  {
+   "id": "Q112",
+   "labels": {
+    "it": "virtù cardinale",
+    "en": "cardinal virtue",
+    "la": "virtus cardinalis",
+    "es": "virtud cardinal",
+    "fr": "vertu cardinale",
+    "de": "Kardinaltugend",
+    "pt": "virtude cardeal"
+   },
+   "descriptions": {
+    "it": "ciascuna delle quattro virtù che fanno da cardine e attorno a cui si raggruppano le altre",
+    "en": "each of the four virtues that play a pivotal role and around which the others are grouped",
+    "la": "unaquaeque ex quattuor virtutibus quae cardinis munus habent et circa quas ceterae congregantur",
+    "es": "cada una de las cuatro virtudes fundamentales en torno a las cuales se agrupan las demás",
+    "fr": "chacune des quatre vertus qui jouent un rôle charnière et autour desquelles se regroupent les autres",
+    "de": "jede der vier Tugenden, die Angelpunkt sind und um die sich die anderen gruppieren",
+    "pt": "cada uma das quatro virtudes fundamentais em torno das quais se agrupam as outras"
+   },
+   "article": "Virtù cardinali",
+   "source": "CCC 1805"
+  },
+  {
+   "id": "Q113",
+   "labels": {
+    "it": "fede",
+    "en": "faith",
+    "la": "fides",
+    "es": "fe",
+    "fr": "foi",
+    "de": "Glaube",
+    "pt": "fé"
+   },
+   "descriptions": {
+    "it": "virtù teologale per cui si crede in Dio e a ciò che egli ha rivelato e che la Chiesa propone a credere",
+    "en": "theological virtue by which one believes in God and all he has revealed and the Church proposes for belief",
+    "la": "virtus theologalis qua in Deum creditur et omnia quae ipse revelavit et Ecclesia credenda proponit",
+    "es": "virtud teologal por la que se cree en Dios y en lo que él ha revelado y la Iglesia propone creer",
+    "fr": "vertu théologale par laquelle on croit en Dieu et à tout ce qu’il a révélé et que l’Église propose à croire",
+    "de": "göttliche Tugend, durch die man an Gott und alles glaubt, was er geoffenbart hat und die Kirche zu glauben vorlegt",
+    "pt": "virtude teologal pela qual se crê em Deus e em tudo o que ele revelou e a Igreja propõe à fé"
+   },
+   "article": "Fede",
+   "source": "CCC 1814"
+  },
+  {
+   "id": "Q114",
+   "labels": {
+    "it": "speranza",
+    "en": "hope",
+    "la": "spes",
+    "es": "esperanza",
+    "fr": "espérance",
+    "de": "Hoffnung",
+    "pt": "esperança"
+   },
+   "descriptions": {
+    "it": "virtù teologale per cui si desidera la vita eterna, confidando nelle promesse di Cristo e nell’aiuto della grazia",
+    "en": "theological virtue by which one desires eternal life, trusting in Christ’s promises and the help of grace",
+    "la": "virtus theologalis qua vita aeterna desideratur, fiducia in Christi promissionibus et gratiae auxilio posita",
+    "es": "virtud teologal por la que se aspira a la vida eterna, confiando en las promesas de Cristo y en el auxilio de la gracia",
+    "fr": "vertu théologale par laquelle on désire la vie éternelle, en se fiant aux promesses du Christ et au secours de la grâce",
+    "de": "göttliche Tugend, durch die man das ewige Leben ersehnt, im Vertrauen auf Christi Verheißungen und die Hilfe der Gnade",
+    "pt": "virtude teologal pela qual se deseja a vida eterna, confiando nas promessas de Cristo e no auxílio da graça"
+   },
+   "article": "Speranza",
+   "source": "CCC 1817"
+  },
+  {
+   "id": "Q115",
+   "labels": {
+    "it": "prudenza",
+    "en": "prudence",
+    "la": "prudentia",
+    "es": "prudencia",
+    "fr": "prudence",
+    "de": "Klugheit",
+    "pt": "prudência"
+   },
+   "descriptions": {
+    "it": "virtù che dispone la ragione pratica a discernere il vero bene e a scegliere i mezzi giusti per compierlo",
+    "en": "virtue that disposes practical reason to discern the true good and to choose the right means of achieving it",
+    "la": "virtus quae rationem practicam disponit ad verum bonum discernendum et ad iusta media eligenda",
+    "es": "virtud que dispone la razón práctica a discernir el verdadero bien y a elegir los medios rectos para realizarlo",
+    "fr": "vertu qui dispose la raison pratique à discerner le vrai bien et à choisir les justes moyens de l’accomplir",
+    "de": "Tugend, die die praktische Vernunft befähigt, das wahre Gute zu erkennen und die rechten Mittel zu wählen",
+    "pt": "virtude que dispõe a razão prática a discernir o verdadeiro bem e a escolher os justos meios para o realizar"
+   },
+   "article": "Prudenza",
+   "source": "CCC 1806"
+  },
+  {
+   "id": "Q116",
+   "labels": {
+    "it": "doni dello Spirito Santo",
+    "en": "gifts of the Holy Spirit",
+    "la": "dona Spiritus Sancti",
+    "es": "dones del Espíritu Santo",
+    "fr": "dons du Saint-Esprit",
+    "de": "Gaben des Heiligen Geistes",
+    "pt": "dons do Espírito Santo"
+   },
+   "descriptions": {
+    "it": "disposizioni permanenti che rendono l’uomo docile alle mozioni dello Spirito Santo; sono sette",
+    "en": "permanent dispositions that make man docile to the promptings of the Holy Spirit; there are seven",
+    "la": "dispositiones permanentes quae hominem motionibus Spiritus Sancti docilem reddunt; septem sunt",
+    "es": "disposiciones permanentes que hacen al hombre dócil a los impulsos del Espíritu Santo; son siete",
+    "fr": "dispositions permanentes qui rendent l’homme docile aux impulsions de l’Esprit Saint ; ils sont sept",
+    "de": "bleibende Anlagen, die den Menschen den Antrieben des Heiligen Geistes folgsam machen; es sind sieben",
+    "pt": "disposições permanentes que tornam o homem dócil aos impulsos do Espírito Santo; são sete"
+   },
+   "article": "Doni dello Spirito Santo",
+   "source": "CCC 1830–1831"
+  },
+  {
+   "id": "Q117",
+   "labels": {
+    "it": "peccato",
+    "en": "sin",
+    "la": "peccatum",
+    "es": "pecado",
+    "fr": "péché",
+    "de": "Sünde",
+    "pt": "pecado"
+   },
+   "descriptions": {
+    "it": "offesa a Dio: mancanza contro la ragione, la verità e la retta coscienza, contro il vero amore",
+    "en": "offense against God: a failure against reason, truth and right conscience, against genuine love",
+    "la": "offensa Dei: defectus contra rationem, veritatem rectamque conscientiam, contra verum amorem",
+    "es": "ofensa a Dios: falta contra la razón, la verdad y la conciencia recta, contra el verdadero amor",
+    "fr": "offense à Dieu : faute contre la raison, la vérité et la conscience droite, contre le véritable amour",
+    "de": "Beleidigung Gottes: Verstoß gegen die Vernunft, die Wahrheit und das rechte Gewissen, gegen die wahre Liebe",
+    "pt": "ofensa a Deus: falta contra a razão, a verdade e a reta consciência, contra o verdadeiro amor"
+   },
+   "article": "Peccato",
+   "source": "CCC 1849–1850"
+  },
+  {
+   "id": "Q118",
+   "labels": {
+    "it": "peccato mortale",
+    "en": "mortal sin",
+    "la": "peccatum mortale",
+    "es": "pecado mortal",
+    "fr": "péché mortel",
+    "de": "Todsünde",
+    "pt": "pecado mortal"
+   },
+   "descriptions": {
+    "it": "peccato di materia grave, con piena consapevolezza e deliberato consenso, che distrugge la carità",
+    "en": "sin of grave matter, with full knowledge and deliberate consent, which destroys charity",
+    "la": "peccatum in materia gravi, plena conscientia deliberatoque consensu, quod caritatem destruit",
+    "es": "pecado de materia grave, con plena conciencia y deliberado consentimiento, que destruye la caridad",
+    "fr": "péché en matière grave, en pleine conscience et de propos délibéré, qui détruit la charité",
+    "de": "Sünde in schwerwiegender Materie, mit vollem Bewusstsein und bedachter Zustimmung, die die Liebe zerstört",
+    "pt": "pecado em matéria grave, com plena consciência e consentimento deliberado, que destrói a caridade"
+   },
+   "article": "Peccato mortale",
+   "source": "CCC 1855; CCC 1857"
+  },
+  {
+   "id": "Q119",
+   "labels": {
+    "it": "peccato veniale",
+    "en": "venial sin",
+    "la": "peccatum veniale",
+    "es": "pecado venial",
+    "fr": "péché véniel",
+    "de": "lässliche Sünde",
+    "pt": "pecado venial"
+   },
+   "descriptions": {
+    "it": "peccato in materia meno grave, o senza piena consapevolezza o consenso: ferisce la carità, non la distrugge",
+    "en": "sin in a less serious matter, or without full knowledge or consent: it wounds charity but does not destroy it",
+    "la": "peccatum in materia leviore, vel sine plena conscientia aut consensu: caritatem vulnerat, non destruit",
+    "es": "pecado en materia leve, o sin pleno conocimiento o consentimiento: hiere la caridad, no la destruye",
+    "fr": "péché en matière légère, ou sans pleine connaissance ou entier consentement : il blesse la charité sans la détruire",
+    "de": "Sünde in weniger schwerer Materie oder ohne volle Erkenntnis oder Zustimmung: sie verletzt die Liebe, zerstört sie nicht",
+    "pt": "pecado em matéria leve, ou sem pleno conhecimento ou consentimento: fere a caridade, não a destrói"
+   },
+   "article": "Peccato veniale",
+   "source": "CCC 1855; CCC 1862"
+  },
+  {
+   "id": "Q120",
+   "labels": {
+    "it": "concupiscenza",
+    "en": "concupiscence",
+    "la": "concupiscentia",
+    "es": "concupiscencia",
+    "fr": "concupiscence",
+    "de": "Konkupiszenz",
+    "pt": "concupiscência"
+   },
+   "descriptions": {
+    "it": "inclinazione al peccato che deriva dal primo peccato e rimane nei battezzati; non è in sé colpa",
+    "en": "inclination to sin that stems from the first sin and remains in the baptized; not in itself a fault",
+    "la": "inclinatio ad peccatum, ex primo peccato orta et in baptizatis manens; in se culpa non est",
+    "es": "inclinación al pecado que procede del primer pecado y permanece en los bautizados; no es en sí una falta",
+    "fr": "inclination au péché issue du premier péché et demeurant chez les baptisés ; elle n’est pas en soi une faute",
+    "de": "Neigung zur Sünde, die aus der ersten Sünde stammt und in den Getauften bleibt; an sich keine Verfehlung",
+    "pt": "inclinação para o pecado que provém do primeiro pecado e permanece nos batizados; não é em si uma falta"
+   },
+   "article": "Concupiscenza",
+   "source": "CCC 1264; CCC 2515"
+  },
+  {
+   "id": "Q121",
+   "labels": {
+    "it": "coscienza morale",
+    "en": "moral conscience",
+    "la": "conscientia moralis",
+    "es": "conciencia moral",
+    "fr": "conscience morale",
+    "de": "Gewissen",
+    "pt": "consciência moral"
+   },
+   "descriptions": {
+    "it": "giudizio della ragione con cui la persona umana riconosce la qualità morale di un atto concreto",
+    "en": "judgment of reason by which the human person recognizes the moral quality of a concrete act",
+    "la": "iudicium rationis quo persona humana qualitatem moralem actus concreti agnoscit",
+    "es": "juicio de la razón por el que la persona humana reconoce la cualidad moral de un acto concreto",
+    "fr": "jugement de la raison par lequel la personne humaine reconnaît la qualité morale d’un acte concret",
+    "de": "Urteil der Vernunft, durch das der Mensch die sittliche Beschaffenheit einer konkreten Handlung erkennt",
+    "pt": "juízo da razão pelo qual a pessoa humana reconhece a qualidade moral de um ato concreto"
+   },
+   "article": "Coscienza morale",
+   "source": "CCC 1778"
+  },
+  {
+   "id": "Q122",
+   "labels": {
+    "it": "Rivelazione",
+    "en": "Revelation",
+    "la": "Revelatio",
+    "es": "Revelación",
+    "fr": "Révélation",
+    "de": "Offenbarung",
+    "pt": "Revelação"
+   },
+   "descriptions": {
+    "it": "atto con cui Dio liberamente si rivela e si dona all’uomo, con opere e parole; culmina in Gesù Cristo",
+    "en": "act by which God freely reveals and gives himself to man, by deeds and words; it culminates in Jesus Christ",
+    "la": "actus quo Deus libere se homini revelat et donat, gestis verbisque; in Iesu Christo culminat",
+    "es": "acto por el que Dios libremente se revela y se da al hombre, con obras y palabras; culmina en Jesucristo",
+    "fr": "acte par lequel Dieu se révèle et se donne librement à l’homme, par gestes et paroles ; elle culmine en Jésus-Christ",
+    "de": "Akt, durch den Gott sich frei dem Menschen in Tat und Wort offenbart und schenkt; sie gipfelt in Jesus Christus",
+    "pt": "ato pelo qual Deus livremente se revela e se dá ao homem, por obras e palavras; culmina em Jesus Cristo"
+   },
+   "article": "Rivelazione",
+   "source": "CCC 50; CCC 53"
+  },
+  {
+   "id": "Q123",
+   "labels": {
+    "it": "rivelazione privata",
+    "en": "private revelation",
+    "la": "revelatio privata",
+    "es": "revelación privada",
+    "fr": "révélation privée",
+    "de": "Privatoffenbarung",
+    "pt": "revelação privada"
+   },
+   "descriptions": {
+    "it": "rivelazione che non appartiene al deposito della fede e può aiutare a viverlo in una certa epoca",
+    "en": "revelation that does not belong to the deposit of faith and may help to live it in a certain period",
+    "la": "revelatio quae ad fidei depositum non pertinet et iuvare potest ut id quadam aetate vivatur",
+    "es": "revelación que no pertenece al depósito de la fe y puede ayudar a vivirlo en una cierta época",
+    "fr": "révélation qui n’appartient pas au dépôt de la foi et peut aider à en vivre à une certaine époque",
+    "de": "Offenbarung, die nicht zum Glaubensgut gehört und helfen kann, in einer bestimmten Zeit daraus zu leben",
+    "pt": "revelação que não pertence ao depósito da fé e pode ajudar a vivê-lo em certa época"
+   },
+   "article": "Rivelazione privata",
+   "source": "CCC 67"
+  },
+  {
+   "id": "Q124",
+   "labels": {
+    "it": "Immacolata Concezione di Maria",
+    "en": "Immaculate Conception of Mary",
+    "la": "Immaculata Conceptio Mariae",
+    "es": "Inmaculada Concepción de María",
+    "fr": "Immaculée Conception de Marie",
+    "de": "Unbefleckte Empfängnis Mariens",
+    "pt": "Imaculada Conceição de Maria"
+   },
+   "descriptions": {
+    "it": "preservazione di Maria da ogni macchia di peccato originale dal primo istante del suo concepimento",
+    "en": "preservation of Mary from all stain of original sin from the first moment of her conception",
+    "la": "praeservatio Mariae ab omni originalis culpae labe a primo instanti suae conceptionis",
+    "es": "preservación de María de toda mancha de pecado original desde el primer instante de su concepción",
+    "fr": "préservation de Marie de toute souillure du péché originel dès le premier instant de sa conception",
+    "de": "Bewahrung Mariens vor jedem Makel der Erbsünde vom ersten Augenblick ihrer Empfängnis an",
+    "pt": "preservação de Maria de toda a mancha do pecado original desde o primeiro instante da sua conceição"
+   },
+   "article": "Immacolata Concezione della Beata Vergine Maria",
+   "source": "CCC 491"
+  },
+  {
+   "id": "Q125",
+   "labels": {
+    "it": "verginità di Maria",
+    "en": "virginity of Mary",
+    "la": "virginitas Mariae",
+    "es": "virginidad de María",
+    "fr": "virginité de Marie",
+    "de": "Jungfräulichkeit Mariens",
+    "pt": "virgindade de Maria"
+   },
+   "descriptions": {
+    "it": "verginità reale e perpetua di Maria, anche nel parto del Figlio di Dio fatto uomo",
+    "en": "real and perpetual virginity of Mary, even in giving birth to the Son of God made man",
+    "la": "realis et perpetua virginitas Mariae, etiam in partu Filii Dei hominis facti",
+    "es": "virginidad real y perpetua de María, también en el parto del Hijo de Dios hecho hombre",
+    "fr": "virginité réelle et perpétuelle de Marie, même dans l’enfantement du Fils de Dieu fait homme",
+    "de": "wirkliche und immerwährende Jungfräulichkeit Mariens, auch bei der Geburt des menschgewordenen Sohnes Gottes",
+    "pt": "virgindade real e perpétua de Maria, mesmo no parto do Filho de Deus feito homem"
+   },
+   "article": "Verginità di Maria",
+   "source": "CCC 499"
+  },
+  {
+   "id": "Q126",
+   "labels": {
+    "it": "Theotókos",
+    "en": "Theotokos",
+    "la": "Theotocos",
+    "es": "Theotokos",
+    "fr": "Théotokos",
+    "de": "Theotokos",
+    "pt": "Theotokos"
+   },
+   "descriptions": {
+    "it": "titolo di Maria, «Madre di Dio»: il Figlio da lei concepito secondo la carne è il Figlio eterno del Padre",
+    "en": "title of Mary, “Mother of God”: the Son she conceived according to the flesh is the Father’s eternal Son",
+    "la": "titulus Mariae, «Dei Genetrix»: Filius quem secundum carnem concepit est aeternus Patris Filius",
+    "es": "título de María, «Madre de Dios»: el Hijo que concibió según la carne es el Hijo eterno del Padre",
+    "fr": "titre de Marie, « Mère de Dieu » : le Fils qu’elle conçut selon la chair est le Fils éternel du Père",
+    "de": "Titel Mariens, „Gottesmutter“: der Sohn, den sie dem Fleische nach empfing, ist der ewige Sohn des Vaters",
+    "pt": "título de Maria, «Mãe de Deus»: o Filho que concebeu segundo a carne é o Filho eterno do Pai"
+   },
+   "article": "Theotókos",
+   "source": "CCC 495"
+  },
+  {
+   "id": "Q127",
+   "labels": {
+    "it": "infallibilità pontificia",
+    "en": "papal infallibility",
+    "la": "infallibilitas pontificia",
+    "es": "infalibilidad pontificia",
+    "fr": "infaillibilité pontificale",
+    "de": "päpstliche Unfehlbarkeit",
+    "pt": "infalibilidade pontifícia"
+   },
+   "descriptions": {
+    "it": "infallibilità del Papa quando proclama con atto definitivo una dottrina sulla fede o la morale",
+    "en": "infallibility of the Pope when he proclaims by a definitive act a doctrine of faith or morals",
+    "la": "infallibilitas Romani Pontificis cum doctrinam de fide vel moribus definitivo actu proclamat",
+    "es": "infalibilidad del Papa cuando proclama con un acto definitivo una doctrina de fe o moral",
+    "fr": "infaillibilité du Pape quand il proclame par un acte définitif une doctrine de foi ou de morale",
+    "de": "Unfehlbarkeit des Papstes, wenn er eine Glaubens- oder Sittenlehre in einem endgültigen Akt verkündet",
+    "pt": "infalibilidade do Papa quando proclama por um ato definitivo uma doutrina de fé ou de moral"
+   },
+   "article": "Infallibilità pontificia",
+   "source": "CCC 891"
+  },
+  {
+   "id": "Q128",
+   "labels": {
+    "it": "note della Chiesa",
+    "en": "marks of the Church",
+    "la": "notae Ecclesiae",
+    "es": "notas de la Iglesia",
+    "fr": "notes de l’Église",
+    "de": "Kennzeichen der Kirche",
+    "pt": "notas da Igreja"
+   },
+   "descriptions": {
+    "it": "le quattro proprietà che la Chiesa riceve da Cristo: una, santa, cattolica e apostolica",
+    "en": "the four properties the Church receives from Christ: one, holy, catholic and apostolic",
+    "la": "quattuor proprietates quas Ecclesia a Christo accipit: una, sancta, catholica et apostolica",
+    "es": "las cuatro propiedades que la Iglesia recibe de Cristo: una, santa, católica y apostólica",
+    "fr": "les quatre propriétés que l’Église reçoit du Christ : une, sainte, catholique et apostolique",
+    "de": "die vier Eigenschaften, die die Kirche von Christus empfängt: eine, heilig, katholisch und apostolisch",
+    "pt": "as quatro propriedades que a Igreja recebe de Cristo: una, santa, católica e apostólica"
+   },
+   "article": "Note distintive della Chiesa",
+   "source": "CCC 811"
+  },
+  {
+   "id": "Q129",
+   "labels": {
+    "it": "scandalo",
+    "en": "scandal",
+    "la": "scandalum",
+    "es": "escándalo",
+    "fr": "scandale",
+    "de": "Ärgernis",
+    "pt": "escândalo"
+   },
+   "descriptions": {
+    "it": "atteggiamento o comportamento che induce altri a compiere il male",
+    "en": "attitude or behavior that leads another to do evil",
+    "la": "habitus vel agendi ratio quae alium ad malum faciendum ducit",
+    "es": "actitud o comportamiento que lleva a otro a hacer el mal",
+    "fr": "attitude ou comportement qui porte autrui à faire le mal",
+    "de": "Haltung oder Verhalten, das einen anderen zum Bösen verleitet",
+    "pt": "atitude ou comportamento que leva outrem a fazer o mal"
+   },
+   "article": "Scandalo",
+   "source": "CCC 2284"
+  }
+ ]
+}

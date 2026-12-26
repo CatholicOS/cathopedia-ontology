@@ -1,0 +1,159 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P63",
+   "datatype": "monolingualtext",
+   "labels": {
+    "it": "titolo nel Messale",
+    "en": "title in the Missal",
+    "la": "titulus in Missali",
+    "es": "título en el Misal",
+    "fr": "titre dans le Missel",
+    "de": "Titel im Messbuch",
+    "pt": "título no Missal"
+   },
+   "descriptions": {
+    "it": "titolo di una celebrazione come è stampato in un’edizione del Messale Romano, che si cita come fonte",
+    "en": "the title of a celebration as printed in an edition of the Roman Missal, which is cited as the source",
+    "la": "titulus celebrationis prout in editione Missalis Romani impressus est, quae ut fons citatur",
+    "es": "título de una celebración tal como está impreso en una edición del Misal Romano, que se cita como fuente",
+    "fr": "titre d’une célébration tel qu’il est imprimé dans une édition du Missel romain, citée comme source",
+    "de": "Titel einer Feier, wie er in einer Ausgabe des Römischen Messbuchs gedruckt ist, die als Quelle angegeben wird",
+    "pt": "título de uma celebração tal como está impresso numa edição do Missal Romano, que se cita como fonte"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "Q1093",
+   "article": "Libro liturgico",
+   "labels": {
+    "it": "libro liturgico",
+    "en": "liturgical book",
+    "la": "liber liturgicus",
+    "es": "libro litúrgico",
+    "fr": "livre liturgique",
+    "de": "liturgisches Buch",
+    "pt": "livro litúrgico"
+   },
+   "descriptions": {
+    "it": "libro che contiene i testi e le norme per la celebrazione della liturgia, pubblicato dalla Sede Apostolica o, nelle traduzioni, approvato dalle Conferenze Episcopali",
+    "en": "a book containing the texts and norms for celebrating the liturgy, published by the Apostolic See or, in translation, approved by the Episcopal Conferences",
+    "la": "liber qui textus et normas ad liturgiam celebrandam continet, ab Apostolica Sede editus vel, in versionibus, a Conferentiis Episcoporum approbatus",
+    "es": "libro que contiene los textos y las normas para celebrar la liturgia, publicado por la Sede Apostólica o, en las traducciones, aprobado por las Conferencias Episcopales",
+    "fr": "livre qui contient les textes et les normes pour célébrer la liturgie, publié par le Siège apostolique ou, pour les traductions, approuvé par les Conférences épiscopales",
+    "de": "Buch mit den Texten und Ordnungen für die Feier der Liturgie, vom Apostolischen Stuhl herausgegeben oder, in Übersetzungen, von den Bischofskonferenzen approbiert",
+    "pt": "livro que contém os textos e as normas para celebrar a liturgia, publicado pela Sé Apostólica ou, nas traduções, aprovado pelas Conferências Episcopais"
+   }
+  },
+  {
+   "id": "Q1094",
+   "article": null,
+   "labels": {
+    "it": "Messale Romano",
+    "en": "Roman Missal",
+    "la": "Missale Romanum",
+    "es": "Misal Romano",
+    "fr": "Missel romain",
+    "de": "Römisches Messbuch",
+    "pt": "Missal Romano"
+   },
+   "descriptions": {
+    "it": "libro liturgico del rito romano per la celebrazione della Messa, promulgato da san Pio V nel 1570 e, riformato dopo il Concilio Vaticano II, da san Paolo VI nel 1969",
+    "en": "the liturgical book of the Roman Rite for the celebration of Mass, promulgated by Saint Pius V in 1570 and, reformed after the Second Vatican Council, by Saint Paul VI in 1969",
+    "la": "liber liturgicus ritus Romani ad Missam celebrandam, a sancto Pio V anno 1570 et, ex decreto Concilii Vaticani II instauratus, a sancto Paulo VI anno 1969 promulgatus",
+    "es": "libro litúrgico del rito romano para la celebración de la Misa, promulgado por san Pío V en 1570 y, reformado tras el Concilio Vaticano II, por san Pablo VI en 1969",
+    "fr": "livre liturgique du rite romain pour la célébration de la messe, promulgué par saint Pie V en 1570 et, réformé après le concile Vatican II, par saint Paul VI en 1969",
+    "de": "liturgisches Buch des römischen Ritus für die Feier der Messe, 1570 vom heiligen Pius V. und, nach dem Zweiten Vatikanischen Konzil erneuert, 1969 vom heiligen Paul VI. promulgiert",
+    "pt": "livro litúrgico do rito romano para a celebração da Missa, promulgado por são Pio V em 1570 e, reformado depois do Concílio Vaticano II, por são Paulo VI em 1969"
+   }
+  },
+  {
+   "id": "Q1095",
+   "article": null,
+   "labels": {
+    "it": "Messale Romano (terza edizione tipica, 2002)",
+    "en": "Roman Missal (third typical edition, 2002)",
+    "la": "Missale Romanum (editio typica tertia, 2002)",
+    "es": "Misal Romano (tercera edición típica, 2002)",
+    "fr": "Missel romain (troisième édition typique, 2002)",
+    "de": "Römisches Messbuch (dritte Typikalausgabe, 2002)",
+    "pt": "Missal Romano (terceira edição típica, 2002)"
+   },
+   "descriptions": {
+    "it": "terza edizione tipica latina del Messale Romano, curata per volere di san Giovanni Paolo II e pubblicata dalla Tipografia Vaticana nel 2002",
+    "en": "the third Latin typical edition of the Roman Missal, revised at the direction of Saint John Paul II and printed by the Vatican Press in 2002",
+    "la": "editio typica tertia Missalis Romani, Ioannis Pauli PP. II cura recognita, typis Vaticanis anno 2002 edita",
+    "es": "tercera edición típica latina del Misal Romano, revisada por disposición de san Juan Pablo II e impresa por la Tipografía Vaticana en 2002",
+    "fr": "troisième édition typique latine du Missel romain, révisée à la demande de saint Jean-Paul II et imprimée par la Typographie vaticane en 2002",
+    "de": "dritte lateinische Typikalausgabe des Römischen Messbuchs, im Auftrag des heiligen Johannes Paul II. überarbeitet und 2002 in der Vatikanischen Druckerei gedruckt",
+    "pt": "terceira edição típica latina do Missal Romano, revista por disposição de são João Paulo II e impressa pela Tipografia Vaticana em 2002"
+   }
+  },
+  {
+   "id": "Q1096",
+   "article": null,
+   "labels": {
+    "it": "Messale Romano (edizione inglese, 2011)",
+    "en": "Roman Missal (English edition, 2011)",
+    "la": "Missale Romanum (editio Anglica, 2011)",
+    "es": "Misal Romano (edición inglesa, 2011)",
+    "fr": "Missel romain (édition anglaise, 2011)",
+    "de": "Römisches Messbuch (englische Ausgabe, 2011)",
+    "pt": "Missal Romano (edição inglesa, 2011)"
+   },
+   "descriptions": {
+    "it": "traduzione inglese della terza edizione tipica del Messale Romano per le diocesi degli Stati Uniti, approvata dalla USCCB e confermata dalla Sede Apostolica, 2011",
+    "en": "the English translation of the third typical edition of the Roman Missal for the dioceses of the United States, approved by the USCCB and confirmed by the Apostolic See, 2011",
+    "la": "versio Anglica editionis typicae tertiae Missalis Romani pro dioecesibus Civitatum Foederatarum, a Conferentia Episcoporum approbata et ab Apostolica Sede confirmata, 2011",
+    "es": "traducción inglesa de la tercera edición típica del Misal Romano para las diócesis de los Estados Unidos, aprobada por la USCCB y confirmada por la Sede Apostólica, 2011",
+    "fr": "traduction anglaise de la troisième édition typique du Missel romain pour les diocèses des États-Unis, approuvée par l’USCCB et confirmée par le Siège apostolique, 2011",
+    "de": "englische Übersetzung der dritten Typikalausgabe des Römischen Messbuchs für die Diözesen der Vereinigten Staaten, von der USCCB approbiert und vom Apostolischen Stuhl bestätigt, 2011",
+    "pt": "tradução inglesa da terceira edição típica do Missal Romano para as dioceses dos Estados Unidos, aprovada pela USCCB e confirmada pela Sé Apostólica, 2011"
+   }
+  }
+ ],
+ "relabel": {
+  "Q635": {
+   "labels": {
+    "it": "Messale Romano (edizione italiana, 2020)",
+    "en": "Roman Missal (Italian edition, 2020)",
+    "la": "Missale Romanum (editio Italica, 2020)",
+    "es": "Misal Romano (edición italiana, 2020)",
+    "fr": "Missel romain (édition italienne, 2020)",
+    "de": "Römisches Messbuch (italienische Ausgabe, 2020)",
+    "pt": "Missal Romano (edição italiana, 2020)"
+   },
+   "descriptions": {
+    "it": "terza edizione italiana del Messale Romano, tradotta dalla terza edizione tipica latina e pubblicata dalla Conferenza Episcopale Italiana nel 2020",
+    "en": "the third Italian edition of the Roman Missal, translated from the third Latin typical edition and published by the Italian Episcopal Conference in 2020",
+    "la": "editio Italica tertia Missalis Romani, ex editione typica tertia translata et a Conferentia Episcopali Italiana anno 2020 edita",
+    "es": "tercera edición italiana del Misal Romano, traducida de la tercera edición típica latina y publicada por la Conferencia Episcopal Italiana en 2020",
+    "fr": "troisième édition italienne du Missel romain, traduite de la troisième édition typique latine et publiée par la Conférence épiscopale italienne en 2020",
+    "de": "dritte italienische Ausgabe des Römischen Messbuchs, aus der dritten lateinischen Typikalausgabe übersetzt und 2020 von der Italienischen Bischofskonferenz herausgegeben",
+    "pt": "terceira edição italiana do Missal Romano, traduzida da terceira edição típica latina e publicada pela Conferência Episcopal Italiana em 2020"
+   }
+  }
+ },
+ "remove": [
+  [
+   "Q635",
+   "P1",
+   "Q85"
+  ],
+  [
+   "Q961",
+   "P1",
+   "Q85"
+  ]
+ ]
+}

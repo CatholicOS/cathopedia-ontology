@@ -1,0 +1,39 @@
+Q16	P30	Q37	stated	Q19|423
+Q16	P30	Q62	stated	Q19|423
+Q16	P31	Q61	stated	Q19|423
+Q38	P30	Q37	stated	Q60|passus sub Pontio Pilato
+Q37	P1	Q32	derived	Q19|423
+Q58	P20	Q2	stated	Q30|DB 704 (Q21) ; Q19|258
+Q58	P20	Q3	stated	Q30|DB 704 (Q21) ; Q19|258
+Q58	P20	Q4	stated	Q30|DB 704 (Q21) ; Q19|258
+Q49	P37	Q48	stated	Q19|811
+Q50	P37	Q48	stated	Q19|811
+Q51	P37	Q48	stated	Q19|811
+Q52	P37	Q48	stated	Q19|811
+Q65	P1	Q63	stated	Q20|I, q. 28, a. 4
+Q66	P1	Q63	stated	Q20|I, q. 28, a. 4
+Q67	P1	Q63	stated	Q20|I, q. 28, a. 4
+Q68	P1	Q63	stated	Q20|I, q. 28, a. 4
+Q65	P1	Q64	stated	Q20|I, q. 32, a. 3
+Q66	P1	Q64	stated	Q20|I, q. 32, a. 3
+Q67	P1	Q64	stated	Q20|I, q. 32, a. 3
+Q68	P1	Q64	stated	Q20|I, q. 32, a. 3
+Q69	P1	Q64	stated	Q20|I, q. 32, a. 3
+Q2	P33	Q69	stated	Q20|I, q. 32, a. 3 ; Q20|I, q. 33, a. 4 ; Q30|DB 704 (Q21)
+Q2	P33	Q65	stated	Q20|I, q. 32, a. 3
+Q2	P33	Q67	stated	Q20|I, q. 32, a. 3
+Q3	P33	Q66	stated	Q20|I, q. 32, a. 3
+Q3	P33	Q67	stated	Q20|I, q. 32, a. 3
+Q4	P33	Q68	stated	Q20|I, q. 32, a. 3
+Q71	P1	Q70	stated	Q20|I, q. 43, a. 4 ; Q20|I, q. 43, a. 8 ; Q19|258
+Q72	P1	Q70	stated	Q20|I, q. 43, a. 4 ; Q20|I, q. 43, a. 8 ; Q19|258
+Q71	P34	Q3	stated	Q20|I, q. 43, a. 8 ; Q19|258
+Q71	P35	Q2	stated	Q20|I, q. 43, a. 8
+Q71	P36	Q15	stated	Q20|I, q. 43, a. 2 ; Q19|258
+Q72	P34	Q4	stated	Q20|I, q. 43, a. 8 ; Q18|Io 15, 26
+Q72	P35	Q2	stated	Q20|I, q. 43, a. 8 ; Q18|Io 15, 26
+Q72	P35	Q3	stated	Q20|I, q. 43, a. 8 ; Q18|Io 15, 26
+Q72	P36	Q46	derived	Q19|731
+Q73	P19	Q2	stated	Q77|3
+Q74	P19	Q3	stated	Q77|3
+Q75	P19	Q4	stated	Q77|3

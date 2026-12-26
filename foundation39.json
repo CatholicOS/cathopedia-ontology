@@ -1,0 +1,981 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q781",
+   "article": "San Casimiro",
+   "labels": {
+    "it": "Casimiro di Polonia",
+    "en": "Casimir of Poland",
+    "la": "Casimirus Poloniae",
+    "es": "Casimiro de Polonia",
+    "fr": "Casimir de Pologne",
+    "de": "Kasimir von Polen",
+    "pt": "Casimiro da Polónia"
+   },
+   "descriptions": {
+    "it": "figlio del re di Polonia e di Lituania († 1484), formato nella cultura umanistica, all’esercizio del potere preferì una vita sobria e casta, nella preghiera e nella penitenza",
+    "en": "son of the king of Poland and Lithuania († 1484), formed in humanist learning; he preferred a sober and chaste life of prayer and penance to the exercise of power",
+    "la": "filius regis Poloniae et Lituaniae († 1484), humanitatis studiis institutus, potestati exercendae vitam sobriam et castam in oratione et paenitentia praetulit",
+    "es": "hijo del rey de Polonia y Lituania († 1484), formado en la cultura humanista, prefirió al ejercicio del poder una vida sobria y casta, en la oración y la penitencia",
+    "fr": "fils du roi de Pologne et de Lituanie († 1484), formé à la culture humaniste, il préféra à l’exercice du pouvoir une vie sobre et chaste, dans la prière et la pénitence",
+    "de": "Sohn des Königs von Polen und Litauen († 1484), humanistisch gebildet; er zog der Ausübung der Macht ein maßvolles, keusches Leben in Gebet und Buße vor",
+    "pt": "filho do rei da Polónia e da Lituânia († 1484), formado na cultura humanista, preferiu ao exercício do poder uma vida sóbria e casta, na oração e na penitência"
+   }
+  },
+  {
+   "id": "Q782",
+   "article": null,
+   "labels": {
+    "it": "Perpetua di Cartagine",
+    "en": "Perpetua of Carthage",
+    "la": "Perpetua Carthaginiensis",
+    "es": "Perpetua de Cartago",
+    "fr": "Perpétue de Carthage",
+    "de": "Perpetua von Karthago",
+    "pt": "Perpétua de Cartago"
+   },
+   "descriptions": {
+    "it": "giovane madre di Cartagine, arrestata da catecumena con la sua schiava Felicita, battezzata in carcere e martire nel 203; il suo nome è nel Canone Romano",
+    "en": "young mother of Carthage, arrested as a catechumen with her slave Felicity, baptised in prison and martyred in 203; her name is in the Roman Canon",
+    "la": "iuvenis mater Carthaginiensis, catechumena cum Felicitate serva sua comprehensa, in carcere baptizata, martyr anno 203; nomen eius in Canone Romano legitur",
+    "es": "joven madre de Cartago, arrestada siendo catecúmena con su esclava Felicidad, bautizada en la cárcel y mártir en el 203; su nombre está en el Canon Romano",
+    "fr": "jeune mère de Carthage, arrêtée catéchumène avec son esclave Félicité, baptisée en prison et martyre en 203 ; son nom figure au Canon romain",
+    "de": "junge Mutter aus Karthago, als Katechumenin mit ihrer Sklavin Felizitas verhaftet, im Gefängnis getauft, 203 Märtyrin; ihr Name steht im Römischen Kanon",
+    "pt": "jovem mãe de Cartago, presa como catecúmena com a sua escrava Felicidade, batizada na prisão e mártir em 203; o seu nome está no Cânone Romano"
+   }
+  },
+  {
+   "id": "Q783",
+   "article": null,
+   "labels": {
+    "it": "Felicita di Cartagine",
+    "en": "Felicity of Carthage",
+    "la": "Felicitas Carthaginiensis",
+    "es": "Felicidad de Cartago",
+    "fr": "Félicité de Carthage",
+    "de": "Felizitas von Karthago",
+    "pt": "Felicidade de Cartago"
+   },
+   "descriptions": {
+    "it": "schiava di Perpetua, arrestata con lei da catecumena, diede alla luce una bambina in carcere; battezzata, subì con lei il martirio a Cartagine nel 203",
+    "en": "slave of Perpetua, arrested with her as a catechumen, she gave birth to a daughter in prison; baptised, she suffered martyrdom with her at Carthage in 203",
+    "la": "serva Perpetuae, cum ea catechumena comprehensa, in carcere filiam peperit; baptizata, una cum ea Carthagine anno 203 martyrium passa est",
+    "es": "esclava de Perpetua, arrestada con ella siendo catecúmena, dio a luz una niña en la cárcel; bautizada, sufrió con ella el martirio en Cartago en el 203",
+    "fr": "esclave de Perpétue, arrêtée avec elle comme catéchumène, elle mit au monde une fille en prison ; baptisée, elle subit avec elle le martyre à Carthage en 203",
+    "de": "Sklavin der Perpetua, mit ihr als Katechumenin verhaftet, gebar im Gefängnis eine Tochter; getauft, erlitt sie mit ihr 203 in Karthago das Martyrium",
+    "pt": "escrava de Perpétua, presa com ela como catecúmena, deu à luz uma menina na prisão; batizada, sofreu com ela o martírio em Cartago em 203"
+   }
+  },
+  {
+   "id": "Q784",
+   "article": "San Giovanni di Dio",
+   "labels": {
+    "it": "Giovanni di Dio",
+    "en": "John of God",
+    "la": "Ioannes a Deo",
+    "es": "Juan de Dios",
+    "fr": "Jean de Dieu",
+    "de": "Johannes von Gott",
+    "pt": "João de Deus"
+   },
+   "descriptions": {
+    "it": "portoghese († Granada, 1550): dopo la conversione si fece povero tra i poveri, condivise la condizione dei malati di mente e aprì luoghi di cura; da lui nacquero i Fatebenefratelli",
+    "en": "Portuguese († Granada, 1550): after his conversion he became poor among the poor, shared the lot of the mentally ill and opened places of care; the Brothers Hospitallers arose from him",
+    "la": "Lusitanus († Granatae, 1550): post conversionem pauper inter pauperes factus, condicionem mente aegrotantium participavit et domos curationis aperuit; ab eo orti sunt Fratres Hospitalarii",
+    "es": "portugués († Granada, 1550): tras su conversión se hizo pobre entre los pobres, compartió la condición de los enfermos mentales y abrió lugares de asistencia; de él nacieron los Hermanos Hospitalarios",
+    "fr": "Portugais († Grenade, 1550) : après sa conversion il se fit pauvre parmi les pauvres, partagea le sort des malades mentaux et ouvrit des lieux de soins ; de lui naquirent les Frères hospitaliers",
+    "de": "Portugiese († Granada, 1550): nach seiner Bekehrung wurde er arm unter den Armen, teilte das Los der Geisteskranken und eröffnete Pflegehäuser; auf ihn gehen die Barmherzigen Brüder zurück",
+    "pt": "português († Granada, 1550): depois da conversão fez-se pobre entre os pobres, partilhou a condição dos doentes mentais e abriu lugares de assistência; dele nasceram os Irmãos Hospitaleiros"
+   }
+  },
+  {
+   "id": "Q785",
+   "article": "Santa Francesca Romana",
+   "labels": {
+    "it": "Francesca Romana",
+    "en": "Frances of Rome",
+    "la": "Francisca Romana",
+    "es": "Francisca Romana",
+    "fr": "Françoise Romaine",
+    "de": "Franziska von Rom",
+    "pt": "Francisca Romana"
+   },
+   "descriptions": {
+    "it": "romana († 1440), sposa e madre esemplare, praticò instancabile la carità verso poveri e malati; fondò le Oblate di Tor de’ Specchi, a cui si unì da vedova",
+    "en": "Roman († 1440), an exemplary wife and mother who tirelessly practised charity towards the poor and the sick; she founded the Oblates of Tor de’ Specchi and joined them as a widow",
+    "la": "Romana († 1440), uxor et mater exemplaris, caritatem erga pauperes et aegrotos indefesse exercuit; Oblatas Turris Speculorum condidit, quibus vidua se adiunxit",
+    "es": "romana († 1440), esposa y madre ejemplar, practicó incansable la caridad con pobres y enfermos; fundó las Oblatas de Tor de’ Specchi, a las que se unió siendo viuda",
+    "fr": "Romaine († 1440), épouse et mère exemplaire, elle pratiqua inlassablement la charité envers les pauvres et les malades ; elle fonda les Oblates de Tor de’ Specchi, qu’elle rejoignit une fois veuve",
+    "de": "Römerin († 1440), vorbildliche Ehefrau und Mutter, übte unermüdlich Nächstenliebe an Armen und Kranken; sie gründete die Oblatinnen von Tor de’ Specchi, denen sie sich als Witwe anschloss",
+    "pt": "romana († 1440), esposa e mãe exemplar, praticou incansável a caridade para com pobres e doentes; fundou as Oblatas de Tor de’ Specchi, às quais se uniu quando viúva"
+   }
+  },
+  {
+   "id": "Q786",
+   "article": "San Patrizio",
+   "labels": {
+    "it": "Patrizio d’Irlanda",
+    "en": "Patrick of Ireland",
+    "la": "Patricius Hiberniae",
+    "es": "Patricio de Irlanda",
+    "fr": "Patrick d’Irlande",
+    "de": "Patrick von Irland",
+    "pt": "Patrício da Irlanda"
+   },
+   "descriptions": {
+    "it": "nato in Britannia (secoli IV-V), rapito da predoni e condotto in Irlanda, vi tornò come vescovo missionario e ne fu il grande evangelizzatore",
+    "en": "born in Britain (4th–5th century), kidnapped by raiders and taken to Ireland, he returned there as a missionary bishop and became its great evangeliser",
+    "la": "in Britannia natus (saeculis IV-V), a praedonibus raptus et in Hiberniam abductus, eo ut episcopus missionarius rediit eiusque magnus evangelizator fuit",
+    "es": "nacido en Britania (siglos IV-V), raptado por saqueadores y llevado a Irlanda, volvió allí como obispo misionero y fue su gran evangelizador",
+    "fr": "né en Bretagne insulaire (IVe-Ve siècle), enlevé par des pillards et emmené en Irlande, il y revint comme évêque missionnaire et en fut le grand évangélisateur",
+    "de": "in Britannien geboren (4.–5. Jahrhundert), von Räubern entführt und nach Irland gebracht, kehrte er als Missionsbischof dorthin zurück und wurde sein großer Glaubensbote",
+    "pt": "nascido na Britânia (séculos IV-V), raptado por salteadores e levado para a Irlanda, voltou lá como bispo missionário e foi o seu grande evangelizador"
+   }
+  },
+  {
+   "id": "Q787",
+   "article": "San Cirillo di Gerusalemme",
+   "labels": {
+    "it": "Cirillo di Gerusalemme",
+    "en": "Cyril of Jerusalem",
+    "la": "Cyrillus Hierosolymitanus",
+    "es": "Cirilo de Jerusalén",
+    "fr": "Cyrille de Jérusalem",
+    "de": "Kyrill von Jerusalem",
+    "pt": "Cirilo de Jerusalém"
+   },
+   "descriptions": {
+    "it": "vescovo di Gerusalemme († 387), calunniato e più volte esiliato nelle divisioni del suo tempo, rimase fedele alla fede di Nicea; gli sono attribuite celebri catechesi battesimali",
+    "en": "bishop of Jerusalem († 387); slandered and exiled several times in the divisions of his time, he remained faithful to the faith of Nicaea; famous baptismal catecheses are attributed to him",
+    "la": "episcopus Hierosolymitanus († 387), in dissensionibus sui temporis calumniatus et saepius in exsilium pulsus, fidei Nicaenae fidelis permansit; ei celebres catecheses baptismales tribuuntur",
+    "es": "obispo de Jerusalén († 387), calumniado y varias veces desterrado en las divisiones de su tiempo, permaneció fiel a la fe de Nicea; se le atribuyen célebres catequesis bautismales",
+    "fr": "évêque de Jérusalem († 387), calomnié et plusieurs fois exilé dans les divisions de son temps, il resta fidèle à la foi de Nicée ; on lui attribue de célèbres catéchèses baptismales",
+    "de": "Bischof von Jerusalem († 387), in den Spaltungen seiner Zeit verleumdet und mehrmals verbannt, blieb dem Glauben von Nizäa treu; ihm werden berühmte Taufkatechesen zugeschrieben",
+    "pt": "bispo de Jerusalém († 387), caluniado e várias vezes exilado nas divisões do seu tempo, permaneceu fiel à fé de Niceia; são-lhe atribuídas célebres catequeses batismais"
+   }
+  },
+  {
+   "id": "Q788",
+   "article": "San Turibio de Mogrovejo",
+   "labels": {
+    "it": "Turibio de Mogrovejo",
+    "en": "Turibius of Mogrovejo",
+    "la": "Turibius de Mogrovejo",
+    "es": "Toribio de Mogrovejo",
+    "fr": "Turibio de Mogrovejo",
+    "de": "Toribio de Mogrovejo",
+    "pt": "Turíbio de Mogrovejo"
+   },
+   "descriptions": {
+    "it": "arcivescovo di Lima († 1606), restaurò la disciplina del clero e difese la dignità degli indigeni contro i dominatori; eresse ospedali e il primo seminario dell’America Latina",
+    "en": "archbishop of Lima († 1606); he restored the discipline of the clergy and defended the dignity of the native peoples against their rulers; he built hospitals and the first seminary in Latin America",
+    "la": "archiepiscopus Limanus († 1606), disciplinam cleri restituit et dignitatem indigenarum contra dominatores defendit; valetudinaria et primum Americae Latinae seminarium erexit",
+    "es": "arzobispo de Lima († 1606), restauró la disciplina del clero y defendió la dignidad de los indígenas frente a los dominadores; erigió hospitales y el primer seminario de América Latina",
+    "fr": "archevêque de Lima († 1606), il restaura la discipline du clergé et défendit la dignité des indigènes contre les dominateurs ; il fonda des hôpitaux et le premier séminaire d’Amérique latine",
+    "de": "Erzbischof von Lima († 1606), erneuerte die Disziplin des Klerus und verteidigte die Würde der Einheimischen gegen die Herrschenden; er errichtete Spitäler und das erste Priesterseminar Lateinamerikas",
+    "pt": "arcebispo de Lima († 1606), restaurou a disciplina do clero e defendeu a dignidade dos indígenas contra os dominadores; ergueu hospitais e o primeiro seminário da América Latina"
+   }
+  },
+  {
+   "id": "Q789",
+   "article": "San Francesco di Paola",
+   "labels": {
+    "it": "Francesco di Paola",
+    "en": "Francis of Paola",
+    "la": "Franciscus de Paula",
+    "es": "Francisco de Paula",
+    "fr": "François de Paule",
+    "de": "Franz von Paola",
+    "pt": "Francisco de Paula"
+   },
+   "descriptions": {
+    "it": "eremita calabrese († 1507), cercò l’unione con Cristo crocifisso nella preghiera e nella penitenza e fondò l’Ordine dei Minimi; da anziano, per obbedienza al papa, visse alla corte di Francia",
+    "en": "Calabrian hermit († 1507); he sought union with Christ crucified in prayer and penance and founded the Order of Minims; in old age, in obedience to the pope, he lived at the French court",
+    "la": "eremita Calaber († 1507), unionem cum Christo crucifixo in oratione et paenitentia quaesivit et Ordinem Minimorum condidit; senex, papae oboediens, in aula Franciae vixit",
+    "es": "ermitaño calabrés († 1507), buscó la unión con Cristo crucificado en la oración y la penitencia y fundó la Orden de los Mínimos; ya anciano, por obediencia al papa, vivió en la corte de Francia",
+    "fr": "ermite calabrais († 1507), il chercha l’union au Christ crucifié dans la prière et la pénitence et fonda l’ordre des Minimes ; âgé, par obéissance au pape, il vécut à la cour de France",
+    "de": "kalabrischer Einsiedler († 1507), suchte in Gebet und Buße die Einheit mit dem Gekreuzigten und gründete den Paulanerorden; im Alter lebte er im Gehorsam gegenüber dem Papst am französischen Hof",
+    "pt": "eremita calabrês († 1507), buscou a união com Cristo crucificado na oração e na penitência e fundou a Ordem dos Mínimos; já idoso, por obediência ao papa, viveu na corte de França"
+   }
+  },
+  {
+   "id": "Q790",
+   "article": "Sant'Isidoro di Siviglia",
+   "labels": {
+    "it": "Isidoro di Siviglia",
+    "en": "Isidore of Seville",
+    "la": "Isidorus Hispalensis",
+    "es": "Isidoro de Sevilla",
+    "fr": "Isidore de Séville",
+    "de": "Isidor von Sevilla",
+    "pt": "Isidoro de Sevilha"
+   },
+   "descriptions": {
+    "it": "arcivescovo di Siviglia per circa trentacinque anni († 636), le cui opere erudite furono un riferimento per tutto il Medioevo; con i concili locali diede leggi liturgiche e canoniche alla Chiesa iberica",
+    "en": "archbishop of Seville for some thirty-five years († 636), whose learned works were a reference for the whole Middle Ages; through local councils he gave the Iberian Church liturgical and canonical laws",
+    "la": "archiepiscopus Hispalensis per triginta quinque fere annos († 636), cuius opera erudita toti Medio Aevo norma fuerunt; per concilia localia Ecclesiae Hispanae leges liturgicas et canonicas dedit",
+    "es": "arzobispo de Sevilla durante unos treinta y cinco años († 636), cuyas obras eruditas fueron referencia para toda la Edad Media; con los concilios locales dio leyes litúrgicas y canónicas a la Iglesia hispana",
+    "fr": "archevêque de Séville pendant environ trente-cinq ans († 636), dont les œuvres savantes furent une référence pour tout le Moyen Âge ; par des conciles locaux il donna à l’Église ibérique des lois liturgiques et canoniques",
+    "de": "rund fünfunddreißig Jahre Erzbischof von Sevilla († 636), dessen gelehrte Werke dem ganzen Mittelalter als Maßstab dienten; durch Landeskonzilien gab er der iberischen Kirche liturgische und kirchenrechtliche Gesetze",
+    "pt": "arcebispo de Sevilha durante cerca de trinta e cinco anos († 636), cujas obras eruditas foram referência para toda a Idade Média; com os concílios locais deu à Igreja ibérica leis litúrgicas e canónicas"
+   }
+  },
+  {
+   "id": "Q791",
+   "article": "San Vincenzo Ferrer",
+   "labels": {
+    "it": "Vincenzo Ferrer",
+    "en": "Vincent Ferrer",
+    "la": "Vincentius Ferrer",
+    "es": "Vicente Ferrer",
+    "fr": "Vincent Ferrier",
+    "de": "Vinzenz Ferrer",
+    "pt": "Vicente Ferrer"
+   },
+   "descriptions": {
+    "it": "domenicano di Valencia († 1419), predicatore della conversione che attirò le folle in Spagna, Francia e Italia settentrionale nella Chiesa divisa dal grande scisma",
+    "en": "Dominican of Valencia († 1419), a preacher of conversion who drew crowds in Spain, France and northern Italy in the Church divided by the Great Schism",
+    "la": "Dominicanus Valentinus († 1419), conversionis praedicator qui in Hispania, Gallia et Italia septentrionali turbas ad se traxit, Ecclesia magno schismate divisa",
+    "es": "dominico de Valencia († 1419), predicador de la conversión que atrajo multitudes en España, Francia e Italia septentrional en la Iglesia dividida por el gran cisma",
+    "fr": "dominicain de Valence († 1419), prédicateur de la conversion qui attira les foules en Espagne, en France et en Italie du Nord, dans l’Église divisée par le grand schisme",
+    "de": "Dominikaner aus Valencia († 1419), Bußprediger, der in der durch das große Schisma gespaltenen Kirche in Spanien, Frankreich und Norditalien die Massen anzog",
+    "pt": "dominicano de Valência († 1419), pregador da conversão que atraiu multidões em Espanha, França e Itália setentrional na Igreja dividida pelo grande cisma"
+   }
+  },
+  {
+   "id": "Q792",
+   "article": "San Giovanni Battista de La Salle",
+   "labels": {
+    "it": "Giovanni Battista de La Salle",
+    "en": "John Baptist de La Salle",
+    "la": "Ioannes Baptista de La Salle",
+    "es": "Juan Bautista de La Salle",
+    "fr": "Jean-Baptiste de La Salle",
+    "de": "Johannes Baptist de La Salle",
+    "pt": "João Batista de La Salle"
+   },
+   "descriptions": {
+    "it": "presbitero di Reims († 1719), si dedicò alla gioventù povera aprendo scuole e formando i maestri; fondò i Fratelli delle Scuole Cristiane, dediti all’educazione popolare",
+    "en": "priest of Reims († 1719); he devoted himself to poor youth, opening schools and training teachers, and founded the Brothers of the Christian Schools for the education of the people",
+    "la": "presbyter Remensis († 1719), iuventuti pauperi se devovit scholas aperiens et magistros instituens; Fratres Scholarum Christianarum ad populi educationem condidit",
+    "es": "presbítero de Reims († 1719), se dedicó a la juventud pobre abriendo escuelas y formando maestros; fundó los Hermanos de las Escuelas Cristianas, dedicados a la educación popular",
+    "fr": "prêtre de Reims († 1719), il se consacra à la jeunesse pauvre en ouvrant des écoles et en formant des maîtres ; il fonda les Frères des Écoles chrétiennes, voués à l’éducation populaire",
+    "de": "Priester aus Reims († 1719), widmete sich der armen Jugend, eröffnete Schulen und bildete Lehrer aus; er gründete die Brüder der christlichen Schulen für die Volksbildung",
+    "pt": "presbítero de Reims († 1719), dedicou-se à juventude pobre abrindo escolas e formando mestres; fundou os Irmãos das Escolas Cristãs, dedicados à educação popular"
+   }
+  },
+  {
+   "id": "Q793",
+   "article": null,
+   "labels": {
+    "it": "Stanislao di Cracovia",
+    "en": "Stanislaus of Kraków",
+    "la": "Stanislaus Cracoviensis",
+    "es": "Estanislao de Cracovia",
+    "fr": "Stanislas de Cracovie",
+    "de": "Stanislaus von Krakau",
+    "pt": "Estanislau de Cracóvia"
+   },
+   "descriptions": {
+    "it": "vescovo di Cracovia, completò la cristianizzazione della Polonia, riformò il clero e curò i poveri; ucciso per ordine del re Boleslao II nel 1079, patrono della Polonia",
+    "en": "bishop of Kraków; he completed the Christianisation of Poland, reformed the clergy and cared for the poor; killed on the orders of King Bolesław II in 1079, patron of Poland",
+    "la": "episcopus Cracoviensis, Poloniae christianizationem perfecit, clerum reformavit, pauperes curavit; iussu regis Boleslai II anno 1079 occisus, Poloniae patronus",
+    "es": "obispo de Cracovia, completó la cristianización de Polonia, reformó el clero y cuidó de los pobres; asesinado por orden del rey Boleslao II en 1079, patrono de Polonia",
+    "fr": "évêque de Cracovie, il acheva la christianisation de la Pologne, réforma le clergé et prit soin des pauvres ; tué sur l’ordre du roi Boleslas II en 1079, patron de la Pologne",
+    "de": "Bischof von Krakau, vollendete die Christianisierung Polens, reformierte den Klerus und sorgte für die Armen; 1079 auf Befehl König Bolesławs II. getötet, Patron Polens",
+    "pt": "bispo de Cracóvia, completou a cristianização da Polónia, reformou o clero e cuidou dos pobres; morto por ordem do rei Boleslau II em 1079, padroeiro da Polónia"
+   }
+  },
+  {
+   "id": "Q794",
+   "article": "Papa Martino I",
+   "labels": {
+    "it": "Martino I papa",
+    "en": "Pope Martin I",
+    "la": "Martinus I papa",
+    "es": "Martín I papa",
+    "fr": "Martin Ier pape",
+    "de": "Papst Martin I.",
+    "pt": "Martinho I papa"
+   },
+   "descriptions": {
+    "it": "vescovo di Roma dal 649, difese la fede nelle due volontà di Cristo, divina e umana; per questo l’imperatore Costante II lo esiliò in Crimea, dove morì nel 655",
+    "en": "bishop of Rome from 649; he defended the faith in the two wills of Christ, divine and human, and for this Emperor Constans II exiled him to Crimea, where he died in 655",
+    "la": "episcopus Romanus ab anno 649, fidem de duabus Christi voluntatibus, divina et humana, defendit; ideo Constans II imperator eum in Chersonesum relegavit, ubi anno 655 obiit",
+    "es": "obispo de Roma desde 649, defendió la fe en las dos voluntades de Cristo, divina y humana; por ello el emperador Constante II lo desterró a Crimea, donde murió en 655",
+    "fr": "évêque de Rome à partir de 649, il défendit la foi dans les deux volontés du Christ, divine et humaine ; pour cela l’empereur Constant II l’exila en Crimée, où il mourut en 655",
+    "de": "Bischof von Rom ab 649, verteidigte den Glauben an die zwei Willen Christi, den göttlichen und den menschlichen; dafür verbannte ihn Kaiser Konstans II. auf die Krim, wo er 655 starb",
+    "pt": "bispo de Roma desde 649, defendeu a fé nas duas vontades de Cristo, divina e humana; por isso o imperador Constante II exilou-o na Crimeia, onde morreu em 655"
+   }
+  },
+  {
+   "id": "Q795",
+   "article": "Sant'Anselmo d'Aosta",
+   "labels": {
+    "it": "Anselmo d’Aosta",
+    "en": "Anselm of Canterbury",
+    "la": "Anselmus Cantuariensis",
+    "es": "Anselmo de Canterbury",
+    "fr": "Anselme de Cantorbéry",
+    "de": "Anselm von Canterbury",
+    "pt": "Anselmo de Cantuária"
+   },
+   "descriptions": {
+    "it": "monaco e abate di Bec, poi arcivescovo di Canterbury († 1109); difese la libertà della Chiesa dal potere politico e da teologo diede valore alla ragione nello scrutare i misteri della fede",
+    "en": "monk and abbot of Bec, then archbishop of Canterbury († 1109); he defended the freedom of the Church from political power and as a theologian gave reason its place in exploring the mysteries of faith",
+    "la": "monachus et abbas Beccensis, deinde archiepiscopus Cantuariensis († 1109); libertatem Ecclesiae a potestate politica defendit et ut theologus rationem in mysteriis fidei perscrutandis extulit",
+    "es": "monje y abad de Bec, luego arzobispo de Canterbury († 1109); defendió la libertad de la Iglesia frente al poder político y como teólogo valoró la razón para profundizar los misterios de la fe",
+    "fr": "moine et abbé du Bec, puis archevêque de Cantorbéry († 1109) ; il défendit la liberté de l’Église face au pouvoir politique et, théologien, donna sa place à la raison dans l’approfondissement des mystères de la foi",
+    "de": "Mönch und Abt von Bec, dann Erzbischof von Canterbury († 1109); verteidigte die Freiheit der Kirche gegen die politische Macht und gab als Theologe der Vernunft ihren Platz bei der Ergründung der Glaubensgeheimnisse",
+    "pt": "monge e abade de Bec, depois arcebispo de Cantuária († 1109); defendeu a liberdade da Igreja perante o poder político e como teólogo valorizou a razão no aprofundamento dos mistérios da fé"
+   }
+  },
+  {
+   "id": "Q796",
+   "article": "San Giorgio",
+   "labels": {
+    "it": "Giorgio martire",
+    "en": "George the Martyr",
+    "la": "Georgius martyr",
+    "es": "Jorge mártir",
+    "fr": "Georges martyr",
+    "de": "Georg, Märtyrer",
+    "pt": "Jorge mártir"
+   },
+   "descriptions": {
+    "it": "martire di Cristo il cui sepolcro è a Lidda, onorato almeno dal IV secolo; raffigurato come il cavaliere che sconfigge il drago, simbolo del trionfo della fede sul male",
+    "en": "a martyr of Christ whose tomb is at Lydda, honoured from at least the 4th century; depicted as the knight who slays the dragon, a symbol of the triumph of faith over evil",
+    "la": "martyr Christi cuius sepulcrum Lyddae est, saltem a saeculo IV honoratus; ut eques draconem vincens depingitur, triumphi fidei de malo symbolum",
+    "es": "mártir de Cristo cuyo sepulcro está en Lida, honrado al menos desde el siglo IV; representado como el caballero que vence al dragón, símbolo del triunfo de la fe sobre el mal",
+    "fr": "martyr du Christ dont le tombeau est à Lydda, honoré au moins depuis le IVe siècle ; représenté en chevalier terrassant le dragon, symbole du triomphe de la foi sur le mal",
+    "de": "Märtyrer Christi, dessen Grab in Lydda liegt, verehrt mindestens seit dem 4. Jahrhundert; dargestellt als Ritter, der den Drachen besiegt, Sinnbild des Sieges des Glaubens über das Böse",
+    "pt": "mártir de Cristo cujo sepulcro está em Lida, honrado pelo menos desde o século IV; representado como o cavaleiro que vence o dragão, símbolo do triunfo da fé sobre o mal"
+   }
+  },
+  {
+   "id": "Q797",
+   "article": "Sant'Adalberto di Praga",
+   "labels": {
+    "it": "Adalberto di Praga",
+    "en": "Adalbert of Prague",
+    "la": "Adalbertus Pragensis",
+    "es": "Adalberto de Praga",
+    "fr": "Adalbert de Prague",
+    "de": "Adalbert von Prag",
+    "pt": "Adalberto de Praga"
+   },
+   "descriptions": {
+    "it": "vescovo di Praga dal 983; scoraggiato dalle resistenze si ritirò per un tempo in un monastero di Roma, poi si dedicò alla missione e fu ucciso dai pagani nel 997",
+    "en": "bishop of Prague from 983; discouraged by opposition, he withdrew for a time to a monastery in Rome, then devoted himself to mission and was killed by pagans in 997",
+    "la": "episcopus Pragensis ab anno 983; resistentiis deterritus aliquamdiu in monasterium Romanum secessit, deinde missioni se dedit et a paganis anno 997 occisus est",
+    "es": "obispo de Praga desde 983; desanimado por las resistencias se retiró un tiempo a un monasterio de Roma, luego se dedicó a la misión y fue asesinado por paganos en 997",
+    "fr": "évêque de Prague à partir de 983 ; découragé par les résistances, il se retira un temps dans un monastère de Rome, puis se consacra à la mission et fut tué par des païens en 997",
+    "de": "Bischof von Prag ab 983; durch Widerstände entmutigt, zog er sich eine Zeit lang in ein römisches Kloster zurück, widmete sich dann der Mission und wurde 997 von Heiden erschlagen",
+    "pt": "bispo de Praga desde 983; desanimado pelas resistências retirou-se por um tempo para um mosteiro de Roma, depois dedicou-se à missão e foi morto por pagãos em 997"
+   }
+  },
+  {
+   "id": "Q798",
+   "article": "San Fedele da Sigmaringen",
+   "labels": {
+    "it": "Fedele da Sigmaringen",
+    "en": "Fidelis of Sigmaringen",
+    "la": "Fidelis a Sigmaringa",
+    "es": "Fidel de Sigmaringa",
+    "fr": "Fidèle de Sigmaringen",
+    "de": "Fidelis von Sigmaringen",
+    "pt": "Fidélis de Sigmaringa"
+   },
+   "descriptions": {
+    "it": "cappuccino, dottore in utroque iure, guidò la prima missione di Propaganda Fide nei territori della Riforma protestante; ucciso nei Grigioni nel 1622 per la sua testimonianza a Cristo",
+    "en": "Capuchin, doctor of both laws, he led the first mission of Propaganda Fide in the lands of the Protestant Reformation; killed in the Grisons in 1622 for his witness to Christ",
+    "la": "Capuccinus, iuris utriusque doctor, primam missionem Congregationis de Propaganda Fide in terras Reformationis duxit; in Raetia anno 1622 ob testimonium Christo redditum occisus",
+    "es": "capuchino, doctor in ambos derechos, guió la primera misión de Propaganda Fide en las tierras de la Reforma protestante; asesinado en los Grisones en 1622 por su testimonio de Cristo",
+    "fr": "capucin, docteur in utroque iure, il conduisit la première mission de la Propagande dans les terres de la Réforme protestante ; tué aux Grisons en 1622 pour son témoignage au Christ",
+    "de": "Kapuziner, Doktor beider Rechte, leitete die erste Mission der Propaganda Fide in die Gebiete der Reformation; 1622 in Graubünden wegen seines Zeugnisses für Christus getötet",
+    "pt": "capuchinho, doutor em ambos os direitos, guiou a primeira missão da Propaganda Fide nas terras da Reforma protestante; morto nos Grisões em 1622 pelo seu testemunho de Cristo"
+   }
+  },
+  {
+   "id": "Q799",
+   "article": "San Pietro Chanel",
+   "labels": {
+    "it": "Pietro Chanel",
+    "en": "Peter Chanel",
+    "la": "Petrus Chanel",
+    "es": "Pedro Chanel",
+    "fr": "Pierre Chanel",
+    "de": "Peter Chanel",
+    "pt": "Pedro Chanel"
+   },
+   "descriptions": {
+    "it": "presbitero marista, tra i primi missionari dell’Oceania occidentale; ucciso a Futuna nel 1841 per l’ostilità dei capi religiosi locali, il suo martirio avvicinò l’isola alla fede",
+    "en": "Marist priest, one of the first missionaries in western Oceania; killed on Futuna in 1841 through the hostility of the local religious chiefs, his martyrdom drew the island to the faith",
+    "la": "presbyter Maristarum, inter primos Oceaniae occidentalis missionarios; in insula Futuna anno 1841 ob inimicitiam principum religiosorum loci occisus, martyrio suo insulam ad fidem adduxit",
+    "es": "presbítero marista, entre los primeros misioneros de Oceanía occidental; asesinado en Futuna en 1841 por la hostilidad de los jefes religiosos locales, su martirio acercó la isla a la fe",
+    "fr": "prêtre mariste, parmi les premiers missionnaires d’Océanie occidentale ; tué à Futuna en 1841 par l’hostilité des chefs religieux locaux, son martyre rapprocha l’île de la foi",
+    "de": "Maristenpater, einer der ersten Missionare im westlichen Ozeanien; 1841 auf Futuna durch die Feindschaft der einheimischen religiösen Führer getötet, führte sein Martyrium die Insel zum Glauben",
+    "pt": "presbítero marista, entre os primeiros missionários da Oceânia ocidental; morto em Futuna em 1841 pela hostilidade dos chefes religiosos locais, o seu martírio aproximou a ilha da fé"
+   }
+  },
+  {
+   "id": "Q800",
+   "article": "San Luigi Maria Grignion de Montfort",
+   "labels": {
+    "it": "Luigi Maria Grignion de Montfort",
+    "en": "Louis-Marie Grignion de Montfort",
+    "la": "Ludovicus Maria Grignion de Montfort",
+    "es": "Luis María Grignion de Montfort",
+    "fr": "Louis-Marie Grignion de Montfort",
+    "de": "Ludwig Maria Grignion von Montfort",
+    "pt": "Luís Maria Grignion de Montfort"
+   },
+   "descriptions": {
+    "it": "presbitero missionario († 1716), predicò la Sapienza eterna, Cristo incarnato e crocifisso, e la devozione a Maria come via a Gesù; fondò i Monfortani e le Figlie della Sapienza",
+    "en": "missionary priest († 1716); he preached eternal Wisdom, Christ incarnate and crucified, and devotion to Mary as the way to Jesus; he founded the Montfortians and the Daughters of Wisdom",
+    "la": "presbyter missionarius († 1716), Sapientiam aeternam, Christum incarnatum et crucifixum, et devotionem erga Mariam ut viam ad Iesum praedicavit; Montfortanos et Filias Sapientiae condidit",
+    "es": "presbítero misionero († 1716), predicó la Sabiduría eterna, Cristo encarnado y crucificado, y la devoción a María como camino hacia Jesús; fundó los Montfortianos y las Hijas de la Sabiduría",
+    "fr": "prêtre missionnaire († 1716), il prêcha la Sagesse éternelle, le Christ incarné et crucifié, et la dévotion à Marie comme chemin vers Jésus ; il fonda les Montfortains et les Filles de la Sagesse",
+    "de": "Missionspriester († 1716), predigte die ewige Weisheit, den menschgewordenen und gekreuzigten Christus, und die Marienverehrung als Weg zu Jesus; er gründete die Montfortaner und die Töchter der Weisheit",
+    "pt": "presbítero missionário († 1716), pregou a Sabedoria eterna, Cristo encarnado e crucificado, e a devoção a Maria como caminho para Jesus; fundou os Monfortinos e as Filhas da Sabedoria"
+   }
+  },
+  {
+   "id": "Q801",
+   "article": "Santa Caterina da Siena",
+   "labels": {
+    "it": "Caterina da Siena",
+    "en": "Catherine of Siena",
+    "la": "Catharina Senensis",
+    "es": "Catalina de Siena",
+    "fr": "Catherine de Sienne",
+    "de": "Katharina von Siena",
+    "pt": "Catarina de Sena"
+   },
+   "descriptions": {
+    "it": "terziaria domenicana († 1380), operatrice di pace e sostenitrice della riforma della Chiesa, favorì il ritorno del papa da Avignone; autrice del Dialogo, patrona d’Italia e d’Europa",
+    "en": "Dominican tertiary († 1380), a peacemaker and advocate of Church reform who helped bring the pope back from Avignon; author of the Dialogue, patroness of Italy and of Europe",
+    "la": "tertiaria Dominicana († 1380), pacis operatrix et reformationis Ecclesiae fautrix, reditum papae ab Avenione promovit; Dialogi auctrix, Italiae et Europae patrona",
+    "es": "terciaria dominica († 1380), artífice de paz y promotora de la reforma de la Iglesia, favoreció el regreso del papa desde Aviñón; autora del Diálogo, patrona de Italia y de Europa",
+    "fr": "tertiaire dominicaine († 1380), artisane de paix et promotrice de la réforme de l’Église, elle favorisa le retour du pape d’Avignon ; auteur du Dialogue, patronne de l’Italie et de l’Europe",
+    "de": "dominikanische Terziarin († 1380), Friedensstifterin und Fürsprecherin der Kirchenreform, förderte die Rückkehr des Papstes aus Avignon; Verfasserin des Dialogs, Patronin Italiens und Europas",
+    "pt": "terciária dominicana († 1380), obreira da paz e promotora da reforma da Igreja, favoreceu o regresso do papa de Avinhão; autora do Diálogo, padroeira de Itália e da Europa"
+   }
+  },
+  {
+   "id": "Q802",
+   "article": "Papa Pio V",
+   "labels": {
+    "it": "Pio V papa",
+    "en": "Pope Pius V",
+    "la": "Pius V papa",
+    "es": "Pío V papa",
+    "fr": "Pie V pape",
+    "de": "Papst Pius V.",
+    "pt": "Pio V papa"
+   },
+   "descriptions": {
+    "it": "domenicano, papa dal 1566 († 1572): attuò il Concilio di Trento, pubblicò il Catechismo romano e riformò il Breviario e il Messale; difese la fede contro l’espansione ottomana",
+    "en": "Dominican, pope from 1566 († 1572): he implemented the Council of Trent, published the Roman Catechism and reformed the Breviary and the Missal; he defended the faith against Ottoman expansion",
+    "la": "Dominicanus, papa ab anno 1566 († 1572): Concilium Tridentinum ad effectum adduxit, Catechismum Romanum edidit, Breviarium et Missale reformavit; fidem contra Turcarum progressum defendit",
+    "es": "dominico, papa desde 1566 († 1572): aplicó el Concilio de Trento, publicó el Catecismo romano y reformó el Breviario y el Misal; defendió la fe frente a la expansión otomana",
+    "fr": "dominicain, pape à partir de 1566 († 1572) : il mit en œuvre le concile de Trente, publia le Catéchisme romain et réforma le Bréviaire et le Missel ; il défendit la foi contre l’expansion ottomane",
+    "de": "Dominikaner, Papst ab 1566 († 1572): setzte das Konzil von Trient um, gab den Römischen Katechismus heraus und reformierte Brevier und Messbuch; verteidigte den Glauben gegen die osmanische Expansion",
+    "pt": "dominicano, papa desde 1566 († 1572): aplicou o Concílio de Trento, publicou o Catecismo romano e reformou o Breviário e o Missal; defendeu a fé contra a expansão otomana"
+   }
+  },
+  {
+   "id": "Q803",
+   "article": null,
+   "labels": {
+    "it": "San Casimiro",
+    "en": "Saint Casimir",
+    "la": "Sancti Casimiri",
+    "es": "San Casimiro",
+    "fr": "Saint Casimir",
+    "de": "Hl. Kasimir",
+    "pt": "São Casimiro"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 4 marzo che celebra Casimiro, principe di Polonia dedito alla preghiera",
+    "en": "optional memorial of 4 March that celebrates Casimir, prince of Poland devoted to prayer",
+    "la": "memoria ad libitum diei 4 martii qua Casimirus, princeps Poloniae orationi deditus, celebratur",
+    "es": "memoria libre del 4 de marzo que celebra a Casimiro, príncipe de Polonia dedicado a la oración",
+    "fr": "mémoire facultative du 4 mars qui célèbre Casimir, prince de Pologne voué à la prière",
+    "de": "nicht gebotener Gedenktag am 4. März, der Kasimir feiert, den betenden Prinzen von Polen",
+    "pt": "memória facultativa de 4 de março que celebra Casimiro, príncipe da Polónia dedicado à oração"
+   },
+   "key": "StCasimir"
+  },
+  {
+   "id": "Q804",
+   "article": "Sante Perpetua e Felicita",
+   "labels": {
+    "it": "Sante Perpetua e Felicita, martiri",
+    "en": "Saints Perpetua and Felicity, Martyrs",
+    "la": "Sanctarum Perpetuae et Felicitatis, martyrum",
+    "es": "Santas Perpetua y Felicidad, mártires",
+    "fr": "Saintes Perpétue et Félicité, martyres",
+    "de": "Hl. Perpetua und hl. Felizitas, Märtyrinnen",
+    "pt": "Santas Perpétua e Felicidade, mártires"
+   },
+   "descriptions": {
+    "it": "memoria del 7 marzo che celebra Perpetua e Felicita, martiri di Cartagine",
+    "en": "memorial of 7 March that celebrates Perpetua and Felicity, martyrs of Carthage",
+    "la": "memoria diei 7 martii qua Perpetua et Felicitas, martyres Carthaginienses, celebrantur",
+    "es": "memoria del 7 de marzo que celebra a Perpetua y Felicidad, mártires de Cartago",
+    "fr": "mémoire du 7 mars qui célèbre Perpétue et Félicité, martyres de Carthage",
+    "de": "gebotener Gedenktag am 7. März, der Perpetua und Felizitas feiert, Märtyrinnen in Karthago",
+    "pt": "memória de 7 de março que celebra Perpétua e Felicidade, mártires de Cartago"
+   },
+   "key": "StsPerpetuaFelicity"
+  },
+  {
+   "id": "Q805",
+   "article": null,
+   "labels": {
+    "it": "San Giovanni di Dio, religioso",
+    "en": "Saint John of God, Religious",
+    "la": "Sancti Ioannis a Deo, religiosi",
+    "es": "San Juan de Dios, religioso",
+    "fr": "Saint Jean de Dieu, religieux",
+    "de": "Hl. Johannes von Gott, Ordensgründer",
+    "pt": "São João de Deus, religioso"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa dell’8 marzo che celebra Giovanni di Dio, padre dei malati e dei poveri",
+    "en": "optional memorial of 8 March that celebrates John of God, father of the sick and the poor",
+    "la": "memoria ad libitum diei 8 martii qua Ioannes a Deo, pater aegrotorum et pauperum, celebratur",
+    "es": "memoria libre del 8 de marzo que celebra a Juan de Dios, padre de los enfermos y de los pobres",
+    "fr": "mémoire facultative du 8 mars qui célèbre Jean de Dieu, père des malades et des pauvres",
+    "de": "nicht gebotener Gedenktag am 8. März, der Johannes von Gott feiert, den Vater der Kranken und Armen",
+    "pt": "memória facultativa de 8 de março que celebra João de Deus, pai dos doentes e dos pobres"
+   },
+   "key": "StJohnGod"
+  },
+  {
+   "id": "Q806",
+   "article": null,
+   "labels": {
+    "it": "Santa Francesca Romana, religiosa",
+    "en": "Saint Frances of Rome, Religious",
+    "la": "Sanctae Franciscae Romanae, religiosae",
+    "es": "Santa Francisca Romana, religiosa",
+    "fr": "Sainte Françoise Romaine, religieuse",
+    "de": "Hl. Franziska von Rom, Ordensgründerin",
+    "pt": "Santa Francisca Romana, religiosa"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 9 marzo che celebra Francesca Romana, sposa, madre e religiosa",
+    "en": "optional memorial of 9 March that celebrates Frances of Rome, wife, mother and religious",
+    "la": "memoria ad libitum diei 9 martii qua Francisca Romana, uxor, mater et religiosa, celebratur",
+    "es": "memoria libre del 9 de marzo que celebra a Francisca Romana, esposa, madre y religiosa",
+    "fr": "mémoire facultative du 9 mars qui célèbre Françoise Romaine, épouse, mère et religieuse",
+    "de": "nicht gebotener Gedenktag am 9. März, der Franziska von Rom feiert, Ehefrau, Mutter und Ordensfrau",
+    "pt": "memória facultativa de 9 de março que celebra Francisca Romana, esposa, mãe e religiosa"
+   },
+   "key": "StFrancesRome"
+  },
+  {
+   "id": "Q807",
+   "article": null,
+   "labels": {
+    "it": "San Patrizio, vescovo",
+    "en": "Saint Patrick, Bishop",
+    "la": "Sancti Patricii, episcopi",
+    "es": "San Patricio, obispo",
+    "fr": "Saint Patrick, évêque",
+    "de": "Hl. Patrick, Bischof",
+    "pt": "São Patrício, bispo"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 17 marzo che celebra Patrizio, evangelizzatore dell’Irlanda",
+    "en": "optional memorial of 17 March that celebrates Patrick, evangeliser of Ireland",
+    "la": "memoria ad libitum diei 17 martii qua Patricius, Hiberniae evangelizator, celebratur",
+    "es": "memoria libre del 17 de marzo que celebra a Patricio, evangelizador de Irlanda",
+    "fr": "mémoire facultative du 17 mars qui célèbre Patrick, évangélisateur de l’Irlande",
+    "de": "nicht gebotener Gedenktag am 17. März, der Patrick feiert, den Glaubensboten Irlands",
+    "pt": "memória facultativa de 17 de março que celebra Patrício, evangelizador da Irlanda"
+   },
+   "key": "StPatrick"
+  },
+  {
+   "id": "Q808",
+   "article": null,
+   "labels": {
+    "it": "San Cirillo di Gerusalemme, vescovo e dottore della Chiesa",
+    "en": "Saint Cyril of Jerusalem, Bishop and Doctor of the Church",
+    "la": "Sancti Cyrilli Hierosolymitani, episcopi et Ecclesiae doctoris",
+    "es": "San Cirilo de Jerusalén, obispo y doctor de la Iglesia",
+    "fr": "Saint Cyrille de Jérusalem, évêque et docteur de l’Église",
+    "de": "Hl. Kyrill von Jerusalem, Bischof und Kirchenlehrer",
+    "pt": "São Cirilo de Jerusalém, bispo e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 18 marzo che celebra Cirillo di Gerusalemme, maestro dei battezzati",
+    "en": "optional memorial of 18 March that celebrates Cyril of Jerusalem, teacher of the baptised",
+    "la": "memoria ad libitum diei 18 martii qua Cyrillus Hierosolymitanus, baptizatorum magister, celebratur",
+    "es": "memoria libre del 18 de marzo que celebra a Cirilo de Jerusalén, maestro de los bautizados",
+    "fr": "mémoire facultative du 18 mars qui célèbre Cyrille de Jérusalem, maître des baptisés",
+    "de": "nicht gebotener Gedenktag am 18. März, der Kyrill von Jerusalem feiert, den Lehrer der Getauften",
+    "pt": "memória facultativa de 18 de março que celebra Cirilo de Jerusalém, mestre dos batizados"
+   },
+   "key": "StCyrilJerusalem"
+  },
+  {
+   "id": "Q809",
+   "article": null,
+   "labels": {
+    "it": "San Turibio de Mogrovejo, vescovo",
+    "en": "Saint Turibius of Mogrovejo, Bishop",
+    "la": "Sancti Turibii de Mogrovejo, episcopi",
+    "es": "Santo Toribio de Mogrovejo, obispo",
+    "fr": "Saint Turibio de Mogrovejo, évêque",
+    "de": "Hl. Turibio von Mogrovejo, Bischof",
+    "pt": "São Turíbio de Mogrovejo, bispo"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 23 marzo che celebra Turibio de Mogrovejo, pastore di Lima e difensore degli indigeni",
+    "en": "optional memorial of 23 March that celebrates Turibius of Mogrovejo, shepherd of Lima and defender of the native peoples",
+    "la": "memoria ad libitum diei 23 martii qua Turibius de Mogrovejo, pastor Limanus et indigenarum defensor, celebratur",
+    "es": "memoria libre del 23 de marzo que celebra a Toribio de Mogrovejo, pastor de Lima y defensor de los indígenas",
+    "fr": "mémoire facultative du 23 mars qui célèbre Turibio de Mogrovejo, pasteur de Lima et défenseur des indigènes",
+    "de": "nicht gebotener Gedenktag am 23. März, der Toribio von Mogrovejo feiert, den Hirten von Lima und Verteidiger der Einheimischen",
+    "pt": "memória facultativa de 23 de março que celebra Turíbio de Mogrovejo, pastor de Lima e defensor dos indígenas"
+   },
+   "key": "StTuribius"
+  },
+  {
+   "id": "Q810",
+   "article": null,
+   "labels": {
+    "it": "San Francesco di Paola, eremita",
+    "en": "Saint Francis of Paola, Hermit",
+    "la": "Sancti Francisci de Paula, eremitae",
+    "es": "San Francisco de Paula, ermitaño",
+    "fr": "Saint François de Paule, ermite",
+    "de": "Hl. Franz von Paola, Einsiedler",
+    "pt": "São Francisco de Paula, eremita"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 2 aprile che celebra Francesco di Paola, eremita e fondatore dei Minimi",
+    "en": "optional memorial of 2 April that celebrates Francis of Paola, hermit and founder of the Minims",
+    "la": "memoria ad libitum diei 2 aprilis qua Franciscus de Paula, eremita et Minimorum conditor, celebratur",
+    "es": "memoria libre del 2 de abril que celebra a Francisco de Paula, ermitaño y fundador de los Mínimos",
+    "fr": "mémoire facultative du 2 avril qui célèbre François de Paule, ermite et fondateur des Minimes",
+    "de": "nicht gebotener Gedenktag am 2. April, der Franz von Paola feiert, Einsiedler und Gründer der Paulaner",
+    "pt": "memória facultativa de 2 de abril que celebra Francisco de Paula, eremita e fundador dos Mínimos"
+   },
+   "key": "StFrancisPaola"
+  },
+  {
+   "id": "Q811",
+   "article": null,
+   "labels": {
+    "it": "Sant’Isidoro, vescovo e dottore della Chiesa",
+    "en": "Saint Isidore, Bishop and Doctor of the Church",
+    "la": "Sancti Isidori, episcopi et Ecclesiae doctoris",
+    "es": "San Isidoro, obispo y doctor de la Iglesia",
+    "fr": "Saint Isidore, évêque et docteur de l’Église",
+    "de": "Hl. Isidor, Bischof und Kirchenlehrer",
+    "pt": "Santo Isidoro, bispo e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 4 aprile che celebra Isidoro di Siviglia, maestro della Chiesa iberica",
+    "en": "optional memorial of 4 April that celebrates Isidore of Seville, teacher of the Iberian Church",
+    "la": "memoria ad libitum diei 4 aprilis qua Isidorus Hispalensis, Ecclesiae Hispanae magister, celebratur",
+    "es": "memoria libre del 4 de abril que celebra a Isidoro de Sevilla, maestro de la Iglesia hispana",
+    "fr": "mémoire facultative du 4 avril qui célèbre Isidore de Séville, maître de l’Église ibérique",
+    "de": "nicht gebotener Gedenktag am 4. April, der Isidor von Sevilla feiert, den Lehrer der iberischen Kirche",
+    "pt": "memória facultativa de 4 de abril que celebra Isidoro de Sevilha, mestre da Igreja ibérica"
+   },
+   "key": "StIsidore"
+  },
+  {
+   "id": "Q812",
+   "article": null,
+   "labels": {
+    "it": "San Vincenzo Ferrer, presbitero",
+    "en": "Saint Vincent Ferrer, Priest",
+    "la": "Sancti Vincentii Ferrer, presbyteri",
+    "es": "San Vicente Ferrer, presbítero",
+    "fr": "Saint Vincent Ferrier, prêtre",
+    "de": "Hl. Vinzenz Ferrer, Ordenspriester",
+    "pt": "São Vicente Ferrer, presbítero"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 5 aprile che celebra Vincenzo Ferrer, predicatore della conversione",
+    "en": "optional memorial of 5 April that celebrates Vincent Ferrer, preacher of conversion",
+    "la": "memoria ad libitum diei 5 aprilis qua Vincentius Ferrer, conversionis praedicator, celebratur",
+    "es": "memoria libre del 5 de abril que celebra a Vicente Ferrer, predicador de la conversión",
+    "fr": "mémoire facultative du 5 avril qui célèbre Vincent Ferrier, prédicateur de la conversion",
+    "de": "nicht gebotener Gedenktag am 5. April, der Vinzenz Ferrer feiert, den Bußprediger",
+    "pt": "memória facultativa de 5 de abril que celebra Vicente Ferrer, pregador da conversão"
+   },
+   "key": "StVincentFerrer"
+  },
+  {
+   "id": "Q813",
+   "article": null,
+   "labels": {
+    "it": "San Giovanni Battista de La Salle, presbitero",
+    "en": "Saint John Baptist de La Salle, Priest",
+    "la": "Sancti Ioannis Baptistae de La Salle, presbyteri",
+    "es": "San Juan Bautista de La Salle, presbítero",
+    "fr": "Saint Jean-Baptiste de La Salle, prêtre",
+    "de": "Hl. Johannes Baptist de La Salle, Priester",
+    "pt": "São João Batista de La Salle, presbítero"
+   },
+   "descriptions": {
+    "it": "memoria del 7 aprile che celebra Giovanni Battista de La Salle, educatore dei giovani poveri",
+    "en": "memorial of 7 April that celebrates John Baptist de La Salle, educator of poor youth",
+    "la": "memoria diei 7 aprilis qua Ioannes Baptista de La Salle, pauperum iuvenum educator, celebratur",
+    "es": "memoria del 7 de abril que celebra a Juan Bautista de La Salle, educador de los jóvenes pobres",
+    "fr": "mémoire du 7 avril qui célèbre Jean-Baptiste de La Salle, éducateur des jeunes pauvres",
+    "de": "gebotener Gedenktag am 7. April, der Johannes Baptist de La Salle feiert, den Erzieher der armen Jugend",
+    "pt": "memória de 7 de abril que celebra João Batista de La Salle, educador dos jovens pobres"
+   },
+   "key": "StJohnBaptistDeLaSalle"
+  },
+  {
+   "id": "Q814",
+   "article": null,
+   "labels": {
+    "it": "Santo Stanislao, vescovo e martire",
+    "en": "Saint Stanislaus, Bishop and Martyr",
+    "la": "Sancti Stanislai, episcopi et martyris",
+    "es": "San Estanislao, obispo y mártir",
+    "fr": "Saint Stanislas, évêque et martyr",
+    "de": "Hl. Stanislaus, Bischof und Märtyrer",
+    "pt": "Santo Estanislau, bispo e mártir"
+   },
+   "descriptions": {
+    "it": "memoria dell’11 aprile che celebra Stanislao, vescovo di Cracovia e martire",
+    "en": "memorial of 11 April that celebrates Stanislaus, bishop of Kraków and martyr",
+    "la": "memoria diei 11 aprilis qua Stanislaus, episcopus Cracoviensis et martyr, celebratur",
+    "es": "memoria del 11 de abril que celebra a Estanislao, obispo de Cracovia y mártir",
+    "fr": "mémoire du 11 avril qui célèbre Stanislas, évêque de Cracovie et martyr",
+    "de": "gebotener Gedenktag am 11. April, der Stanislaus feiert, Bischof von Krakau und Märtyrer",
+    "pt": "memória de 11 de abril que celebra Estanislau, bispo de Cracóvia e mártir"
+   },
+   "key": "StStanislaus"
+  },
+  {
+   "id": "Q815",
+   "article": null,
+   "labels": {
+    "it": "San Martino I, papa e martire",
+    "en": "Saint Martin I, Pope and Martyr",
+    "la": "Sancti Martini I, papae et martyris",
+    "es": "San Martín I, papa y mártir",
+    "fr": "Saint Martin Ier, pape et martyr",
+    "de": "Hl. Martin I., Papst und Märtyrer",
+    "pt": "São Martinho I, papa e mártir"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 13 aprile che celebra Martino I, vescovo di Roma morto in esilio per la fede",
+    "en": "optional memorial of 13 April that celebrates Martin I, bishop of Rome who died in exile for the faith",
+    "la": "memoria ad libitum diei 13 aprilis qua Martinus I, episcopus Romanus in exsilio pro fide mortuus, celebratur",
+    "es": "memoria libre del 13 de abril que celebra a Martín I, obispo de Roma muerto en el destierro por la fe",
+    "fr": "mémoire facultative du 13 avril qui célèbre Martin Ier, évêque de Rome mort en exil pour la foi",
+    "de": "nicht gebotener Gedenktag am 13. April, der Martin I. feiert, den Bischof von Rom, der für den Glauben in der Verbannung starb",
+    "pt": "memória facultativa de 13 de abril que celebra Martinho I, bispo de Roma morto no exílio pela fé"
+   },
+   "key": "StMartinPope"
+  },
+  {
+   "id": "Q816",
+   "article": null,
+   "labels": {
+    "it": "Sant’Anselmo, vescovo e dottore della Chiesa",
+    "en": "Saint Anselm, Bishop and Doctor of the Church",
+    "la": "Sancti Anselmi, episcopi et Ecclesiae doctoris",
+    "es": "San Anselmo, obispo y doctor de la Iglesia",
+    "fr": "Saint Anselme, évêque et docteur de l’Église",
+    "de": "Hl. Anselm, Bischof und Kirchenlehrer",
+    "pt": "Santo Anselmo, bispo e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 21 aprile che celebra Anselmo, maestro della fede che cerca l’intelletto",
+    "en": "optional memorial of 21 April that celebrates Anselm, teacher of faith seeking understanding",
+    "la": "memoria ad libitum diei 21 aprilis qua Anselmus, magister fidei quaerentis intellectum, celebratur",
+    "es": "memoria libre del 21 de abril que celebra a Anselmo, maestro de la fe que busca entender",
+    "fr": "mémoire facultative du 21 avril qui célèbre Anselme, maître de la foi qui cherche à comprendre",
+    "de": "nicht gebotener Gedenktag am 21. April, der Anselm feiert, den Lehrer des Glaubens, der Einsicht sucht",
+    "pt": "memória facultativa de 21 de abril que celebra Anselmo, mestre da fé que procura compreender"
+   },
+   "key": "StAnselm"
+  },
+  {
+   "id": "Q817",
+   "article": null,
+   "labels": {
+    "it": "San Giorgio, martire",
+    "en": "Saint George, Martyr",
+    "la": "Sancti Georgii, martyris",
+    "es": "San Jorge, mártir",
+    "fr": "Saint Georges, martyr",
+    "de": "Hl. Georg, Märtyrer",
+    "pt": "São Jorge, mártir"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 23 aprile che celebra Giorgio, martire di Lidda",
+    "en": "optional memorial of 23 April that celebrates George, martyr of Lydda",
+    "la": "memoria ad libitum diei 23 aprilis qua Georgius, martyr Lyddensis, celebratur",
+    "es": "memoria libre del 23 de abril que celebra a Jorge, mártir de Lida",
+    "fr": "mémoire facultative du 23 avril qui célèbre Georges, martyr de Lydda",
+    "de": "nicht gebotener Gedenktag am 23. April, der Georg feiert, den Märtyrer von Lydda",
+    "pt": "memória facultativa de 23 de abril que celebra Jorge, mártir de Lida"
+   },
+   "key": "StGeorge"
+  },
+  {
+   "id": "Q818",
+   "article": null,
+   "labels": {
+    "it": "Sant’Adalberto, vescovo e martire",
+    "en": "Saint Adalbert, Bishop and Martyr",
+    "la": "Sancti Adalberti, episcopi et martyris",
+    "es": "San Adalberto, obispo y mártir",
+    "fr": "Saint Adalbert, évêque et martyr",
+    "de": "Hl. Adalbert, Bischof und Märtyrer",
+    "pt": "Santo Adalberto, bispo e mártir"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 23 aprile che celebra Adalberto, vescovo di Praga e martire della missione",
+    "en": "optional memorial of 23 April that celebrates Adalbert, bishop of Prague and martyr of the mission",
+    "la": "memoria ad libitum diei 23 aprilis qua Adalbertus, episcopus Pragensis et missionis martyr, celebratur",
+    "es": "memoria libre del 23 de abril que celebra a Adalberto, obispo de Praga y mártir de la misión",
+    "fr": "mémoire facultative du 23 avril qui célèbre Adalbert, évêque de Prague et martyr de la mission",
+    "de": "nicht gebotener Gedenktag am 23. April, der Adalbert feiert, Bischof von Prag und Märtyrer der Mission",
+    "pt": "memória facultativa de 23 de abril que celebra Adalberto, bispo de Praga e mártir da missão"
+   },
+   "key": "StAdalbert"
+  },
+  {
+   "id": "Q819",
+   "article": null,
+   "labels": {
+    "it": "San Fedele da Sigmaringen, presbitero e martire",
+    "en": "Saint Fidelis of Sigmaringen, Priest and Martyr",
+    "la": "Sancti Fidelis de Sigmaringen, presbyteri et martyris",
+    "es": "San Fidel de Sigmaringa, presbítero y mártir",
+    "fr": "Saint Fidèle de Sigmaringen, prêtre et martyr",
+    "de": "Hl. Fidelis von Sigmaringen, Ordenspriester und Märtyrer",
+    "pt": "São Fidélis de Sigmaringa, presbítero e mártir"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 24 aprile che celebra Fedele da Sigmaringen, cappuccino e martire",
+    "en": "optional memorial of 24 April that celebrates Fidelis of Sigmaringen, Capuchin and martyr",
+    "la": "memoria ad libitum diei 24 aprilis qua Fidelis a Sigmaringa, Capuccinus et martyr, celebratur",
+    "es": "memoria libre del 24 de abril que celebra a Fidel de Sigmaringa, capuchino y mártir",
+    "fr": "mémoire facultative du 24 avril qui célèbre Fidèle de Sigmaringen, capucin et martyr",
+    "de": "nicht gebotener Gedenktag am 24. April, der Fidelis von Sigmaringen feiert, Kapuziner und Märtyrer",
+    "pt": "memória facultativa de 24 de abril que celebra Fidélis de Sigmaringa, capuchinho e mártir"
+   },
+   "key": "StFidelisSigmaringen"
+  },
+  {
+   "id": "Q820",
+   "article": null,
+   "labels": {
+    "it": "San Pietro Chanel, presbitero e martire",
+    "en": "Saint Peter Chanel, Priest and Martyr",
+    "la": "Sancti Petri Chanel, presbyteri et martyris",
+    "es": "San Pedro Chanel, presbítero y mártir",
+    "fr": "Saint Pierre Chanel, prêtre et martyr",
+    "de": "Hl. Peter Chanel, Priester und Märtyrer",
+    "pt": "São Pedro Chanel, presbítero e mártir"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 28 aprile che celebra Pietro Chanel, missionario e martire in Oceania",
+    "en": "optional memorial of 28 April that celebrates Peter Chanel, missionary and martyr in Oceania",
+    "la": "memoria ad libitum diei 28 aprilis qua Petrus Chanel, missionarius et martyr in Oceania, celebratur",
+    "es": "memoria libre del 28 de abril que celebra a Pedro Chanel, misionero y mártir en Oceanía",
+    "fr": "mémoire facultative du 28 avril qui célèbre Pierre Chanel, missionnaire et martyr en Océanie",
+    "de": "nicht gebotener Gedenktag am 28. April, der Peter Chanel feiert, Missionar und Märtyrer in Ozeanien",
+    "pt": "memória facultativa de 28 de abril que celebra Pedro Chanel, missionário e mártir na Oceânia"
+   },
+   "key": "StPeterChanel"
+  },
+  {
+   "id": "Q821",
+   "article": null,
+   "labels": {
+    "it": "San Luigi Maria Grignion de Montfort, presbitero",
+    "en": "Saint Louis-Marie Grignion de Montfort, Priest",
+    "la": "Sancti Ludovici Mariae Grignion de Montfort, presbyteri",
+    "es": "San Luis María Grignion de Montfort, presbítero",
+    "fr": "Saint Louis-Marie Grignion de Montfort, prêtre",
+    "de": "Hl. Ludwig Maria Grignion von Montfort, Priester",
+    "pt": "São Luís Maria Grignion de Montfort, presbítero"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 28 aprile che celebra Luigi Maria Grignion de Montfort, missionario della Sapienza e di Maria",
+    "en": "optional memorial of 28 April that celebrates Louis-Marie Grignion de Montfort, missionary of Wisdom and of Mary",
+    "la": "memoria ad libitum diei 28 aprilis qua Ludovicus Maria Grignion de Montfort, Sapientiae et Mariae missionarius, celebratur",
+    "es": "memoria libre del 28 de abril que celebra a Luis María Grignion de Montfort, misionero de la Sabiduría y de María",
+    "fr": "mémoire facultative du 28 avril qui célèbre Louis-Marie Grignion de Montfort, missionnaire de la Sagesse et de Marie",
+    "de": "nicht gebotener Gedenktag am 28. April, der Ludwig Maria Grignion von Montfort feiert, Missionar der Weisheit und Marias",
+    "pt": "memória facultativa de 28 de abril que celebra Luís Maria Grignion de Montfort, missionário da Sabedoria e de Maria"
+   },
+   "key": "StLouisGrignionMontfort"
+  },
+  {
+   "id": "Q822",
+   "article": null,
+   "labels": {
+    "it": "Santa Caterina da Siena, vergine e dottore della Chiesa",
+    "en": "Saint Catherine of Siena, Virgin and Doctor of the Church",
+    "la": "Sanctae Catharinae Senensis, virginis et Ecclesiae doctoris",
+    "es": "Santa Catalina de Siena, virgen y doctora de la Iglesia",
+    "fr": "Sainte Catherine de Sienne, vierge et docteur de l’Église",
+    "de": "Hl. Katharina von Siena, Jungfrau und Kirchenlehrerin",
+    "pt": "Santa Catarina de Sena, virgem e doutora da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria del 29 aprile che celebra Caterina da Siena, operatrice di pace e maestra della Chiesa",
+    "en": "memorial of 29 April that celebrates Catherine of Siena, peacemaker and teacher of the Church",
+    "la": "memoria diei 29 aprilis qua Catharina Senensis, pacis operatrix et Ecclesiae magistra, celebratur",
+    "es": "memoria del 29 de abril que celebra a Catalina de Siena, artífice de paz y maestra de la Iglesia",
+    "fr": "mémoire du 29 avril qui célèbre Catherine de Sienne, artisane de paix et maîtresse de l’Église",
+    "de": "gebotener Gedenktag am 29. April, der Katharina von Siena feiert, Friedensstifterin und Lehrerin der Kirche",
+    "pt": "memória de 29 de abril que celebra Catarina de Sena, obreira da paz e mestra da Igreja"
+   },
+   "key": "StCatherineSiena"
+  },
+  {
+   "id": "Q823",
+   "article": null,
+   "labels": {
+    "it": "San Pio V, papa",
+    "en": "Saint Pius V, Pope",
+    "la": "Sancti Pii V, papae",
+    "es": "San Pío V, papa",
+    "fr": "Saint Pie V, pape",
+    "de": "Hl. Pius V., Papst",
+    "pt": "São Pio V, papa"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 30 aprile che celebra Pio V, papa della riforma tridentina",
+    "en": "optional memorial of 30 April that celebrates Pius V, pope of the Tridentine reform",
+    "la": "memoria ad libitum diei 30 aprilis qua Pius V, papa reformationis Tridentinae, celebratur",
+    "es": "memoria libre del 30 de abril que celebra a Pío V, papa de la reforma tridentina",
+    "fr": "mémoire facultative du 30 avril qui célèbre Pie V, pape de la réforme tridentine",
+    "de": "nicht gebotener Gedenktag am 30. April, der Pius V. feiert, den Papst der tridentinischen Reform",
+    "pt": "memória facultativa de 30 de abril que celebra Pio V, papa da reforma tridentina"
+   },
+   "key": "StPiusV"
+  }
+ ]
+}

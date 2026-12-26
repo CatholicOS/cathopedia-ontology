@@ -1,0 +1,980 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P71",
+   "labels": {
+    "it": "commemorato nell'elogio",
+    "en": "commemorated in eulogy",
+    "la": "commemoratus in elogio",
+    "es": "conmemorado en el elogio",
+    "fr": "commémoré dans l'éloge",
+    "de": "kommemoriert im Elogium",
+    "pt": "comemorado no elogio"
+   },
+   "descriptions": {
+    "it": "ID dell'elogio del Martirologio Romano (edizione latina 2004) che commemora la persona o la celebrazione",
+    "en": "ID of the Roman Martyrology eulogy (2004 Latin edition) that commemorates the person or celebration",
+    "la": "signum elogii Martyrologii Romani (editio Latina 2004) quo persona vel celebratio commemoratur",
+    "es": "ID del elogio del Martirologio romano (edición latina de 2004) que conmemora a la persona o la celebración",
+    "fr": "ID de l'éloge du Martyrologe romain (édition latine de 2004) qui commémore la personne ou la célébration",
+    "de": "ID des Elogiums im Römischen Martyrologium (lateinische Ausgabe 2004), das die Person oder die Feier kommemoriert",
+    "pt": "ID do elogio do Martirológio Romano (edição latina de 2004) que comemora a pessoa ou a celebração"
+   },
+   "datatype": "external-id"
+  },
+  {
+   "id": "P72",
+   "labels": {
+    "it": "stato di canonizzazione",
+    "en": "canonization status",
+    "la": "gradus canonizationis",
+    "es": "estado de canonización",
+    "fr": "statut de canonisation",
+    "de": "Kanonisierungsstatus",
+    "pt": "estado de canonização"
+   },
+   "descriptions": {
+    "it": "tappa raggiunta nel cammino verso la canonizzazione, con la data e chi l’ha conferita",
+    "en": "stage reached on the way to canonization, with its date and who conferred it",
+    "la": "gradus in itinere ad canonizationem adeptus, cum die et eo qui contulit",
+    "es": "etapa alcanzada en el camino hacia la canonización, con su fecha y quien la confirió",
+    "fr": "étape atteinte sur le chemin de la canonisation, avec sa date et qui l’a conférée",
+    "de": "erreichte Stufe auf dem Weg zur Heiligsprechung, mit Datum und dem, der sie verliehen hat",
+    "pt": "etapa alcançada no caminho para a canonização, com a sua data e quem a conferiu"
+   },
+   "datatype": "wikibase-item",
+   "p3": "P411"
+  },
+  {
+   "id": "P73",
+   "labels": {
+    "it": "conferito da",
+    "en": "conferred by",
+    "la": "collatum a",
+    "es": "conferido por",
+    "fr": "conféré par",
+    "de": "verliehen von",
+    "pt": "conferido por"
+   },
+   "descriptions": {
+    "it": "chi ha conferito lo stato o il titolo; per beatificazione e canonizzazione, il Romano Pontefice",
+    "en": "who conferred the status or title; for beatification and canonization, the Roman Pontiff",
+    "la": "qui gradum vel titulum contulit; in beatificatione et canonizatione, Romanus Pontifex",
+    "es": "quien confirió el estado o el título; para la beatificación y la canonización, el Romano Pontífice",
+    "fr": "qui a conféré le statut ou le titre ; pour la béatification et la canonisation, le Pontife romain",
+    "de": "wer den Status oder Titel verliehen hat; bei Selig- und Heiligsprechung der Papst",
+    "pt": "quem conferiu o estado ou o título; na beatificação e na canonização, o Romano Pontífice"
+   },
+   "datatype": "wikibase-item",
+   "p3": "P1027"
+  },
+  {
+   "id": "P74",
+   "labels": {
+    "it": "URL di formattazione",
+    "en": "formatter URL",
+    "la": "URL formatorium",
+    "es": "formato de URL",
+    "fr": "format de l'URL",
+    "de": "URL-Formatierer",
+    "pt": "URL de formatação"
+   },
+   "descriptions": {
+    "it": "indirizzo web in cui $1 è sostituito dal valore dell’identificativo, per farne un collegamento",
+    "en": "web address in which $1 is replaced by the identifier’s value, to make it a link",
+    "la": "inscriptio interretialis in qua $1 valore signi substituitur, ut nexus fiat",
+    "es": "dirección web en la que $1 se sustituye por el valor del identificador, para convertirlo en enlace",
+    "fr": "adresse web où $1 est remplacé par la valeur de l’identifiant, pour en faire un lien",
+    "de": "Webadresse, in der $1 durch den Wert der Kennung ersetzt wird, um daraus einen Link zu machen",
+    "pt": "endereço web em que $1 é substituído pelo valor do identificador, para o tornar um link"
+   },
+   "datatype": "string",
+   "p3": "P1630"
+  }
+ ],
+ "relabel": {
+  "id": "P32",
+  "labels": {
+   "it": "data",
+   "en": "point in time",
+   "la": "punctum temporis",
+   "es": "fecha",
+   "fr": "date",
+   "de": "Zeitpunkt",
+   "pt": "data"
+  },
+  "descriptions": {
+   "it": "momento in cui avviene l’evento o è conferito lo stato, con la sua precisione",
+   "en": "moment at which the event happens or the status is conferred, with its precision",
+   "la": "momentum quo res geritur vel gradus confertur, quatenus constat",
+   "es": "momento en que ocurre el hecho o se confiere el estado, con su precisión",
+   "fr": "moment où l’événement a lieu ou où le statut est conféré, avec sa précision",
+   "de": "Zeitpunkt, zu dem das Ereignis stattfindet oder der Status verliehen wird, mit seiner Genauigkeit",
+   "pt": "momento em que ocorre o facto ou é conferido o estado, com a sua precisão"
+  },
+  "p3": "P585"
+ },
+ "items": [
+  {
+   "id": "Q7533",
+   "labels": {
+    "it": "servo di Dio",
+    "en": "Servant of God",
+    "la": "Servus Dei",
+    "es": "Siervo de Dios",
+    "fr": "serviteur de Dieu",
+    "de": "Diener Gottes",
+    "pt": "Servo de Deus"
+   },
+   "descriptions": {
+    "it": "stato di chi è oggetto di una causa di beatificazione aperta",
+    "en": "status of a person whose cause for beatification has been opened",
+    "la": "gradus eius cuius causa beatificationis introducta est",
+    "es": "estado de quien es objeto de una causa de beatificación abierta",
+    "fr": "statut d’une personne dont la cause de béatification est ouverte",
+    "de": "Status einer Person, deren Seligsprechungsverfahren eröffnet ist",
+    "pt": "estado de quem é objeto de uma causa de beatificação aberta"
+   },
+   "p3": "Q869974",
+   "p2": null
+  },
+  {
+   "id": "Q7534",
+   "labels": {
+    "it": "venerabile",
+    "en": "Venerable",
+    "la": "Venerabilis",
+    "es": "Venerable",
+    "fr": "vénérable",
+    "de": "Ehrwürdiger",
+    "pt": "Venerável"
+   },
+   "descriptions": {
+    "it": "stato di chi la Chiesa ha riconosciuto per le virtù eroiche o l’offerta della vita",
+    "en": "status of a person whose heroic virtues or offering of life the Church has recognized",
+    "la": "gradus eius cuius virtutes heroicas vel vitae oblationem Ecclesia agnovit",
+    "es": "estado de quien la Iglesia ha reconocido sus virtudes heroicas o el ofrecimiento de su vida",
+    "fr": "statut d’une personne dont l’Église a reconnu les vertus héroïques ou l’offrande de la vie",
+    "de": "Status einer Person, deren heroischen Tugendgrad oder Lebenshingabe die Kirche anerkannt hat",
+    "pt": "estado de quem a Igreja reconheceu as virtudes heroicas ou a oferta da vida"
+   },
+   "p3": "Q51619",
+   "p2": null
+  },
+  {
+   "id": "Q7535",
+   "labels": {
+    "it": "beato",
+    "en": "Blessed",
+    "la": "Beatus",
+    "es": "beato",
+    "fr": "bienheureux",
+    "de": "Seliger",
+    "pt": "beato"
+   },
+   "descriptions": {
+    "it": "stato di chi la Chiesa ha beatificato, con culto pubblico permesso in un ambito limitato",
+    "en": "status of a person the Church has beatified, with public veneration permitted within a limited sphere",
+    "la": "gradus eius quem Ecclesia beatificavit, cultu publico intra certos fines permisso",
+    "es": "estado de quien la Iglesia ha beatificado, con culto público permitido en un ámbito limitado",
+    "fr": "statut d’une personne que l’Église a béatifiée, avec un culte public permis dans un cadre limité",
+    "de": "Status einer Person, die die Kirche seliggesprochen hat, mit öffentlicher Verehrung in begrenztem Rahmen",
+    "pt": "estado de quem a Igreja beatificou, com culto público permitido num âmbito limitado"
+   },
+   "p3": "Q2369287",
+   "p2": null
+  },
+  {
+   "id": "Q7536",
+   "labels": {
+    "it": "santo",
+    "en": "saint",
+    "la": "sanctus",
+    "es": "santo",
+    "fr": "saint",
+    "de": "Heiliger",
+    "pt": "santo"
+   },
+   "descriptions": {
+    "it": "stato di chi la Chiesa venera come santo, con culto pubblico nella Chiesa universale",
+    "en": "status of a person the Church venerates as a saint, with public veneration in the universal Church",
+    "la": "gradus eius quem Ecclesia ut sanctum veneratur, cultu publico in universa Ecclesia",
+    "es": "estado de quien la Iglesia venera como santo, con culto público en la Iglesia universal",
+    "fr": "statut d’une personne que l’Église vénère comme sainte, avec un culte public dans l’Église universelle",
+    "de": "Status einer Person, die die Kirche als Heilige verehrt, mit öffentlicher Verehrung in der ganzen Kirche",
+    "pt": "estado de quem a Igreja venera como santo, com culto público na Igreja universal"
+   },
+   "p3": "Q3464126",
+   "p2": null
+  },
+  {
+   "id": "Q7537",
+   "labels": {
+    "it": "santo canonizzato",
+    "en": "canonized saint",
+    "la": "sanctus canonizatus",
+    "es": "santo canonizado",
+    "fr": "saint canonisé",
+    "de": "heiliggesprochener Heiliger",
+    "pt": "santo canonizado"
+   },
+   "descriptions": {
+    "it": "santo proclamato dal Romano Pontefice con una canonizzazione formale",
+    "en": "saint proclaimed by the Roman Pontiff through a formal canonization",
+    "la": "sanctus a Romano Pontifice per formalem canonizationem declaratus",
+    "es": "santo proclamado por el Romano Pontífice mediante una canonización formal",
+    "fr": "saint proclamé par le Pontife romain par une canonisation formelle",
+    "de": "Heiliger, den der Papst durch eine förmliche Heiligsprechung verkündet hat",
+    "pt": "santo proclamado pelo Romano Pontífice por uma canonização formal"
+   },
+   "p3": "Q123110154",
+   "p2": "Q7536"
+  },
+  {
+   "id": "Q7538",
+   "labels": {
+    "it": "santo pre-congregazione",
+    "en": "pre-congregation saint",
+    "la": "sanctus ante Congregationem",
+    "es": "santo precongregacional",
+    "fr": "saint pré-congrégation",
+    "de": "Heiliger vor der Ritenkongregation",
+    "pt": "santo pré-congregacional"
+   },
+   "descriptions": {
+    "it": "santo venerato da prima del 1588, quando fu istituita la Congregazione dei Riti, senza un processo formale di canonizzazione",
+    "en": "saint venerated since before 1588, when the Congregation of Rites was founded, without a formal canonization process",
+    "la": "sanctus ante annum 1588, quo Congregatio Rituum instituta est, sine formali processu canonizationis cultus",
+    "es": "santo venerado desde antes de 1588, cuando se instituyó la Congregación de Ritos, sin un proceso formal de canonización",
+    "fr": "saint vénéré depuis avant 1588, date de l’institution de la Congrégation des Rites, sans procès formel de canonisation",
+    "de": "Heiliger, der schon vor 1588, der Errichtung der Ritenkongregation, ohne förmliches Heiligsprechungsverfahren verehrt wurde",
+    "pt": "santo venerado desde antes de 1588, quando foi instituída a Congregação dos Ritos, sem um processo formal de canonização"
+   },
+   "p3": "Q18344276",
+   "p2": "Q7536"
+  },
+  {
+   "id": "Q7539",
+   "labels": {
+    "it": "Wikidata",
+    "en": "Wikidata",
+    "la": "Vicidata",
+    "es": "Wikidata",
+    "fr": "Wikidata",
+    "de": "Wikidata",
+    "pt": "Wikidata"
+   },
+   "descriptions": {
+    "it": "base di conoscenza libera e collaborativa della Wikimedia Foundation",
+    "en": "free and collaborative knowledge base of the Wikimedia Foundation",
+    "la": "libera et communis scientiae basis Fundationis Vicimediae",
+    "es": "base de conocimiento libre y colaborativa de la Fundación Wikimedia",
+    "fr": "base de connaissances libre et collaborative de la Fondation Wikimédia",
+    "de": "freie, gemeinschaftlich gepflegte Wissensdatenbank der Wikimedia Foundation",
+    "pt": "base de conhecimento livre e colaborativa da Fundação Wikimedia"
+   },
+   "p3": "Q2013"
+  },
+  {
+   "id": "Q7540",
+   "labels": {
+    "it": "I Romani Pontefici (Santa Sede)",
+    "en": "The Roman Pontiffs (Holy See)",
+    "la": "Romani Pontifices (Sancta Sedes)",
+    "es": "Los Romanos Pontífices (Santa Sede)",
+    "fr": "Les Pontifes romains (Saint-Siège)",
+    "de": "Die Päpste (Heiliger Stuhl)",
+    "pt": "Os Romanos Pontífices (Santa Sé)"
+   },
+   "descriptions": {
+    "it": "elenco dei Romani Pontefici pubblicato dalla Santa Sede su vatican.va, fonte del repertorio CRPDR",
+    "en": "list of the Roman Pontiffs published by the Holy See on vatican.va, the source of the CRPDR registry",
+    "la": "index Romanorum Pontificum a Sancta Sede in vatican.va editus, fons tabularii CRPDR",
+    "es": "lista de los Romanos Pontífices publicada por la Santa Sede en vatican.va, fuente del registro CRPDR",
+    "fr": "liste des Pontifes romains publiée par le Saint-Siège sur vatican.va, source du registre CRPDR",
+    "de": "vom Heiligen Stuhl auf vatican.va veröffentlichte Liste der Päpste, Quelle des CRPDR-Registers",
+    "pt": "lista dos Romanos Pontífices publicada pela Santa Sé em vatican.va, fonte do registo CRPDR"
+   }
+  },
+  {
+   "id": "Q7541",
+   "labels": {
+    "it": "Pio XII papa",
+    "en": "Pope Pius XII",
+    "la": "Pius XII papa",
+    "es": "Pío XII papa",
+    "fr": "Pie XII pape",
+    "de": "Papst Pius XII.",
+    "pt": "Pio XII papa"
+   },
+   "descriptions": {
+    "it": "Eugenio Pacelli, papa dal 1939 al 1958",
+    "en": "Eugenio Pacelli, pope from 1939 to 1958",
+    "la": "Eugenio Pacelli, papa ab anno 1939 ad 1958",
+    "es": "Eugenio Pacelli, papa de 1939 a 1958",
+    "fr": "Eugenio Pacelli, pape de 1939 à 1958",
+    "de": "Eugenio Pacelli, Papst von 1939 bis 1958",
+    "pt": "Eugenio Pacelli, papa de 1939 a 1958"
+   },
+   "p3": "Q2604",
+   "number": 260
+  },
+  {
+   "id": "Q7542",
+   "labels": {
+    "it": "Pio XI papa",
+    "en": "Pope Pius XI",
+    "la": "Pius XI papa",
+    "es": "Pío XI papa",
+    "fr": "Pie XI pape",
+    "de": "Papst Pius XI.",
+    "pt": "Pio XI papa"
+   },
+   "descriptions": {
+    "it": "Achille Ratti, papa dal 1922 al 1939",
+    "en": "Achille Ratti, pope from 1922 to 1939",
+    "la": "Achille Ratti, papa ab anno 1922 ad 1939",
+    "es": "Achille Ratti, papa de 1922 a 1939",
+    "fr": "Achille Ratti, pape de 1922 à 1939",
+    "de": "Achille Ratti, Papst von 1922 bis 1939",
+    "pt": "Achille Ratti, papa de 1922 a 1939"
+   },
+   "p3": "Q42323",
+   "number": 259
+  },
+  {
+   "id": "Q7543",
+   "labels": {
+    "it": "Leone XIII papa",
+    "en": "Pope Leo XIII",
+    "la": "Leo XIII papa",
+    "es": "León XIII papa",
+    "fr": "Léon XIII pape",
+    "de": "Papst Leo XIII.",
+    "pt": "Leão XIII papa"
+   },
+   "descriptions": {
+    "it": "Vincenzo Gioacchino Pecci, papa dal 1878 al 1903",
+    "en": "Vincenzo Gioacchino Pecci, pope from 1878 to 1903",
+    "la": "Vincenzo Gioacchino Pecci, papa ab anno 1878 ad 1903",
+    "es": "Vincenzo Gioacchino Pecci, papa de 1878 a 1903",
+    "fr": "Vincenzo Gioacchino Pecci, pape de 1878 à 1903",
+    "de": "Vincenzo Gioacchino Pecci, Papst von 1878 bis 1903",
+    "pt": "Vincenzo Gioacchino Pecci, papa de 1878 a 1903"
+   },
+   "p3": "Q43922",
+   "number": 256
+  },
+  {
+   "id": "Q7544",
+   "labels": {
+    "it": "Francesco papa",
+    "en": "Pope Francis",
+    "la": "Franciscus papa",
+    "es": "Francisco papa",
+    "fr": "François pape",
+    "de": "Papst Franziskus",
+    "pt": "Francisco papa"
+   },
+   "descriptions": {
+    "it": "Jorge Mario Bergoglio, papa dal 2013 al 2025",
+    "en": "Jorge Mario Bergoglio, pope from 2013 to 2025",
+    "la": "Jorge Mario Bergoglio, papa ab anno 2013 ad 2025",
+    "es": "Jorge Mario Bergoglio, papa de 2013 a 2025",
+    "fr": "Jorge Mario Bergoglio, pape de 2013 à 2025",
+    "de": "Jorge Mario Bergoglio, Papst von 2013 bis 2025",
+    "pt": "Jorge Mario Bergoglio, papa de 2013 a 2025"
+   },
+   "p3": "Q450675",
+   "number": 266
+  },
+  {
+   "id": "Q7545",
+   "labels": {
+    "it": "Benedetto XVI papa",
+    "en": "Pope Benedict XVI",
+    "la": "Benedictus XVI papa",
+    "es": "Benedicto XVI papa",
+    "fr": "Benoît XVI pape",
+    "de": "Papst Benedikt XVI.",
+    "pt": "Bento XVI papa"
+   },
+   "descriptions": {
+    "it": "Joseph Ratzinger, papa dal 2005 al 2013",
+    "en": "Joseph Ratzinger, pope from 2005 to 2013",
+    "la": "Joseph Ratzinger, papa ab anno 2005 ad 2013",
+    "es": "Joseph Ratzinger, papa de 2005 a 2013",
+    "fr": "Joseph Ratzinger, pape de 2005 à 2013",
+    "de": "Joseph Ratzinger, Papst von 2005 bis 2013",
+    "pt": "Joseph Ratzinger, papa de 2005 a 2013"
+   },
+   "p3": "Q2494",
+   "number": 265
+  },
+  {
+   "id": "Q7546",
+   "labels": {
+    "it": "Gregorio XVI papa",
+    "en": "Pope Gregory XVI",
+    "la": "Gregorius XVI papa",
+    "es": "Gregorio XVI papa",
+    "fr": "Grégoire XVI pape",
+    "de": "Papst Gregor XVI.",
+    "pt": "Gregório XVI papa"
+   },
+   "descriptions": {
+    "it": "Bartolomeo Alberto (Mauro) Cappellari, papa dal 1831 al 1846",
+    "en": "Bartolomeo Alberto (Mauro) Cappellari, pope from 1831 to 1846",
+    "la": "Bartolomeo Alberto (Mauro) Cappellari, papa ab anno 1831 ad 1846",
+    "es": "Bartolomeo Alberto (Mauro) Cappellari, papa de 1831 a 1846",
+    "fr": "Bartolomeo Alberto (Mauro) Cappellari, pape de 1831 à 1846",
+    "de": "Bartolomeo Alberto (Mauro) Cappellari, Papst von 1831 bis 1846",
+    "pt": "Bartolomeo Alberto (Mauro) Cappellari, papa de 1831 a 1846"
+   },
+   "p3": "Q43734",
+   "number": 254
+  },
+  {
+   "id": "Q7547",
+   "labels": {
+    "it": "Pio VI papa",
+    "en": "Pope Pius VI",
+    "la": "Pius VI papa",
+    "es": "Pío VI papa",
+    "fr": "Pie VI pape",
+    "de": "Papst Pius VI.",
+    "pt": "Pio VI papa"
+   },
+   "descriptions": {
+    "it": "Giannangelo Braschi, papa dal 1775 al 1799",
+    "en": "Giannangelo Braschi, pope from 1775 to 1799",
+    "la": "Giannangelo Braschi, papa ab anno 1775 ad 1799",
+    "es": "Giannangelo Braschi, papa de 1775 a 1799",
+    "fr": "Giannangelo Braschi, pape de 1775 à 1799",
+    "de": "Giannangelo Braschi, Papst von 1775 bis 1799",
+    "pt": "Giannangelo Braschi, papa de 1775 a 1799"
+   },
+   "p3": "Q128019",
+   "number": 250
+  },
+  {
+   "id": "Q7548",
+   "labels": {
+    "it": "Clemente XIII papa",
+    "en": "Pope Clement XIII",
+    "la": "Clemens XIII papa",
+    "es": "Clemente XIII papa",
+    "fr": "Clément XIII pape",
+    "de": "Papst Clemens XIII.",
+    "pt": "Clemente XIII papa"
+   },
+   "descriptions": {
+    "it": "Carlo Rezzonico, papa dal 1758 al 1769",
+    "en": "Carlo Rezzonico, pope from 1758 to 1769",
+    "la": "Carlo Rezzonico, papa ab anno 1758 ad 1769",
+    "es": "Carlo Rezzonico, papa de 1758 a 1769",
+    "fr": "Carlo Rezzonico, pape de 1758 à 1769",
+    "de": "Carlo Rezzonico, Papst von 1758 bis 1769",
+    "pt": "Carlo Rezzonico, papa de 1758 a 1769"
+   },
+   "p3": "Q133121",
+   "number": 248
+  },
+  {
+   "id": "Q7549",
+   "labels": {
+    "it": "Benedetto XV papa",
+    "en": "Pope Benedict XV",
+    "la": "Benedictus XV papa",
+    "es": "Benedicto XV papa",
+    "fr": "Benoît XV pape",
+    "de": "Papst Benedikt XV.",
+    "pt": "Bento XV papa"
+   },
+   "descriptions": {
+    "it": "Giacomo della Chiesa, papa dal 1914 al 1922",
+    "en": "Giacomo della Chiesa, pope from 1914 to 1922",
+    "la": "Giacomo della Chiesa, papa ab anno 1914 ad 1922",
+    "es": "Giacomo della Chiesa, papa de 1914 a 1922",
+    "fr": "Giacomo della Chiesa, pape de 1914 à 1922",
+    "de": "Giacomo della Chiesa, Papst von 1914 bis 1922",
+    "pt": "Giacomo della Chiesa, papa de 1914 a 1922"
+   },
+   "p3": "Q4448",
+   "number": 258
+  },
+  {
+   "id": "Q7550",
+   "labels": {
+    "it": "Clemente X papa",
+    "en": "Pope Clement X",
+    "la": "Clemens X papa",
+    "es": "Clemente X papa",
+    "fr": "Clément X pape",
+    "de": "Papst Clemens X.",
+    "pt": "Clemente X papa"
+   },
+   "descriptions": {
+    "it": "Emilio Altieri, papa dal 1670 al 1676",
+    "en": "Emilio Altieri, pope from 1670 to 1676",
+    "la": "Emilio Altieri, papa ab anno 1670 ad 1676",
+    "es": "Emilio Altieri, papa de 1670 a 1676",
+    "fr": "Emilio Altieri, pape de 1670 à 1676",
+    "de": "Emilio Altieri, Papst von 1670 bis 1676",
+    "pt": "Emilio Altieri, papa de 1670 a 1676"
+   },
+   "p3": "Q155956",
+   "number": 239
+  },
+  {
+   "id": "Q7551",
+   "labels": {
+    "it": "Benedetto XIII papa",
+    "en": "Pope Benedict XIII",
+    "la": "Benedictus XIII papa",
+    "es": "Benedicto XIII papa",
+    "fr": "Benoît XIII pape",
+    "de": "Papst Benedikt XIII.",
+    "pt": "Bento XIII papa"
+   },
+   "descriptions": {
+    "it": "Pietro Francesco (Vincenzo Maria) Orsini, papa dal 1724 al 1730",
+    "en": "Pietro Francesco (Vincenzo Maria) Orsini, pope from 1724 to 1730",
+    "la": "Pietro Francesco (Vincenzo Maria) Orsini, papa ab anno 1724 ad 1730",
+    "es": "Pietro Francesco (Vincenzo Maria) Orsini, papa de 1724 a 1730",
+    "fr": "Pietro Francesco (Vincenzo Maria) Orsini, pape de 1724 à 1730",
+    "de": "Pietro Francesco (Vincenzo Maria) Orsini, Papst von 1724 bis 1730",
+    "pt": "Pietro Francesco (Vincenzo Maria) Orsini, papa de 1724 a 1730"
+   },
+   "p3": "Q155971",
+   "number": 245
+  },
+  {
+   "id": "Q7552",
+   "labels": {
+    "it": "Paolo V papa",
+    "en": "Pope Paul V",
+    "la": "Paulus V papa",
+    "es": "Paulo V papa",
+    "fr": "Paul V pape",
+    "de": "Papst Paul V.",
+    "pt": "Paulo V papa"
+   },
+   "descriptions": {
+    "it": "Camillo Borghese, papa dal 1605 al 1621",
+    "en": "Camillo Borghese, pope from 1605 to 1621",
+    "la": "Camillo Borghese, papa ab anno 1605 ad 1621",
+    "es": "Camillo Borghese, papa de 1605 a 1621",
+    "fr": "Camillo Borghese, pape de 1605 à 1621",
+    "de": "Camillo Borghese, Papst von 1605 bis 1621",
+    "pt": "Camillo Borghese, papa de 1605 a 1621"
+   },
+   "p3": "Q132711",
+   "number": 233
+  },
+  {
+   "id": "Q7553",
+   "labels": {
+    "it": "Clemente XI papa",
+    "en": "Pope Clement XI",
+    "la": "Clemens XI papa",
+    "es": "Clemente XI papa",
+    "fr": "Clément XI pape",
+    "de": "Papst Clemens XI.",
+    "pt": "Clemente XI papa"
+   },
+   "descriptions": {
+    "it": "Giovanni Francesco Albani, papa dal 1700 al 1721",
+    "en": "Giovanni Francesco Albani, pope from 1700 to 1721",
+    "la": "Giovanni Francesco Albani, papa ab anno 1700 ad 1721",
+    "es": "Giovanni Francesco Albani, papa de 1700 a 1721",
+    "fr": "Giovanni Francesco Albani, pape de 1700 à 1721",
+    "de": "Giovanni Francesco Albani, Papst von 1700 bis 1721",
+    "pt": "Giovanni Francesco Albani, papa de 1700 a 1721"
+   },
+   "p3": "Q129967",
+   "number": 243
+  },
+  {
+   "id": "Q7554",
+   "labels": {
+    "it": "Celestino III papa",
+    "en": "Pope Celestine III",
+    "la": "Caelestinus III papa",
+    "es": "Celestino III papa",
+    "fr": "Célestin III pape",
+    "de": "Papst Coelestin III.",
+    "pt": "Celestino III papa"
+   },
+   "descriptions": {
+    "it": "Giacinto Bobone, papa dal 1191 al 1198",
+    "en": "Giacinto Bobone, pope from 1191 to 1198",
+    "la": "Giacinto Bobone, papa ab anno 1191 ad 1198",
+    "es": "Giacinto Bobone, papa de 1191 a 1198",
+    "fr": "Giacinto Bobone, pape de 1191 à 1198",
+    "de": "Giacinto Bobone, Papst von 1191 bis 1198",
+    "pt": "Giacinto Bobone, papa de 1191 a 1198"
+   },
+   "p3": "Q103437",
+   "number": 175
+  },
+  {
+   "id": "Q7555",
+   "labels": {
+    "it": "Leone XII papa",
+    "en": "Pope Leo XII",
+    "la": "Leo XII papa",
+    "es": "León XII papa",
+    "fr": "Léon XII pape",
+    "de": "Papst Leo XII.",
+    "pt": "Leão XII papa"
+   },
+   "descriptions": {
+    "it": "Annibale della Genga, papa dal 1823 al 1829",
+    "en": "Annibale della Genga, pope from 1823 to 1829",
+    "la": "Annibale della Genga, papa ab anno 1823 ad 1829",
+    "es": "Annibale della Genga, papa de 1823 a 1829",
+    "fr": "Annibale della Genga, pape de 1823 à 1829",
+    "de": "Annibale della Genga, Papst von 1823 bis 1829",
+    "pt": "Annibale della Genga, papa de 1823 a 1829"
+   },
+   "p3": "Q43727",
+   "number": 252
+  },
+  {
+   "id": "Q7556",
+   "labels": {
+    "it": "Clemente XII papa",
+    "en": "Pope Clement XII",
+    "la": "Clemens XII papa",
+    "es": "Clemente XII papa",
+    "fr": "Clément XII pape",
+    "de": "Papst Clemens XII.",
+    "pt": "Clemente XII papa"
+   },
+   "descriptions": {
+    "it": "Lorenzo Corsini, papa dal 1730 al 1740",
+    "en": "Lorenzo Corsini, pope from 1730 to 1740",
+    "la": "Lorenzo Corsini, papa ab anno 1730 ad 1740",
+    "es": "Lorenzo Corsini, papa de 1730 a 1740",
+    "fr": "Lorenzo Corsini, pape de 1730 à 1740",
+    "de": "Lorenzo Corsini, Papst von 1730 bis 1740",
+    "pt": "Lorenzo Corsini, papa de 1730 a 1740"
+   },
+   "p3": "Q133108",
+   "number": 246
+  },
+  {
+   "id": "Q7557",
+   "labels": {
+    "it": "Pio VII papa",
+    "en": "Pope Pius VII",
+    "la": "Pius VII papa",
+    "es": "Pío VII papa",
+    "fr": "Pie VII pape",
+    "de": "Papst Pius VII.",
+    "pt": "Pio VII papa"
+   },
+   "descriptions": {
+    "it": "Barnaba (Gregorio) Chiaramonti, papa dal 1800 al 1823",
+    "en": "Barnaba (Gregorio) Chiaramonti, pope from 1800 to 1823",
+    "la": "Barnaba (Gregorio) Chiaramonti, papa ab anno 1800 ad 1823",
+    "es": "Barnaba (Gregorio) Chiaramonti, papa de 1800 a 1823",
+    "fr": "Barnaba (Gregorio) Chiaramonti, pape de 1800 à 1823",
+    "de": "Barnaba (Gregorio) Chiaramonti, Papst von 1800 bis 1823",
+    "pt": "Barnaba (Gregorio) Chiaramonti, papa de 1800 a 1823"
+   },
+   "p3": "Q124754",
+   "number": 251
+  },
+  {
+   "id": "Q7558",
+   "labels": {
+    "it": "Innocenzo III papa",
+    "en": "Pope Innocent III",
+    "la": "Innocentius III papa",
+    "es": "Inocencio III papa",
+    "fr": "Innocent III pape",
+    "de": "Papst Innozenz III.",
+    "pt": "Inocêncio III papa"
+   },
+   "descriptions": {
+    "it": "Lotario dei conti di Segni, papa dal 1198 al 1216",
+    "en": "Lotario dei conti di Segni, pope from 1198 to 1216",
+    "la": "Lotario dei conti di Segni, papa ab anno 1198 ad 1216",
+    "es": "Lotario dei conti di Segni, papa de 1198 a 1216",
+    "fr": "Lotario dei conti di Segni, pape de 1198 à 1216",
+    "de": "Lotario dei conti di Segni, Papst von 1198 bis 1216",
+    "pt": "Lotario dei conti di Segni, papa de 1198 a 1216"
+   },
+   "p3": "Q128076",
+   "number": 176
+  },
+  {
+   "id": "Q7559",
+   "labels": {
+    "it": "Onorio III papa",
+    "en": "Pope Honorius III",
+    "la": "Honorius III papa",
+    "es": "Honorio III papa",
+    "fr": "Honorius III pape",
+    "de": "Papst Honorius III.",
+    "pt": "Honório III papa"
+   },
+   "descriptions": {
+    "it": "Cencio, papa dal 1216 al 1227",
+    "en": "Cencio, pope from 1216 to 1227",
+    "la": "Cencio, papa ab anno 1216 ad 1227",
+    "es": "Cencio, papa de 1216 a 1227",
+    "fr": "Cencio, pape de 1216 à 1227",
+    "de": "Cencio, Papst von 1216 bis 1227",
+    "pt": "Cencio, papa de 1216 a 1227"
+   },
+   "p3": "Q160182",
+   "number": 177
+  },
+  {
+   "id": "Q7560",
+   "labels": {
+    "it": "Clemente II papa",
+    "en": "Pope Clement II",
+    "la": "Clemens II papa",
+    "es": "Clemente II papa",
+    "fr": "Clément II pape",
+    "de": "Papst Clemens II.",
+    "pt": "Clemente II papa"
+   },
+   "descriptions": {
+    "it": "Suidger, papa dal 1046 al 1047",
+    "en": "Suidger, pope from 1046 to 1047",
+    "la": "Suidger, papa ab anno 1046 ad 1047",
+    "es": "Suidger, papa de 1046 a 1047",
+    "fr": "Suidger, pape de 1046 à 1047",
+    "de": "Suidger, Papst von 1046 bis 1047",
+    "pt": "Suidger, papa de 1046 a 1047"
+   },
+   "p3": "Q58573",
+   "number": 149
+  },
+  {
+   "id": "Q7561",
+   "labels": {
+    "it": "Alessandro VIII papa",
+    "en": "Pope Alexander VIII",
+    "la": "Alexander VIII papa",
+    "es": "Alejandro VIII papa",
+    "fr": "Alexandre VIII pape",
+    "de": "Papst Alexander VIII.",
+    "pt": "Alexandre VIII papa"
+   },
+   "descriptions": {
+    "it": "Pietro Ottoboni, papa dal 1689 al 1691",
+    "en": "Pietro Ottoboni, pope from 1689 to 1691",
+    "la": "Pietro Ottoboni, papa ab anno 1689 ad 1691",
+    "es": "Pietro Ottoboni, papa de 1689 a 1691",
+    "fr": "Pietro Ottoboni, pape de 1689 à 1691",
+    "de": "Pietro Ottoboni, Papst von 1689 bis 1691",
+    "pt": "Pietro Ottoboni, papa de 1689 a 1691"
+   },
+   "p3": "Q101294",
+   "number": 241
+  },
+  {
+   "id": "Q7562",
+   "labels": {
+    "it": "Stefano II papa",
+    "en": "Pope Stephen II",
+    "la": "Stephanus II papa",
+    "es": "Esteban II papa",
+    "fr": "Étienne II pape",
+    "de": "Papst Stephan II.",
+    "pt": "Estêvão II papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 752 al 757",
+    "en": "Pope from 752 to 757",
+    "la": "Papa ab anno 752 ad 757",
+    "es": "Papa de 752 a 757",
+    "fr": "Pape de 752 à 757",
+    "de": "Papst von 752 bis 757",
+    "pt": "Papa de 752 a 757"
+   },
+   "p3": "Q211789",
+   "number": 92
+  },
+  {
+   "id": "Q7563",
+   "labels": {
+    "it": "Callisto III papa",
+    "en": "Pope Callixtus III",
+    "la": "Callistus III papa",
+    "es": "Calixto III papa",
+    "fr": "Calixte III pape",
+    "de": "Papst Kalixt III.",
+    "pt": "Calisto III papa"
+   },
+   "descriptions": {
+    "it": "Alonso Borja, papa dal 1455 al 1458",
+    "en": "Alonso Borja, pope from 1455 to 1458",
+    "la": "Alonso Borja, papa ab anno 1455 ad 1458",
+    "es": "Alonso Borja, papa de 1455 a 1458",
+    "fr": "Alonso Borja, pape de 1455 à 1458",
+    "de": "Alonso Borja, Papst von 1455 bis 1458",
+    "pt": "Alonso Borja, papa de 1455 a 1458"
+   },
+   "p3": "Q160369",
+   "number": 209
+  },
+  {
+   "id": "Q7564",
+   "labels": {
+    "it": "Giovanni XV papa",
+    "en": "Pope John XV",
+    "la": "Ioannes XV papa",
+    "es": "Juan XV papa",
+    "fr": "Jean XV pape",
+    "de": "Papst Johannes XV.",
+    "pt": "João XV papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 985 al 996",
+    "en": "Pope from 985 to 996",
+    "la": "Papa ab anno 985 ad 996",
+    "es": "Papa de 985 a 996",
+    "fr": "Pape de 985 à 996",
+    "de": "Papst von 985 bis 996",
+    "pt": "Papa de 985 a 996"
+   },
+   "p3": "Q228649",
+   "number": 137
+  },
+  {
+   "id": "Q7565",
+   "labels": {
+    "it": "Sisto IV papa",
+    "en": "Pope Sixtus IV",
+    "la": "Sixtus IV papa",
+    "es": "Sixto IV papa",
+    "fr": "Sixte IV pape",
+    "de": "Papst Sixtus IV.",
+    "pt": "Sisto IV papa"
+   },
+   "descriptions": {
+    "it": "Francesco della Rovere, papa dal 1471 al 1484",
+    "en": "Francesco della Rovere, pope from 1471 to 1484",
+    "la": "Francesco della Rovere, papa ab anno 1471 ad 1484",
+    "es": "Francesco della Rovere, papa de 1471 a 1484",
+    "fr": "Francesco della Rovere, pape de 1471 à 1484",
+    "de": "Francesco della Rovere, Papst von 1471 bis 1484",
+    "pt": "Francesco della Rovere, papa de 1471 a 1484"
+   },
+   "p3": "Q163514",
+   "number": 212
+  },
+  {
+   "id": "Q7566",
+   "labels": {
+    "it": "Urbano VIII papa",
+    "en": "Pope Urban VIII",
+    "la": "Urbanus VIII papa",
+    "es": "Urbano VIII papa",
+    "fr": "Urbain VIII pape",
+    "de": "Papst Urban VIII.",
+    "pt": "Urbano VIII papa"
+   },
+   "descriptions": {
+    "it": "Maffeo Barberini, papa dal 1623 al 1644",
+    "en": "Maffeo Barberini, pope from 1623 to 1644",
+    "la": "Maffeo Barberini, papa ab anno 1623 ad 1644",
+    "es": "Maffeo Barberini, papa de 1623 a 1644",
+    "fr": "Maffeo Barberini, pape de 1623 à 1644",
+    "de": "Maffeo Barberini, Papst von 1623 bis 1644",
+    "pt": "Maffeo Barberini, papa de 1623 a 1644"
+   },
+   "p3": "Q131579",
+   "number": 235
+  },
+  {
+   "id": "Q7567",
+   "labels": {
+    "it": "Benedetto XIV papa",
+    "en": "Pope Benedict XIV",
+    "la": "Benedictus XIV papa",
+    "es": "Benedicto XIV papa",
+    "fr": "Benoît XIV pape",
+    "de": "Papst Benedikt XIV.",
+    "pt": "Bento XIV papa"
+   },
+   "descriptions": {
+    "it": "Prospero Lambertini, papa dal 1740 al 1758",
+    "en": "Prospero Lambertini, pope from 1740 to 1758",
+    "la": "Prospero Lambertini, papa ab anno 1740 ad 1758",
+    "es": "Prospero Lambertini, papa de 1740 a 1758",
+    "fr": "Prospero Lambertini, pape de 1740 à 1758",
+    "de": "Prospero Lambertini, Papst von 1740 bis 1758",
+    "pt": "Prospero Lambertini, papa de 1740 a 1758"
+   },
+   "p3": "Q126711",
+   "number": 247
+  },
+  {
+   "id": "Q7568",
+   "labels": {
+    "it": "Innocenzo XIII papa",
+    "en": "Pope Innocent XIII",
+    "la": "Innocentius XIII papa",
+    "es": "Inocencio XIII papa",
+    "fr": "Innocent XIII pape",
+    "de": "Papst Innozenz XIII.",
+    "pt": "Inocêncio XIII papa"
+   },
+   "descriptions": {
+    "it": "Michelangelo Conti, papa dal 1721 al 1724",
+    "en": "Michelangelo Conti, pope from 1721 to 1724",
+    "la": "Michelangelo Conti, papa ab anno 1721 ad 1724",
+    "es": "Michelangelo Conti, papa de 1721 a 1724",
+    "fr": "Michelangelo Conti, pape de 1721 à 1724",
+    "de": "Michelangelo Conti, Papst von 1721 bis 1724",
+    "pt": "Michelangelo Conti, papa de 1721 a 1724"
+   },
+   "p3": "Q133100",
+   "number": 244
+  },
+  {
+   "id": "Q7569",
+   "labels": {
+    "it": "Innocenzo XII papa",
+    "en": "Pope Innocent XII",
+    "la": "Innocentius XII papa",
+    "es": "Inocencio XII papa",
+    "fr": "Innocent XII pape",
+    "de": "Papst Innozenz XII.",
+    "pt": "Inocêncio XII papa"
+   },
+   "descriptions": {
+    "it": "Antonio Pignatelli, papa dal 1691 al 1700",
+    "en": "Antonio Pignatelli, pope from 1691 to 1700",
+    "la": "Antonio Pignatelli, papa ab anno 1691 ad 1700",
+    "es": "Antonio Pignatelli, papa de 1691 a 1700",
+    "fr": "Antonio Pignatelli, pape de 1691 à 1700",
+    "de": "Antonio Pignatelli, Papst von 1691 bis 1700",
+    "pt": "Antonio Pignatelli, papa de 1691 a 1700"
+   },
+   "p3": "Q132708",
+   "number": 242
+  }
+ ],
+ "formatter": {
+  "P71": "https://romanmartyrology.com/e/$1",
+  "P3": "https://www.wikidata.org/wiki/$1"
+ }
+}

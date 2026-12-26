@@ -1,0 +1,614 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P46",
+   "head": "qualifier (item)",
+   "labels": {
+    "it": "sostituito da",
+    "en": "replaced by",
+    "la": "in cuius locum successit",
+    "es": "sustituido por",
+    "fr": "remplacé par",
+    "de": "ersetzt durch",
+    "pt": "substituído por"
+   },
+   "descriptions": {
+    "it": "chi o che cosa ha preso il posto di questo",
+    "en": "who or what took the place of this",
+    "la": "qui vel quod huius locum accepit",
+    "es": "quien o lo que ocupó el lugar de este",
+    "fr": "celui ou ce qui a pris la place de celui-ci",
+    "de": "wer oder was an die Stelle hiervon getreten ist",
+    "pt": "quem ou o que tomou o lugar deste"
+   },
+   "article": null,
+   "datatype": "wikibase-item"
+  }
+ ],
+ "items": [
+  {
+   "id": "Q166",
+   "head": "*Apostolo* · CCC 858; CCC 860",
+   "labels": {
+    "it": "apostolo",
+    "en": "apostle",
+    "la": "apostolus",
+    "es": "apóstol",
+    "fr": "apôtre",
+    "de": "Apostel",
+    "pt": "apóstolo"
+   },
+   "descriptions": {
+    "it": "«inviato»: testimone scelto e mandato da Cristo; detto dei Dodici, di Paolo e di Barnaba",
+    "en": "“one sent”: witness chosen and sent by Christ; said of the Twelve, of Paul and of Barnabas",
+    "la": "«missus»: testis a Christo electus et missus; dicitur de Duodecim, de Paulo et de Barnaba",
+    "es": "«enviado»: testigo elegido y enviado por Cristo; se dice de los Doce, de Pablo y de Bernabé",
+    "fr": "« envoyé » : témoin choisi et envoyé par le Christ ; se dit des Douze, de Paul et de Barnabé",
+    "de": "„Gesandter“: von Christus erwählter und gesandter Zeuge; gesagt von den Zwölf, von Paulus und Barnabas",
+    "pt": "«enviado»: testemunha escolhida e enviada por Cristo; diz-se dos Doze, de Paulo e de Barnabé"
+   },
+   "article": "Apostolo"
+  },
+  {
+   "id": "Q167",
+   "head": "*Dodici (Apostoli)* · CCC 551; CCC 765",
+   "labels": {
+    "it": "i Dodici",
+    "en": "the Twelve",
+    "la": "Duodecim",
+    "es": "los Doce",
+    "fr": "les Douze",
+    "de": "die Zwölf",
+    "pt": "os Doze"
+   },
+   "descriptions": {
+    "it": "i dodici che Gesù scelse perché stessero con lui e partecipassero alla sua missione, con Pietro a capo",
+    "en": "the twelve whom Jesus chose to be with him and share in his mission, with Peter as their head",
+    "la": "duodecim quos Iesus elegit ut essent cum illo missionisque eius participes, Petro capite",
+    "es": "los doce que Jesús eligió para que estuvieran con él y participaran en su misión, con Pedro a la cabeza",
+    "fr": "les douze que Jésus choisit pour être avec lui et participer à sa mission, avec Pierre à leur tête",
+    "de": "die zwölf, die Jesus erwählte, bei ihm zu sein und an seiner Sendung teilzuhaben, mit Petrus als Haupt",
+    "pt": "os doze que Jesus escolheu para estarem com ele e participarem na sua missão, com Pedro à cabeça"
+   },
+   "article": "Dodici (Apostoli)"
+  },
+  {
+   "id": "Q168",
+   "head": "*Evangelista* · Dei Verbum 18",
+   "labels": {
+    "it": "evangelista",
+    "en": "evangelist",
+    "la": "evangelista",
+    "es": "evangelista",
+    "fr": "évangéliste",
+    "de": "Evangelist",
+    "pt": "evangelista"
+   },
+   "descriptions": {
+    "it": "autore di uno dei quattro Vangeli: secondo Matteo, Marco, Luca, Giovanni",
+    "en": "author of one of the four Gospels: according to Matthew, Mark, Luke, John",
+    "la": "auctor unius ex quattuor Evangeliis: secundum Matthaeum, Marcum, Lucam, Ioannem",
+    "es": "autor de uno de los cuatro Evangelios: según Mateo, Marcos, Lucas, Juan",
+    "fr": "auteur de l’un des quatre Évangiles : selon Matthieu, Marc, Luc, Jean",
+    "de": "Verfasser eines der vier Evangelien: nach Matthäus, Markus, Lukas, Johannes",
+    "pt": "autor de um dos quatro Evangelhos: segundo Mateus, Marcos, Lucas, João"
+   },
+   "article": "Evangelista"
+  },
+  {
+   "id": "Q169",
+   "head": "no article · Dei Verbum 18",
+   "labels": {
+    "it": "quattro evangelisti",
+    "en": "the Four Evangelists",
+    "la": "quattuor Evangelistae",
+    "es": "los cuatro evangelistas",
+    "fr": "les quatre évangélistes",
+    "de": "die vier Evangelisten",
+    "pt": "os quatro evangelistas"
+   },
+   "descriptions": {
+    "it": "Matteo, Marco, Luca e Giovanni, considerati insieme",
+    "en": "Matthew, Mark, Luke and John, considered together",
+    "la": "Matthaeus, Marcus, Lucas et Ioannes simul sumpti",
+    "es": "Mateo, Marcos, Lucas y Juan, considerados conjuntamente",
+    "fr": "Matthieu, Marc, Luc et Jean, considérés ensemble",
+    "de": "Matthäus, Markus, Lukas und Johannes, zusammen betrachtet",
+    "pt": "Mateus, Marcos, Lucas e João, considerados em conjunto"
+   },
+   "article": null
+  },
+  {
+   "id": "Q170",
+   "head": "*San Pietro apostolo* · Mt 10, 2",
+   "labels": {
+    "it": "Pietro apostolo",
+    "en": "Peter the Apostle",
+    "la": "Petrus apostolus",
+    "es": "Pedro apóstol",
+    "fr": "Pierre apôtre",
+    "de": "Apostel Petrus",
+    "pt": "Pedro apóstolo"
+   },
+   "descriptions": {
+    "it": "Simone, chiamato Pietro da Gesù, primo dei Dodici",
+    "en": "Simon, named Peter by Jesus, first of the Twelve",
+    "la": "Simon a Iesu Petrus appellatus, primus Duodecim",
+    "es": "Simón, llamado Pedro por Jesús, primero de los Doce",
+    "fr": "Simon, appelé Pierre par Jésus, premier des Douze",
+    "de": "Simon, von Jesus Petrus genannt, der Erste der Zwölf",
+    "pt": "Simão, chamado Pedro por Jesus, primeiro dos Doze"
+   },
+   "article": "San Pietro apostolo"
+  },
+  {
+   "id": "Q171",
+   "head": "*Sant'Andrea apostolo* · Mt 10, 2",
+   "labels": {
+    "it": "Andrea apostolo",
+    "en": "Andrew the Apostle",
+    "la": "Andreas apostolus",
+    "es": "Andrés apóstol",
+    "fr": "André apôtre",
+    "de": "Apostel Andreas",
+    "pt": "André apóstolo"
+   },
+   "descriptions": {
+    "it": "uno dei Dodici, fratello di Simon Pietro",
+    "en": "one of the Twelve, brother of Simon Peter",
+    "la": "unus ex Duodecim, frater Simonis Petri",
+    "es": "uno de los Doce, hermano de Simón Pedro",
+    "fr": "l’un des Douze, frère de Simon-Pierre",
+    "de": "einer der Zwölf, Bruder des Simon Petrus",
+    "pt": "um dos Doze, irmão de Simão Pedro"
+   },
+   "article": "Sant'Andrea apostolo"
+  },
+  {
+   "id": "Q172",
+   "head": "*San Giacomo il maggiore* · Mt 10, 2",
+   "labels": {
+    "it": "Giacomo il Maggiore",
+    "en": "James the Greater",
+    "la": "Iacobus Maior",
+    "es": "Santiago el Mayor",
+    "fr": "Jacques le Majeur",
+    "de": "Jakobus der Ältere",
+    "pt": "Tiago Maior"
+   },
+   "descriptions": {
+    "it": "uno dei Dodici, figlio di Zebedeo e fratello di Giovanni",
+    "en": "one of the Twelve, son of Zebedee and brother of John",
+    "la": "unus ex Duodecim, filius Zebedaei et frater Ioannis",
+    "es": "uno de los Doce, hijo de Zebedeo y hermano de Juan",
+    "fr": "l’un des Douze, fils de Zébédée et frère de Jean",
+    "de": "einer der Zwölf, Sohn des Zebedäus und Bruder des Johannes",
+    "pt": "um dos Doze, filho de Zebedeu e irmão de João"
+   },
+   "article": "San Giacomo il maggiore"
+  },
+  {
+   "id": "Q173",
+   "head": "*San Giovanni evangelista* · Mt 10, 2; Dei Verbum 18",
+   "labels": {
+    "it": "Giovanni evangelista",
+    "en": "John the Evangelist",
+    "la": "Ioannes evangelista",
+    "es": "Juan evangelista",
+    "fr": "Jean l’Évangéliste",
+    "de": "Evangelist Johannes",
+    "pt": "João evangelista"
+   },
+   "descriptions": {
+    "it": "uno dei Dodici, figlio di Zebedeo; a lui la Chiesa attribuisce il quarto Vangelo",
+    "en": "one of the Twelve, son of Zebedee; the Church attributes to him the fourth Gospel",
+    "la": "unus ex Duodecim, filius Zebedaei; ei Ecclesia quartum Evangelium attribuit",
+    "es": "uno de los Doce, hijo de Zebedeo; la Iglesia le atribuye el cuarto Evangelio",
+    "fr": "l’un des Douze, fils de Zébédée ; l’Église lui attribue le quatrième Évangile",
+    "de": "einer der Zwölf, Sohn des Zebedäus; ihm schreibt die Kirche das vierte Evangelium zu",
+    "pt": "um dos Doze, filho de Zebedeu; a Igreja atribui-lhe o quarto Evangelho"
+   },
+   "article": "San Giovanni evangelista"
+  },
+  {
+   "id": "Q174",
+   "head": "*San Filippo apostolo* · Mt 10, 3",
+   "labels": {
+    "it": "Filippo apostolo",
+    "en": "Philip the Apostle",
+    "la": "Philippus apostolus",
+    "es": "Felipe apóstol",
+    "fr": "Philippe apôtre",
+    "de": "Apostel Philippus",
+    "pt": "Filipe apóstolo"
+   },
+   "descriptions": {
+    "it": "uno dei Dodici",
+    "en": "one of the Twelve",
+    "la": "unus ex Duodecim",
+    "es": "uno de los Doce",
+    "fr": "l’un des Douze",
+    "de": "einer der Zwölf",
+    "pt": "um dos Doze"
+   },
+   "article": "San Filippo apostolo"
+  },
+  {
+   "id": "Q175",
+   "head": "*San Bartolomeo apostolo* · Mt 10, 3",
+   "labels": {
+    "it": "Bartolomeo apostolo",
+    "en": "Bartholomew the Apostle",
+    "la": "Bartholomaeus apostolus",
+    "es": "Bartolomé apóstol",
+    "fr": "Barthélemy apôtre",
+    "de": "Apostel Bartholomäus",
+    "pt": "Bartolomeu apóstolo"
+   },
+   "descriptions": {
+    "it": "uno dei Dodici",
+    "en": "one of the Twelve",
+    "la": "unus ex Duodecim",
+    "es": "uno de los Doce",
+    "fr": "l’un des Douze",
+    "de": "einer der Zwölf",
+    "pt": "um dos Doze"
+   },
+   "article": "San Bartolomeo apostolo"
+  },
+  {
+   "id": "Q176",
+   "head": "*San Tommaso apostolo* · Mt 10, 3",
+   "labels": {
+    "it": "Tommaso apostolo",
+    "en": "Thomas the Apostle",
+    "la": "Thomas apostolus",
+    "es": "Tomás apóstol",
+    "fr": "Thomas apôtre",
+    "de": "Apostel Thomas",
+    "pt": "Tomé apóstolo"
+   },
+   "descriptions": {
+    "it": "uno dei Dodici",
+    "en": "one of the Twelve",
+    "la": "unus ex Duodecim",
+    "es": "uno de los Doce",
+    "fr": "l’un des Douze",
+    "de": "einer der Zwölf",
+    "pt": "um dos Doze"
+   },
+   "article": "San Tommaso apostolo"
+  },
+  {
+   "id": "Q177",
+   "head": "*San Matteo* · Mt 10, 3; Dei Verbum 18",
+   "labels": {
+    "it": "Matteo apostolo ed evangelista",
+    "en": "Matthew the Apostle and Evangelist",
+    "la": "Matthaeus apostolus et evangelista",
+    "es": "Mateo apóstol y evangelista",
+    "fr": "Matthieu apôtre et évangéliste",
+    "de": "Apostel und Evangelist Matthäus",
+    "pt": "Mateus apóstolo e evangelista"
+   },
+   "descriptions": {
+    "it": "uno dei Dodici, il pubblicano; a lui la Chiesa attribuisce il primo Vangelo",
+    "en": "one of the Twelve, the tax collector; the Church attributes to him the first Gospel",
+    "la": "unus ex Duodecim, publicanus; ei Ecclesia primum Evangelium attribuit",
+    "es": "uno de los Doce, el publicano; la Iglesia le atribuye el primer Evangelio",
+    "fr": "l’un des Douze, le publicain ; l’Église lui attribue le premier Évangile",
+    "de": "einer der Zwölf, der Zöllner; ihm schreibt die Kirche das erste Evangelium zu",
+    "pt": "um dos Doze, o publicano; a Igreja atribui-lhe o primeiro Evangelho"
+   },
+   "article": "San Matteo"
+  },
+  {
+   "id": "Q178",
+   "head": "*San Giacomo il Minore* · Mt 10, 3",
+   "labels": {
+    "it": "Giacomo il Minore",
+    "en": "James the Less",
+    "la": "Iacobus Minor",
+    "es": "Santiago el Menor",
+    "fr": "Jacques le Mineur",
+    "de": "Jakobus der Jüngere",
+    "pt": "Tiago Menor"
+   },
+   "descriptions": {
+    "it": "uno dei Dodici, figlio di Alfeo",
+    "en": "one of the Twelve, son of Alphaeus",
+    "la": "unus ex Duodecim, filius Alphaei",
+    "es": "uno de los Doce, hijo de Alfeo",
+    "fr": "l’un des Douze, fils d’Alphée",
+    "de": "einer der Zwölf, Sohn des Alphäus",
+    "pt": "um dos Doze, filho de Alfeu"
+   },
+   "article": "San Giacomo il Minore"
+  },
+  {
+   "id": "Q179",
+   "head": "*San Giuda Taddeo* · Mt 10, 3; Lc 6, 16",
+   "labels": {
+    "it": "Giuda Taddeo",
+    "en": "Jude Thaddeus",
+    "la": "Iudas Thaddaeus",
+    "es": "Judas Tadeo",
+    "fr": "Jude Thaddée",
+    "de": "Judas Thaddäus",
+    "pt": "Judas Tadeu"
+   },
+   "descriptions": {
+    "it": "uno dei Dodici: Taddeo in Matteo e Marco, Giuda di Giacomo in Luca",
+    "en": "one of the Twelve: Thaddaeus in Matthew and Mark, Judas of James in Luke",
+    "la": "unus ex Duodecim: Thaddaeus apud Matthaeum et Marcum, Iudas Iacobi apud Lucam",
+    "es": "uno de los Doce: Tadeo en Mateo y Marcos, Judas de Santiago en Lucas",
+    "fr": "l’un des Douze : Thaddée chez Matthieu et Marc, Jude de Jacques chez Luc",
+    "de": "einer der Zwölf: Thaddäus bei Matthäus und Markus, Judas des Jakobus bei Lukas",
+    "pt": "um dos Doze: Tadeu em Mateus e Marcos, Judas de Tiago em Lucas"
+   },
+   "article": "San Giuda Taddeo"
+  },
+  {
+   "id": "Q180",
+   "head": "*San Simone apostolo* · Mt 10, 4; Lc 6, 15",
+   "labels": {
+    "it": "Simone apostolo",
+    "en": "Simon the Apostle",
+    "la": "Simon apostolus",
+    "es": "Simón apóstol",
+    "fr": "Simon apôtre",
+    "de": "Apostel Simon",
+    "pt": "Simão apóstolo"
+   },
+   "descriptions": {
+    "it": "uno dei Dodici, detto il Cananeo o lo Zelota",
+    "en": "one of the Twelve, called the Cananaean or the Zealot",
+    "la": "unus ex Duodecim, Cananaeus vel Zelotes dictus",
+    "es": "uno de los Doce, llamado el Cananeo o el Zelota",
+    "fr": "l’un des Douze, dit le Cananéen ou le Zélote",
+    "de": "einer der Zwölf, der Kananäer oder der Zelot genannt",
+    "pt": "um dos Doze, chamado o Cananeu ou o Zelota"
+   },
+   "article": "San Simone apostolo"
+  },
+  {
+   "id": "Q181",
+   "head": "*San Mattia apostolo* · At 1, 26",
+   "labels": {
+    "it": "Mattia apostolo",
+    "en": "Matthias the Apostle",
+    "la": "Matthias apostolus",
+    "es": "Matías apóstol",
+    "fr": "Matthias apôtre",
+    "de": "Apostel Matthias",
+    "pt": "Matias apóstolo"
+   },
+   "descriptions": {
+    "it": "associato agli undici apostoli al posto di Giuda Iscariota",
+    "en": "numbered with the eleven apostles in the place of Judas Iscariot",
+    "la": "cum undecim apostolis annumeratus in locum Iudae Iscariotis",
+    "es": "asociado a los once apóstoles en lugar de Judas Iscariote",
+    "fr": "associé aux onze apôtres à la place de Judas Iscariote",
+    "de": "den elf Aposteln anstelle des Judas Iskariot zugezählt",
+    "pt": "associado aos onze apóstolos em lugar de Judas Iscariotes"
+   },
+   "article": "San Mattia apostolo"
+  },
+  {
+   "id": "Q182",
+   "head": "*Giuda Iscariota* · Mt 10, 4; At 1, 16-17",
+   "labels": {
+    "it": "Giuda Iscariota",
+    "en": "Judas Iscariot",
+    "la": "Iudas Iscariotes",
+    "es": "Judas Iscariote",
+    "fr": "Judas Iscariote",
+    "de": "Judas Iskariot",
+    "pt": "Judas Iscariotes"
+   },
+   "descriptions": {
+    "it": "scelto tra i Dodici, tradì Gesù; il suo posto passò a Mattia",
+    "en": "chosen among the Twelve, he betrayed Jesus; his place passed to Matthias",
+    "la": "inter Duodecim electus, Iesum tradidit; locus eius Matthiae datus est",
+    "es": "elegido entre los Doce, traicionó a Jesús; su lugar pasó a Matías",
+    "fr": "choisi parmi les Douze, il trahit Jésus ; sa place passa à Matthias",
+    "de": "unter den Zwölf erwählt, verriet er Jesus; sein Platz ging an Matthias über",
+    "pt": "escolhido entre os Doze, traiu Jesus; o seu lugar passou a Matias"
+   },
+   "article": "Giuda Iscariota"
+  },
+  {
+   "id": "Q183",
+   "head": "*San Paolo apostolo* · Gal 1, 1",
+   "labels": {
+    "it": "Paolo apostolo",
+    "en": "Paul the Apostle",
+    "la": "Paulus apostolus",
+    "es": "Pablo apóstol",
+    "fr": "Paul apôtre",
+    "de": "Apostel Paulus",
+    "pt": "Paulo apóstolo"
+   },
+   "descriptions": {
+    "it": "apostolo per mezzo di Gesù Cristo e di Dio Padre; non dei Dodici",
+    "en": "apostle through Jesus Christ and God the Father; not of the Twelve",
+    "la": "apostolus per Iesum Christum et Deum Patrem; non ex Duodecim",
+    "es": "apóstol por Jesucristo y Dios Padre; no de los Doce",
+    "fr": "apôtre par Jésus-Christ et Dieu le Père ; non des Douze",
+    "de": "Apostel durch Jesus Christus und Gott den Vater; nicht einer der Zwölf",
+    "pt": "apóstolo por Jesus Cristo e Deus Pai; não dos Doze"
+   },
+   "article": "San Paolo apostolo"
+  },
+  {
+   "id": "Q184",
+   "head": "*San Barnaba* · At 14, 14",
+   "labels": {
+    "it": "Barnaba apostolo",
+    "en": "Barnabas the Apostle",
+    "la": "Barnabas apostolus",
+    "es": "Bernabé apóstol",
+    "fr": "Barnabé apôtre",
+    "de": "Apostel Barnabas",
+    "pt": "Barnabé apóstolo"
+   },
+   "descriptions": {
+    "it": "compagno di Paolo, chiamato con lui apostolo negli Atti",
+    "en": "companion of Paul, called apostle with him in Acts",
+    "la": "Pauli socius, cum eo in Actibus apostolus appellatus",
+    "es": "compañero de Pablo, llamado apóstol con él en los Hechos",
+    "fr": "compagnon de Paul, appelé apôtre avec lui dans les Actes",
+    "de": "Gefährte des Paulus, mit ihm in der Apostelgeschichte Apostel genannt",
+    "pt": "companheiro de Paulo, chamado apóstolo com ele nos Atos"
+   },
+   "article": "San Barnaba"
+  },
+  {
+   "id": "Q185",
+   "head": "*San Marco evangelista* · Dei Verbum 18",
+   "labels": {
+    "it": "Marco evangelista",
+    "en": "Mark the Evangelist",
+    "la": "Marcus evangelista",
+    "es": "Marcos evangelista",
+    "fr": "Marc l’Évangéliste",
+    "de": "Evangelist Markus",
+    "pt": "Marcos evangelista"
+   },
+   "descriptions": {
+    "it": "la Chiesa gli attribuisce il secondo Vangelo",
+    "en": "the Church attributes to him the second Gospel",
+    "la": "ei Ecclesia secundum Evangelium attribuit",
+    "es": "la Iglesia le atribuye el segundo Evangelio",
+    "fr": "l’Église lui attribue le deuxième Évangile",
+    "de": "ihm schreibt die Kirche das zweite Evangelium zu",
+    "pt": "a Igreja atribui-lhe o segundo Evangelho"
+   },
+   "article": "San Marco evangelista"
+  },
+  {
+   "id": "Q186",
+   "head": "*San Luca evangelista* · Dei Verbum 18",
+   "labels": {
+    "it": "Luca evangelista",
+    "en": "Luke the Evangelist",
+    "la": "Lucas evangelista",
+    "es": "Lucas evangelista",
+    "fr": "Luc l’Évangéliste",
+    "de": "Evangelist Lukas",
+    "pt": "Lucas evangelista"
+   },
+   "descriptions": {
+    "it": "la Chiesa gli attribuisce il terzo Vangelo",
+    "en": "the Church attributes to him the third Gospel",
+    "la": "ei Ecclesia tertium Evangelium attribuit",
+    "es": "la Iglesia le atribuye el tercer Evangelio",
+    "fr": "l’Église lui attribue le troisième Évangile",
+    "de": "ihm schreibt die Kirche das dritte Evangelium zu",
+    "pt": "a Igreja atribui-lhe o terceiro Evangelho"
+   },
+   "article": "San Luca evangelista"
+  },
+  {
+   "id": "Q187",
+   "head": "*Dei Verbum* · editorial",
+   "labels": {
+    "it": "Dei Verbum",
+    "en": "Dei Verbum",
+    "la": "Dei Verbum",
+    "es": "Dei Verbum",
+    "fr": "Dei Verbum",
+    "de": "Dei Verbum",
+    "pt": "Dei Verbum"
+   },
+   "descriptions": {
+    "it": "costituzione dogmatica del Concilio Vaticano II sulla divina Rivelazione, 1965",
+    "en": "dogmatic constitution of the Second Vatican Council on divine Revelation, 1965",
+    "la": "constitutio dogmatica Concilii Vaticani II de divina Revelatione, 1965",
+    "es": "constitución dogmática del Concilio Vaticano II sobre la divina Revelación, 1965",
+    "fr": "constitution dogmatique du concile Vatican II sur la Révélation divine, 1965",
+    "de": "dogmatische Konstitution des Zweiten Vatikanischen Konzils über die göttliche Offenbarung, 1965",
+    "pt": "constituição dogmática do Concílio Vaticano II sobre a Revelação divina, 1965"
+   },
+   "article": "Dei Verbum"
+  },
+  {
+   "id": "Q188",
+   "head": "*Concilio di Costantinopoli (543)* · editorial",
+   "labels": {
+    "it": "Concilio di Costantinopoli del 543",
+    "en": "Council of Constantinople of 543",
+    "la": "Concilium Constantinopolitanum anni 543",
+    "es": "Concilio de Constantinopla de 543",
+    "fr": "concile de Constantinople de 543",
+    "de": "Konzil von Konstantinopel von 543",
+    "pt": "Concílio de Constantinopla de 543"
+   },
+   "descriptions": {
+    "it": "sinodo locale, presieduto dal patriarca Mena, sugli errori attribuiti a Origene",
+    "en": "local synod, presided over by Patriarch Menas, on errors attributed to Origen",
+    "la": "synodus localis, Mena patriarcha praeside, de erroribus Origeni attributis",
+    "es": "sínodo local, presidido por el patriarca Menas, sobre errores atribuidos a Orígenes",
+    "fr": "synode local, présidé par le patriarche Ménas, sur des erreurs attribuées à Origène",
+    "de": "Lokalsynode unter Patriarch Menas über Origenes zugeschriebene Irrtümer",
+    "pt": "sínodo local, presidido pelo patriarca Menas, sobre erros atribuídos a Orígenes"
+   },
+   "article": "Concilio di Costantinopoli (543)"
+  },
+  {
+   "id": "Q189",
+   "head": "*Battesimo sotto condizione* · CIC can. 869 §1",
+   "labels": {
+    "it": "Battesimo sotto condizione",
+    "en": "conditional baptism",
+    "la": "Baptismus sub condicione",
+    "es": "Bautismo bajo condición",
+    "fr": "baptême sous condition",
+    "de": "bedingungsweise Taufe",
+    "pt": "Batismo sob condição"
+   },
+   "descriptions": {
+    "it": "Battesimo conferito quando, dopo seria indagine, resta il dubbio se sia stato dato o sia valido",
+    "en": "Baptism conferred when, after serious investigation, it remains doubtful whether it was given or is valid",
+    "la": "Baptismus collatus cum, seria investigatione peracta, dubium permanet num collatus sit vel validus",
+    "es": "Bautismo conferido cuando, tras seria investigación, persiste la duda de si fue dado o es válido",
+    "fr": "baptême conféré quand, après enquête sérieuse, il reste douteux qu’il ait été donné ou soit valide",
+    "de": "Taufe, gespendet, wenn nach ernsthafter Prüfung zweifelhaft bleibt, ob sie gespendet wurde oder gültig ist",
+    "pt": "Batismo conferido quando, após séria investigação, persiste a dúvida se foi dado ou é válido"
+   },
+   "article": "Battesimo sotto condizione"
+  },
+  {
+   "id": "Q190",
+   "head": "*Codice di Diritto Canonico* · editorial",
+   "labels": {
+    "it": "Codice di diritto canonico (1983)",
+    "en": "Code of Canon Law (1983)",
+    "la": "Codex Iuris Canonici (1983)",
+    "es": "Código de Derecho Canónico (1983)",
+    "fr": "Code de droit canonique (1983)",
+    "de": "Codex des kanonischen Rechtes (1983)",
+    "pt": "Código de Direito Canónico (1983)"
+   },
+   "descriptions": {
+    "it": "codice della Chiesa latina promulgato da Giovanni Paolo II nel 1983",
+    "en": "code of the Latin Church promulgated by John Paul II in 1983",
+    "la": "codex Ecclesiae Latinae a Ioanne Paulo II anno 1983 promulgatus",
+    "es": "código de la Iglesia latina promulgado por Juan Pablo II en 1983",
+    "fr": "code de l’Église latine promulgué par Jean-Paul II en 1983",
+    "de": "1983 von Johannes Paul II. promulgiertes Gesetzbuch der lateinischen Kirche",
+    "pt": "código da Igreja latina promulgado por João Paulo II em 1983"
+   },
+   "article": "Codice di Diritto Canonico"
+  }
+ ]
+}

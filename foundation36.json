@@ -1,0 +1,618 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q692",
+   "article": null,
+   "labels": {
+    "it": "martire",
+    "en": "martyr",
+    "la": "martyr",
+    "es": "mártir",
+    "fr": "martyr",
+    "de": "Märtyrer",
+    "pt": "mártir"
+   },
+   "descriptions": {
+    "it": "testimone di Cristo e della verità della fede fino alla morte, accettata con fortezza in unione con lui; la Chiesa lo venera come santo",
+    "en": "a witness to Christ and to the truth of the faith even unto death, accepted with fortitude in union with him; the Church venerates him as a saint",
+    "la": "testis Christi et veritatis fidei usque ad mortem, cum fortitudine in unione cum eo acceptam; Ecclesia eum ut sanctum veneratur",
+    "es": "testigo de Cristo y de la verdad de la fe hasta la muerte, aceptada con fortaleza en unión con él; la Iglesia lo venera como santo",
+    "fr": "témoin du Christ et de la vérité de la foi jusqu’à la mort, acceptée avec force en union avec lui ; l’Église le vénère comme saint",
+    "de": "Zeuge Christi und der Wahrheit des Glaubens bis zum Tod, den er in Starkmut in Vereinigung mit ihm annimmt; die Kirche verehrt ihn als Heiligen",
+    "pt": "testemunha de Cristo e da verdade da fé até à morte, aceite com fortaleza em união com ele; a Igreja venera-o como santo"
+   }
+  },
+  {
+   "id": "Q693",
+   "article": "Profeta",
+   "labels": {
+    "it": "profeta",
+    "en": "prophet",
+    "la": "propheta",
+    "es": "profeta",
+    "fr": "prophète",
+    "de": "Prophet",
+    "pt": "profeta"
+   },
+   "descriptions": {
+    "it": "persona chiamata e mandata da Dio a parlare in suo nome, per richiamare il popolo all’alleanza e preparare la venuta del Messia",
+    "en": "a person called and sent by God to speak in his name, to call the people back to the covenant and prepare for the coming of the Messiah",
+    "la": "persona a Deo vocata et missa ut eius nomine loquatur, ad populum ad foedus revocandum et adventum Messiae praeparandum",
+    "es": "persona llamada y enviada por Dios a hablar en su nombre, para llamar al pueblo a la alianza y preparar la venida del Mesías",
+    "fr": "personne appelée et envoyée par Dieu pour parler en son nom, rappeler le peuple à l’alliance et préparer la venue du Messie",
+    "de": "von Gott berufener und gesandter Mensch, der in seinem Namen spricht, um das Volk zum Bund zurückzurufen und das Kommen des Messias vorzubereiten",
+    "pt": "pessoa chamada e enviada por Deus a falar em seu nome, para chamar o povo à aliança e preparar a vinda do Messias"
+   }
+  },
+  {
+   "id": "Q694",
+   "article": null,
+   "labels": {
+    "it": "decreto sulla celebrazione dei santi Marta, Maria e Lazzaro",
+    "en": "decree on the celebration of Saints Martha, Mary and Lazarus",
+    "la": "decretum de celebratione sanctorum Marthae, Mariae et Lazari",
+    "es": "decreto sobre la celebración de los santos Marta, María y Lázaro",
+    "fr": "décret sur la célébration des saints Marthe, Marie et Lazare",
+    "de": "Dekret über die Feier der Heiligen Marta, Maria und Lazarus",
+    "pt": "decreto sobre a celebração dos santos Marta, Maria e Lázaro"
+   },
+   "descriptions": {
+    "it": "decreto della Congregazione per il Culto Divino che iscrive Maria e Lazzaro accanto a Marta nel Calendario romano generale, 26 gennaio 2021",
+    "en": "decree of the Congregation for Divine Worship adding Mary and Lazarus to Martha in the General Roman Calendar, 26 January 2021",
+    "la": "decretum Congregationis de Cultu Divino quo Maria et Lazarus una cum Martha in Calendario Romano Generali inscribuntur, die 26 ianuarii 2021",
+    "es": "decreto de la Congregación para el Culto Divino que inscribe a María y Lázaro junto a Marta en el Calendario romano general, 26 de enero de 2021",
+    "fr": "décret de la Congrégation pour le Culte divin qui inscrit Marie et Lazare avec Marthe au Calendrier romain général, 26 janvier 2021",
+    "de": "Dekret der Kongregation für den Gottesdienst, das Maria und Lazarus neben Marta in den Allgemeinen Römischen Kalender aufnimmt, 26. Januar 2021",
+    "pt": "decreto da Congregação para o Culto Divino que inscreve Maria e Lázaro junto de Marta no Calendário Romano Geral, 26 de janeiro de 2021"
+   }
+  },
+  {
+   "id": "Q695",
+   "article": "San Giovanni Battista",
+   "labels": {
+    "it": "Giovanni Battista",
+    "en": "John the Baptist",
+    "la": "Ioannes Baptista",
+    "es": "Juan el Bautista",
+    "fr": "Jean le Baptiste",
+    "de": "Johannes der Täufer",
+    "pt": "João Batista"
+   },
+   "descriptions": {
+    "it": "profeta, figlio di Zaccaria ed Elisabetta, precursore del Signore: prepara la sua via con il battesimo di conversione, lo indica come l’Agnello di Dio e muore martire",
+    "en": "prophet, son of Zechariah and Elizabeth, forerunner of the Lord: he prepares his way with the baptism of repentance, points him out as the Lamb of God and dies a martyr",
+    "la": "propheta, filius Zachariae et Elisabeth, praecursor Domini: viam eius baptismo paenitentiae parat, eum ut Agnum Dei ostendit et martyr moritur",
+    "es": "profeta, hijo de Zacarías e Isabel, precursor del Señor: prepara su camino con el bautismo de conversión, lo señala como el Cordero de Dios y muere mártir",
+    "fr": "prophète, fils de Zacharie et d’Élisabeth, précurseur du Seigneur : il prépare son chemin par le baptême de conversion, le désigne comme l’Agneau de Dieu et meurt martyr",
+    "de": "Prophet, Sohn des Zacharias und der Elisabet, Vorläufer des Herrn: er bereitet ihm den Weg durch die Taufe der Umkehr, zeigt ihn als das Lamm Gottes und stirbt als Märtyrer",
+    "pt": "profeta, filho de Zacarias e Isabel, precursor do Senhor: prepara o seu caminho com o batismo de conversão, aponta-o como o Cordeiro de Deus e morre mártir"
+   }
+  },
+  {
+   "id": "Q696",
+   "article": "San Giuseppe",
+   "labels": {
+    "it": "Giuseppe, sposo di Maria",
+    "en": "Joseph, husband of Mary",
+    "la": "Ioseph, sponsus Mariae",
+    "es": "José, esposo de María",
+    "fr": "Joseph, époux de Marie",
+    "de": "Josef, Bräutigam Marias",
+    "pt": "José, esposo de Maria"
+   },
+   "descriptions": {
+    "it": "uomo giusto della casa di Davide, sposo della Vergine Maria e padre di Gesù secondo la legge, custode della santa Famiglia; falegname di Nazaret",
+    "en": "a just man of the house of David, husband of the Virgin Mary and father of Jesus according to the law, guardian of the Holy Family; carpenter of Nazareth",
+    "la": "vir iustus de domo David, sponsus Mariae Virginis et pater Iesu secundum legem, custos sanctae Familiae; faber Nazarenus",
+    "es": "hombre justo de la casa de David, esposo de la Virgen María y padre de Jesús según la ley, custodio de la Sagrada Familia; carpintero de Nazaret",
+    "fr": "homme juste de la maison de David, époux de la Vierge Marie et père de Jésus selon la loi, gardien de la Sainte Famille ; charpentier de Nazareth",
+    "de": "Gerechter aus dem Haus David, Bräutigam der Jungfrau Maria und Vater Jesu nach dem Gesetz, Beschützer der Heiligen Familie; Zimmermann in Nazaret",
+    "pt": "homem justo da casa de David, esposo da Virgem Maria e pai de Jesus segundo a lei, guarda da Sagrada Família; carpinteiro de Nazaré"
+   }
+  },
+  {
+   "id": "Q697",
+   "article": null,
+   "labels": {
+    "it": "Gioacchino, padre di Maria",
+    "en": "Joachim, father of Mary",
+    "la": "Ioachim, pater Mariae",
+    "es": "Joaquín, padre de María",
+    "fr": "Joachim, père de Marie",
+    "de": "Joachim, Vater Marias",
+    "pt": "Joaquim, pai de Maria"
+   },
+   "descriptions": {
+    "it": "padre della Vergine Maria secondo la tradizione del Protovangelo di Giacomo, apocrifo del II secolo; il suo nome non compare nel Nuovo Testamento",
+    "en": "father of the Virgin Mary according to the tradition of the Protoevangelium of James, a 2nd-century apocryphon; his name does not appear in the New Testament",
+    "la": "pater Mariae Virginis secundum traditionem Protoevangelii Iacobi, apocryphi saeculi II; nomen eius in Novo Testamento non invenitur",
+    "es": "padre de la Virgen María según la tradición del Protoevangelio de Santiago, apócrifo del siglo II; su nombre no aparece en el Nuevo Testamento",
+    "fr": "père de la Vierge Marie selon la tradition du Protévangile de Jacques, apocryphe du IIe siècle ; son nom ne figure pas dans le Nouveau Testament",
+    "de": "Vater der Jungfrau Maria nach der Überlieferung des Protevangeliums des Jakobus, einer Apokryphe des 2. Jahrhunderts; sein Name steht nicht im Neuen Testament",
+    "pt": "pai da Virgem Maria segundo a tradição do Protoevangelho de Tiago, apócrifo do século II; o seu nome não aparece no Novo Testamento"
+   }
+  },
+  {
+   "id": "Q698",
+   "article": null,
+   "labels": {
+    "it": "Anna, madre di Maria",
+    "en": "Anne, mother of Mary",
+    "la": "Anna, mater Mariae",
+    "es": "Ana, madre de María",
+    "fr": "Anne, mère de Marie",
+    "de": "Anna, Mutter Marias",
+    "pt": "Ana, mãe de Maria"
+   },
+   "descriptions": {
+    "it": "madre della Vergine Maria secondo la tradizione del Protovangelo di Giacomo, apocrifo del II secolo; il suo nome non compare nel Nuovo Testamento",
+    "en": "mother of the Virgin Mary according to the tradition of the Protoevangelium of James, a 2nd-century apocryphon; her name does not appear in the New Testament",
+    "la": "mater Mariae Virginis secundum traditionem Protoevangelii Iacobi, apocryphi saeculi II; nomen eius in Novo Testamento non invenitur",
+    "es": "madre de la Virgen María según la tradición del Protoevangelio de Santiago, apócrifo del siglo II; su nombre no aparece en el Nuevo Testamento",
+    "fr": "mère de la Vierge Marie selon la tradition du Protévangile de Jacques, apocryphe du IIe siècle ; son nom ne figure pas dans le Nouveau Testament",
+    "de": "Mutter der Jungfrau Maria nach der Überlieferung des Protevangeliums des Jakobus, einer Apokryphe des 2. Jahrhunderts; ihr Name steht nicht im Neuen Testament",
+    "pt": "mãe da Virgem Maria segundo a tradição do Protoevangelho de Tiago, apócrifo do século II; o seu nome não aparece no Novo Testamento"
+   }
+  },
+  {
+   "id": "Q699",
+   "article": "Santa Marta di Betania",
+   "labels": {
+    "it": "Marta di Betania",
+    "en": "Martha of Bethany",
+    "la": "Martha Bethaniensis",
+    "es": "Marta de Betania",
+    "fr": "Marthe de Béthanie",
+    "de": "Marta von Betanien",
+    "pt": "Marta de Betânia"
+   },
+   "descriptions": {
+    "it": "sorella di Maria e di Lazzaro; accolse e servì Gesù nella sua casa di Betania e confessò la fede in lui come il Cristo, il Figlio di Dio",
+    "en": "sister of Mary and Lazarus; she welcomed and served Jesus in her house at Bethany and confessed her faith in him as the Christ, the Son of God",
+    "la": "soror Mariae et Lazari; Iesum in domo sua Bethaniae excepit eique ministravit, et fidem in eum ut Christum, Filium Dei, confessa est",
+    "es": "hermana de María y de Lázaro; acogió y sirvió a Jesús en su casa de Betania y confesó su fe en él como el Cristo, el Hijo de Dios",
+    "fr": "sœur de Marie et de Lazare ; elle accueillit et servit Jésus dans sa maison de Béthanie et confessa sa foi en lui, le Christ, le Fils de Dieu",
+    "de": "Schwester von Maria und Lazarus; sie nahm Jesus in ihrem Haus in Betanien auf, diente ihm und bekannte ihren Glauben an ihn als den Christus, den Sohn Gottes",
+    "pt": "irmã de Maria e de Lázaro; acolheu e serviu Jesus na sua casa de Betânia e confessou a sua fé nele como o Cristo, o Filho de Deus"
+   }
+  },
+  {
+   "id": "Q700",
+   "article": "Santa Maria di Betania",
+   "labels": {
+    "it": "Maria di Betania",
+    "en": "Mary of Bethany",
+    "la": "Maria Bethaniensis",
+    "es": "María de Betania",
+    "fr": "Marie de Béthanie",
+    "de": "Maria von Betanien",
+    "pt": "Maria de Betânia"
+   },
+   "descriptions": {
+    "it": "sorella di Marta e di Lazzaro; ascoltava la parola di Gesù seduta ai suoi piedi e alla cena di Betania gli unse i piedi con nardo prezioso",
+    "en": "sister of Martha and Lazarus; she listened to the word of Jesus sitting at his feet, and at the supper in Bethany anointed his feet with costly nard",
+    "la": "soror Marthae et Lazari; verbum Iesu ad pedes eius sedens audiebat, et in cena Bethaniae pedes eius nardo pretioso unxit",
+    "es": "hermana de Marta y de Lázaro; escuchaba la palabra de Jesús sentada a sus pies y en la cena de Betania le ungió los pies con nardo precioso",
+    "fr": "sœur de Marthe et de Lazare ; elle écoutait la parole de Jésus assise à ses pieds et, au repas de Béthanie, lui oignit les pieds d’un nard précieux",
+    "de": "Schwester von Marta und Lazarus; sie hörte, zu Füßen Jesu sitzend, sein Wort und salbte ihm beim Mahl in Betanien die Füße mit kostbarem Nardenöl",
+    "pt": "irmã de Marta e de Lázaro; escutava a palavra de Jesus sentada a seus pés e na ceia de Betânia ungiu-lhe os pés com nardo precioso"
+   }
+  },
+  {
+   "id": "Q701",
+   "article": "San Lazzaro di Betania",
+   "labels": {
+    "it": "Lazzaro di Betania",
+    "en": "Lazarus of Bethany",
+    "la": "Lazarus Bethaniensis",
+    "es": "Lázaro de Betania",
+    "fr": "Lazare de Béthanie",
+    "de": "Lazarus von Betanien",
+    "pt": "Lázaro de Betânia"
+   },
+   "descriptions": {
+    "it": "fratello di Marta e di Maria, amico di Gesù, che lo richiamò in vita quattro giorni dopo la morte, segno che egli è la risurrezione e la vita",
+    "en": "brother of Martha and Mary, friend of Jesus, who raised him to life four days after his death, a sign that he is the resurrection and the life",
+    "la": "frater Marthae et Mariae, amicus Iesu, qui eum quarto post mortem die ad vitam revocavit, in signum se esse resurrectionem et vitam",
+    "es": "hermano de Marta y de María, amigo de Jesús, que lo devolvió a la vida cuatro días después de su muerte, signo de que él es la resurrección y la vida",
+    "fr": "frère de Marthe et de Marie, ami de Jésus, qui le rappela à la vie quatre jours après sa mort, signe qu’il est la résurrection et la vie",
+    "de": "Bruder von Marta und Maria, Freund Jesu, der ihn vier Tage nach seinem Tod ins Leben zurückrief, zum Zeichen, dass er die Auferstehung und das Leben ist",
+    "pt": "irmão de Marta e de Maria, amigo de Jesus, que o chamou de novo à vida quatro dias depois da morte, sinal de que ele é a ressurreição e a vida"
+   }
+  },
+  {
+   "id": "Q702",
+   "article": "Santa Maria Maddalena",
+   "labels": {
+    "it": "Maria Maddalena",
+    "en": "Mary Magdalene",
+    "la": "Maria Magdalena",
+    "es": "María Magdalena",
+    "fr": "Marie-Madeleine",
+    "de": "Maria Magdalena",
+    "pt": "Maria Madalena"
+   },
+   "descriptions": {
+    "it": "discepola di Gesù, da lui guarita, presente sotto la croce; prima testimone della risurrezione, mandata ad annunciarla ai discepoli: «apostola degli apostoli»",
+    "en": "disciple of Jesus, healed by him, present at the foot of the Cross; first witness of the Resurrection, sent to announce it to the disciples: “apostle of the apostles”",
+    "la": "discipula Iesu, ab eo sanata, iuxta crucem praesens; prima testis resurrectionis, ad eam discipulis nuntiandam missa: «apostolorum apostola»",
+    "es": "discípula de Jesús, curada por él, presente al pie de la cruz; primera testigo de la resurrección, enviada a anunciarla a los discípulos: «apóstol de los apóstoles»",
+    "fr": "disciple de Jésus, guérie par lui, présente au pied de la croix ; premier témoin de la résurrection, envoyée l’annoncer aux disciples : « apôtre des apôtres »",
+    "de": "Jüngerin Jesu, von ihm geheilt, unter dem Kreuz zugegen; erste Zeugin der Auferstehung, gesandt, sie den Jüngern zu verkünden: „Apostelin der Apostel“",
+    "pt": "discípula de Jesus, curada por ele, presente junto à cruz; primeira testemunha da ressurreição, enviada a anunciá-la aos discípulos: «apóstola dos apóstolos»"
+   }
+  },
+  {
+   "id": "Q703",
+   "article": "Santo Stefano",
+   "labels": {
+    "it": "Stefano protomartire",
+    "en": "Stephen the First Martyr",
+    "la": "Stephanus protomartyr",
+    "es": "Esteban protomártir",
+    "fr": "Étienne, premier martyr",
+    "de": "Stephanus, Erzmärtyrer",
+    "pt": "Estêvão protomártir"
+   },
+   "descriptions": {
+    "it": "uno dei sette uomini scelti per il servizio della prima comunità di Gerusalemme; primo martire di Cristo, lapidato mentre pregava per i suoi uccisori",
+    "en": "one of the seven men chosen for the service of the first community in Jerusalem; the first martyr of Christ, stoned while praying for those who killed him",
+    "la": "unus e septem viris ad ministerium primae communitatis Hierosolymitanae electis; primus martyr Christi, lapidatus dum pro interfectoribus suis orabat",
+    "es": "uno de los siete hombres elegidos para el servicio de la primera comunidad de Jerusalén; primer mártir de Cristo, lapidado mientras oraba por sus verdugos",
+    "fr": "l’un des sept hommes choisis pour le service de la première communauté de Jérusalem ; premier martyr du Christ, lapidé en priant pour ses meurtriers",
+    "de": "einer der sieben Männer, die für den Dienst in der ersten Gemeinde von Jerusalem erwählt wurden; erster Märtyrer Christi, gesteinigt, während er für seine Mörder betete",
+    "pt": "um dos sete homens escolhidos para o serviço da primeira comunidade de Jerusalém; primeiro mártir de Cristo, apedrejado enquanto rezava pelos seus algozes"
+   }
+  },
+  {
+   "id": "Q704",
+   "article": "San Timoteo",
+   "labels": {
+    "it": "Timoteo",
+    "en": "Timothy",
+    "la": "Timotheus",
+    "es": "Timoteo",
+    "fr": "Timothée",
+    "de": "Timotheus",
+    "pt": "Timóteo"
+   },
+   "descriptions": {
+    "it": "discepolo e collaboratore dell’apostolo Paolo, destinatario di due sue lettere; secondo la tradizione guidò la Chiesa di Efeso",
+    "en": "disciple and co-worker of the Apostle Paul, to whom two of his letters are addressed; according to tradition he led the Church of Ephesus",
+    "la": "discipulus et adiutor Pauli apostoli, ad quem duae eius epistulae missae sunt; secundum traditionem Ecclesiam Ephesinam rexit",
+    "es": "discípulo y colaborador del apóstol Pablo, destinatario de dos de sus cartas; según la tradición guió la Iglesia de Éfeso",
+    "fr": "disciple et collaborateur de l’apôtre Paul, destinataire de deux de ses lettres ; selon la tradition, il guida l’Église d’Éphèse",
+    "de": "Schüler und Mitarbeiter des Apostels Paulus, Empfänger zweier seiner Briefe; nach der Überlieferung leitete er die Kirche von Ephesus",
+    "pt": "discípulo e colaborador do apóstolo Paulo, destinatário de duas das suas cartas; segundo a tradição guiou a Igreja de Éfeso"
+   }
+  },
+  {
+   "id": "Q705",
+   "article": "San Tito",
+   "labels": {
+    "it": "Tito",
+    "en": "Titus",
+    "la": "Titus",
+    "es": "Tito",
+    "fr": "Tite",
+    "de": "Titus",
+    "pt": "Tito"
+   },
+   "descriptions": {
+    "it": "discepolo e collaboratore dell’apostolo Paolo, di origine greca, destinatario di una sua lettera; secondo la tradizione guidò la Chiesa di Creta",
+    "en": "disciple and co-worker of the Apostle Paul, of Greek origin, to whom one of his letters is addressed; according to tradition he led the Church of Crete",
+    "la": "discipulus et adiutor Pauli apostoli, Graecus origine, ad quem una eius epistula missa est; secundum traditionem Ecclesiam Cretensem rexit",
+    "es": "discípulo y colaborador del apóstol Pablo, de origen griego, destinatario de una de sus cartas; según la tradición guió la Iglesia de Creta",
+    "fr": "disciple et collaborateur de l’apôtre Paul, d’origine grecque, destinataire d’une de ses lettres ; selon la tradition, il guida l’Église de Crète",
+    "de": "Schüler und Mitarbeiter des Apostels Paulus, griechischer Herkunft, Empfänger eines seiner Briefe; nach der Überlieferung leitete er die Kirche von Kreta",
+    "pt": "discípulo e colaborador do apóstolo Paulo, de origem grega, destinatário de uma das suas cartas; segundo a tradição guiou a Igreja de Creta"
+   }
+  },
+  {
+   "id": "Q706",
+   "article": null,
+   "labels": {
+    "it": "Santi Innocenti",
+    "en": "Holy Innocents",
+    "la": "Sancti Innocentes",
+    "es": "Santos Inocentes",
+    "fr": "saints Innocents",
+    "de": "Unschuldige Kinder",
+    "pt": "Santos Inocentes"
+   },
+   "descriptions": {
+    "it": "i bambini di Betlemme e dintorni uccisi per ordine di Erode il Grande, che cercava di far morire Gesù; la Chiesa li venera come martiri",
+    "en": "the children of Bethlehem and its region killed on the orders of Herod the Great, who sought to put Jesus to death; the Church venerates them as martyrs",
+    "la": "infantes Bethlehem et finium eius iussu Herodis Magni, qui Iesum perdere quaerebat, occisi; Ecclesia eos ut martyres veneratur",
+    "es": "los niños de Belén y sus alrededores asesinados por orden de Herodes el Grande, que buscaba matar a Jesús; la Iglesia los venera como mártires",
+    "fr": "les enfants de Bethléem et des environs tués sur l’ordre d’Hérode le Grand, qui cherchait à faire périr Jésus ; l’Église les vénère comme martyrs",
+    "de": "die Kinder von Betlehem und Umgebung, die auf Befehl Herodes’ des Großen getötet wurden, der Jesus umbringen wollte; die Kirche verehrt sie als Märtyrer",
+    "pt": "as crianças de Belém e arredores mortas por ordem de Herodes, o Grande, que procurava matar Jesus; a Igreja venera-as como mártires"
+   }
+  },
+  {
+   "id": "Q707",
+   "article": null,
+   "labels": {
+    "it": "nascita di Giovanni Battista",
+    "en": "birth of John the Baptist",
+    "la": "nativitas Ioannis Baptistae",
+    "es": "nacimiento de Juan el Bautista",
+    "fr": "naissance de Jean le Baptiste",
+    "de": "Geburt Johannes’ des Täufers",
+    "pt": "nascimento de João Batista"
+   },
+   "descriptions": {
+    "it": "nascita di Giovanni da Elisabetta, sterile e avanzata negli anni; riceve il nome dato dall’angelo e Zaccaria, riacquistata la parola, benedice Dio",
+    "en": "the birth of John to Elizabeth, barren and advanced in years; he receives the name given by the angel, and Zechariah, his speech restored, blesses God",
+    "la": "nativitas Ioannis ex Elisabeth, sterili et provecta aetate; nomen ab angelo datum accipit, et Zacharias, loquela restituta, Deum benedicit",
+    "es": "nacimiento de Juan de Isabel, estéril y de edad avanzada; recibe el nombre dado por el ángel y Zacarías, recobrada el habla, bendice a Dios",
+    "fr": "naissance de Jean, fils d’Élisabeth, stérile et avancée en âge ; il reçoit le nom donné par l’ange et Zacharie, retrouvant la parole, bénit Dieu",
+    "de": "Geburt des Johannes von der unfruchtbaren und betagten Elisabet; er erhält den vom Engel gegebenen Namen, und Zacharias, wieder sprechend, preist Gott",
+    "pt": "nascimento de João de Isabel, estéril e de idade avançada; recebe o nome dado pelo anjo e Zacarias, recuperada a fala, bendiz a Deus"
+   }
+  },
+  {
+   "id": "Q708",
+   "article": null,
+   "labels": {
+    "it": "martirio di Giovanni Battista",
+    "en": "martyrdom of John the Baptist",
+    "la": "martyrium Ioannis Baptistae",
+    "es": "martirio de Juan el Bautista",
+    "fr": "martyre de Jean le Baptiste",
+    "de": "Martyrium Johannes’ des Täufers",
+    "pt": "martírio de João Batista"
+   },
+   "descriptions": {
+    "it": "Giovanni Battista, imprigionato da Erode Antipa nella fortezza di Macheronte per aver denunciato il suo matrimonio con Erodiade, viene decapitato",
+    "en": "John the Baptist, imprisoned by Herod Antipas in the fortress of Machaerus for denouncing his marriage to Herodias, is beheaded",
+    "la": "Ioannes Baptista, ab Herode Antipa in arce Machaerunte inclusus quod eius nuptias cum Herodiade reprehenderat, decollatur",
+    "es": "Juan el Bautista, encarcelado por Herodes Antipas en la fortaleza de Maqueronte por denunciar su matrimonio con Herodías, es decapitado",
+    "fr": "Jean le Baptiste, emprisonné par Hérode Antipas dans la forteresse de Machéronte pour avoir dénoncé son mariage avec Hérodiade, est décapité",
+    "de": "Johannes der Täufer wird enthauptet, nachdem Herodes Antipas ihn in der Festung Machärus eingekerkert hatte, weil er dessen Ehe mit Herodias anprangerte",
+    "pt": "João Batista, preso por Herodes Antipas na fortaleza de Maqueronte por ter denunciado o seu casamento com Herodíades, é decapitado"
+   }
+  },
+  {
+   "id": "Q709",
+   "article": null,
+   "labels": {
+    "it": "Santi Timoteo e Tito, vescovi",
+    "en": "Saints Timothy and Titus, Bishops",
+    "la": "Sanctorum Timothei et Titi, episcoporum",
+    "es": "Santos Timoteo y Tito, obispos",
+    "fr": "Saint Timothée et saint Tite, évêques",
+    "de": "Hl. Timotheus und hl. Titus, Bischöfe",
+    "pt": "Santos Timóteo e Tito, bispos"
+   },
+   "descriptions": {
+    "it": "memoria del 26 gennaio che celebra Timoteo e Tito, discepoli e collaboratori dell’apostolo Paolo",
+    "en": "memorial of 26 January that celebrates Timothy and Titus, disciples and co-workers of the Apostle Paul",
+    "la": "memoria diei 26 ianuarii qua Timotheus et Titus, discipuli et adiutores Pauli apostoli, celebrantur",
+    "es": "memoria del 26 de enero que celebra a Timoteo y Tito, discípulos y colaboradores del apóstol Pablo",
+    "fr": "mémoire du 26 janvier qui célèbre Timothée et Tite, disciples et collaborateurs de l’apôtre Paul",
+    "de": "gebotener Gedenktag am 26. Januar, der Timotheus und Titus feiert, Schüler und Mitarbeiter des Apostels Paulus",
+    "pt": "memória de 26 de janeiro que celebra Timóteo e Tito, discípulos e colaboradores do apóstolo Paulo"
+   },
+   "key": "StsTimothyTitus"
+  },
+  {
+   "id": "Q710",
+   "article": null,
+   "labels": {
+    "it": "San Giuseppe, sposo della beata Vergine Maria",
+    "en": "Saint Joseph, Spouse of the Blessed Virgin Mary",
+    "la": "Sancti Ioseph, Sponsi beatae Mariae Virginis",
+    "es": "San José, esposo de la Bienaventurada Virgen María",
+    "fr": "Saint Joseph, époux de la Vierge Marie",
+    "de": "Hl. Josef, Bräutigam der Gottesmutter Maria",
+    "pt": "São José, esposo da Virgem Santa Maria"
+   },
+   "descriptions": {
+    "it": "solennità del 19 marzo che celebra Giuseppe, sposo della Vergine Maria e custode del Figlio di Dio",
+    "en": "solemnity of 19 March that celebrates Joseph, husband of the Virgin Mary and guardian of the Son of God",
+    "la": "sollemnitas diei 19 martii qua Ioseph, sponsus Mariae Virginis et custos Filii Dei, celebratur",
+    "es": "solemnidad del 19 de marzo que celebra a José, esposo de la Virgen María y custodio del Hijo de Dios",
+    "fr": "solennité du 19 mars qui célèbre Joseph, époux de la Vierge Marie et gardien du Fils de Dieu",
+    "de": "Hochfest am 19. März, das Josef feiert, den Bräutigam der Jungfrau Maria und Beschützer des Sohnes Gottes",
+    "pt": "solenidade de 19 de março que celebra José, esposo da Virgem Maria e guarda do Filho de Deus"
+   },
+   "key": "StJoseph"
+  },
+  {
+   "id": "Q711",
+   "article": null,
+   "labels": {
+    "it": "San Giuseppe lavoratore",
+    "en": "Saint Joseph the Worker",
+    "la": "Sancti Ioseph opificis",
+    "es": "San José obrero",
+    "fr": "Saint Joseph travailleur",
+    "de": "Hl. Josef, der Arbeiter",
+    "pt": "São José Operário"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 1º maggio che celebra Giuseppe, il falegname di Nazaret, e la dignità del lavoro umano",
+    "en": "optional memorial of 1 May that celebrates Joseph, the carpenter of Nazareth, and the dignity of human work",
+    "la": "memoria ad libitum diei 1 maii qua Ioseph, faber Nazarenus, et dignitas humani laboris celebrantur",
+    "es": "memoria libre del 1 de mayo que celebra a José, el carpintero de Nazaret, y la dignidad del trabajo humano",
+    "fr": "mémoire facultative du 1 mai qui célèbre Joseph, le charpentier de Nazareth, et la dignité du travail humain",
+    "de": "nicht gebotener Gedenktag am 1. Mai, der Josef feiert, den Zimmermann von Nazaret, und die Würde der menschlichen Arbeit",
+    "pt": "memória facultativa de 1 de maio que celebra José, o carpinteiro de Nazaré, e a dignidade do trabalho humano"
+   },
+   "key": "StJosephWorker"
+  },
+  {
+   "id": "Q712",
+   "article": "Natività di San Giovanni Battista",
+   "labels": {
+    "it": "Natività di san Giovanni Battista",
+    "en": "Nativity of Saint John the Baptist",
+    "la": "In Nativitate Sancti Ioannis Baptistae",
+    "es": "Natividad de San Juan Bautista",
+    "fr": "Nativité de saint Jean-Baptiste",
+    "de": "Geburt des hl. Johannes des Täufers",
+    "pt": "Nascimento de São João Batista"
+   },
+   "descriptions": {
+    "it": "solennità del 24 giugno che celebra la nascita di Giovanni Battista, precursore del Signore",
+    "en": "solemnity of 24 June that celebrates the birth of John the Baptist, forerunner of the Lord",
+    "la": "sollemnitas diei 24 iunii qua nativitas Ioannis Baptistae, praecursoris Domini, celebratur",
+    "es": "solemnidad del 24 de junio que celebra el nacimiento de Juan el Bautista, precursor del Señor",
+    "fr": "solennité du 24 juin qui célèbre la naissance de Jean le Baptiste, précurseur du Seigneur",
+    "de": "Hochfest am 24. Juni, das die Geburt Johannes’ des Täufers feiert, des Vorläufers des Herrn",
+    "pt": "solenidade de 24 de junho que celebra o nascimento de João Batista, precursor do Senhor"
+   },
+   "key": "NativityJohnBaptist"
+  },
+  {
+   "id": "Q713",
+   "article": null,
+   "labels": {
+    "it": "Santa Maria Maddalena",
+    "en": "Saint Mary Magdalene",
+    "la": "Sanctae Mariae Magdalenae",
+    "es": "Santa María Magdalena",
+    "fr": "Sainte Marie-Madeleine",
+    "de": "Hl. Maria Magdalena",
+    "pt": "Santa Maria Madalena"
+   },
+   "descriptions": {
+    "it": "festa del 22 luglio che celebra Maria Maddalena, prima testimone della risurrezione e apostola degli apostoli",
+    "en": "feast of 22 July that celebrates Mary Magdalene, first witness of the Resurrection and apostle of the apostles",
+    "la": "festum diei 22 iulii quo Maria Magdalena, prima testis resurrectionis et apostolorum apostola, celebratur",
+    "es": "fiesta del 22 de julio que celebra a María Magdalena, primera testigo de la resurrección y apóstol de los apóstoles",
+    "fr": "fête du 22 juillet qui célèbre Marie-Madeleine, premier témoin de la résurrection et apôtre des apôtres",
+    "de": "Fest am 22. Juli, das Maria Magdalena feiert, die erste Zeugin der Auferstehung und Apostelin der Apostel",
+    "pt": "festa de 22 de julho que celebra Maria Madalena, primeira testemunha da ressurreição e apóstola dos apóstolos"
+   },
+   "key": "StMaryMagdalene"
+  },
+  {
+   "id": "Q714",
+   "article": "Santi Gioacchino e Anna",
+   "labels": {
+    "it": "Santi Gioacchino e Anna, genitori della beata Vergine Maria",
+    "en": "Saints Joachim and Anne, Parents of the Blessed Virgin Mary",
+    "la": "Sanctorum Ioachim et Annae, parentum beatae Mariae Virginis",
+    "es": "Santos Joaquín y Ana, padres de la Bienaventurada Virgen María",
+    "fr": "Saint Joachim et sainte Anne, parents de la Vierge Marie",
+    "de": "Hl. Joachim und hl. Anna, Eltern der Gottesmutter Maria",
+    "pt": "Santos Joaquim e Ana, pais da Virgem Santa Maria"
+   },
+   "descriptions": {
+    "it": "memoria del 26 luglio che celebra Gioacchino e Anna, genitori della Vergine Maria",
+    "en": "memorial of 26 July that celebrates Joachim and Anne, parents of the Virgin Mary",
+    "la": "memoria diei 26 iulii qua Ioachim et Anna, parentes Mariae Virginis, celebrantur",
+    "es": "memoria del 26 de julio que celebra a Joaquín y Ana, padres de la Virgen María",
+    "fr": "mémoire du 26 juillet qui célèbre Joachim et Anne, parents de la Vierge Marie",
+    "de": "gebotener Gedenktag am 26. Juli, der Joachim und Anna feiert, die Eltern der Jungfrau Maria",
+    "pt": "memória de 26 de julho que celebra Joaquim e Ana, pais da Virgem Maria"
+   },
+   "key": "StsJoachimAnne"
+  },
+  {
+   "id": "Q715",
+   "article": null,
+   "labels": {
+    "it": "Santi Marta, Maria e Lazzaro",
+    "en": "Saints Martha, Mary and Lazarus",
+    "la": "Sanctorum Marthae, Mariae et Lazari",
+    "es": "Santos Marta, María y Lázaro",
+    "fr": "Sainte Marthe, sainte Marie et saint Lazare",
+    "de": "Hl. Marta, hl. Maria und hl. Lazarus",
+    "pt": "Santos Marta, Maria e Lázaro"
+   },
+   "descriptions": {
+    "it": "memoria del 29 luglio che celebra Marta, Maria e Lazzaro, che accolsero il Signore nella loro casa di Betania",
+    "en": "memorial of 29 July that celebrates Martha, Mary and Lazarus, who welcomed the Lord in their home at Bethany",
+    "la": "memoria diei 29 iulii qua Martha, Maria et Lazarus, qui Dominum in domo sua Bethaniae exceperunt, celebrantur",
+    "es": "memoria del 29 de julio que celebra a Marta, María y Lázaro, que acogieron al Señor en su casa de Betania",
+    "fr": "mémoire du 29 juillet qui célèbre Marthe, Marie et Lazare, qui accueillirent le Seigneur dans leur maison de Béthanie",
+    "de": "gebotener Gedenktag am 29. Juli, der Marta, Maria und Lazarus feiert, die den Herrn in ihrem Haus in Betanien aufnahmen",
+    "pt": "memória de 29 de julho que celebra Marta, Maria e Lázaro, que acolheram o Senhor na sua casa de Betânia"
+   },
+   "key": "StMartha"
+  },
+  {
+   "id": "Q716",
+   "article": null,
+   "labels": {
+    "it": "Martirio di san Giovanni Battista",
+    "en": "Passion of Saint John the Baptist",
+    "la": "In Passione Sancti Ioannis Baptistae",
+    "es": "Martirio de San Juan Bautista",
+    "fr": "Martyre de saint Jean-Baptiste",
+    "de": "Enthauptung des hl. Johannes des Täufers",
+    "pt": "Martírio de São João Batista"
+   },
+   "descriptions": {
+    "it": "memoria del 29 agosto che ricorda il martirio di Giovanni Battista, decapitato per ordine di Erode Antipa",
+    "en": "memorial of 29 August that recalls the martyrdom of John the Baptist, beheaded on the orders of Herod Antipas",
+    "la": "memoria diei 29 augusti qua martyrium Ioannis Baptistae, iussu Herodis Antipae decollati, recolitur",
+    "es": "memoria del 29 de agosto que recuerda el martirio de Juan el Bautista, decapitado por orden de Herodes Antipas",
+    "fr": "mémoire du 29 août qui rappelle le martyre de Jean le Baptiste, décapité sur l’ordre d’Hérode Antipas",
+    "de": "gebotener Gedenktag am 29. August, der an das Martyrium Johannes’ des Täufers erinnert, der auf Befehl des Herodes Antipas enthauptet wurde",
+    "pt": "memória de 29 de agosto que recorda o martírio de João Batista, decapitado por ordem de Herodes Antipas"
+   },
+   "key": "BeheadingJohnBaptist"
+  },
+  {
+   "id": "Q717",
+   "article": null,
+   "labels": {
+    "it": "Santo Stefano, primo martire",
+    "en": "Saint Stephen, the First Martyr",
+    "la": "Sancti Stephani, protomartyris",
+    "es": "San Esteban, protomártir",
+    "fr": "Saint Étienne, premier martyr",
+    "de": "Hl. Stephanus, erster Märtyrer",
+    "pt": "Santo Estêvão, protomártir"
+   },
+   "descriptions": {
+    "it": "festa del 26 dicembre che celebra Stefano, il primo martire di Cristo",
+    "en": "feast of 26 December that celebrates Stephen, the first martyr of Christ",
+    "la": "festum diei 26 decembris quo Stephanus, primus martyr Christi, celebratur",
+    "es": "fiesta del 26 de diciembre que celebra a Esteban, el primer mártir de Cristo",
+    "fr": "fête du 26 décembre qui célèbre Étienne, le premier martyr du Christ",
+    "de": "Fest am 26. Dezember, das Stephanus feiert, den ersten Märtyrer Christi",
+    "pt": "festa de 26 de dezembro que celebra Estêvão, o primeiro mártir de Cristo"
+   },
+   "key": "StStephenProtomartyr"
+  },
+  {
+   "id": "Q718",
+   "article": "Strage degli Innocenti",
+   "labels": {
+    "it": "Santi Innocenti, martiri",
+    "en": "Holy Innocents, Martyrs",
+    "la": "Sanctorum Innocentium, martyrum",
+    "es": "Santos Inocentes, mártires",
+    "fr": "Saints Innocents, martyrs",
+    "de": "Unschuldige Kinder, Märtyrer",
+    "pt": "Santos Inocentes, mártires"
+   },
+   "descriptions": {
+    "it": "festa del 28 dicembre che celebra i bambini di Betlemme uccisi da Erode al posto di Cristo",
+    "en": "feast of 28 December that celebrates the children of Bethlehem killed by Herod in place of Christ",
+    "la": "festum diei 28 decembris quo infantes Bethlehem pro Christo ab Herode occisi celebrantur",
+    "es": "fiesta del 28 de diciembre que celebra a los niños de Belén asesinados por Herodes en lugar de Cristo",
+    "fr": "fête du 28 décembre qui célèbre les enfants de Bethléem tués par Hérode à la place du Christ",
+    "de": "Fest am 28. Dezember, das die Kinder von Betlehem feiert, die Herodes an Christi statt töten ließ",
+    "pt": "festa de 28 de dezembro que celebra as crianças de Belém mortas por Herodes em lugar de Cristo"
+   },
+   "key": "HolyInnocents"
+  }
+ ]
+}

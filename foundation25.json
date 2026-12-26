@@ -1,0 +1,555 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q404",
+   "article": "Atto intrinsecamente cattivo",
+   "head": "CCC 1756",
+   "labels": {
+    "it": "atto intrinsecamente cattivo",
+    "en": "intrinsically evil act",
+    "la": "actus intrinsece malus",
+    "es": "acto intrínsecamente malo",
+    "fr": "acte intrinsèquement mauvais",
+    "de": "in sich schlechte Handlung",
+    "pt": "ato intrinsecamente mau"
+   },
+   "descriptions": {
+    "it": "atto che, per il suo oggetto, è sempre gravemente illecito, indipendentemente dalle intenzioni e dalle circostanze",
+    "en": "an act that, by reason of its object, is always gravely illicit, independently of intentions and circumstances",
+    "la": "actus qui, ratione obiecti sui, semper graviter illicitus est, independenter ab intentionibus et circumstantiis",
+    "es": "acto que, por razón de su objeto, es siempre gravemente ilícito, independientemente de las intenciones y de las circunstancias",
+    "fr": "acte qui, en raison de son objet, est toujours gravement illicite, indépendamment des intentions et des circonstances",
+    "de": "Handlung, die aufgrund ihres Objekts immer schwer unerlaubt ist, unabhängig von Absichten und Umständen",
+    "pt": "ato que, em razão do seu objeto, é sempre gravemente ilícito, independentemente das intenções e das circunstâncias"
+   }
+  },
+  {
+   "id": "Q405",
+   "article": "Volontario indiretto",
+   "head": "CCC 2263 (on Q373)",
+   "labels": {
+    "it": "volontario indiretto",
+    "en": "indirect voluntary",
+    "la": "voluntarium indirectum",
+    "es": "voluntario indirecto",
+    "fr": "volontaire indirect",
+    "de": "indirekt Gewolltes",
+    "pt": "voluntário indireto"
+   },
+   "descriptions": {
+    "it": "principio morale (detto anche del duplice effetto) per cui si può tollerare l’effetto cattivo non voluto di un’azione buona, a condizioni precise",
+    "en": "moral principle (also called double effect) by which the unintended bad effect of a good action may be tolerated under strict conditions",
+    "la": "principium morale (etiam duplicis effectus dictum) quo effectus malus non intentus actionis bonae certis condicionibus tolerari potest",
+    "es": "principio moral (llamado también del doble efecto) por el que se puede tolerar el efecto malo no querido de una acción buena, con condiciones precisas",
+    "fr": "principe moral (dit aussi du double effet) selon lequel on peut tolérer l’effet mauvais non voulu d’une action bonne, à des conditions précises",
+    "de": "Moralprinzip (auch Prinzip der Doppelwirkung), nach dem die ungewollte schlechte Wirkung einer guten Handlung unter strengen Bedingungen hingenommen werden darf",
+    "pt": "princípio moral (dito também do duplo efeito) pelo qual se pode tolerar o efeito mau não querido de uma ação boa, em condições precisas"
+   }
+  },
+  {
+   "id": "Q406",
+   "article": "Opzione fondamentale",
+   "head": "no statement",
+   "labels": {
+    "it": "opzione fondamentale",
+    "en": "fundamental option",
+    "la": "optio fundamentalis",
+    "es": "opción fundamental",
+    "fr": "option fondamentale",
+    "de": "Grundentscheidung",
+    "pt": "opção fundamental"
+   },
+   "descriptions": {
+    "it": "scelta di fondo con cui la persona orienta la propria vita verso Dio o contro di lui, espressa e messa in gioco nelle scelte concrete",
+    "en": "the basic choice by which a person directs his life towards God or against him, expressed and put at stake in concrete choices",
+    "la": "electio fundamentalis qua persona vitam suam ad Deum vel contra eum dirigit, in electionibus concretis expressa et in discrimen adducta",
+    "es": "elección de fondo con la que la persona orienta su vida hacia Dios o contra él, expresada y puesta en juego en las elecciones concretas",
+    "fr": "choix de fond par lequel la personne oriente sa vie vers Dieu ou contre lui, exprimé et engagé dans les choix concrets",
+    "de": "Grundwahl, mit der die Person ihr Leben auf Gott hin oder gegen ihn ausrichtet, ausgedrückt und aufs Spiel gesetzt in den konkreten Entscheidungen",
+    "pt": "escolha de fundo com que a pessoa orienta a sua vida para Deus ou contra ele, expressa e posta em jogo nas escolhas concretas"
+   }
+  },
+  {
+   "id": "Q407",
+   "article": "Restrizione mentale",
+   "head": "CCC 2489",
+   "labels": {
+    "it": "restrizione mentale",
+    "en": "mental reservation",
+    "la": "restrictio mentalis",
+    "es": "restricción mental",
+    "fr": "restriction mentale",
+    "de": "Mentalreservation",
+    "pt": "restrição mental"
+   },
+   "descriptions": {
+    "it": "affermazione fatta intendendo un senso diverso da quello compreso dall’interlocutore, discussa a proposito del dovere di non rivelare la verità",
+    "en": "a statement made with a meaning other than the one the listener understands, discussed in connection with the duty not to reveal the truth",
+    "la": "affirmatio facta alio sensu intellecto quam eo quem audiens percipit, disputata circa officium veritatem non revelandi",
+    "es": "afirmación hecha entendiendo un sentido distinto del comprendido por el interlocutor, discutida a propósito del deber de no revelar la verdad",
+    "fr": "affirmation faite en entendant un sens différent de celui que comprend l’interlocuteur, discutée à propos du devoir de ne pas révéler la vérité",
+    "de": "Aussage mit einem anderen als dem vom Gesprächspartner verstandenen Sinn, erörtert im Zusammenhang mit der Pflicht, die Wahrheit nicht zu enthüllen",
+    "pt": "afirmação feita entendendo um sentido diferente do compreendido pelo interlocutor, discutida a propósito do dever de não revelar a verdade"
+   }
+  },
+  {
+   "id": "Q408",
+   "article": "Libertà",
+   "head": "CCC 1705",
+   "labels": {
+    "it": "libertà",
+    "en": "freedom",
+    "la": "libertas",
+    "es": "libertad",
+    "fr": "liberté",
+    "de": "Freiheit",
+    "pt": "liberdade"
+   },
+   "descriptions": {
+    "it": "potere, radicato nella ragione e nella volontà, di agire o non agire e di compiere da sé azioni deliberate; eminente segno dell’immagine divina",
+    "en": "the power, rooted in reason and will, to act or not to act and so to perform deliberate actions on one’s own; an outstanding sign of the divine image",
+    "la": "potestas, in ratione et voluntate radicata, agendi vel non agendi et actiones deliberatas per se ponendi; eximium signum imaginis divinae",
+    "es": "poder, radicado en la razón y en la voluntad, de obrar o no obrar y de realizar por sí mismo acciones deliberadas; signo eminente de la imagen divina",
+    "fr": "pouvoir, enraciné dans la raison et la volonté, d’agir ou de ne pas agir et de poser soi-même des actes délibérés ; signe éminent de l’image divine",
+    "de": "in Vernunft und Willen verwurzelte Macht, zu handeln oder nicht zu handeln und so selbst überlegte Handlungen zu setzen; erhabenes Zeichen des göttlichen Bildes",
+    "pt": "poder, radicado na razão e na vontade, de agir ou não agir e de praticar por si mesmo ações deliberadas; sinal eminente da imagem divina"
+   }
+  },
+  {
+   "id": "Q409",
+   "article": "Innocente",
+   "head": "CCC 2261",
+   "labels": {
+    "it": "innocente",
+    "en": "innocent",
+    "la": "innocens",
+    "es": "inocente",
+    "fr": "innocent",
+    "de": "Unschuldiger",
+    "pt": "inocente"
+   },
+   "descriptions": {
+    "it": "in teologia morale, la persona che non nuoce; la sua uccisione deliberata è gravemente contraria al quinto comandamento",
+    "en": "in moral theology, the person who does no harm; deliberately killing him is gravely contrary to the fifth commandment",
+    "la": "in theologia morali, persona quae non nocet; eius occisio deliberata quinto praecepto graviter adversatur",
+    "es": "en teología moral, la persona que no hace daño; su muerte deliberada es gravemente contraria al quinto mandamiento",
+    "fr": "en théologie morale, la personne qui ne nuit pas ; la tuer délibérément est gravement contraire au cinquième commandement",
+    "de": "in der Moraltheologie die Person, die nicht schadet; ihre vorsätzliche Tötung widerspricht schwer dem fünften Gebot",
+    "pt": "em teologia moral, a pessoa que não causa dano; a sua morte deliberada é gravemente contrária ao quinto mandamento"
+   }
+  },
+  {
+   "id": "Q410",
+   "article": "Onore",
+   "head": "CCC 2479",
+   "labels": {
+    "it": "onore",
+    "en": "honour",
+    "la": "honor",
+    "es": "honor",
+    "fr": "honneur",
+    "de": "Ehre",
+    "pt": "honra"
+   },
+   "descriptions": {
+    "it": "testimonianza sociale resa alla dignità di una persona; diritto naturale di ciascuno al buon nome, offeso da maldicenza e calunnia",
+    "en": "the social witness given to a person’s dignity; everyone’s natural right to a good name, offended by detraction and calumny",
+    "la": "testimonium sociale dignitati personae redditum; ius naturale cuiusque ad bonam famam, quod detractione et calumnia laeditur",
+    "es": "testimonio social dado a la dignidad de una persona; derecho natural de cada uno al buen nombre, ofendido por la maledicencia y la calumnia",
+    "fr": "témoignage social rendu à la dignité d’une personne ; droit naturel de chacun à son bon renom, offensé par la médisance et la calomnie",
+    "de": "gesellschaftliches Zeugnis für die Würde einer Person; natürliches Recht eines jeden auf seinen guten Ruf, verletzt durch üble Nachrede und Verleumdung",
+    "pt": "testemunho social dado à dignidade de uma pessoa; direito natural de cada um ao bom nome, ofendido pela maledicência e pela calúnia"
+   }
+  },
+  {
+   "id": "Q411",
+   "article": "Comandamento dell'amore",
+   "head": "CCC 2055; 1822",
+   "labels": {
+    "it": "comandamento dell’amore",
+    "en": "commandment of love",
+    "la": "mandatum dilectionis",
+    "es": "mandamiento del amor",
+    "fr": "commandement de l’amour",
+    "de": "Gebot der Liebe",
+    "pt": "mandamento do amor"
+   },
+   "descriptions": {
+    "it": "duplice e unico comandamento di amare Dio sopra ogni cosa e il prossimo come sé stessi, pienezza della Legge",
+    "en": "the twofold yet single commandment to love God above all things and one’s neighbour as oneself, the fullness of the Law",
+    "la": "duplex atque unum mandatum diligendi Deum super omnia et proximum sicut seipsum, plenitudo Legis",
+    "es": "doble y único mandamiento de amar a Dios sobre todas las cosas y al prójimo como a uno mismo, plenitud de la Ley",
+    "fr": "double et unique commandement d’aimer Dieu par-dessus tout et le prochain comme soi-même, plénitude de la Loi",
+    "de": "das zweifache und doch eine Gebot, Gott über alles und den Nächsten wie sich selbst zu lieben, Fülle des Gesetzes",
+    "pt": "duplo e único mandamento de amar a Deus sobre todas as coisas e o próximo como a si mesmo, plenitude da Lei"
+   }
+  },
+  {
+   "id": "Q412",
+   "article": "Prossimo",
+   "head": "CCC 2196",
+   "labels": {
+    "it": "prossimo",
+    "en": "neighbour",
+    "la": "proximus",
+    "es": "prójimo",
+    "fr": "prochain",
+    "de": "Nächster",
+    "pt": "próximo"
+   },
+   "descriptions": {
+    "it": "ogni uomo che si ha il dovere di amare come sé stessi; nel Vangelo, colui al quale ci si fa vicini con misericordia (Lc 10,36-37)",
+    "en": "every person whom one is bound to love as oneself; in the Gospel, the one to whom one draws near with mercy (Lk 10:36-37)",
+    "la": "omnis homo quem diligere sicut seipsum debemus; in Evangelio, is cui quis cum misericordia appropinquat (Lc 10,36-37)",
+    "es": "todo hombre al que se tiene el deber de amar como a uno mismo; en el Evangelio, aquel al que uno se acerca con misericordia (Lc 10,36-37)",
+    "fr": "tout homme que l’on doit aimer comme soi-même ; dans l’Évangile, celui dont on se fait proche avec miséricorde (Lc 10,36-37)",
+    "de": "jeder Mensch, den man wie sich selbst lieben soll; im Evangelium der, dem man sich mit Barmherzigkeit nähert (Lk 10,36-37)",
+    "pt": "todo o homem que se tem o dever de amar como a si mesmo; no Evangelho, aquele de quem nos fazemos próximos com misericórdia (Lc 10,36-37)"
+   }
+  },
+  {
+   "id": "Q413",
+   "article": "Rinnegamento di sé",
+   "head": "no statement",
+   "labels": {
+    "it": "rinnegamento di sé",
+    "en": "self-denial",
+    "la": "abnegatio sui",
+    "es": "negación de sí mismo",
+    "fr": "renoncement à soi",
+    "de": "Selbstverleugnung",
+    "pt": "renúncia a si mesmo"
+   },
+   "descriptions": {
+    "it": "esigenza della sequela di Cristo: rinunciare al proprio egoismo per seguirlo, prendendo ogni giorno la propria croce (Mc 8,34)",
+    "en": "a demand of following Christ: renouncing one’s own selfishness in order to follow him, taking up one’s cross each day (Mk 8:34)",
+    "la": "postulatum sequelae Christi: proprio amori sui renuntiare ut eum sequamur, crucem nostram cotidie tollentes (Mc 8,34)",
+    "es": "exigencia del seguimiento de Cristo: renunciar al propio egoísmo para seguirlo, tomando cada día la propia cruz (Mc 8,34)",
+    "fr": "exigence de la suite du Christ : renoncer à son égoïsme pour le suivre, en prenant chaque jour sa croix (Mc 8,34)",
+    "de": "Forderung der Nachfolge Christi: dem eigenen Egoismus entsagen, um ihm zu folgen, und täglich sein Kreuz auf sich nehmen (Mk 8,34)",
+    "pt": "exigência do seguimento de Cristo: renunciar ao próprio egoísmo para o seguir, tomando cada dia a sua cruz (Mc 8,34)"
+   }
+  },
+  {
+   "id": "Q414",
+   "article": "Culto",
+   "head": "CCC 2096",
+   "labels": {
+    "it": "culto",
+    "en": "worship",
+    "la": "cultus",
+    "es": "culto",
+    "fr": "culte",
+    "de": "Kult",
+    "pt": "culto"
+   },
+   "descriptions": {
+    "it": "l’insieme degli atti con cui si rende a Dio l’onore dovuto, a cominciare dall’adorazione, primo atto della virtù di religione",
+    "en": "the acts by which the honour due to God is rendered, beginning with adoration, the first act of the virtue of religion",
+    "la": "actus quibus honor Deo debitus redditur, ab adoratione incipiendo, primo actu virtutis religionis",
+    "es": "el conjunto de actos con los que se da a Dios el honor debido, empezando por la adoración, primer acto de la virtud de religión",
+    "fr": "l’ensemble des actes par lesquels on rend à Dieu l’honneur qui lui est dû, à commencer par l’adoration, premier acte de la vertu de religion",
+    "de": "die Gesamtheit der Akte, mit denen Gott die geschuldete Ehre erwiesen wird, beginnend mit der Anbetung, dem ersten Akt der Tugend der Gottesverehrung",
+    "pt": "o conjunto dos atos com que se presta a Deus a honra devida, a começar pela adoração, primeiro ato da virtude de religião"
+   }
+  },
+  {
+   "id": "Q415",
+   "article": "Voto di castità",
+   "head": "no statement",
+   "labels": {
+    "it": "voto di castità",
+    "en": "vow of chastity",
+    "la": "votum castitatis",
+    "es": "voto de castidad",
+    "fr": "vœu de chasteté",
+    "de": "Keuschheitsgelübde",
+    "pt": "voto de castidade"
+   },
+   "descriptions": {
+    "it": "promessa fatta a Dio di vivere nella castità perfetta nel celibato per il Regno; proprio della vita consacrata",
+    "en": "promise made to God to live in perfect chastity in celibacy for the Kingdom; proper to consecrated life",
+    "la": "promissio Deo facta vivendi in perfecta castitate in caelibatu propter Regnum; vitae consecratae propria",
+    "es": "promesa hecha a Dios de vivir en la castidad perfecta en el celibato por el Reino; propia de la vida consagrada",
+    "fr": "promesse faite à Dieu de vivre dans la chasteté parfaite dans le célibat pour le Royaume ; propre à la vie consacrée",
+    "de": "Gott gegebenes Versprechen, in vollkommener Keuschheit im Zölibat um des Himmelreiches willen zu leben; dem geweihten Leben eigen",
+    "pt": "promessa feita a Deus de viver na castidade perfeita no celibato pelo Reino; própria da vida consagrada"
+   }
+  },
+  {
+   "id": "Q416",
+   "article": "Discernimento",
+   "head": "CCC 1788",
+   "labels": {
+    "it": "discernimento",
+    "en": "discernment",
+    "la": "discretio",
+    "es": "discernimiento",
+    "fr": "discernement",
+    "de": "Unterscheidung",
+    "pt": "discernimento"
+   },
+   "descriptions": {
+    "it": "interpretazione delle situazioni e dei segni dei tempi per riconoscere la volontà di Dio, con la prudenza, il consiglio e l’aiuto dello Spirito Santo",
+    "en": "reading situations and the signs of the times to recognise God’s will, with prudence, counsel and the help of the Holy Spirit",
+    "la": "interpretatio rerum et signorum temporum ad voluntatem Dei dignoscendam, cum prudentia, consilio et auxilio Spiritus Sancti",
+    "es": "interpretación de las situaciones y de los signos de los tiempos para reconocer la voluntad de Dios, con la prudencia, el consejo y la ayuda del Espíritu Santo",
+    "fr": "interprétation des situations et des signes des temps pour reconnaître la volonté de Dieu, avec la prudence, le conseil et l’aide de l’Esprit Saint",
+    "de": "Deutung der Lebenslagen und der Zeichen der Zeit, um den Willen Gottes zu erkennen, mit Klugheit, Rat und der Hilfe des Heiligen Geistes",
+    "pt": "interpretação das situações e dos sinais dos tempos para reconhecer a vontade de Deus, com a prudência, o conselho e a ajuda do Espírito Santo"
+   }
+  },
+  {
+   "id": "Q417",
+   "article": "Clericalismo",
+   "head": "editorial",
+   "labels": {
+    "it": "clericalismo",
+    "en": "clericalism",
+    "la": "clericalismus",
+    "es": "clericalismo",
+    "fr": "cléricalisme",
+    "de": "Klerikalismus",
+    "pt": "clericalismo"
+   },
+   "descriptions": {
+    "it": "atteggiamento, nel clero come nei laici, che concepisce la vocazione come privilegio anziché come servizio e si esprime in uno stile di potere",
+    "en": "an attitude, in clergy and laity alike, that sees vocation as a privilege rather than a service and shows itself in a style of power",
+    "la": "habitus, tam in clericis quam in laicis, qui vocationem ut privilegium potius quam ut servitium concipit et in modo potestatis exprimitur",
+    "es": "actitud, en el clero como en los laicos, que concibe la vocación como privilegio más que como servicio y se expresa en un estilo de poder",
+    "fr": "attitude, chez les clercs comme chez les laïcs, qui conçoit la vocation comme un privilège plutôt que comme un service et s’exprime dans un style de pouvoir",
+    "de": "Haltung bei Klerikern wie Laien, die die Berufung eher als Privileg denn als Dienst versteht und sich in einem Stil der Macht äußert",
+    "pt": "atitude, no clero como nos leigos, que concebe a vocação como privilégio e não como serviço e se exprime num estilo de poder"
+   }
+  },
+  {
+   "id": "Q418",
+   "article": "Innamoramento",
+   "head": "editorial",
+   "labels": {
+    "it": "innamoramento",
+    "en": "falling in love",
+    "la": "adamatio",
+    "es": "enamoramiento",
+    "fr": "état amoureux",
+    "de": "Verliebtheit",
+    "pt": "enamoramento"
+   },
+   "descriptions": {
+    "it": "sentimento intenso di attrazione verso una persona dell’altro sesso, primo stadio dell’amore coniugale",
+    "en": "an intense feeling of attraction towards a person of the other sex, the first stage of conjugal love",
+    "la": "affectus vehemens attractionis erga personam alterius sexus, primus gradus amoris coniugalis",
+    "es": "sentimiento intenso de atracción hacia una persona del otro sexo, primera etapa del amor conyugal",
+    "fr": "sentiment intense d’attirance envers une personne de l’autre sexe, premier stade de l’amour conjugal",
+    "de": "starkes Gefühl der Anziehung zu einer Person des anderen Geschlechts, erste Stufe der ehelichen Liebe",
+    "pt": "sentimento intenso de atração por uma pessoa do outro sexo, primeira etapa do amor conjugal"
+   }
+  },
+  {
+   "id": "Q419",
+   "article": "Parresia",
+   "head": "no statement",
+   "labels": {
+    "it": "parresia",
+    "en": "parrhesia",
+    "la": "parrhesia",
+    "es": "parresía",
+    "fr": "parrêsia",
+    "de": "Parrhesia",
+    "pt": "parresia"
+   },
+   "descriptions": {
+    "it": "franchezza e coraggio nel testimoniare la fede e nel rivolgersi a Dio con fiducia filiale",
+    "en": "frankness and courage in bearing witness to the faith and in turning to God with filial trust",
+    "la": "fiducia et constantia in fide testanda et in Deum filiali fiducia adeundo",
+    "es": "franqueza y valentía para testimoniar la fe y para dirigirse a Dios con confianza filial",
+    "fr": "franchise et courage pour témoigner de la foi et s’adresser à Dieu avec une confiance filiale",
+    "de": "Freimut und Mut, den Glauben zu bezeugen und sich mit kindlichem Vertrauen an Gott zu wenden",
+    "pt": "franqueza e coragem para testemunhar a fé e para se dirigir a Deus com confiança filial"
+   }
+  },
+  {
+   "id": "Q420",
+   "article": "Paura",
+   "head": "no statement",
+   "labels": {
+    "it": "paura",
+    "en": "fear",
+    "la": "pavor",
+    "es": "miedo",
+    "fr": "peur",
+    "de": "Angst",
+    "pt": "medo"
+   },
+   "descriptions": {
+    "it": "reazione dell’uomo davanti a ciò che lo minaccia; nella Bibbia da distinguere dal timore di Dio, che è riverenza",
+    "en": "the human reaction to what threatens; in the Bible to be distinguished from the fear of the Lord, which is reverence",
+    "la": "reactio hominis coram eo quod minatur; in Scriptura a timore Domini, qui reverentia est, distinguenda",
+    "es": "reacción del hombre ante lo que lo amenaza; en la Biblia distinta del temor de Dios, que es reverencia",
+    "fr": "réaction de l’homme devant ce qui le menace ; dans la Bible, à distinguer de la crainte de Dieu, qui est révérence",
+    "de": "Reaktion des Menschen auf das, was ihn bedroht; in der Bibel von der Gottesfurcht zu unterscheiden, die Ehrfurcht ist",
+    "pt": "reação do homem perante o que o ameaça; na Bíblia, a distinguir do temor de Deus, que é reverência"
+   }
+  },
+  {
+   "id": "Q421",
+   "article": "Oggi",
+   "head": "CCC 1165",
+   "labels": {
+    "it": "oggi della salvezza",
+    "en": "today of salvation",
+    "la": "hodie salutis",
+    "es": "hoy de la salvación",
+    "fr": "aujourd’hui du salut",
+    "de": "Heute des Heils",
+    "pt": "hoje da salvação"
+   },
+   "descriptions": {
+    "it": "nel Vangelo e nella liturgia, il presente in cui l’opera della salvezza, la Pasqua di Gesù, si attua per i fedeli",
+    "en": "in the Gospel and in the liturgy, the present in which the work of salvation, Jesus’ Passover, is made real for the faithful",
+    "la": "in Evangelio et in liturgia, praesens in quo opus salutis, Pascha Iesu, pro fidelibus actuatur",
+    "es": "en el Evangelio y en la liturgia, el presente en el que la obra de la salvación, la Pascua de Jesús, se actualiza para los fieles",
+    "fr": "dans l’Évangile et la liturgie, le présent où l’œuvre du salut, la Pâque de Jésus, s’actualise pour les fidèles",
+    "de": "im Evangelium und in der Liturgie die Gegenwart, in der sich das Heilswerk, das Pascha Jesu, für die Gläubigen verwirklicht",
+    "pt": "no Evangelho e na liturgia, o presente em que a obra da salvação, a Páscoa de Jesus, se atualiza para os fiéis"
+   }
+  },
+  {
+   "id": "Q422",
+   "article": "Nube",
+   "head": "no statement",
+   "labels": {
+    "it": "nube (simbolo)",
+    "en": "cloud (symbol)",
+    "la": "nubes (symbolum)",
+    "es": "nube (símbolo)",
+    "fr": "nuée (symbole)",
+    "de": "Wolke (Symbol)",
+    "pt": "nuvem (símbolo)"
+   },
+   "descriptions": {
+    "it": "simbolo biblico che rivela il Dio vivente velandone la gloria; con la luce, immagine delle manifestazioni dello Spirito Santo",
+    "en": "biblical symbol that reveals the living God while veiling his glory; with light, an image of the manifestations of the Holy Spirit",
+    "la": "symbolum biblicum quod Deum vivum revelat gloriam eius velans; cum luce, imago manifestationum Spiritus Sancti",
+    "es": "símbolo bíblico que revela al Dios vivo velando su gloria; con la luz, imagen de las manifestaciones del Espíritu Santo",
+    "fr": "symbole biblique qui révèle le Dieu vivant tout en voilant sa gloire ; avec la lumière, image des manifestations de l’Esprit Saint",
+    "de": "biblisches Symbol, das den lebendigen Gott offenbart und zugleich seine Herrlichkeit verhüllt; mit dem Licht Bild der Erscheinungen des Heiligen Geistes",
+    "pt": "símbolo bíblico que revela o Deus vivo velando a sua glória; com a luz, imagem das manifestações do Espírito Santo"
+   }
+  },
+  {
+   "id": "Q423",
+   "article": "Pentarchia",
+   "head": "editorial",
+   "labels": {
+    "it": "pentarchia",
+    "en": "pentarchy",
+    "la": "pentarchia",
+    "es": "pentarquía",
+    "fr": "pentarchie",
+    "de": "Pentarchie",
+    "pt": "pentarquia"
+   },
+   "descriptions": {
+    "it": "le cinque sedi patriarcali del primo millennio: Roma, Costantinopoli, Alessandria, Antiochia e Gerusalemme",
+    "en": "the five patriarchal sees of the first millennium: Rome, Constantinople, Alexandria, Antioch and Jerusalem",
+    "la": "quinque sedes patriarchales primi millennii: Roma, Constantinopolis, Alexandria, Antiochia et Hierosolyma",
+    "es": "las cinco sedes patriarcales del primer milenio: Roma, Constantinopla, Alejandría, Antioquía y Jerusalén",
+    "fr": "les cinq sièges patriarcaux du premier millénaire : Rome, Constantinople, Alexandrie, Antioche et Jérusalem",
+    "de": "die fünf Patriarchatssitze des ersten Jahrtausends: Rom, Konstantinopel, Alexandria, Antiochia und Jerusalem",
+    "pt": "as cinco sés patriarcais do primeiro milénio: Roma, Constantinopla, Alexandria, Antioquia e Jerusalém"
+   }
+  },
+  {
+   "id": "Q424",
+   "article": "Alumbrados",
+   "head": "editorial",
+   "labels": {
+    "it": "alumbrados",
+    "en": "alumbrados",
+    "la": "illuminati (alumbrados)",
+    "es": "alumbrados",
+    "fr": "alumbrados",
+    "de": "Alumbrados",
+    "pt": "alumbrados"
+   },
+   "descriptions": {
+    "it": "movimento mistico eterodosso della Spagna dei secoli XVI-XVII, che pretendeva l’illuminazione immediata dello Spirito e l’impeccabilità",
+    "en": "heterodox mystical movement in sixteenth- and seventeenth-century Spain, which claimed immediate illumination by the Spirit and sinlessness",
+    "la": "motus mysticus heterodoxus in Hispania saeculorum XVI-XVII, qui immediatam Spiritus illuminationem et impeccabilitatem sibi vindicabat",
+    "es": "movimiento místico heterodoxo de la España de los siglos XVI-XVII, que pretendía la iluminación inmediata del Espíritu y la impecabilidad",
+    "fr": "mouvement mystique hétérodoxe de l’Espagne des XVIe-XVIIe siècles, qui prétendait à l’illumination immédiate de l’Esprit et à l’impeccabilité",
+    "de": "heterodoxe mystische Bewegung im Spanien des 16. und 17. Jahrhunderts, die unmittelbare Erleuchtung durch den Geist und Sündlosigkeit beanspruchte",
+    "pt": "movimento místico heterodoxo da Espanha dos séculos XVI-XVII, que pretendia a iluminação imediata do Espírito e a impecabilidade"
+   }
+  },
+  {
+   "id": "Q425",
+   "article": null,
+   "cat": "Categoria:Discernimento",
+   "labels": {
+    "it": "Categoria:Discernimento",
+    "en": "Categoria:Discernimento",
+    "la": "Categoria:Discernimento",
+    "es": "Categoria:Discernimento",
+    "fr": "Categoria:Discernimento",
+    "de": "Categoria:Discernimento",
+    "pt": "Categoria:Discernimento"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q416"
+    ]
+   ]
+  },
+  {
+   "id": "Q426",
+   "article": null,
+   "cat": "Categoria:Voto di castità",
+   "labels": {
+    "it": "Categoria:Voto di castità",
+    "en": "Categoria:Voto di castità",
+    "la": "Categoria:Voto di castità",
+    "es": "Categoria:Voto di castità",
+    "fr": "Categoria:Voto di castità",
+    "de": "Categoria:Voto di castità",
+    "pt": "Categoria:Voto di castità"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q415"
+    ]
+   ]
+  }
+ ]
+}

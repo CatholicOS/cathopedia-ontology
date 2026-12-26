@@ -1,0 +1,434 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P47",
+   "head": "item",
+   "labels": {
+    "it": "promulgato da",
+    "en": "promulgated by",
+    "la": "promulgatum per",
+    "es": "promulgado por",
+    "fr": "promulgué par",
+    "de": "promulgiert durch",
+    "pt": "promulgado por"
+   },
+   "descriptions": {
+    "it": "documento con cui la legge o la raccolta è stata promulgata",
+    "en": "document by which the law or collection was promulgated",
+    "la": "documentum quo lex vel collectio promulgata est",
+    "es": "documento con el que se promulgó la ley o la colección",
+    "fr": "document par lequel la loi ou la collection a été promulguée",
+    "de": "Dokument, durch das das Gesetz oder die Sammlung promulgiert wurde",
+    "pt": "documento com o qual a lei ou a coleção foi promulgada"
+   },
+   "article": null,
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P48",
+   "head": "date",
+   "labels": {
+    "it": "in vigore dal",
+    "en": "in force from",
+    "la": "vim habet a die",
+    "es": "en vigor desde",
+    "fr": "en vigueur depuis",
+    "de": "in Kraft seit",
+    "pt": "em vigor desde"
+   },
+   "descriptions": {
+    "it": "giorno da cui la legge ha forza obbligante",
+    "en": "day from which the law has binding force",
+    "la": "dies a quo lex vim obligandi habet",
+    "es": "día desde el que la ley tiene fuerza obligatoria",
+    "fr": "jour à partir duquel la loi a force obligatoire",
+    "de": "Tag, von dem an das Gesetz verpflichtende Kraft hat",
+    "pt": "dia a partir do qual a lei tem força obrigatória"
+   },
+   "article": null,
+   "datatype": "time"
+  },
+  {
+   "id": "P49",
+   "head": "date",
+   "labels": {
+    "it": "in vigore fino al",
+    "en": "in force until",
+    "la": "vim habuit usque ad diem",
+    "es": "en vigor hasta",
+    "fr": "en vigueur jusqu’au",
+    "de": "in Kraft bis",
+    "pt": "em vigor até"
+   },
+   "descriptions": {
+    "it": "giorno in cui la legge ha cessato di avere vigore",
+    "en": "day on which the law ceased to be in force",
+    "la": "dies quo lex vigere desiit",
+    "es": "día en que la ley dejó de estar en vigor",
+    "fr": "jour où la loi a cessé d’être en vigueur",
+    "de": "Tag, an dem das Gesetz außer Kraft trat",
+    "pt": "dia em que a lei deixou de estar em vigor"
+   },
+   "article": null,
+   "datatype": "time"
+  },
+  {
+   "id": "P50",
+   "head": "item",
+   "labels": {
+    "it": "abrogato da",
+    "en": "abrogated by",
+    "la": "abrogatum ab",
+    "es": "abrogado por",
+    "fr": "abrogé par",
+    "de": "aufgehoben durch",
+    "pt": "ab-rogado por"
+   },
+   "descriptions": {
+    "it": "legge che ha tolto vigore a questa per intero",
+    "en": "law that took away the force of this one as a whole",
+    "la": "lex quae huic ex integro vim ademit",
+    "es": "ley que quitó a esta su vigor por entero",
+    "fr": "loi qui a ôté à celle-ci toute sa force",
+    "de": "Gesetz, das diesem als ganzem die Geltung nahm",
+    "pt": "lei que retirou a esta o vigor por inteiro"
+   },
+   "article": null,
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P51",
+   "head": "item",
+   "labels": {
+    "it": "riguarda la Chiesa",
+    "en": "regards the Church",
+    "la": "respicit Ecclesiam",
+    "es": "concierne a la Iglesia",
+    "fr": "concerne l’Église",
+    "de": "betrifft die Kirche",
+    "pt": "diz respeito à Igreja"
+   },
+   "descriptions": {
+    "it": "Chiesa o Chiese per cui la legge è data",
+    "en": "Church or Churches for which the law is given",
+    "la": "Ecclesia vel Ecclesiae pro quibus lex datur",
+    "es": "Iglesia o Iglesias para las que se da la ley",
+    "fr": "Église ou Églises pour lesquelles la loi est donnée",
+    "de": "Kirche oder Kirchen, für die das Gesetz gegeben ist",
+    "pt": "Igreja ou Igrejas para as quais a lei é dada"
+   },
+   "article": null,
+   "datatype": "wikibase-item"
+  }
+ ],
+ "items": [
+  {
+   "id": "Q191",
+   "head": "*Diritto canonico* · Preface of the Code of 1983",
+   "labels": {
+    "it": "diritto canonico",
+    "en": "canon law",
+    "la": "ius canonicum",
+    "es": "derecho canónico",
+    "fr": "droit canonique",
+    "de": "kanonisches Recht",
+    "pt": "direito canónico"
+   },
+   "descriptions": {
+    "it": "complesso delle norme giuridiche della Chiesa, di diritto divino e di diritto ecclesiastico",
+    "en": "body of the Church’s juridical norms, of divine law and of ecclesiastical law",
+    "la": "complexus normarum iuridicarum Ecclesiae, iuris divini et iuris ecclesiastici",
+    "es": "conjunto de las normas jurídicas de la Iglesia, de derecho divino y de derecho eclesiástico",
+    "fr": "ensemble des normes juridiques de l’Église, de droit divin et de droit ecclésiastique",
+    "de": "Gesamtheit der Rechtsnormen der Kirche, göttlichen und kirchlichen Rechts",
+    "pt": "conjunto das normas jurídicas da Igreja, de direito divino e de direito eclesiástico"
+   },
+   "article": "Diritto canonico"
+  },
+  {
+   "id": "Q192",
+   "head": "no article · CCC 1952; CIC can. 11",
+   "labels": {
+    "it": "legge ecclesiastica",
+    "en": "ecclesiastical law",
+    "la": "lex ecclesiastica",
+    "es": "ley eclesiástica",
+    "fr": "loi ecclésiastique",
+    "de": "kirchliches Gesetz",
+    "pt": "lei eclesiástica"
+   },
+   "descriptions": {
+    "it": "legge stabilita dall’autorità della Chiesa, distinta dalla legge divina, naturale e rivelata",
+    "en": "law established by the authority of the Church, distinct from divine law, natural and revealed",
+    "la": "lex ab Ecclesiae auctoritate lata, a lege divina, naturali et revelata, distincta",
+    "es": "ley establecida por la autoridad de la Iglesia, distinta de la ley divina, natural y revelada",
+    "fr": "loi établie par l’autorité de l’Église, distincte de la loi divine, naturelle et révélée",
+    "de": "von der Autorität der Kirche erlassenes Gesetz, vom göttlichen, natürlichen und geoffenbarten, verschieden",
+    "pt": "lei estabelecida pela autoridade da Igreja, distinta da lei divina, natural e revelada"
+   },
+   "article": null
+  },
+  {
+   "id": "Q193",
+   "head": "no article (class) · Preface of the Code of 1983",
+   "labels": {
+    "it": "raccolta di diritto canonico",
+    "en": "collection of canon law",
+    "la": "collectio canonica",
+    "es": "colección de derecho canónico",
+    "fr": "collection de droit canonique",
+    "de": "kanonistische Sammlung",
+    "pt": "coleção de direito canónico"
+   },
+   "descriptions": {
+    "it": "testo che riunisce norme canoniche, di iniziativa privata o dell’autorità della Chiesa",
+    "en": "text gathering canonical norms, by private initiative or by the authority of the Church",
+    "la": "textus normas canonicas colligens, privato incepto vel Ecclesiae auctoritate",
+    "es": "texto que reúne normas canónicas, por iniciativa privada o por la autoridad de la Iglesia",
+    "fr": "texte réunissant des normes canoniques, d’initiative privée ou par l’autorité de l’Église",
+    "de": "Text, der kanonische Normen sammelt, aus privater Initiative oder durch die Autorität der Kirche",
+    "pt": "texto que reúne normas canónicas, por iniciativa privada ou pela autoridade da Igreja"
+   },
+   "article": null
+  },
+  {
+   "id": "Q194",
+   "head": "no article (class) · Preface of the Code of 1983",
+   "labels": {
+    "it": "raccolta autentica",
+    "en": "authentic collection",
+    "la": "collectio authentica",
+    "es": "colección auténtica",
+    "fr": "collection authentique",
+    "de": "authentische Sammlung",
+    "pt": "coleção autêntica"
+   },
+   "descriptions": {
+    "it": "raccolta di diritto canonico promulgata dal legislatore supremo",
+    "en": "collection of canon law promulgated by the supreme legislator",
+    "la": "collectio canonica a supremo legislatore promulgata",
+    "es": "colección de derecho canónico promulgada por el legislador supremo",
+    "fr": "collection de droit canonique promulguée par le législateur suprême",
+    "de": "vom obersten Gesetzgeber promulgierte kanonistische Sammlung",
+    "pt": "coleção de direito canónico promulgada pelo legislador supremo"
+   },
+   "article": null
+  },
+  {
+   "id": "Q195",
+   "head": "no article (class) · Preface of the Code of 1983",
+   "labels": {
+    "it": "codice di diritto canonico",
+    "en": "code of canon law",
+    "la": "codex canonicus",
+    "es": "código de derecho canónico",
+    "fr": "code de droit canonique",
+    "de": "kanonisches Gesetzbuch",
+    "pt": "código de direito canónico"
+   },
+   "descriptions": {
+    "it": "raccolta autentica che ordina la legge in un solo corpo di canoni",
+    "en": "authentic collection that orders the law into a single body of canons",
+    "la": "collectio authentica quae leges in unum canonum corpus redigit",
+    "es": "colección auténtica que ordena la ley en un solo cuerpo de cánones",
+    "fr": "collection authentique qui ordonne la loi en un seul corps de canons",
+    "de": "authentische Sammlung, die das Recht in einem einzigen Corpus von Canones ordnet",
+    "pt": "coleção autêntica que ordena a lei num só corpo de cânones"
+   },
+   "article": null
+  },
+  {
+   "id": "Q196",
+   "head": "*Decreto di Graziano* · Preface of the Code of 1983",
+   "labels": {
+    "it": "Decreto di Graziano",
+    "en": "Decretum of Gratian",
+    "la": "Decretum Gratiani",
+    "es": "Decreto de Graciano",
+    "fr": "Décret de Gratien",
+    "de": "Decretum Gratiani",
+    "pt": "Decreto de Graciano"
+   },
+   "descriptions": {
+    "it": "raccolta privata del monaco Graziano, metà del XII secolo; prima parte del Corpus Iuris Canonici",
+    "en": "private collection by the monk Gratian, mid-twelfth century; first part of the Corpus Iuris Canonici",
+    "la": "collectio privata Gratiani monachi, medio saeculo XII; prima pars Corporis Iuris Canonici",
+    "es": "colección privada del monje Graciano, mediados del siglo XII; primera parte del Corpus Iuris Canonici",
+    "fr": "collection privée du moine Gratien, milieu du XIIe siècle ; première partie du Corpus Iuris Canonici",
+    "de": "private Sammlung des Mönchs Gratian, Mitte des 12. Jahrhunderts; erster Teil des Corpus Iuris Canonici",
+    "pt": "coleção privada do monge Graciano, meados do século XII; primeira parte do Corpus Iuris Canonici"
+   },
+   "article": "Decreto di Graziano"
+  },
+  {
+   "id": "Q197",
+   "head": "*Codice Piano Benedettino* · Preface of the Code of 1983",
+   "labels": {
+    "it": "Codice di Diritto Canonico (1917)",
+    "en": "Code of Canon Law (1917)",
+    "la": "Codex Iuris Canonici (1917)",
+    "es": "Código de Derecho Canónico (1917)",
+    "fr": "Code de droit canonique (1917)",
+    "de": "Codex Iuris Canonici (1917)",
+    "pt": "Código de Direito Canónico (1917)"
+   },
+   "descriptions": {
+    "it": "codice della Chiesa latina promulgato da Benedetto XV nel 1917, preparato sotto Pio X",
+    "en": "code of the Latin Church promulgated by Benedict XV in 1917, prepared under Pius X",
+    "la": "codex Ecclesiae Latinae a Benedicto XV anno 1917 promulgatus, sub Pio X praeparatus",
+    "es": "código de la Iglesia latina promulgado por Benedicto XV en 1917, preparado bajo Pío X",
+    "fr": "code de l’Église latine promulgué par Benoît XV en 1917, préparé sous Pie X",
+    "de": "Gesetzbuch der lateinischen Kirche, 1917 von Benedikt XV. promulgiert, unter Pius X. vorbereitet",
+    "pt": "código da Igreja latina promulgado por Bento XV em 1917, preparado sob Pio X"
+   },
+   "article": "Codice Piano Benedettino"
+  },
+  {
+   "id": "Q198",
+   "head": "*Codice dei canoni delle Chiese orientali* · Sacri canones; CCEO can. 1",
+   "labels": {
+    "it": "Codice dei canoni delle Chiese orientali",
+    "en": "Code of Canons of the Eastern Churches",
+    "la": "Codex Canonum Ecclesiarum Orientalium",
+    "es": "Código de los Cánones de las Iglesias Orientales",
+    "fr": "Code des canons des Églises orientales",
+    "de": "Codex Canonum Ecclesiarum Orientalium",
+    "pt": "Código dos Cânones das Igrejas Orientais"
+   },
+   "descriptions": {
+    "it": "codice delle Chiese orientali cattoliche promulgato da Giovanni Paolo II nel 1990",
+    "en": "code of the Eastern Catholic Churches promulgated by John Paul II in 1990",
+    "la": "codex Ecclesiarum orientalium catholicarum a Ioanne Paulo II anno 1990 promulgatus",
+    "es": "código de las Iglesias orientales católicas promulgado por Juan Pablo II en 1990",
+    "fr": "code des Églises orientales catholiques promulgué par Jean-Paul II en 1990",
+    "de": "Gesetzbuch der katholischen Ostkirchen, 1990 von Johannes Paul II. promulgiert",
+    "pt": "código das Igrejas orientais católicas promulgado por João Paulo II em 1990"
+   },
+   "article": "Codice dei canoni delle Chiese orientali"
+  },
+  {
+   "id": "Q199",
+   "head": "*Chiesa Latina* · CIC can. 1",
+   "labels": {
+    "it": "Chiesa latina",
+    "en": "Latin Church",
+    "la": "Ecclesia Latina",
+    "es": "Iglesia latina",
+    "fr": "Église latine",
+    "de": "lateinische Kirche",
+    "pt": "Igreja latina"
+   },
+   "descriptions": {
+    "it": "la Chiesa a cui si riferiscono i canoni del Codice di Diritto Canonico, in piena comunione con le Chiese orientali cattoliche",
+    "en": "the Church which the canons of the Code of Canon Law regard, in full communion with the Eastern Catholic Churches",
+    "la": "Ecclesia quam canones Codicis Iuris Canonici respiciunt, in plena communione cum Ecclesiis orientalibus catholicis",
+    "es": "la Iglesia a la que se refieren los cánones del Código de Derecho Canónico, en plena comunión con las Iglesias orientales católicas",
+    "fr": "l’Église que concernent les canons du Code de droit canonique, en pleine communion avec les Églises orientales catholiques",
+    "de": "die Kirche, die die Canones des Codex Iuris Canonici betreffen, in voller Gemeinschaft mit den katholischen Ostkirchen",
+    "pt": "a Igreja a que se referem os cânones do Código de Direito Canónico, em plena comunhão com as Igrejas orientais católicas"
+   },
+   "article": "Chiesa Latina"
+  },
+  {
+   "id": "Q200",
+   "head": "*Chiese cattoliche di rito orientale* · CCEO can. 1; can. 27–28",
+   "labels": {
+    "it": "Chiese orientali cattoliche",
+    "en": "Eastern Catholic Churches",
+    "la": "Ecclesiae orientales catholicae",
+    "es": "Iglesias orientales católicas",
+    "fr": "Églises orientales catholiques",
+    "de": "katholische Ostkirchen",
+    "pt": "Igrejas orientais católicas"
+   },
+   "descriptions": {
+    "it": "Chiese sui iuris di tradizione orientale in piena comunione con il successore di Pietro",
+    "en": "Churches sui iuris of Eastern tradition in full communion with the successor of Peter",
+    "la": "Ecclesiae sui iuris traditionis orientalis in plena communione cum successore Petri",
+    "es": "Iglesias sui iuris de tradición oriental en plena comunión con el sucesor de Pedro",
+    "fr": "Églises sui iuris de tradition orientale en pleine communion avec le successeur de Pierre",
+    "de": "Kirchen sui iuris östlicher Tradition in voller Gemeinschaft mit dem Nachfolger Petri",
+    "pt": "Igrejas sui iuris de tradição oriental em plena comunhão com o sucessor de Pedro"
+   },
+   "article": "Chiese cattoliche di rito orientale"
+  },
+  {
+   "id": "Q201",
+   "head": "no article · editorial",
+   "labels": {
+    "it": "Providentissima Mater Ecclesia",
+    "en": "Providentissima Mater Ecclesia",
+    "la": "Providentissima Mater Ecclesia",
+    "es": "Providentissima Mater Ecclesia",
+    "fr": "Providentissima Mater Ecclesia",
+    "de": "Providentissima Mater Ecclesia",
+    "pt": "Providentissima Mater Ecclesia"
+   },
+   "descriptions": {
+    "it": "costituzione apostolica di Benedetto XV, 27 maggio 1917",
+    "en": "apostolic constitution of Benedict XV, 27 May 1917",
+    "la": "constitutio apostolica Benedicti XV, die 27 maii 1917",
+    "es": "constitución apostólica de Benedicto XV, 27 de mayo de 1917",
+    "fr": "constitution apostolique de Benoît XV, 27 mai 1917",
+    "de": "Apostolische Konstitution Benedikts XV., 27. Mai 1917",
+    "pt": "constituição apostólica de Bento XV, 27 de maio de 1917"
+   },
+   "article": null
+  },
+  {
+   "id": "Q202",
+   "head": "no article · editorial",
+   "labels": {
+    "it": "Sacrae disciplinae leges",
+    "en": "Sacrae disciplinae leges",
+    "la": "Sacrae disciplinae leges",
+    "es": "Sacrae disciplinae leges",
+    "fr": "Sacrae disciplinae leges",
+    "de": "Sacrae disciplinae leges",
+    "pt": "Sacrae disciplinae leges"
+   },
+   "descriptions": {
+    "it": "costituzione apostolica di Giovanni Paolo II, 25 gennaio 1983",
+    "en": "apostolic constitution of John Paul II, 25 January 1983",
+    "la": "constitutio apostolica Ioannis Pauli II, die 25 ianuarii 1983",
+    "es": "constitución apostólica de Juan Pablo II, 25 de enero de 1983",
+    "fr": "constitution apostolique de Jean-Paul II, 25 janvier 1983",
+    "de": "Apostolische Konstitution Johannes Pauls II., 25. Januar 1983",
+    "pt": "constituição apostólica de João Paulo II, 25 de janeiro de 1983"
+   },
+   "article": null
+  },
+  {
+   "id": "Q203",
+   "head": "no article · editorial",
+   "labels": {
+    "it": "Sacri canones",
+    "en": "Sacri canones",
+    "la": "Sacri canones",
+    "es": "Sacri canones",
+    "fr": "Sacri canones",
+    "de": "Sacri canones",
+    "pt": "Sacri canones"
+   },
+   "descriptions": {
+    "it": "costituzione apostolica di Giovanni Paolo II, 18 ottobre 1990",
+    "en": "apostolic constitution of John Paul II, 18 October 1990",
+    "la": "constitutio apostolica Ioannis Pauli II, die 18 octobris 1990",
+    "es": "constitución apostólica de Juan Pablo II, 18 de octubre de 1990",
+    "fr": "constitution apostolique de Jean-Paul II, 18 octobre 1990",
+    "de": "Apostolische Konstitution Johannes Pauls II., 18. Oktober 1990",
+    "pt": "constituição apostólica de João Paulo II, 18 de outubro de 1990"
+   },
+   "article": null
+  }
+ ]
+}

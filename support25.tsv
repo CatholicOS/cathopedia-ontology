@@ -1,0 +1,25 @@
+Q511	P1	Q85				
+Q512	P1	Q85				
+Q513	P1	Q85				
+Q514	P39	Q462	derived	Q511|n. 3		
+Q516	P1	Q515	stated	Q511|n. 10		
+Q517	P1	Q515	stated	Q511|n. 10		
+Q519	P1	Q515	stated	Q511|n. 10		
+Q518	P1	Q515	derived	Q511|n. 13 ; Q511|n. 59		
+Q518	P2	Q517	stated	Q511|n. 13		
+Q520	P1	Q515	stated	Q511|n. 14		
+Q520	P2	Q519	stated	Q511|n. 14		
+Q521	P1	Q515	stated	Q511|n. 14		
+Q521	P2	Q519	stated	Q511|n. 14		
+Q522	P1	Q514	stated	Q511|n. 16		
+Q522	P1	Q515	derived	Q511|n. 16 ; Q511|n. 59		
+Q523	P1	Q514	stated	Q511|n. 4		
+Q524	P39	Q462	stated	Q511|n. 17		
+Q525	P1	Q524	stated	Q511|n. 39		
+Q526	P1	Q524	stated	Q511|n. 32		
+Q527	P1	Q524	stated	Q511|n. 27		
+Q528	P1	Q524	stated	Q511|n. 18		
+Q529	P1	Q524	stated	Q511|n. 22		
+Q530	P1	Q524	stated	Q511|n. 43		
+Q531	P39	Q462	stated	Q512		
+Q532	P39	Q462	stated	Q512		

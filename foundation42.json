@@ -1,0 +1,58 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q961",
+   "article": "Martirologio Romano",
+   "labels": {
+    "it": "Martirologio Romano",
+    "en": "Roman Martyrology",
+    "la": "Martyrologium Romanum",
+    "es": "Martirologio Romano",
+    "fr": "Martyrologe romain",
+    "de": "Römisches Martyrologium",
+    "pt": "Martirológio Romano"
+   },
+   "descriptions": {
+    "it": "libro liturgico del rito romano che per ogni giorno elenca, con un breve elogio, i santi e i beati commemorati; approvato da Gregorio XIII nel 1584 e più volte riveduto",
+    "en": "the liturgical book of the Roman Rite that lists for each day, with a short eulogy, the saints and blesseds commemorated; approved by Gregory XIII in 1584 and revised several times",
+    "la": "liber liturgicus ritus Romani qui pro unoquoque die sanctos et beatos commemoratos brevi elogio enumerat; a Gregorio XIII anno 1584 approbatus et saepius recognitus",
+    "es": "libro litúrgico del rito romano que enumera para cada día, con un breve elogio, los santos y beatos conmemorados; aprobado por Gregorio XIII en 1584 y revisado varias veces",
+    "fr": "livre liturgique du rite romain qui énumère pour chaque jour, avec un bref éloge, les saints et bienheureux commémorés ; approuvé par Grégoire XIII en 1584 et plusieurs fois révisé",
+    "de": "liturgisches Buch des römischen Ritus, das für jeden Tag die gefeierten Heiligen und Seligen mit einem kurzen Elogium aufführt; 1584 von Gregor XIII. approbiert und mehrfach überarbeitet",
+    "pt": "livro litúrgico do rito romano que enumera para cada dia, com um breve elogio, os santos e beatos comemorados; aprovado por Gregório XIII em 1584 e várias vezes revisto"
+   }
+  },
+  {
+   "id": "Q962",
+   "article": null,
+   "labels": {
+    "it": "Martirologio Romano (2004)",
+    "en": "Roman Martyrology (2004)",
+    "la": "Martyrologium Romanum (2004)",
+    "es": "Martirologio Romano (2004)",
+    "fr": "Martyrologe romain (2004)",
+    "de": "Römisches Martyrologium (2004)",
+    "pt": "Martirológio Romano (2004)"
+   },
+   "descriptions": {
+    "it": "seconda edizione tipica latina del Martirologio Romano riformato dopo il Concilio Vaticano II, pubblicata nel 2004",
+    "en": "the second Latin typical edition of the Roman Martyrology reformed after the Second Vatican Council, published in 2004",
+    "la": "editio typica altera Martyrologii Romani ex decreto Concilii Vaticani II instaurati, anno 2004 edita",
+    "es": "segunda edición típica latina del Martirologio Romano reformado después del Concilio Vaticano II, publicada en 2004",
+    "fr": "deuxième édition typique latine du Martyrologe romain réformé après le concile Vatican II, publiée en 2004",
+    "de": "zweite lateinische Typikalausgabe des nach dem Zweiten Vatikanischen Konzil erneuerten Römischen Martyrologiums, erschienen 2004",
+    "pt": "segunda edição típica latina do Martirológio Romano reformado depois do Concílio Vaticano II, publicada em 2004"
+   }
+  }
+ ]
+}

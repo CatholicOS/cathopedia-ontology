@@ -1,0 +1,653 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P30",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "avvenuto sotto",
+    "en": "took place under",
+    "la": "factum sub",
+    "es": "ocurrido bajo",
+    "fr": "survenu sous",
+    "de": "geschehen unter",
+    "pt": "ocorrido sob"
+   },
+   "descriptions": {
+    "it": "governante o magistrato sotto il quale l’evento avvenne; indica il tempo, non la responsabilità",
+    "en": "ruler or magistrate under whom the event took place; it marks the time, not responsibility",
+    "la": "princeps vel magistratus sub quo res gesta est; tempus indicat, non culpam",
+    "es": "gobernante o magistrado bajo el cual ocurrió el hecho; indica el tiempo, no la responsabilidad",
+    "fr": "gouvernant ou magistrat sous lequel l’événement a eu lieu ; indique le temps, non la responsabilité",
+    "de": "Herrscher oder Beamter, unter dem das Ereignis geschah; bezeichnet die Zeit, nicht die Verantwortung",
+    "pt": "governante ou magistrado sob o qual o facto ocorreu; indica o tempo, não a responsabilidade"
+   }
+  },
+  {
+   "id": "P31",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "luogo",
+    "en": "place",
+    "la": "locus",
+    "es": "lugar",
+    "fr": "lieu",
+    "de": "Ort",
+    "pt": "lugar"
+   },
+   "descriptions": {
+    "it": "luogo in cui l’evento avvenne",
+    "en": "place where the event took place",
+    "la": "locus in quo res gesta est",
+    "es": "lugar donde ocurrió el hecho",
+    "fr": "lieu où l’événement s’est produit",
+    "de": "Ort, an dem das Ereignis geschah",
+    "pt": "lugar onde o facto ocorreu"
+   }
+  },
+  {
+   "id": "P32",
+   "datatype": "time",
+   "labels": {
+    "it": "data",
+    "en": "date",
+    "la": "dies",
+    "es": "fecha",
+    "fr": "date",
+    "de": "Datum",
+    "pt": "data"
+   },
+   "descriptions": {
+    "it": "data dell’evento, con la sua incertezza",
+    "en": "date of the event, with its uncertainty",
+    "la": "tempus rei gestae, quatenus constat",
+    "es": "fecha del hecho, con su incertidumbre",
+    "fr": "date de l’événement, avec son incertitude",
+    "de": "Datum des Ereignisses, mit seiner Unsicherheit",
+    "pt": "data do facto, com a sua incerteza"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "Q37",
+   "datatype": null,
+   "labels": {
+    "it": "Ponzio Pilato",
+    "en": "Pontius Pilate",
+    "la": "Pontius Pilatus",
+    "es": "Poncio Pilato",
+    "fr": "Ponce Pilate",
+    "de": "Pontius Pilatus",
+    "pt": "Pôncio Pilatos"
+   },
+   "descriptions": {
+    "it": "governatore romano della Giudea sotto Tiberio; il Credo lo nomina per situare la Passione nella storia",
+    "en": "Roman governor of Judaea under Tiberius; the Creed names him to place the Passion in history",
+    "la": "praeses Iudaeae sub Tiberio; in Symbolo nominatur ut Passio in historia collocetur",
+    "es": "gobernador romano de Judea bajo Tiberio; el Credo lo nombra para situar la Pasión en la historia",
+    "fr": "gouverneur romain de Judée sous Tibère ; le Credo le nomme pour situer la Passion dans l’histoire",
+    "de": "römischer Statthalter von Judäa unter Tiberius; das Credo nennt ihn, um die Passion geschichtlich einzuordnen",
+    "pt": "governador romano da Judeia sob Tibério; o Credo nomeia-o para situar a Paixão na história"
+   }
+  },
+  {
+   "id": "Q38",
+   "datatype": null,
+   "labels": {
+    "it": "Passione di Gesù",
+    "en": "Passion of Jesus",
+    "la": "Passio Iesu",
+    "es": "Pasión de Jesús",
+    "fr": "Passion de Jésus",
+    "de": "Passion Jesu",
+    "pt": "Paixão de Jesus"
+   },
+   "descriptions": {
+    "it": "le sofferenze di Gesù fino alla morte di croce, sacrificio offerto per i peccati del mondo",
+    "en": "the sufferings of Jesus up to his death on the cross, a sacrifice offered for the sins of the world",
+    "la": "passiones Iesu usque ad mortem crucis, sacrificium pro peccatis mundi oblatum",
+    "es": "los sufrimientos de Jesús hasta su muerte en la cruz, sacrificio ofrecido por los pecados del mundo",
+    "fr": "les souffrances de Jésus jusqu’à sa mort sur la croix, sacrifice offert pour les péchés du monde",
+    "de": "das Leiden Jesu bis zum Tod am Kreuz, Opfer für die Sünden der Welt",
+    "pt": "os sofrimentos de Jesus até à morte na cruz, sacrifício oferecido pelos pecados do mundo"
+   }
+  },
+  {
+   "id": "Q39",
+   "datatype": null,
+   "labels": {
+    "it": "Sepoltura di Gesù",
+    "en": "Burial of Jesus",
+    "la": "Sepultura Iesu",
+    "es": "Sepultura de Jesús",
+    "fr": "Ensevelissement de Jésus",
+    "de": "Begräbnis Jesu",
+    "pt": "Sepultura de Jesus"
+   },
+   "descriptions": {
+    "it": "deposizione nel sepolcro del corpo di Gesù, unito alla Persona divina anche nella morte",
+    "en": "the laying in the tomb of the body of Jesus, united to the divine Person even in death",
+    "la": "depositio in sepulcro corporis Iesu, etiam in morte Personae divinae uniti",
+    "es": "deposición en el sepulcro del cuerpo de Jesús, unido a la Persona divina también en la muerte",
+    "fr": "mise au tombeau du corps de Jésus, uni à la Personne divine même dans la mort",
+    "de": "Grablegung des Leibes Jesu, der auch im Tod mit der göttlichen Person vereint blieb",
+    "pt": "deposição no sepulcro do corpo de Jesus, unido à Pessoa divina também na morte"
+   }
+  },
+  {
+   "id": "Q40",
+   "datatype": null,
+   "labels": {
+    "it": "Discesa di Gesù agli inferi",
+    "en": "Descent of Jesus into hell",
+    "la": "Descensus Iesu ad inferos",
+    "es": "Descenso de Jesús a los infiernos",
+    "fr": "Descente de Jésus aux enfers",
+    "de": "Abstieg Jesu in das Reich des Todes",
+    "pt": "Descida de Jesus aos infernos"
+   },
+   "descriptions": {
+    "it": "Cristo morto, nell’anima unita alla Persona divina, scende al soggiorno dei morti e libera i giusti",
+    "en": "the dead Christ, in his soul united to the divine Person, goes down to the abode of the dead and frees the just",
+    "la": "Christus mortuus, anima Personae divinae unita, ad sedem mortuorum descendit iustosque liberat",
+    "es": "Cristo muerto, en su alma unida a la Persona divina, desciende a la morada de los muertos y libera a los justos",
+    "fr": "le Christ mort, dans son âme unie à la Personne divine, descend au séjour des morts et délivre les justes",
+    "de": "der tote Christus steigt in seiner mit der göttlichen Person vereinten Seele in das Reich der Toten hinab und befreit die Gerechten",
+    "pt": "Cristo morto, na sua alma unida à Pessoa divina, desce à morada dos mortos e liberta os justos"
+   }
+  },
+  {
+   "id": "Q41",
+   "datatype": null,
+   "labels": {
+    "it": "Ascensione di Gesù",
+    "en": "Ascension of Jesus",
+    "la": "Ascensio Iesu",
+    "es": "Ascensión de Jesús",
+    "fr": "Ascension de Jésus",
+    "de": "Himmelfahrt Jesu",
+    "pt": "Ascensão de Jesus"
+   },
+   "descriptions": {
+    "it": "entrata definitiva dell’umanità di Gesù nella gloria divina",
+    "en": "the definitive entrance of the humanity of Jesus into divine glory",
+    "la": "ingressus definitivus humanitatis Iesu in gloriam divinam",
+    "es": "entrada definitiva de la humanidad de Jesús en la gloria divina",
+    "fr": "entrée définitive de l’humanité de Jésus dans la gloire divine",
+    "de": "endgültiger Eintritt der Menschheit Jesu in die göttliche Herrlichkeit",
+    "pt": "entrada definitiva da humanidade de Jesus na glória divina"
+   }
+  },
+  {
+   "id": "Q42",
+   "datatype": null,
+   "labels": {
+    "it": "sessione alla destra del Padre",
+    "en": "sitting at the right hand of the Father",
+    "la": "sessio ad dexteram Patris",
+    "es": "sesión a la derecha del Padre",
+    "fr": "session à la droite du Père",
+    "de": "Sitzen zur Rechten des Vaters",
+    "pt": "sessão à direita do Pai"
+   },
+   "descriptions": {
+    "it": "il Figlio incarnato siede corporalmente nella gloria del Padre; inizio del regno del Messia",
+    "en": "the incarnate Son is seated bodily in the glory of the Father; inauguration of the Messiah’s kingdom",
+    "la": "Filius incarnatus corporaliter in gloria Patris sedet; initium regni Messiae",
+    "es": "el Hijo encarnado está sentado corporalmente en la gloria del Padre; inicio del reino del Mesías",
+    "fr": "le Fils incarné siège corporellement dans la gloire du Père ; inauguration du règne du Messie",
+    "de": "der menschgewordene Sohn thront leiblich in der Herrlichkeit des Vaters; Beginn der Herrschaft des Messias",
+    "pt": "o Filho encarnado está sentado corporalmente na glória do Pai; início do reino do Messias"
+   }
+  },
+  {
+   "id": "Q43",
+   "datatype": null,
+   "labels": {
+    "it": "Parusia",
+    "en": "second coming of Christ",
+    "la": "Parusia",
+    "es": "Parusía",
+    "fr": "Parousie",
+    "de": "Parusie",
+    "pt": "Parusia"
+   },
+   "descriptions": {
+    "it": "ritorno glorioso di Cristo alla fine dei tempi",
+    "en": "the glorious return of Christ at the end of time",
+    "la": "gloriosus Christi adventus in fine temporum",
+    "es": "retorno glorioso de Cristo al final de los tiempos",
+    "fr": "retour glorieux du Christ à la fin des temps",
+    "de": "Wiederkunft Christi in Herrlichkeit am Ende der Zeiten",
+    "pt": "regresso glorioso de Cristo no fim dos tempos"
+   }
+  },
+  {
+   "id": "Q44",
+   "datatype": null,
+   "labels": {
+    "it": "giudizio universale",
+    "en": "Last Judgement",
+    "la": "iudicium universale",
+    "es": "juicio universal",
+    "fr": "jugement dernier",
+    "de": "Jüngstes Gericht",
+    "pt": "juízo universal"
+   },
+   "descriptions": {
+    "it": "giudizio di tutti, vivi e morti, da parte di Cristo al suo ritorno glorioso",
+    "en": "judgement of all, the living and the dead, by Christ at his glorious return",
+    "la": "iudicium omnium, vivorum et mortuorum, a Christo in glorioso adventu suo peragendum",
+    "es": "juicio de todos, vivos y muertos, por Cristo en su retorno glorioso",
+    "fr": "jugement de tous, vivants et morts, par le Christ lors de son retour glorieux",
+    "de": "Gericht über alle, Lebende und Tote, durch Christus bei seiner Wiederkunft in Herrlichkeit",
+    "pt": "juízo de todos, vivos e mortos, por Cristo no seu regresso glorioso"
+   }
+  },
+  {
+   "id": "Q45",
+   "datatype": null,
+   "labels": {
+    "it": "Regno di Dio",
+    "en": "Kingdom of God",
+    "la": "Regnum Dei",
+    "es": "Reino de Dios",
+    "fr": "Règne de Dieu",
+    "de": "Reich Gottes",
+    "pt": "Reino de Deus"
+   },
+   "descriptions": {
+    "it": "regno di Dio in Cristo, già presente nel mistero e non ancora compiuto",
+    "en": "the reign of God in Christ, already present in mystery and not yet fulfilled",
+    "la": "regnum Dei in Christo, iam in mysterio praesens, nondum consummatum",
+    "es": "reino de Dios en Cristo, ya presente en el misterio y aún no consumado",
+    "fr": "règne de Dieu dans le Christ, déjà présent en mystère et pas encore accompli",
+    "de": "Herrschaft Gottes in Christus, im Geheimnis schon gegenwärtig und noch nicht vollendet",
+    "pt": "reino de Deus em Cristo, já presente no mistério e ainda não consumado"
+   }
+  },
+  {
+   "id": "Q46",
+   "datatype": null,
+   "labels": {
+    "it": "Pentecoste",
+    "en": "Pentecost",
+    "la": "Pentecostes",
+    "es": "Pentecostés",
+    "fr": "Pentecôte",
+    "de": "Pfingsten",
+    "pt": "Pentecostes"
+   },
+   "descriptions": {
+    "it": "effusione dello Spirito Santo, al termine delle sette settimane pasquali",
+    "en": "the outpouring of the Holy Spirit, at the end of the seven weeks of Easter",
+    "la": "effusio Spiritus Sancti, septem hebdomadibus paschalibus expletis",
+    "es": "efusión del Espíritu Santo, al término de las siete semanas pascuales",
+    "fr": "effusion de l’Esprit Saint, au terme des sept semaines pascales",
+    "de": "Ausgießung des Heiligen Geistes am Ende der sieben Osterwochen",
+    "pt": "efusão do Espírito Santo, no termo das sete semanas pascais"
+   }
+  },
+  {
+   "id": "Q47",
+   "datatype": null,
+   "labels": {
+    "it": "Mistero pasquale",
+    "en": "Paschal mystery",
+    "la": "Mysterium paschale",
+    "es": "Misterio pascual",
+    "fr": "Mystère pascal",
+    "de": "Pascha-Mysterium",
+    "pt": "Mistério pascal"
+   },
+   "descriptions": {
+    "it": "con la morte Cristo libera dal peccato, con la Risurrezione apre l’accesso a una vita nuova",
+    "en": "by his death Christ frees from sin; by his Resurrection he opens the way to a new life",
+    "la": "Christus morte a peccato liberat, Resurrectione aditum ad novam vitam aperit",
+    "es": "con su muerte Cristo libera del pecado; con su Resurrección abre el acceso a una vida nueva",
+    "fr": "par sa mort le Christ libère du péché, par sa Résurrection il ouvre l’accès à une vie nouvelle",
+    "de": "durch seinen Tod befreit Christus von der Sünde, durch seine Auferstehung öffnet er den Zugang zu neuem Leben",
+    "pt": "pela morte Cristo liberta do pecado, pela Ressurreição abre o acesso a uma vida nova"
+   }
+  },
+  {
+   "id": "Q48",
+   "datatype": null,
+   "labels": {
+    "it": "Chiesa",
+    "en": "Church",
+    "la": "Ecclesia",
+    "es": "Iglesia",
+    "fr": "Église",
+    "de": "Kirche",
+    "pt": "Igreja"
+   },
+   "descriptions": {
+    "it": "il popolo che Dio raduna nel mondo intero; una, santa, cattolica e apostolica",
+    "en": "the people that God gathers in the whole world; one, holy, catholic and apostolic",
+    "la": "populus quem Deus in universo mundo congregat; una, sancta, catholica et apostolica",
+    "es": "el pueblo que Dios reúne en el mundo entero; una, santa, católica y apostólica",
+    "fr": "le peuple que Dieu rassemble dans le monde entier ; une, sainte, catholique et apostolique",
+    "de": "das Volk, das Gott in der ganzen Welt versammelt; eine, heilige, katholische und apostolische",
+    "pt": "o povo que Deus reúne no mundo inteiro; una, santa, católica e apostólica"
+   }
+  },
+  {
+   "id": "Q49",
+   "datatype": null,
+   "labels": {
+    "it": "unità della Chiesa",
+    "en": "unity of the Church",
+    "la": "unitas Ecclesiae",
+    "es": "unidad de la Iglesia",
+    "fr": "unité de l’Église",
+    "de": "Einheit der Kirche",
+    "pt": "unidade da Igreja"
+   },
+   "descriptions": {
+    "it": "la Chiesa è una per la sua origine, il suo fondatore e la sua anima",
+    "en": "the Church is one because of her source, her founder and her soul",
+    "la": "Ecclesia una est ob fontem, fundatorem et animam suam",
+    "es": "la Iglesia es una por su origen, su fundador y su alma",
+    "fr": "l’Église est une par sa source, son fondateur et son âme",
+    "de": "die Kirche ist eine durch ihren Ursprung, ihren Gründer und ihre Seele",
+    "pt": "a Igreja é una pela sua origem, pelo seu fundador e pela sua alma"
+   }
+  },
+  {
+   "id": "Q50",
+   "datatype": null,
+   "labels": {
+    "it": "santità della Chiesa",
+    "en": "holiness of the Church",
+    "la": "sanctitas Ecclesiae",
+    "es": "santidad de la Iglesia",
+    "fr": "sainteté de l’Église",
+    "de": "Heiligkeit der Kirche",
+    "pt": "santidade da Igreja"
+   },
+   "descriptions": {
+    "it": "la Chiesa è santa perché Cristo l’ha unita a sé e colmata dello Spirito Santo",
+    "en": "the Church is holy because Christ joined her to himself and gave her the Holy Spirit",
+    "la": "Ecclesia sancta est, quia Christus eam sibi coniunxit et Spiritu Sancto replevit",
+    "es": "la Iglesia es santa porque Cristo la unió a sí y la colmó del Espíritu Santo",
+    "fr": "l’Église est sainte parce que le Christ se l’est unie et l’a comblée de l’Esprit Saint",
+    "de": "die Kirche ist heilig, weil Christus sie mit sich verbunden und mit dem Heiligen Geist erfüllt hat",
+    "pt": "a Igreja é santa porque Cristo a uniu a si e a cumulou do Espírito Santo"
+   }
+  },
+  {
+   "id": "Q51",
+   "datatype": null,
+   "labels": {
+    "it": "cattolicità della Chiesa",
+    "en": "catholicity of the Church",
+    "la": "catholicitas Ecclesiae",
+    "es": "catolicidad de la Iglesia",
+    "fr": "catholicité de l’Église",
+    "de": "Katholizität der Kirche",
+    "pt": "catolicidade da Igreja"
+   },
+   "descriptions": {
+    "it": "la Chiesa è cattolica perché Cristo è presente in lei e perché è inviata a tutti gli uomini",
+    "en": "the Church is catholic because Christ is present in her and because she is sent to all",
+    "la": "Ecclesia catholica est, quia Christus in ea adest et quia ad omnes homines mittitur",
+    "es": "la Iglesia es católica porque Cristo está presente en ella y porque es enviada a todos",
+    "fr": "l’Église est catholique parce que le Christ est présent en elle et parce qu’elle est envoyée à tous",
+    "de": "die Kirche ist katholisch, weil Christus in ihr zugegen ist und weil sie zu allen gesandt ist",
+    "pt": "a Igreja é católica porque Cristo está presente nela e porque é enviada a todos"
+   }
+  },
+  {
+   "id": "Q52",
+   "datatype": null,
+   "labels": {
+    "it": "apostolicità della Chiesa",
+    "en": "apostolicity of the Church",
+    "la": "apostolicitas Ecclesiae",
+    "es": "apostolicidad de la Iglesia",
+    "fr": "apostolicité de l’Église",
+    "de": "Apostolizität der Kirche",
+    "pt": "apostolicidade da Igreja"
+   },
+   "descriptions": {
+    "it": "la Chiesa è fondata sugli Apostoli e resta in comunione con la loro origine mediante i successori",
+    "en": "the Church is founded on the Apostles and stays in communion with her origin through their successors",
+    "la": "Ecclesia super Apostolos fundata est et per eorum successores cum origine sua communicat",
+    "es": "la Iglesia está fundada sobre los Apóstoles y permanece en comunión con su origen por sus sucesores",
+    "fr": "l’Église est fondée sur les Apôtres et reste en communion avec son origine par leurs successeurs",
+    "de": "die Kirche ist auf die Apostel gegründet und bleibt durch deren Nachfolger mit ihrem Ursprung verbunden",
+    "pt": "a Igreja está fundada sobre os Apóstolos e permanece em comunhão com a sua origem pelos seus sucessores"
+   }
+  },
+  {
+   "id": "Q53",
+   "datatype": null,
+   "labels": {
+    "it": "comunione dei santi",
+    "en": "communion of saints",
+    "la": "communio sanctorum",
+    "es": "comunión de los santos",
+    "fr": "communion des saints",
+    "de": "Gemeinschaft der Heiligen",
+    "pt": "comunhão dos santos"
+   },
+   "descriptions": {
+    "it": "comunione alle cose sante e tra le persone sante",
+    "en": "communion in holy things and among holy persons",
+    "la": "communio in rebus sanctis et inter personas sanctas",
+    "es": "comunión en las cosas santas y entre las personas santas",
+    "fr": "communion aux choses saintes et entre les personnes saintes",
+    "de": "Gemeinschaft an den heiligen Dingen und unter den heiligen Personen",
+    "pt": "comunhão nas coisas santas e entre as pessoas santas"
+   }
+  },
+  {
+   "id": "Q54",
+   "datatype": null,
+   "labels": {
+    "it": "Battesimo",
+    "en": "Baptism",
+    "la": "Baptismus",
+    "es": "Bautismo",
+    "fr": "Baptême",
+    "de": "Taufe",
+    "pt": "Batismo"
+   },
+   "descriptions": {
+    "it": "primo e principale sacramento per il perdono dei peccati, che unisce a Cristo morto e risorto",
+    "en": "first and chief sacrament of the forgiveness of sins, uniting us with Christ who died and rose",
+    "la": "primum ac praecipuum sacramentum remissionis peccatorum, Christo mortuo ac resuscitato coniungens",
+    "es": "primero y principal sacramento del perdón de los pecados, que une a Cristo muerto y resucitado",
+    "fr": "premier et principal sacrement du pardon des péchés, qui unit au Christ mort et ressuscité",
+    "de": "erstes und wichtigstes Sakrament der Sündenvergebung, das mit dem gestorbenen und auferstandenen Christus vereint",
+    "pt": "primeiro e principal sacramento do perdão dos pecados, que une a Cristo morto e ressuscitado"
+   }
+  },
+  {
+   "id": "Q55",
+   "datatype": null,
+   "labels": {
+    "it": "remissione dei peccati",
+    "en": "forgiveness of sins",
+    "la": "remissio peccatorum",
+    "es": "perdón de los pecados",
+    "fr": "pardon des péchés",
+    "de": "Vergebung der Sünden",
+    "pt": "remissão dos pecados"
+   },
+   "descriptions": {
+    "it": "perdono dei peccati, per il potere divino che Cristo risorto ha conferito agli Apostoli",
+    "en": "pardon of sins, by the divine power that the risen Christ conferred on the Apostles",
+    "la": "peccatorum venia, divina potestate a Christo resuscitato Apostolis collata",
+    "es": "remisión de los pecados, por el poder divino que Cristo resucitado confirió a los Apóstoles",
+    "fr": "rémission des péchés, par le pouvoir divin que le Christ ressuscité a conféré aux Apôtres",
+    "de": "Nachlass der Sünden durch die göttliche Vollmacht, die der auferstandene Christus den Aposteln verliehen hat",
+    "pt": "perdão dos pecados, pelo poder divino que Cristo ressuscitado conferiu aos Apóstolos"
+   }
+  },
+  {
+   "id": "Q56",
+   "datatype": null,
+   "labels": {
+    "it": "risurrezione della carne",
+    "en": "resurrection of the body",
+    "la": "carnis resurrectio",
+    "es": "resurrección de la carne",
+    "fr": "résurrection de la chair",
+    "de": "Auferstehung des Fleisches",
+    "pt": "ressurreição da carne"
+   },
+   "descriptions": {
+    "it": "nell’ultimo giorno tutti risorgeranno con il proprio corpo, riunito all’anima",
+    "en": "on the last day all will rise with their own bodies, reunited with their souls",
+    "la": "novissimo die omnes cum propriis corporibus, animae iterum unitis, resurgent",
+    "es": "en el último día todos resucitarán con su propio cuerpo, reunido con el alma",
+    "fr": "au dernier jour tous ressusciteront avec leur propre corps, réuni à l’âme",
+    "de": "am Letzten Tag werden alle mit ihrem eigenen Leib auferstehen, wieder mit der Seele vereint",
+    "pt": "no último dia todos ressuscitarão com o seu próprio corpo, reunido à alma"
+   }
+  },
+  {
+   "id": "Q57",
+   "datatype": null,
+   "labels": {
+    "it": "vita eterna",
+    "en": "eternal life",
+    "la": "vita aeterna",
+    "es": "vida eterna",
+    "fr": "vie éternelle",
+    "de": "ewiges Leben",
+    "pt": "vida eterna"
+   },
+   "descriptions": {
+    "it": "vita senza fine con Dio, nella comunione della Santissima Trinità",
+    "en": "life without end with God, in the communion of the Most Holy Trinity",
+    "la": "vita sine fine cum Deo, in communione Sanctissimae Trinitatis",
+    "es": "vida sin fin con Dios, en la comunión de la Santísima Trinidad",
+    "fr": "vie sans fin avec Dieu, dans la communion de la Très Sainte Trinité",
+    "de": "Leben ohne Ende mit Gott, in der Gemeinschaft der Heiligsten Dreifaltigkeit",
+    "pt": "vida sem fim com Deus, na comunhão da Santíssima Trindade"
+   }
+  },
+  {
+   "id": "Q58",
+   "datatype": null,
+   "labels": {
+    "it": "creazione",
+    "en": "creation",
+    "la": "creatio",
+    "es": "creación",
+    "fr": "création",
+    "de": "Schöpfung",
+    "pt": "criação"
+   },
+   "descriptions": {
+    "it": "atto con cui Dio, liberamente, dà l’essere a tutto ciò che esiste fuori di lui; opera comune della Trinità",
+    "en": "the act by which God freely gives being to all that exists outside himself; common work of the Trinity",
+    "la": "actus quo Deus libere dat esse omnibus quae extra ipsum sunt; opus commune Trinitatis",
+    "es": "acto por el que Dios da libremente el ser a todo lo que existe fuera de él; obra común de la Trinidad",
+    "fr": "acte par lequel Dieu donne librement l’être à tout ce qui existe hors de lui ; œuvre commune de la Trinité",
+    "de": "Akt, durch den Gott allem, was außer ihm ist, frei das Sein gibt; gemeinsames Werk der Dreifaltigkeit",
+    "pt": "ato pelo qual Deus dá livremente o ser a tudo o que existe fora dele; obra comum da Trindade"
+   }
+  },
+  {
+   "id": "Q59",
+   "datatype": null,
+   "labels": {
+    "it": "Simbolo niceno-costantinopolitano",
+    "en": "Niceno-Constantinopolitan Creed",
+    "la": "Symbolum Nicaenum-Constantinopolitanum",
+    "es": "Símbolo niceno-constantinopolitano",
+    "fr": "Symbole de Nicée-Constantinople",
+    "de": "Nicäno-Konstantinopolitanisches Glaubensbekenntnis",
+    "pt": "Símbolo niceno-constantinopolitano"
+   },
+   "descriptions": {
+    "it": "professione di fede proveniente dai concili di Nicea (325) e Costantinopoli (381)",
+    "en": "profession of faith stemming from the councils of Nicaea (325) and Constantinople (381)",
+    "la": "professio fidei e conciliis Nicaeno (325) et Constantinopolitano (381) orta",
+    "es": "profesión de fe procedente de los concilios de Nicea (325) y Constantinopla (381)",
+    "fr": "profession de foi issue des conciles de Nicée (325) et de Constantinople (381)",
+    "de": "Glaubensbekenntnis, das auf die Konzilien von Nicäa (325) und Konstantinopel (381) zurückgeht",
+    "pt": "profissão de fé proveniente dos concílios de Niceia (325) e Constantinopla (381)"
+   }
+  },
+  {
+   "id": "Q60",
+   "datatype": null,
+   "labels": {
+    "it": "Simbolo degli Apostoli",
+    "en": "Apostles’ Creed",
+    "la": "Symbolum Apostolorum",
+    "es": "Símbolo de los Apóstoles",
+    "fr": "Symbole des Apôtres",
+    "de": "Apostolisches Glaubensbekenntnis",
+    "pt": "Símbolo dos Apóstolos"
+   },
+   "descriptions": {
+    "it": "antico simbolo battesimale della Chiesa di Roma, riassunto fedele della fede degli Apostoli",
+    "en": "ancient baptismal symbol of the Church of Rome, faithful summary of the Apostles’ faith",
+    "la": "antiquum symbolum baptismale Ecclesiae Romanae, fidei Apostolorum fidele compendium",
+    "es": "antiguo símbolo bautismal de la Iglesia de Roma, resumen fiel de la fe de los Apóstoles",
+    "fr": "ancien symbole baptismal de l’Église de Rome, résumé fidèle de la foi des Apôtres",
+    "de": "altes Taufbekenntnis der Kirche von Rom, treue Zusammenfassung des Glaubens der Apostel",
+    "pt": "antigo símbolo batismal da Igreja de Roma, resumo fiel da fé dos Apóstolos"
+   }
+  },
+  {
+   "id": "Q61",
+   "datatype": null,
+   "labels": {
+    "it": "Gerusalemme",
+    "en": "Jerusalem",
+    "la": "Hierosolyma",
+    "es": "Jerusalén",
+    "fr": "Jérusalem",
+    "de": "Jerusalem",
+    "pt": "Jerusalém"
+   },
+   "descriptions": {
+    "it": "città della Giudea, luogo della Passione, morte e Risurrezione di Gesù",
+    "en": "city of Judaea, place of the Passion, death and Resurrection of Jesus",
+    "la": "urbs Iudaeae, locus Passionis, mortis et Resurrectionis Iesu",
+    "es": "ciudad de Judea, lugar de la Pasión, muerte y Resurrección de Jesús",
+    "fr": "ville de Judée, lieu de la Passion, de la mort et de la Résurrection de Jésus",
+    "de": "Stadt in Judäa, Ort des Leidens, Todes und der Auferstehung Jesu",
+    "pt": "cidade da Judeia, lugar da Paixão, morte e Ressurreição de Jesus"
+   }
+  },
+  {
+   "id": "Q62",
+   "datatype": null,
+   "labels": {
+    "it": "Tiberio",
+    "en": "Tiberius",
+    "la": "Tiberius",
+    "es": "Tiberio",
+    "fr": "Tibère",
+    "de": "Tiberius",
+    "pt": "Tibério"
+   },
+   "descriptions": {
+    "it": "imperatore romano (14–37), sotto il quale Gesù fu crocifisso",
+    "en": "Roman emperor (14–37), in whose reign Jesus was crucified",
+    "la": "imperator Romanus (14–37), quo regnante Iesus crucifixus est",
+    "es": "emperador romano (14–37), bajo el cual Jesús fue crucificado",
+    "fr": "empereur romain (14–37), sous le règne duquel Jésus fut crucifié",
+    "de": "römischer Kaiser (14–37), unter dem Jesus gekreuzigt wurde",
+    "pt": "imperador romano (14–37), sob o qual Jesus foi crucificado"
+   }
+  }
+ ]
+}

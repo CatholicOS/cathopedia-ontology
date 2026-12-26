@@ -1,0 +1,278 @@
+Q640	P1	Q353	stated	Q18|Dn 10, 13 ; Q18|Gd 9 ; Q635|p. 642		
+Q641	P1	Q353	stated	Q18|Dn 8, 16 ; Q18|Lc 1, 26 ; Q635|p. 642		
+Q642	P1	Q353	stated	Q18|Tb 12, 15 ; Q635|p. 642		
+Q643	P24	Q183	derived	Q18|At 9, 1-30 ; Q635|p. 523		
+Q644	P24	Q170	derived	Q19|881 ; Q635|p. 537		
+Q645	P1	Q637	stated	Q635|p. 567		
+Q645	P24	Q5	derived	Q18|Lc 1, 39-56		
+Q646	P1	Q637	derived	Q635|p. 674		
+Q646	P24	Q5	derived	Q635|p. 674		
+Q647	P1	Q637	derived	Q18|Gv 19, 25-27 ; Q635|p. 634		
+Q647	P24	Q5	derived	Q18|Gv 19, 25-27 ; Q635|p. 634		
+Q648	P24	Q5	stated	Q19|966 ; Q635|p. 621		
+Q649	P24	Q5	derived	Q635|p. 648		
+Q650	P24	Q5	derived	Q635|p. 592		
+Q651	P24	Q5	derived	Q635|p. 684		
+Q652	P24	Q5	derived	Q18|Lc 1, 27 ; Q635|p. 630		
+Q653	P1	Q638	derived	Q635|p. 534		
+Q654	P1	Q638	derived	Q635|p. 560		
+Q655	P1	Q638	derived	Q635|p. 685		
+Q656	P1	Q639	stated	Q635|p. 666		
+Q657	P1	Q639	stated	Q635|p. 604		
+Q658	P1	Q639	stated	Q635|p. 673		
+Q659	P1	Q639	stated	Q635|p. 673		
+Q660	P1	Q514				
+Q660	P57	Q521	derived	Q534|3 gennaio		
+Q660	P39	Q526	derived	Q511|n. 33		
+Q660	P39	Q532				
+Q660	P58	Q212	derived	Q534|3 gennaio		
+Q660	P59	s:NameJesus				
+Q660	P60	s:12	derived	Q511|n. 59 ; Q534|3 gennaio		
+Q660	P61	Q536	stated	Q533|n. 346 a		
+Q661	P1	Q514				
+Q661	P57	Q517	stated	Q534|25 gennaio		
+Q661	P39	Q530	derived	Q511|n. 44		
+Q661	P39	Q532				
+Q661	P58	Q643	derived	Q534|25 gennaio		
+Q661	P59	s:ConversionStPaul				
+Q661	P60	s:7	derived	Q511|n. 59 ; Q534|25 gennaio		
+Q661	P61	Q536	stated	Q533|n. 346 a		
+Q662	P1	Q514				
+Q662	P57	Q521	derived	Q534|11 febbraio		
+Q662	P39	Q532				
+Q662	P58	Q653	derived	Q534|11 febbraio		
+Q662	P59	s:OurLadyOfLourdes				
+Q662	P60	s:12	derived	Q511|n. 59 ; Q534|11 febbraio		
+Q662	P61	Q536	stated	Q533|n. 346 a		
+Q663	P1	Q514				
+Q663	P57	Q517	stated	Q534|22 febbraio		
+Q663	P39	Q532				
+Q663	P58	Q644	derived	Q534|22 febbraio		
+Q663	P59	s:ChairStPeter				
+Q663	P60	s:7	derived	Q511|n. 59 ; Q534|22 febbraio		
+Q663	P61	Q536	stated	Q533|n. 346 a		
+Q664	P1	Q514				
+Q664	P57	Q517	stated	Q534|25 aprile		
+Q664	P39	Q529	derived	Q511|n. 22		
+Q664	P39	Q532				
+Q664	P58	Q185	derived	Q534|25 aprile		
+Q664	P59	s:StMarkEvangelist				
+Q664	P60	s:7	derived	Q511|n. 59 ; Q534|25 aprile		
+Q664	P61	Q537	stated	Q533|n. 346 b		
+Q665	P1	Q514				
+Q665	P57	Q517	stated	Q534|3 maggio		
+Q665	P39	Q529	derived	Q511|n. 22		
+Q665	P39	Q532				
+Q665	P58	Q174	derived	Q534|3 maggio		
+Q665	P58	Q178	derived	Q534|3 maggio		
+Q665	P59	s:StsPhilipJames				
+Q665	P60	s:7	derived	Q511|n. 59 ; Q534|3 maggio		
+Q665	P61	Q537	stated	Q533|n. 346 b		
+Q666	P1	Q514				
+Q666	P57	Q521	derived	Q534|13 maggio		
+Q666	P39	Q532				
+Q666	P58	Q654	derived	Q534|13 maggio		
+Q666	P59	s:OurLadyOfFatima				
+Q666	P60	s:12	derived	Q511|n. 59 ; Q534|13 maggio		
+Q666	P61	Q536	stated	Q533|n. 346 a		
+Q667	P1	Q514				
+Q667	P57	Q517	stated	Q534|14 maggio		
+Q667	P39	Q532				
+Q667	P58	Q181	derived	Q534|14 maggio		
+Q667	P59	s:StMatthiasAp				
+Q667	P60	s:7	derived	Q511|n. 59 ; Q534|14 maggio		
+Q667	P61	Q537	stated	Q533|n. 346 b		
+Q668	P1	Q514				
+Q668	P57	Q517	stated	Q534|31 maggio		
+Q668	P39	Q532				
+Q668	P58	Q645	derived	Q534|31 maggio		
+Q668	P59	s:Visitation				
+Q668	P60	s:7	derived	Q511|n. 59 ; Q534|31 maggio		
+Q668	P61	Q536	stated	Q533|n. 346 a		
+Q669	P1	Q514				
+Q669	P57	Q520	stated	Q534|11 giugno		
+Q669	P39	Q532				
+Q669	P58	Q184	derived	Q534|11 giugno		
+Q669	P59	s:StBarnabasAp				
+Q669	P60	s:10	derived	Q511|n. 59 ; Q534|11 giugno		
+Q669	P61	Q537	derived	Q533|n. 346 b		
+Q670	P1	Q514				
+Q670	P57	Q516	stated	Q534|29 giugno		
+Q670	P39	Q530	derived	Q511|n. 44		
+Q670	P39	Q532				
+Q670	P58	Q170	derived	Q534|29 giugno		
+Q670	P58	Q183	derived	Q534|29 giugno		
+Q670	P59	s:StsPeterPaulAp				
+Q670	P60	s:3	derived	Q511|n. 59 ; Q534|29 giugno		
+Q670	P61	Q537	stated	Q533|n. 346 b		
+Q671	P1	Q514				
+Q671	P57	Q517	stated	Q534|3 luglio		
+Q671	P39	Q530	derived	Q511|n. 44		
+Q671	P39	Q532				
+Q671	P58	Q176	derived	Q534|3 luglio		
+Q671	P59	s:StThomasAp				
+Q671	P60	s:7	derived	Q511|n. 59 ; Q534|3 luglio		
+Q671	P61	Q537	stated	Q533|n. 346 b		
+Q672	P1	Q514				
+Q672	P57	Q521	derived	Q534|16 luglio		
+Q672	P39	Q530	derived	Q511|n. 44		
+Q672	P39	Q532				
+Q672	P58	Q650	derived	Q534|16 luglio		
+Q672	P59	s:OurLadyOfMountCarmel				
+Q672	P60	s:12	derived	Q511|n. 59 ; Q534|16 luglio		
+Q672	P61	Q536	stated	Q533|n. 346 a		
+Q673	P1	Q514				
+Q673	P57	Q517	stated	Q534|25 luglio		
+Q673	P39	Q530	derived	Q511|n. 44		
+Q673	P39	Q532				
+Q673	P58	Q172	derived	Q534|25 luglio		
+Q673	P59	s:StJamesAp				
+Q673	P60	s:7	derived	Q511|n. 59 ; Q534|25 luglio		
+Q673	P61	Q537	stated	Q533|n. 346 b		
+Q674	P1	Q514				
+Q674	P57	Q521	derived	Q534|5 agosto		
+Q674	P39	Q530	derived	Q511|n. 44		
+Q674	P39	Q532				
+Q674	P58	Q657	derived	Q534|5 agosto		
+Q674	P59	s:DedicationStMaryMajor				
+Q674	P60	s:12	derived	Q511|n. 59 ; Q534|5 agosto		
+Q674	P61	Q536	derived	Q533|n. 346 a		
+Q675	P1	Q514				
+Q675	P57	Q520	stated	Q534|22 agosto		
+Q675	P39	Q530	derived	Q511|n. 44		
+Q675	P39	Q532				
+Q675	P58	Q648	derived	Q534|22 agosto		
+Q675	P59	s:QueenshipMary				
+Q675	P60	s:10	derived	Q511|n. 59 ; Q534|22 agosto		
+Q675	P61	Q536	stated	Q533|n. 346 a		
+Q676	P1	Q514				
+Q676	P57	Q517	stated	Q534|24 agosto		
+Q676	P39	Q530	derived	Q511|n. 44		
+Q676	P39	Q532				
+Q676	P58	Q175	derived	Q534|24 agosto		
+Q676	P59	s:StBartholomewAp				
+Q676	P60	s:7	derived	Q511|n. 59 ; Q534|24 agosto		
+Q676	P61	Q537	stated	Q533|n. 346 b		
+Q677	P1	Q514				
+Q677	P57	Q521	derived	Q534|12 settembre		
+Q677	P39	Q530	derived	Q511|n. 44		
+Q677	P39	Q532				
+Q677	P58	Q652	derived	Q534|12 settembre		
+Q677	P59	s:HolyNameMary				
+Q677	P60	s:12	derived	Q511|n. 59 ; Q534|12 settembre		
+Q677	P61	Q536	stated	Q533|n. 346 a		
+Q678	P1	Q514				
+Q678	P57	Q520	stated	Q534|15 settembre		
+Q678	P39	Q530	derived	Q511|n. 44		
+Q678	P39	Q532				
+Q678	P58	Q647	derived	Q534|15 settembre		
+Q678	P59	s:OurLadyOfSorrows				
+Q678	P60	s:10	derived	Q511|n. 59 ; Q534|15 settembre		
+Q678	P61	Q536	stated	Q533|n. 346 a		
+Q679	P1	Q514				
+Q679	P57	Q517	stated	Q534|21 settembre		
+Q679	P39	Q530	derived	Q511|n. 44		
+Q679	P39	Q532				
+Q679	P58	Q177	derived	Q534|21 settembre		
+Q679	P59	s:StMatthewEvangelist				
+Q679	P60	s:7	derived	Q511|n. 59 ; Q534|21 settembre		
+Q679	P61	Q537	stated	Q533|n. 346 b		
+Q680	P1	Q514				
+Q680	P57	Q517	stated	Q534|29 settembre		
+Q680	P39	Q530	derived	Q511|n. 44		
+Q680	P39	Q532				
+Q680	P58	Q640	derived	Q534|29 settembre		
+Q680	P58	Q641	derived	Q534|29 settembre		
+Q680	P58	Q642	derived	Q534|29 settembre		
+Q680	P59	s:StsArchangels				
+Q680	P60	s:7	derived	Q511|n. 59 ; Q534|29 settembre		
+Q680	P61	Q536	stated	Q533|n. 346 a		
+Q681	P1	Q514				
+Q681	P57	Q520	stated	Q534|2 ottobre		
+Q681	P39	Q530	derived	Q511|n. 44		
+Q681	P39	Q532				
+Q681	P58	Q354	derived	Q534|2 ottobre		
+Q681	P59	s:GuardianAngels				
+Q681	P60	s:10	derived	Q511|n. 59 ; Q534|2 ottobre		
+Q681	P61	Q536	stated	Q533|n. 346 a		
+Q682	P1	Q514				
+Q682	P57	Q520	stated	Q534|7 ottobre		
+Q682	P39	Q530	derived	Q511|n. 44		
+Q682	P39	Q532				
+Q682	P58	Q649	derived	Q534|7 ottobre		
+Q682	P59	s:OurLadyOfTheRosary				
+Q682	P60	s:10	derived	Q511|n. 59 ; Q534|7 ottobre		
+Q682	P61	Q536	stated	Q533|n. 346 a		
+Q683	P1	Q514				
+Q683	P57	Q517	stated	Q534|18 ottobre		
+Q683	P39	Q530	derived	Q511|n. 44		
+Q683	P39	Q532				
+Q683	P58	Q186	derived	Q534|18 ottobre		
+Q683	P59	s:StLukeEvangelist				
+Q683	P60	s:7	derived	Q511|n. 59 ; Q534|18 ottobre		
+Q683	P61	Q537	stated	Q533|n. 346 b		
+Q684	P1	Q514				
+Q684	P57	Q517	stated	Q534|28 ottobre		
+Q684	P39	Q530	derived	Q511|n. 44		
+Q684	P39	Q532				
+Q684	P58	Q180	derived	Q534|28 ottobre		
+Q684	P58	Q179	derived	Q534|28 ottobre		
+Q684	P59	s:StSimonStJudeAp				
+Q684	P60	s:7	derived	Q511|n. 59 ; Q534|28 ottobre		
+Q684	P61	Q537	stated	Q533|n. 346 b		
+Q685	P1	Q514				
+Q685	P57	Q518	derived	Q534|9 novembre ; Q511|n. 59		
+Q685	P39	Q530	derived	Q511|n. 44		
+Q685	P39	Q532				
+Q685	P58	Q656	derived	Q534|9 novembre		
+Q685	P59	s:DedicationLateran				
+Q685	P60	s:5	derived	Q511|n. 59 ; Q534|9 novembre		
+Q685	P61	Q536	derived	Q533|n. 346 a		
+Q686	P1	Q514				
+Q686	P57	Q521	derived	Q534|18 novembre		
+Q686	P39	Q530	derived	Q511|n. 44		
+Q686	P39	Q532				
+Q686	P58	Q658	derived	Q534|18 novembre		
+Q686	P58	Q659	derived	Q534|18 novembre		
+Q686	P59	s:DedicationStsPeterPaul				
+Q686	P60	s:12	derived	Q511|n. 59 ; Q534|18 novembre		
+Q686	P61	Q536	derived	Q533|n. 346 a		
+Q687	P1	Q514				
+Q687	P57	Q520	stated	Q534|21 novembre		
+Q687	P39	Q530	derived	Q511|n. 44		
+Q687	P39	Q532				
+Q687	P58	Q646	derived	Q534|21 novembre		
+Q687	P59	s:PresentationMary				
+Q687	P60	s:10	derived	Q511|n. 59 ; Q534|21 novembre		
+Q687	P61	Q536	stated	Q533|n. 346 a		
+Q688	P1	Q514				
+Q688	P57	Q517	stated	Q534|30 novembre		
+Q688	P39	Q532				
+Q688	P58	Q171	derived	Q534|30 novembre		
+Q688	P59	s:StAndrewAp				
+Q688	P60	s:7	derived	Q511|n. 59 ; Q534|30 novembre		
+Q688	P61	Q537	stated	Q533|n. 346 b		
+Q689	P1	Q514				
+Q689	P57	Q521	derived	Q534|10 dicembre		
+Q689	P39	Q525	derived	Q511|n. 40		
+Q689	P39	Q532				
+Q689	P58	Q651	derived	Q534|10 dicembre		
+Q689	P59	s:OurLadyOfLoreto				
+Q689	P60	s:12	derived	Q511|n. 59 ; Q534|10 dicembre		
+Q689	P61	Q536	stated	Q533|n. 346 a		
+Q690	P1	Q514				
+Q690	P57	Q521	derived	Q534|12 dicembre		
+Q690	P39	Q525	derived	Q511|n. 40		
+Q690	P39	Q532				
+Q690	P58	Q655	derived	Q534|12 dicembre		
+Q690	P59	s:OurLadyOfGuadalupe				
+Q690	P60	s:12	derived	Q511|n. 59 ; Q534|12 dicembre		
+Q690	P61	Q536	stated	Q533|n. 346 a		
+Q691	P1	Q514				
+Q691	P57	Q517	stated	Q534|27 dicembre		
+Q691	P39	Q526	derived	Q511|n. 33		
+Q691	P39	Q532				
+Q691	P58	Q173	derived	Q534|27 dicembre		
+Q691	P59	s:StJohnEvangelist				
+Q691	P60	s:7	derived	Q511|n. 59 ; Q534|27 dicembre		
+Q691	P61	Q536	stated	Q533|n. 346 a		

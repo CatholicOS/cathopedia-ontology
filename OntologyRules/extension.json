@@ -1,0 +1,14 @@
+{
+	"name": "OntologyRules",
+	"version": "0.1.0",
+	"author": [ "CRMEDR" ],
+	"descriptionmsg": "ontologyrules-desc",
+	"license-name": "GPL-2.0-or-later",
+	"type": "wikibase",
+	"requires": { "MediaWiki": ">= 1.43.0" },
+	"MessagesDirs": { "OntologyRules": [ "i18n" ] },
+	"AutoloadNamespaces": { "OntologyRules\\": "src/" },
+	"HookHandlers": { "main": { "class": "OntologyRules\\HookHandler" } },
+	"Hooks": { "EditFilterMergedContent": "main" },
+	"manifest_version": 2
+}

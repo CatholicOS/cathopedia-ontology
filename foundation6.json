@@ -1,0 +1,323 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P38",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "nel giorno",
+    "en": "on the day",
+    "la": "in die",
+    "es": "en el día",
+    "fr": "au jour",
+    "de": "am Tag",
+    "pt": "no dia"
+   },
+   "descriptions": {
+    "it": "giorno, secondo le fonti, in cui l’evento accadde",
+    "en": "day, according to the sources, on which the event took place",
+    "la": "dies quo, secundum fontes, res gesta est",
+    "es": "día en que, según las fuentes, tuvo lugar el acontecimiento",
+    "fr": "jour où, selon les sources, l’événement eut lieu",
+    "de": "Tag, an dem das Ereignis nach den Quellen geschah",
+    "pt": "dia em que, segundo as fontes, ocorreu o acontecimento"
+   }
+  },
+  {
+   "id": "P39",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "parte di",
+    "en": "part of",
+    "la": "pars (totius)",
+    "es": "parte de",
+    "fr": "partie de",
+    "de": "Teil von",
+    "pt": "parte de"
+   },
+   "descriptions": {
+    "it": "tutto di cui questo è parte; mai usato in Dio né tra le Persone divine",
+    "en": "whole of which this is a part; never used in God or among the divine Persons",
+    "la": "totum cuius hoc est pars; numquam in Deo nec inter divinas Personas",
+    "es": "todo del que esto es parte; nunca se usa en Dios ni entre las Personas divinas",
+    "fr": "tout dont ceci est une partie ; jamais employé en Dieu ni entre les Personnes divines",
+    "de": "Ganzes, dessen Teil dies ist; nie in Gott oder zwischen den göttlichen Personen gebraucht",
+    "pt": "todo do qual isto é parte; nunca usado em Deus nem entre as Pessoas divinas"
+   }
+  },
+  {
+   "id": "P40",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "edizione di",
+    "en": "edition of",
+    "la": "editio (operis)",
+    "es": "edición de",
+    "fr": "édition de",
+    "de": "Ausgabe von",
+    "pt": "edição de"
+   },
+   "descriptions": {
+    "it": "opera di cui questa è un’edizione o una numerazione",
+    "en": "work of which this is an edition or a numbering",
+    "la": "opus cuius haec est editio vel numeratio",
+    "es": "obra de la que esta es una edición o una numeración",
+    "fr": "œuvre dont ceci est une édition ou une numérotation",
+    "de": "Werk, dessen Ausgabe oder Zählung dies ist",
+    "pt": "obra da qual esta é uma edição ou uma numeração"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "Q78",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "Parasceve",
+    "en": "Parasceve",
+    "la": "Parasceve",
+    "es": "Parasceve",
+    "fr": "Parascève",
+    "de": "Parasceve (Rüsttag)",
+    "pt": "Parasceve"
+   },
+   "descriptions": {
+    "it": "giorno della preparazione: vigilia del sabato (Mc 15, 42), «Parasceve della Pasqua» (Gv 19, 14)",
+    "en": "day of preparation: the eve of the sabbath (Mk 15:42), “Parasceve of the Passover” (Jn 19:14)",
+    "la": "dies praeparationis: «quod est ante sabbatum» (Mc 15, 42), «Parasceve Paschae» (Io 19, 14)",
+    "es": "día de la preparación: víspera del sábado (Mc 15, 42), «Parasceve de la Pascua» (Jn 19, 14)",
+    "fr": "jour de la préparation : veille du sabbat (Mc 15, 42), « Parascève de la Pâque » (Jn 19, 14)",
+    "de": "Tag der Vorbereitung: Vortag des Sabbats (Mk 15, 42), „Rüsttag des Pascha“ (Joh 19, 14)",
+    "pt": "dia da preparação: véspera do sábado (Mc 15, 42), «Parasceve da Páscoa» (Jo 19, 14)"
+   }
+  },
+  {
+   "id": "Q79",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "Concilio di Basilea, Ferrara e Firenze",
+    "en": "Council of Basel, Ferrara and Florence",
+    "la": "Concilium Basileense-Ferrariense-Florentinum",
+    "es": "Concilio de Basilea, Ferrara y Florencia",
+    "fr": "Concile de Bâle, Ferrare et Florence",
+    "de": "Konzil von Basel, Ferrara und Florenz",
+    "pt": "Concílio de Basileia, Ferrara e Florença"
+   },
+   "descriptions": {
+    "it": "concilio dal 1431 al 1445, nelle sedi di Basilea, Ferrara e Firenze",
+    "en": "council from 1431 to 1445, held at Basel, Ferrara and Florence",
+    "la": "concilium annis 1431-1445 Basileae, Ferrariae et Florentiae habitum",
+    "es": "concilio de 1431 a 1445, celebrado en Basilea, Ferrara y Florencia",
+    "fr": "concile de 1431 à 1445, tenu à Bâle, Ferrare et Florence",
+    "de": "Konzil von 1431 bis 1445 in Basel, Ferrara und Florenz",
+    "pt": "concílio de 1431 a 1445, realizado em Basileia, Ferrara e Florença"
+   }
+  },
+  {
+   "id": "Q80",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "Enchiridion symbolorum, definitionum et declarationum de rebus fidei et morum",
+    "en": "Enchiridion symbolorum, definitionum et declarationum de rebus fidei et morum",
+    "la": "Enchiridion symbolorum, definitionum et declarationum de rebus fidei et morum",
+    "es": "Enchiridion symbolorum, definitionum et declarationum de rebus fidei et morum",
+    "fr": "Enchiridion symbolorum, definitionum et declarationum de rebus fidei et morum",
+    "de": "Enchiridion symbolorum, definitionum et declarationum de rebus fidei et morum",
+    "pt": "Enchiridion symbolorum, definitionum et declarationum de rebus fidei et morum"
+   },
+   "descriptions": {
+    "it": "raccolta dei testi del Magistero iniziata da Heinrich Denzinger nel 1854",
+    "en": "collection of texts of the Magisterium begun by Heinrich Denzinger in 1854",
+    "la": "collectio textuum Magisterii ab Henrico Denzinger anno 1854 incepta",
+    "es": "colección de textos del Magisterio iniciada por Heinrich Denzinger en 1854",
+    "fr": "recueil de textes du Magistère commencé par Heinrich Denzinger en 1854",
+    "de": "von Heinrich Denzinger 1854 begonnene Sammlung von Texten des Lehramts",
+    "pt": "coletânea de textos do Magistério iniciada por Heinrich Denzinger em 1854"
+   }
+  },
+  {
+   "id": "Q81",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "sacramento",
+    "en": "sacrament",
+    "la": "sacramentum",
+    "es": "sacramento",
+    "fr": "sacrement",
+    "de": "Sakrament",
+    "pt": "sacramento"
+   },
+   "descriptions": {
+    "it": "segno efficace della grazia, istituito da Cristo e affidato alla Chiesa; sono sette",
+    "en": "efficacious sign of grace, instituted by Christ and entrusted to the Church; there are seven",
+    "la": "signum efficax gratiae, a Christo institutum et Ecclesiae concreditum; septem sunt",
+    "es": "signo eficaz de la gracia, instituido por Cristo y confiado a la Iglesia; son siete",
+    "fr": "signe efficace de la grâce, institué par le Christ et confié à l’Église ; ils sont sept",
+    "de": "wirksames Zeichen der Gnade, von Christus eingesetzt und der Kirche anvertraut; es sind sieben",
+    "pt": "sinal eficaz da graça, instituído por Cristo e confiado à Igreja; são sete"
+   }
+  },
+  {
+   "id": "Q82",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "simbolo della fede",
+    "en": "creed",
+    "la": "symbolum fidei",
+    "es": "símbolo de la fe",
+    "fr": "symbole de la foi",
+    "de": "Glaubensbekenntnis",
+    "pt": "símbolo da fé"
+   },
+   "descriptions": {
+    "it": "sintesi che riassume la fede professata dai cristiani",
+    "en": "synthesis that summarizes the faith that Christians profess",
+    "la": "synthesis qua fides quam christiani profitentur compendiatur",
+    "es": "síntesis que resume la fe que profesan los cristianos",
+    "fr": "synthèse qui résume la foi que professent les chrétiens",
+    "de": "Zusammenfassung des Glaubens, den die Christen bekennen",
+    "pt": "síntese que resume a fé que os cristãos professam"
+   }
+  },
+  {
+   "id": "Q83",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "concilio",
+    "en": "council",
+    "la": "concilium",
+    "es": "concilio",
+    "fr": "concile",
+    "de": "Konzil",
+    "pt": "concílio"
+   },
+   "descriptions": {
+    "it": "riunione ecclesiastica sotto autorità gerarchica su questioni di fede, morale o disciplina",
+    "en": "ecclesiastical assembly under hierarchical authority on questions of faith, morals or discipline",
+    "la": "conventus ecclesiasticus sub auctoritate hierarchica de fide, moribus vel disciplina",
+    "es": "reunión eclesiástica bajo autoridad jerárquica sobre cuestiones de fe, moral o disciplina",
+    "fr": "réunion ecclésiastique sous autorité hiérarchique sur des questions de foi, de morale ou de discipline",
+    "de": "kirchliche Versammlung unter hierarchischer Autorität über Fragen des Glaubens, der Sitten oder der Disziplin",
+    "pt": "reunião eclesiástica sob autoridade hierárquica sobre questões de fé, moral ou disciplina"
+   }
+  },
+  {
+   "id": "Q84",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "concilio ecumenico",
+    "en": "ecumenical council",
+    "la": "concilium oecumenicum",
+    "es": "concilio ecuménico",
+    "fr": "concile œcuménique",
+    "de": "ökumenisches Konzil",
+    "pt": "concílio ecuménico"
+   },
+   "descriptions": {
+    "it": "concilio del collegio dei vescovi con il Papa, confermato o almeno accettato come tale dal successore di Pietro",
+    "en": "council of the college of bishops with the Pope, confirmed or at least accepted as such by Peter’s successor",
+    "la": "concilium collegii episcoporum cum Romano Pontifice, a successore Petri ut tale confirmatum vel saltem receptum",
+    "es": "concilio del colegio de los obispos con el Papa, confirmado o al menos aceptado como tal por el sucesor de Pedro",
+    "fr": "concile du collège des évêques avec le Pape, confirmé ou au moins accepté comme tel par le successeur de Pierre",
+    "de": "Konzil des Bischofskollegiums mit dem Papst, vom Nachfolger Petri als solches bestätigt oder wenigstens angenommen",
+    "pt": "concílio do colégio dos bispos com o Papa, confirmado ou ao menos aceite como tal pelo sucessor de Pedro"
+   }
+  },
+  {
+   "id": "Q85",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "documento del Magistero",
+    "en": "document of the Magisterium",
+    "la": "documentum Magisterii",
+    "es": "documento del Magisterio",
+    "fr": "document du Magistère",
+    "de": "Dokument des Lehramts",
+    "pt": "documento do Magistério"
+   },
+   "descriptions": {
+    "it": "testo con cui il Papa o i vescovi in comunione con lui insegnano",
+    "en": "text by which the Pope or the bishops in communion with him teach",
+    "la": "textus quo Romanus Pontifex vel episcopi cum eo communionem habentes docent",
+    "es": "texto con el que enseñan el Papa o los obispos en comunión con él",
+    "fr": "texte par lequel enseignent le Pape ou les évêques en communion avec lui",
+    "de": "Text, durch den der Papst oder die Bischöfe in Gemeinschaft mit ihm lehren",
+    "pt": "texto com que ensinam o Papa ou os bispos em comunhão com ele"
+   }
+  },
+  {
+   "id": "Q86",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "mistero della vita di Cristo",
+    "en": "mystery of the life of Christ",
+    "la": "mysterium vitae Christi",
+    "es": "misterio de la vida de Cristo",
+    "fr": "mystère de la vie du Christ",
+    "de": "Mysterium des Lebens Christi",
+    "pt": "mistério da vida de Cristo"
+   },
+   "descriptions": {
+    "it": "evento della vita di Cristo in quanto manifesta il mistero della salvezza",
+    "en": "event of the life of Christ as it manifests the mystery of salvation",
+    "la": "eventus vitae Christi prout mysterium salutis manifestat",
+    "es": "acontecimiento de la vida de Cristo en cuanto manifiesta el misterio de la salvación",
+    "fr": "événement de la vie du Christ en tant qu’il manifeste le mystère du salut",
+    "de": "Ereignis des Lebens Christi, insofern es das Geheimnis des Heils offenbart",
+    "pt": "acontecimento da vida de Cristo enquanto manifesta o mistério da salvação"
+   }
+  },
+  {
+   "id": "Q87",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "disciplina teologica",
+    "en": "theological discipline",
+    "la": "disciplina theologica",
+    "es": "disciplina teológica",
+    "fr": "discipline théologique",
+    "de": "theologische Disziplin",
+    "pt": "disciplina teológica"
+   },
+   "descriptions": {
+    "it": "parte della teologia distinta per il suo oggetto o il suo metodo",
+    "en": "branch of theology distinguished by its object or method",
+    "la": "pars theologiae obiecto vel methodo distincta",
+    "es": "parte de la teología distinta por su objeto o su método",
+    "fr": "partie de la théologie distinguée par son objet ou sa méthode",
+    "de": "durch Gegenstand oder Methode unterschiedener Teil der Theologie",
+    "pt": "parte da teologia distinta pelo seu objeto ou método"
+   }
+  },
+  {
+   "id": "Q88",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "mistero della Trinità",
+    "en": "mystery of the Trinity",
+    "la": "mysterium Trinitatis",
+    "es": "misterio de la Trinidad",
+    "fr": "mystère de la Trinité",
+    "de": "Geheimnis der Dreifaltigkeit",
+    "pt": "mistério da Trindade"
+   },
+   "descriptions": {
+    "it": "mistero centrale della fede: un solo Dio in tre Persone, in quanto rivelato e creduto",
+    "en": "central mystery of the faith: one God in three Persons, as revealed and believed",
+    "la": "mysterium fidei centrale: unus Deus in tribus Personis, prout revelatum et creditum",
+    "es": "misterio central de la fe: un solo Dios en tres Personas, en cuanto revelado y creído",
+    "fr": "mystère central de la foi : un seul Dieu en trois Personnes, en tant que révélé et cru",
+    "de": "zentrales Geheimnis des Glaubens: ein Gott in drei Personen, insofern geoffenbart und geglaubt",
+    "pt": "mistério central da fé: um só Deus em três Pessoas, enquanto revelado e crido"
+   }
+  }
+ ]
+}

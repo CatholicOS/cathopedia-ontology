@@ -1,0 +1,705 @@
+{
+"languages": [
+"it",
+"en",
+"la",
+"es",
+"fr",
+"de",
+"pt"
+],
+"persons": [
+{
+"wikidata": "Q30691241",
+"days": [
+"0325"
+],
+"eulogies": [
+"mr:0325-quirinus-romae"
+],
+"human": true,
+"labels": {
+"it": "Quirino di Tegernsee",
+"en": "Quirinus of Tegernsee",
+"la": "Quirinus Tegernseensis",
+"es": "Quirino de Roma",
+"fr": "Quirin de Tegernsee",
+"de": "Quirinus von Tegernsee"
+},
+"descriptions": {
+"it": "Martirologio Romano, 25 marzo",
+"en": "Roman Martyrology, 25 March",
+"la": "Martyrologium Romanum, die 25 martii",
+"es": "Martirologio romano, 25 de marzo",
+"fr": "Martyrologe romain, 25 mars",
+"de": "Römisches Martyrologium, 25. März",
+"pt": "Martirológio Romano, 25 de março"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|25 marzo"
+],
+[
+"P3",
+"s:Q30691241",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q142854646",
+"days": [
+"0416"
+],
+"eulogies": [
+"mr:0416-petrus-delepine-et-socii"
+],
+"human": true,
+"labels": {
+"it": "Maria Rochard",
+"en": "Marie Rochard",
+"la": "Maria Rochard",
+"fr": "Marie Rochard"
+},
+"descriptions": {
+"it": "Martirologio Romano, 16 aprile",
+"en": "Roman Martyrology, 16 April",
+"la": "Martyrologium Romanum, die 16 aprilis",
+"es": "Martirologio romano, 16 de abril",
+"fr": "Martyrologe romain, 16 avril",
+"de": "Römisches Martyrologium, 16. April",
+"pt": "Martirológio Romano, 16 de abril"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|16 aprile"
+],
+[
+"P3",
+"s:Q142854646",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q142854647",
+"days": [
+"0419"
+],
+"eulogies": [
+"mr:0419-mappalicus-africae"
+],
+"human": true,
+"labels": {
+"it": "Aristone d'Africa",
+"en": "Ariston of Africa",
+"la": "Ariston"
+},
+"descriptions": {
+"it": "Martirologio Romano, 19 aprile",
+"en": "Roman Martyrology, 19 April",
+"la": "Martyrologium Romanum, die 19 aprilis",
+"es": "Martirologio romano, 19 de abril",
+"fr": "Martyrologe romain, 19 avril",
+"de": "Römisches Martyrologium, 19. April",
+"pt": "Martirológio Romano, 19 de abril"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|19 aprile"
+],
+[
+"P3",
+"s:Q142854647",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q142854648",
+"days": [
+"0503"
+],
+"eulogies": [
+"mr:0503-eventius-et-socii"
+],
+"human": true,
+"labels": {
+"it": "Teodulo della via Nomentana",
+"en": "Theodulus of the Via Nomentana",
+"la": "Theodulus"
+},
+"descriptions": {
+"it": "Martirologio Romano, 3 maggio",
+"en": "Roman Martyrology, 3 May",
+"la": "Martyrologium Romanum, die 3 maii",
+"es": "Martirologio romano, 3 de mayo",
+"fr": "Martyrologe romain, 3 mai",
+"de": "Römisches Martyrologium, 3. Mai",
+"pt": "Martirológio Romano, 3 de maio"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|3 maggio"
+],
+[
+"P3",
+"s:Q142854648",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q142854649",
+"days": [
+"0518"
+],
+"eulogies": [
+"mr:0518-potamon-et-socii"
+],
+"human": true,
+"labels": {
+"it": "Potamone di Alessandria",
+"en": "Potamon of Alexandria",
+"la": "Potamon"
+},
+"descriptions": {
+"it": "Martirologio Romano, 18 maggio",
+"en": "Roman Martyrology, 18 May",
+"la": "Martyrologium Romanum, die 18 maii",
+"es": "Martirologio romano, 18 de mayo",
+"fr": "Martyrologe romain, 18 mai",
+"de": "Römisches Martyrologium, 18. Mai",
+"pt": "Martirológio Romano, 18 de maio"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|18 maggio"
+],
+[
+"P3",
+"s:Q142854649",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q142854650",
+"days": [
+"0523"
+],
+"eulogies": [
+"mr:0523-lucius-et-socii"
+],
+"human": true,
+"labels": {
+"it": "Vittore di Cartagine",
+"en": "Victor of Carthage",
+"la": "Victor"
+},
+"descriptions": {
+"it": "Martirologio Romano, 23 maggio",
+"en": "Roman Martyrology, 23 May",
+"la": "Martyrologium Romanum, die 23 maii",
+"es": "Martirologio romano, 23 de mayo",
+"fr": "Martyrologe romain, 23 mai",
+"de": "Römisches Martyrologium, 23. Mai",
+"pt": "Martirológio Romano, 23 de maio"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|23 maggio"
+],
+[
+"P3",
+"s:Q142854650",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q3371130",
+"days": [
+"0603"
+],
+"eulogies": [
+"mr:0603-petrus-dong"
+],
+"human": true,
+"labels": {
+"it": "Paolo Dương (Đổng)",
+"en": "Paul Duong",
+"la": "Petrus Đông",
+"es": "Paul Duong",
+"fr": "Paul Duong"
+},
+"descriptions": {
+"it": "Martirologio Romano, 3 giugno",
+"en": "Roman Martyrology, 3 June",
+"la": "Martyrologium Romanum, die 3 iunii",
+"es": "Martirologio romano, 3 de junio",
+"fr": "Martyrologe romain, 3 juin",
+"de": "Römisches Martyrologium, 3. Juni",
+"pt": "Martirológio Romano, 3 de junho"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|3 giugno"
+],
+[
+"P3",
+"s:Q3371130",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q124000953",
+"days": [
+"0607"
+],
+"eulogies": [
+"mr:0607-petrus-et-socii"
+],
+"human": true,
+"labels": {
+"it": "Valabonso di Cordova",
+"en": "Wallabonsus of Córdoba",
+"la": "Wallabonsus",
+"es": "Walabonso"
+},
+"descriptions": {
+"it": "Martirologio Romano, 7 giugno",
+"en": "Roman Martyrology, 7 June",
+"la": "Martyrologium Romanum, die 7 iunii",
+"es": "Martirologio romano, 7 de junio",
+"fr": "Martyrologe romain, 7 juin",
+"de": "Römisches Martyrologium, 7. Juni",
+"pt": "Martirológio Romano, 7 de junho"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|7 giugno"
+],
+[
+"P3",
+"s:Q124000953",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q1392918",
+"days": [
+"0608"
+],
+"eulogies": [
+"mr:0608-maximinus-aquarum-sextiarum"
+],
+"human": true,
+"labels": {
+"it": "Massimino d'Aix",
+"en": "Maximinus of Aix",
+"la": "Maximinus (sanctus)",
+"es": "Maximino de Aix",
+"fr": "Maximin d'Aix",
+"de": "Maximinus von Aix",
+"pt": "Maximino d'Aix"
+},
+"descriptions": {
+"it": "Martirologio Romano, 8 giugno",
+"en": "Roman Martyrology, 8 June",
+"la": "Martyrologium Romanum, die 8 iunii",
+"es": "Martirologio romano, 8 de junio",
+"fr": "Martyrologe romain, 8 juin",
+"de": "Römisches Martyrologium, 8. Juni",
+"pt": "Martirológio Romano, 8 de junho"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|8 giugno"
+],
+[
+"P3",
+"s:Q1392918",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q96588125",
+"days": [
+"0609"
+],
+"eulogies": [
+"mr:0609-maximianus-syracusis"
+],
+"human": true,
+"labels": {
+"en": "Maximian",
+"la": "Maximianus",
+"de": "Maximian",
+"it": "Massimiano di Siracusa"
+},
+"descriptions": {
+"it": "Martirologio Romano, 9 giugno",
+"en": "Roman Martyrology, 9 June",
+"la": "Martyrologium Romanum, die 9 iunii",
+"es": "Martirologio romano, 9 de junio",
+"fr": "Martyrologe romain, 9 juin",
+"de": "Römisches Martyrologium, 9. Juni",
+"pt": "Martirológio Romano, 9 de junho"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|9 giugno"
+],
+[
+"P3",
+"s:Q96588125",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q142854652",
+"days": [
+"0624"
+],
+"eulogies": [
+"mr:0624-ioannes-et-festus"
+],
+"human": true,
+"labels": {
+"it": "Festo di Roma",
+"en": "Festus of Rome",
+"la": "Festus",
+"fr": "Festus de Rome"
+},
+"descriptions": {
+"it": "Martirologio Romano, 24 giugno",
+"en": "Roman Martyrology, 24 June",
+"la": "Martyrologium Romanum, die 24 iunii",
+"es": "Martirologio romano, 24 de junio",
+"fr": "Martyrologe romain, 24 juin",
+"de": "Römisches Martyrologium, 24. Juni",
+"pt": "Martirológio Romano, 24 de junho"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|24 giugno"
+],
+[
+"P3",
+"s:Q142854652",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q113623202",
+"days": [
+"0725"
+],
+"eulogies": [
+"mr:0725-valentina-et-socii"
+],
+"human": true,
+"labels": {
+"en": "Valentine",
+"la": "Valentina",
+"fr": "Valentine",
+"it": "Valentina di Cesarea"
+},
+"descriptions": {
+"it": "Martirologio Romano, 25 luglio",
+"en": "Roman Martyrology, 25 July",
+"la": "Martyrologium Romanum, die 25 iulii",
+"es": "Martirologio romano, 25 de julio",
+"fr": "Martyrologe romain, 25 juillet",
+"de": "Römisches Martyrologium, 25. Juli",
+"pt": "Martirológio Romano, 25 de julho"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|25 luglio"
+],
+[
+"P3",
+"s:Q113623202",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q85863429",
+"days": [
+"0730"
+],
+"eulogies": [
+"mr:0730-iulitta-caesareae"
+],
+"human": true,
+"labels": {
+"en": "Julitta",
+"la": "Iulitta",
+"it": "Giulitta di Cesarea"
+},
+"descriptions": {
+"it": "Martirologio Romano, 30 luglio",
+"en": "Roman Martyrology, 30 July",
+"la": "Martyrologium Romanum, die 30 iulii",
+"es": "Martirologio romano, 30 de julio",
+"fr": "Martyrologe romain, 30 juillet",
+"de": "Römisches Martyrologium, 30. Juli",
+"pt": "Martirológio Romano, 30 de julho"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|30 luglio"
+],
+[
+"P3",
+"s:Q85863429",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q519437",
+"days": [
+"0906"
+],
+"eulogies": [
+"mr:0906-bega-cumbriae"
+],
+"human": true,
+"labels": {
+"it": "Bega",
+"en": "Bega",
+"la": "Bega",
+"es": "Bega",
+"fr": "Bega",
+"de": "Bega"
+},
+"descriptions": {
+"it": "Martirologio Romano, 6 settembre",
+"en": "Roman Martyrology, 6 September",
+"la": "Martyrologium Romanum, die 6 septembris",
+"es": "Martirologio romano, 6 de septiembre",
+"fr": "Martyrologe romain, 6 septembre",
+"de": "Römisches Martyrologium, 6. September",
+"pt": "Martirológio Romano, 6 de setembro"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q32",
+"stated",
+"Q962|6 settembre"
+],
+[
+"P3",
+"s:Q519437",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q45581",
+"days": [
+"0929"
+],
+"eulogies": [
+"mr:0929-michael-gabriel-et-raphael-archangeli"
+],
+"human": false,
+"labels": {
+"it": "Michele arcangelo",
+"en": "Michael the Archangel",
+"la": "Michael archangelus",
+"es": "Miguel arcángel",
+"fr": "Michel archange",
+"de": "Erzengel Michael",
+"pt": "Miguel arcanjo"
+},
+"descriptions": {
+"it": "Martirologio Romano, 29 settembre",
+"en": "Roman Martyrology, 29 September",
+"la": "Martyrologium Romanum, die 29 septembris",
+"es": "Martirologio romano, 29 de septiembre",
+"fr": "Martyrologe romain, 29 septembre",
+"de": "Römisches Martyrologium, 29. September",
+"pt": "Martirológio Romano, 29 de setembro"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q353",
+"",
+""
+],
+[
+"P3",
+"s:Q45581",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q56951",
+"days": [
+"0929"
+],
+"eulogies": [
+"mr:0929-michael-gabriel-et-raphael-archangeli"
+],
+"human": false,
+"labels": {
+"it": "Raffaele arcangelo",
+"en": "Raphael the Archangel",
+"la": "Raphael archangelus",
+"es": "Rafael arcángel",
+"fr": "Raphaël archange",
+"de": "Erzengel Raphael",
+"pt": "Rafael arcanjo"
+},
+"descriptions": {
+"it": "Martirologio Romano, 29 settembre",
+"en": "Roman Martyrology, 29 September",
+"la": "Martyrologium Romanum, die 29 septembris",
+"es": "Martirologio romano, 29 de septiembre",
+"fr": "Martyrologe romain, 29 septembre",
+"de": "Römisches Martyrologium, 29. September",
+"pt": "Martirológio Romano, 29 de setembro"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q353",
+"",
+""
+],
+[
+"P3",
+"s:Q56951",
+"",
+""
+]
+]
+},
+{
+"wikidata": "Q81989",
+"days": [
+"0929"
+],
+"eulogies": [
+"mr:0929-michael-gabriel-et-raphael-archangeli"
+],
+"human": false,
+"labels": {
+"it": "Gabriele arcangelo",
+"en": "Gabriel the Archangel",
+"la": "Gabriel archangelus",
+"es": "Gabriel arcángel",
+"fr": "Gabriel archange",
+"de": "Erzengel Gabriel",
+"pt": "Gabriel arcanjo"
+},
+"descriptions": {
+"it": "Martirologio Romano, 29 settembre",
+"en": "Roman Martyrology, 29 September",
+"la": "Martyrologium Romanum, die 29 septembris",
+"es": "Martirologio romano, 29 de septiembre",
+"fr": "Martyrologe romain, 29 septembre",
+"de": "Römisches Martyrologium, 29. September",
+"pt": "Martirológio Romano, 29 de setembro"
+},
+"cathopedia": [],
+"rows": [
+[
+"P1",
+"Q353",
+"",
+""
+],
+[
+"P3",
+"s:Q81989",
+"",
+""
+]
+]
+}
+]
+}

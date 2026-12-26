@@ -1,0 +1,451 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q204",
+   "head": "*Logos* · CCC 241",
+   "labels": {
+    "it": "Verbo (Logos)",
+    "en": "Word (Logos)",
+    "la": "Verbum (Logos)",
+    "es": "Verbo (Logos)",
+    "fr": "Verbe (Logos)",
+    "de": "Wort (Logos)",
+    "pt": "Verbo (Logos)"
+   },
+   "descriptions": {
+    "it": "nome del Figlio di Dio presso il Padre, confessato nel Prologo di Giovanni: il Verbo era Dio",
+    "en": "name of the Son of God with the Father, confessed in the Prologue of John: the Word was God",
+    "la": "nomen Filii Dei apud Patrem, in prologo Ioannis confessum: Deus erat Verbum",
+    "es": "nombre del Hijo de Dios junto al Padre, confesado en el Prólogo de Juan: el Verbo era Dios",
+    "fr": "nom du Fils de Dieu auprès du Père, confessé dans le Prologue de Jean : le Verbe était Dieu",
+    "de": "Name des Sohnes Gottes beim Vater, im Johannesprolog bekannt: das Wort war Gott",
+    "pt": "nome do Filho de Deus junto do Pai, confessado no Prólogo de João: o Verbo era Deus"
+   },
+   "article": "Logos"
+  },
+  {
+   "id": "Q205",
+   "head": "*Signore* · CCC 446; CCC 449",
+   "labels": {
+    "it": "Signore",
+    "en": "Lord",
+    "la": "Dominus",
+    "es": "Señor",
+    "fr": "Seigneur",
+    "de": "Herr",
+    "pt": "Senhor"
+   },
+   "descriptions": {
+    "it": "titolo divino che traduce il nome YHWH, dato nel Nuovo Testamento al Padre e a Gesù, riconosciuto così come Dio",
+    "en": "divine title rendering the name YHWH, given in the New Testament to the Father and to Jesus, thereby recognized as God",
+    "la": "titulus divinus nomen YHWH reddens, in Novo Testamento Patri et Iesu datus, qui ita Deus agnoscitur",
+    "es": "título divino que traduce el nombre YHWH, dado en el Nuevo Testamento al Padre y a Jesús, reconocido así como Dios",
+    "fr": "titre divin traduisant le nom YHWH, donné dans le Nouveau Testament au Père et à Jésus, reconnu ainsi comme Dieu",
+    "de": "göttlicher Titel, der den Namen JHWH wiedergibt, im Neuen Testament dem Vater und Jesus gegeben, der so als Gott erkannt wird",
+    "pt": "título divino que traduz o nome YHWH, dado no Novo Testamento ao Pai e a Jesus, assim reconhecido como Deus"
+   },
+   "article": "Signore"
+  },
+  {
+   "id": "Q206",
+   "head": "*Messia* · CCC 436",
+   "labels": {
+    "it": "Messia (Cristo)",
+    "en": "Messiah (Christ)",
+    "la": "Messias (Christus)",
+    "es": "Mesías (Cristo)",
+    "fr": "Messie (Christ)",
+    "de": "Messias (Christus)",
+    "pt": "Messias (Cristo)"
+   },
+   "descriptions": {
+    "it": "«unto»: titolo divenuto nome proprio di Gesù, che compie perfettamente la missione divina che esso significa",
+    "en": "“anointed”: title that became the name proper to Jesus, who accomplishes perfectly the divine mission it signifies",
+    "la": "«unctus»: titulus qui nomen proprium Iesu factus est, missionem divinam eo significatam perfecte implentis",
+    "es": "«ungido»: título que pasó a ser nombre propio de Jesús, que cumple perfectamente la misión divina que significa",
+    "fr": "« oint » : titre devenu nom propre de Jésus, qui accomplit parfaitement la mission divine qu’il signifie",
+    "de": "„Gesalbter“: Titel, der zum Eigennamen Jesu wurde, weil er die göttliche Sendung vollkommen erfüllt, die er bezeichnet",
+    "pt": "«ungido»: título que se tornou nome próprio de Jesus, que cumpre perfeitamente a missão divina que ele significa"
+   },
+   "article": "Messia"
+  },
+  {
+   "id": "Q207",
+   "head": "*Figlio dell'uomo* · CCC 440",
+   "labels": {
+    "it": "Figlio dell’uomo",
+    "en": "Son of Man",
+    "la": "Filius hominis",
+    "es": "Hijo del hombre",
+    "fr": "Fils de l’homme",
+    "de": "Menschensohn",
+    "pt": "Filho do homem"
+   },
+   "descriptions": {
+    "it": "titolo con cui Gesù parla di sé: disceso dal cielo, venuto per servire e dare la vita in riscatto per molti",
+    "en": "title by which Jesus speaks of himself: come down from heaven, to serve and to give his life as a ransom for many",
+    "la": "titulus quo Iesus de se loquitur: qui descendit de caelo, ut ministret et det animam suam redemptionem pro multis",
+    "es": "título con que Jesús habla de sí: bajado del cielo, venido a servir y a dar su vida como rescate por muchos",
+    "fr": "titre par lequel Jésus parle de lui-même : descendu du ciel, venu servir et donner sa vie en rançon pour la multitude",
+    "de": "Titel, mit dem Jesus von sich spricht: vom Himmel herabgestiegen, um zu dienen und sein Leben als Lösegeld für viele hinzugeben",
+    "pt": "título com que Jesus fala de si: descido do céu, vindo para servir e dar a vida em resgate por muitos"
+   },
+   "article": "Figlio dell'uomo"
+  },
+  {
+   "id": "Q208",
+   "head": "*Buon Pastore* · CCC 754",
+   "labels": {
+    "it": "Buon Pastore",
+    "en": "Good Shepherd",
+    "la": "Pastor bonus",
+    "es": "Buen Pastor",
+    "fr": "Bon Pasteur",
+    "de": "Guter Hirt",
+    "pt": "Bom Pastor"
+   },
+   "descriptions": {
+    "it": "titolo di Cristo, capo dei pastori, che guida e nutre le sue pecore e per esse ha dato la vita",
+    "en": "title of Christ, Prince of Shepherds, who leads and nourishes his sheep and gave his life for them",
+    "la": "titulus Christi, principis pastorum, qui oves suas ducit et nutrit et pro eis vitam dedit",
+    "es": "título de Cristo, jefe de los pastores, que guía y alimenta a sus ovejas y dio la vida por ellas",
+    "fr": "titre du Christ, prince des pasteurs, qui conduit et nourrit ses brebis et a donné sa vie pour elles",
+    "de": "Titel Christi, des Fürsten der Hirten, der seine Schafe führt und nährt und für sie sein Leben gab",
+    "pt": "título de Cristo, príncipe dos pastores, que conduz e alimenta as suas ovelhas e por elas deu a vida"
+   },
+   "article": "Buon Pastore"
+  },
+  {
+   "id": "Q209",
+   "head": "*Agnello di Dio* · CCC 608",
+   "labels": {
+    "it": "Agnello di Dio",
+    "en": "Lamb of God",
+    "la": "Agnus Dei",
+    "es": "Cordero de Dios",
+    "fr": "Agneau de Dieu",
+    "de": "Lamm Gottes",
+    "pt": "Cordeiro de Deus"
+   },
+   "descriptions": {
+    "it": "titolo con cui Giovanni Battista indica Gesù, che toglie il peccato del mondo: Servo sofferente e Agnello pasquale",
+    "en": "title by which John the Baptist points out Jesus, who takes away the sin of the world: suffering Servant and Paschal Lamb",
+    "la": "titulus quo Ioannes Baptista Iesum ostendit, qui tollit peccatum mundi: Servus patiens et Agnus paschalis",
+    "es": "título con que Juan Bautista señala a Jesús, que quita el pecado del mundo: Siervo doliente y Cordero pascual",
+    "fr": "titre par lequel Jean-Baptiste désigne Jésus, qui enlève le péché du monde : Serviteur souffrant et Agneau pascal",
+    "de": "Titel, mit dem Johannes der Täufer auf Jesus hinweist, der die Sünde der Welt hinwegnimmt: leidender Knecht und Paschalamm",
+    "pt": "título com que João Batista indica Jesus, que tira o pecado do mundo: Servo sofredor e Cordeiro pascal"
+   },
+   "article": "Agnello di Dio"
+  },
+  {
+   "id": "Q210",
+   "head": "*Servo di YHWH* · CCC 601; CCC 713",
+   "labels": {
+    "it": "Servo del Signore",
+    "en": "Servant of the Lord",
+    "la": "Servus Domini",
+    "es": "Siervo del Señor",
+    "fr": "Serviteur du Seigneur",
+    "de": "Gottesknecht",
+    "pt": "Servo do Senhor"
+   },
+   "descriptions": {
+    "it": "il Servo sofferente dei canti di Isaia, la cui profezia si compie nella morte redentrice di Gesù",
+    "en": "the suffering Servant of Isaiah’s songs, whose prophecy is fulfilled in the redemptive death of Jesus",
+    "la": "Servus patiens canticorum Isaiae, cuius prophetia in morte redemptrice Iesu impletur",
+    "es": "el Siervo doliente de los cantos de Isaías, cuya profecía se cumple en la muerte redentora de Jesús",
+    "fr": "le Serviteur souffrant des chants d’Isaïe, dont la prophétie s’accomplit dans la mort rédemptrice de Jésus",
+    "de": "der leidende Knecht der Lieder Jesajas, dessen Prophetie sich im Erlösungstod Jesu erfüllt",
+    "pt": "o Servo sofredor dos cânticos de Isaías, cuja profecia se cumpre na morte redentora de Jesus"
+   },
+   "article": "Servo di YHWH"
+  },
+  {
+   "id": "Q211",
+   "head": "*Cristo Re* · CCC 786; CCC 440",
+   "labels": {
+    "it": "Cristo Re",
+    "en": "Christ the King",
+    "la": "Christus Rex",
+    "es": "Cristo Rey",
+    "fr": "Christ Roi",
+    "de": "Christkönig",
+    "pt": "Cristo Rei"
+   },
+   "descriptions": {
+    "it": "titolo di Cristo, Re e Signore dell’universo, che regna attirando a sé tutti gli uomini con la sua morte e risurrezione",
+    "en": "title of Christ, King and Lord of the universe, who reigns by drawing all men to himself through his death and Resurrection",
+    "la": "titulus Christi, universorum Regis et Domini, qui regnat omnes ad se trahens per mortem et resurrectionem suam",
+    "es": "título de Cristo, Rey y Señor del universo, que reina atrayendo a sí a todos los hombres por su muerte y resurrección",
+    "fr": "titre du Christ, Roi et Seigneur de l’univers, qui règne en attirant à lui tous les hommes par sa mort et sa résurrection",
+    "de": "Titel Christi, des Königs und Herrn des Alls, der herrscht, indem er durch Tod und Auferstehung alle Menschen an sich zieht",
+    "pt": "título de Cristo, Rei e Senhor do universo, que reina atraindo a si todos os homens pela sua morte e ressurreição"
+   },
+   "article": "Cristo Re"
+  },
+  {
+   "id": "Q212",
+   "head": "*Nome di Gesù* · CCC 432",
+   "labels": {
+    "it": "Nome di Gesù",
+    "en": "Name of Jesus",
+    "la": "Nomen Iesu",
+    "es": "Nombre de Jesús",
+    "fr": "Nom de Jésus",
+    "de": "Name Jesu",
+    "pt": "Nome de Jesus"
+   },
+   "descriptions": {
+    "it": "il nome che significa che il nome stesso di Dio è presente nella persona del Figlio fatto uomo; l’unico che salva",
+    "en": "the name signifying that the very name of God is present in the person of the Son made man; it alone brings salvation",
+    "la": "nomen quod significat ipsum Dei nomen in persona Filii hominis facti adesse; solum salutem affert",
+    "es": "el nombre que significa que el nombre mismo de Dios está presente en la persona del Hijo hecho hombre; el único que salva",
+    "fr": "le nom signifiant que le nom même de Dieu est présent en la personne du Fils fait homme ; lui seul apporte le salut",
+    "de": "der Name, der besagt, dass der Name Gottes selbst in der Person des menschgewordenen Sohnes gegenwärtig ist; er allein bringt Heil",
+    "pt": "o nome que significa que o próprio nome de Deus está presente na pessoa do Filho feito homem; o único que salva"
+   },
+   "article": "Nome di Gesù"
+  },
+  {
+   "id": "Q213",
+   "head": "*Fede (Bibbia)* · editorial",
+   "labels": {
+    "it": "fede nella Bibbia",
+    "en": "faith in the Bible",
+    "la": "fides in Bibliis",
+    "es": "fe en la Biblia",
+    "fr": "foi dans la Bible",
+    "de": "Glaube in der Bibel",
+    "pt": "fé na Bíblia"
+   },
+   "descriptions": {
+    "it": "la fede come è presentata nell’Antico e nel Nuovo Testamento",
+    "en": "faith as presented in the Old and the New Testament",
+    "la": "fides prout in Vetere et Novo Testamento exhibetur",
+    "es": "la fe tal como se presenta en el Antiguo y el Nuevo Testamento",
+    "fr": "la foi telle que la présentent l’Ancien et le Nouveau Testament",
+    "de": "der Glaube, wie ihn das Alte und das Neue Testament darstellen",
+    "pt": "a fé tal como é apresentada no Antigo e no Novo Testamento"
+   },
+   "article": "Fede (Bibbia)"
+  },
+  {
+   "id": "Q214",
+   "head": "*Speranza (Bibbia)* · editorial",
+   "labels": {
+    "it": "speranza nella Bibbia",
+    "en": "hope in the Bible",
+    "la": "spes in Bibliis",
+    "es": "esperanza en la Biblia",
+    "fr": "espérance dans la Bible",
+    "de": "Hoffnung in der Bibel",
+    "pt": "esperança na Bíblia"
+   },
+   "descriptions": {
+    "it": "la speranza come è presentata nell’Antico e nel Nuovo Testamento",
+    "en": "hope as presented in the Old and the New Testament",
+    "la": "spes prout in Vetere et Novo Testamento exhibetur",
+    "es": "la esperanza tal como se presenta en el Antiguo y el Nuevo Testamento",
+    "fr": "l’espérance telle que la présentent l’Ancien et le Nouveau Testament",
+    "de": "die Hoffnung, wie sie das Alte und das Neue Testament darstellen",
+    "pt": "a esperança tal como é apresentada no Antigo e no Novo Testamento"
+   },
+   "article": "Speranza (Bibbia)"
+  },
+  {
+   "id": "Q215",
+   "head": "*Grazia (Bibbia)* · editorial",
+   "labels": {
+    "it": "grazia nella Bibbia",
+    "en": "grace in the Bible",
+    "la": "gratia in Bibliis",
+    "es": "gracia en la Biblia",
+    "fr": "grâce dans la Bible",
+    "de": "Gnade in der Bibel",
+    "pt": "graça na Bíblia"
+   },
+   "descriptions": {
+    "it": "la grazia come è presentata nell’Antico e nel Nuovo Testamento",
+    "en": "grace as presented in the Old and the New Testament",
+    "la": "gratia prout in Vetere et Novo Testamento exhibetur",
+    "es": "la gracia tal como se presenta en el Antiguo y el Nuevo Testamento",
+    "fr": "la grâce telle que la présentent l’Ancien et le Nouveau Testament",
+    "de": "die Gnade, wie sie das Alte und das Neue Testament darstellen",
+    "pt": "a graça tal como é apresentada no Antigo e no Novo Testamento"
+   },
+   "article": "Grazia (Bibbia)"
+  },
+  {
+   "id": "Q216",
+   "head": "*Predestinazione (Bibbia)* · editorial",
+   "labels": {
+    "it": "predestinazione nella Bibbia",
+    "en": "predestination in the Bible",
+    "la": "praedestinatio in Bibliis",
+    "es": "predestinación en la Biblia",
+    "fr": "prédestination dans la Bible",
+    "de": "Prädestination in der Bibel",
+    "pt": "predestinação na Bíblia"
+   },
+   "descriptions": {
+    "it": "la predestinazione come è presentata nella Sacra Scrittura, dove ricorre solo il verbo «predestinare»",
+    "en": "predestination as presented in Sacred Scripture, where only the verb “predestine” occurs",
+    "la": "praedestinatio prout in Sacra Scriptura exhibetur, ubi solum verbum «praedestinare» occurrit",
+    "es": "la predestinación tal como se presenta en la Sagrada Escritura, donde solo aparece el verbo «predestinar»",
+    "fr": "la prédestination telle que la présente l’Écriture sainte, où seul le verbe « prédestiner » apparaît",
+    "de": "die Prädestination, wie sie die Heilige Schrift darstellt, wo nur das Verb „vorherbestimmen“ vorkommt",
+    "pt": "a predestinação tal como é apresentada na Sagrada Escritura, onde só ocorre o verbo «predestinar»"
+   },
+   "article": "Predestinazione (Bibbia)"
+  },
+  {
+   "id": "Q217",
+   "head": "*Giustizia (Bibbia)* · editorial",
+   "labels": {
+    "it": "giustizia nella Bibbia",
+    "en": "justice in the Bible",
+    "la": "iustitia in Bibliis",
+    "es": "justicia en la Biblia",
+    "fr": "justice dans la Bible",
+    "de": "Gerechtigkeit in der Bibel",
+    "pt": "justiça na Bíblia"
+   },
+   "descriptions": {
+    "it": "la giustizia come è presentata nella Bibbia, a partire dal rapporto con Dio",
+    "en": "justice as presented in the Bible, starting from the relationship with God",
+    "la": "iustitia prout in Bibliis exhibetur, a relatione cum Deo",
+    "es": "la justicia tal como se presenta en la Biblia, a partir de la relación con Dios",
+    "fr": "la justice telle que la présente la Bible, à partir de la relation avec Dieu",
+    "de": "die Gerechtigkeit, wie sie die Bibel darstellt, ausgehend von der Beziehung zu Gott",
+    "pt": "a justiça tal como é apresentada na Bíblia, a partir da relação com Deus"
+   },
+   "article": "Giustizia (Bibbia)"
+  },
+  {
+   "id": "Q218",
+   "head": "*Gloria* · CCC 293",
+   "labels": {
+    "it": "gloria di Dio",
+    "en": "glory of God",
+    "la": "gloria Dei",
+    "es": "gloria de Dios",
+    "fr": "gloire de Dieu",
+    "de": "Herrlichkeit Gottes",
+    "pt": "glória de Deus"
+   },
+   "descriptions": {
+    "it": "la gloria per cui il mondo è stato creato: Dio la manifesta e la comunica, non l’accresce",
+    "en": "the glory for which the world was made: God shows it forth and communicates it, he does not increase it",
+    "la": "gloria ad quam mundus conditus est: Deus eam manifestat et communicat, non auget",
+    "es": "la gloria para la que el mundo fue creado: Dios la manifiesta y la comunica, no la aumenta",
+    "fr": "la gloire pour laquelle le monde a été créé : Dieu la manifeste et la communique, il ne l’accroît pas",
+    "de": "die Herrlichkeit, zu der die Welt erschaffen ist: Gott zeigt und teilt sie mit, er mehrt sie nicht",
+    "pt": "a glória para a qual o mundo foi criado: Deus manifesta-a e comunica-a, não a aumenta"
+   },
+   "article": "Gloria"
+  },
+  {
+   "id": "Q219",
+   "head": "*Gloria (Bibbia)* · editorial",
+   "labels": {
+    "it": "gloria nella Bibbia",
+    "en": "glory in the Bible",
+    "la": "gloria in Bibliis",
+    "es": "gloria en la Biblia",
+    "fr": "gloire dans la Bible",
+    "de": "Herrlichkeit in der Bibel",
+    "pt": "glória na Bíblia"
+   },
+   "descriptions": {
+    "it": "la gloria di Dio come è presentata nell’Antico e nel Nuovo Testamento",
+    "en": "the glory of God as presented in the Old and the New Testament",
+    "la": "gloria Dei prout in Vetere et Novo Testamento exhibetur",
+    "es": "la gloria de Dios tal como se presenta en el Antiguo y el Nuevo Testamento",
+    "fr": "la gloire de Dieu telle que la présentent l’Ancien et le Nouveau Testament",
+    "de": "die Herrlichkeit Gottes, wie sie das Alte und das Neue Testament darstellen",
+    "pt": "a glória de Deus tal como é apresentada no Antigo e no Novo Testamento"
+   },
+   "article": "Gloria (Bibbia)"
+  },
+  {
+   "id": "Q220",
+   "head": "*Mistero* · CCC 774; CCC 1066",
+   "labels": {
+    "it": "mistero",
+    "en": "mystery",
+    "la": "mysterium",
+    "es": "misterio",
+    "fr": "mystère",
+    "de": "Mysterium",
+    "pt": "mistério"
+   },
+   "descriptions": {
+    "it": "il disegno di salvezza di Dio, rivelato e compiuto in Cristo, e la sua realtà nascosta",
+    "en": "God’s plan of salvation, revealed and fulfilled in Christ, and its hidden reality",
+    "la": "consilium salutis Dei, in Christo revelatum et adimpletum, eiusque abscondita realitas",
+    "es": "el designio de salvación de Dios, revelado y cumplido en Cristo, y su realidad oculta",
+    "fr": "le dessein de salut de Dieu, révélé et accompli dans le Christ, et sa réalité cachée",
+    "de": "der Heilsplan Gottes, in Christus offenbart und erfüllt, und seine verborgene Wirklichkeit",
+    "pt": "o desígnio de salvação de Deus, revelado e cumprido em Cristo, e a sua realidade escondida"
+   },
+   "article": "Mistero"
+  },
+  {
+   "id": "Q221",
+   "head": "*Mistero (Bibbia)* · editorial",
+   "labels": {
+    "it": "mistero nella Bibbia",
+    "en": "mystery in the Bible",
+    "la": "mysterium in Bibliis",
+    "es": "misterio en la Biblia",
+    "fr": "mystère dans la Bible",
+    "de": "Mysterium in der Bibel",
+    "pt": "mistério na Bíblia"
+   },
+   "descriptions": {
+    "it": "il mistero come è presentato nell’Antico e nel Nuovo Testamento",
+    "en": "mystery as presented in the Old and the New Testament",
+    "la": "mysterium prout in Vetere et Novo Testamento exhibetur",
+    "es": "el misterio tal como se presenta en el Antiguo y el Nuevo Testamento",
+    "fr": "le mystère tel que le présentent l’Ancien et le Nouveau Testament",
+    "de": "das Mysterium, wie es das Alte und das Neue Testament darstellen",
+    "pt": "o mistério tal como é apresentado no Antigo e no Novo Testamento"
+   },
+   "article": "Mistero (Bibbia)"
+  },
+  {
+   "id": "Q222",
+   "head": "*Amore* · CCC 221",
+   "labels": {
+    "it": "amore di Dio",
+    "en": "love of God",
+    "la": "amor Dei",
+    "es": "amor de Dios",
+    "fr": "amour de Dieu",
+    "de": "Liebe Gottes",
+    "pt": "amor de Deus"
+   },
+   "descriptions": {
+    "it": "l’amore che Dio è nel suo stesso essere e con cui ama le creature",
+    "en": "the love that God is in his very being and by which he loves creatures",
+    "la": "amor qui Deus est in ipso suo esse et quo creaturas diligit",
+    "es": "el amor que Dios es en su mismo ser y con el que ama a las criaturas",
+    "fr": "l’amour que Dieu est en son être même et dont il aime les créatures",
+    "de": "die Liebe, die Gott in seinem Sein selbst ist und mit der er die Geschöpfe liebt",
+    "pt": "o amor que Deus é no seu próprio ser e com que ama as criaturas"
+   },
+   "article": "Amore"
+  }
+ ]
+}

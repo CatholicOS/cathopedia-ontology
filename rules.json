@@ -1,0 +1,491 @@
+{
+ "closed_classes": [
+  {
+   "class": "Q6",
+   "name": "divine Person",
+   "members": [
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "complete": true
+  },
+  {
+   "class": "Q81",
+   "name": "sacrament",
+   "members": [
+    "Q54",
+    "Q89",
+    "Q90",
+    "Q91",
+    "Q92",
+    "Q93",
+    "Q94"
+   ],
+   "complete": true
+  },
+  {
+   "class": "Q63",
+   "name": "divine relation",
+   "members": [
+    "Q65",
+    "Q66",
+    "Q67",
+    "Q68"
+   ],
+   "complete": true
+  },
+  {
+   "class": "Q64",
+   "name": "divine notion",
+   "members": [
+    "Q65",
+    "Q66",
+    "Q67",
+    "Q68",
+    "Q69"
+   ],
+   "complete": true
+  },
+  {
+   "class": "Q70",
+   "name": "divine mission",
+   "members": [
+    "Q71",
+    "Q72"
+   ],
+   "complete": true
+  },
+  {
+   "class": "Q111",
+   "name": "theological virtue",
+   "members": [
+    "Q113",
+    "Q114",
+    "Q130"
+   ],
+   "size": 3,
+   "complete": true
+  },
+  {
+   "class": "Q112",
+   "name": "cardinal virtue",
+   "members": [
+    "Q115",
+    "Q133",
+    "Q134",
+    "Q135"
+   ],
+   "size": 4,
+   "complete": true
+  },
+  {
+   "class": "Q137",
+   "name": "commandment of the Decalogue",
+   "members": [
+    "Q138",
+    "Q139",
+    "Q140",
+    "Q141",
+    "Q142",
+    "Q143",
+    "Q144",
+    "Q145",
+    "Q146",
+    "Q147"
+   ],
+   "complete": true,
+   "size": 10
+  },
+  {
+   "class": "Q168",
+   "name": "evangelist",
+   "members": [
+    "Q173",
+    "Q177",
+    "Q185",
+    "Q186"
+   ],
+   "size": 4,
+   "complete": true
+  },
+  {
+   "class": "Q7786",
+   "name": "archangel",
+   "members": [
+    "Q640",
+    "Q641",
+    "Q642"
+   ],
+   "size": 3,
+   "complete": true
+  }
+ ],
+ "only_properties": {
+  "Q109": {
+   "P41": [
+    "Q3"
+   ],
+   "P3": null
+  }
+ },
+ "forbidden": [
+  {
+   "items": [
+    "Q1",
+    "Q109"
+   ],
+   "property": "P1",
+   "why": "God has no class; Jesus Christ is the same Person as Q3"
+  },
+  {
+   "items": [
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "property": "P1",
+   "allowed": [
+    "Q6"
+   ],
+   "why": "a divine Person is never a human person or a creature"
+  },
+  {
+   "items": [
+    "Q33"
+   ],
+   "property": "P1",
+   "not": [
+    "Q32",
+    "Q7",
+    "Q6"
+   ],
+   "why": "the humanity of Christ is not a person"
+  },
+  {
+   "items": [
+    "Q33",
+    "Q109"
+   ],
+   "property": [
+    "P25",
+    "P26",
+    "P27"
+   ],
+   "why": "life events belong to the Person, Q3"
+  },
+  {
+   "items": [
+    "Q1",
+    "Q9"
+   ],
+   "property": [
+    "P9",
+    "P10",
+    "P11"
+   ],
+   "why": "Lateran IV, DB 432: the divine essence neither begets, nor is begotten, nor proceeds"
+  },
+  {
+   "items": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "property": [
+    "P2",
+    "P39"
+   ],
+   "why": "nothing in God is a subclass or a part"
+  },
+  {
+   "items": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q9"
+   ],
+   "property": "P17",
+   "why": "God is not by participation: creatures participate in God, never the reverse (Summa II-II, q. 23, a. 2, ad 1)"
+  },
+  {
+   "items": [
+    "Q246"
+   ],
+   "property": "P24",
+   "not": [
+    "Q9"
+   ],
+   "why": "wrath is never said of God properly, only by metaphor: it is an aspect of his justice, not of the divine nature (Summa I, q. 19, a. 11)"
+  },
+  {
+   "items": [
+    "Q246"
+   ],
+   "property": "P23",
+   "why": "wrath is said of God by metaphor, not by analogy (Summa I, q. 19, a. 11)"
+  },
+  {
+   "items": [
+    "Q252"
+   ],
+   "property": "P39",
+   "not": [
+    "Q227"
+   ],
+   "why": "natural theology is part of philosophy and differs in kind from the theology of sacred doctrine (Summa I, q. 1, a. 1, ad 2)"
+  },
+  {
+   "items": [
+    "Q252"
+   ],
+   "property": "P1",
+   "not": [
+    "Q87"
+   ],
+   "why": "natural theology is a philosophical, not a theological, discipline (Summa I, q. 1, a. 1, ad 2)"
+  },
+  {
+   "items": [
+    "Q227"
+   ],
+   "property": "P52",
+   "why": "sacred doctrine is the higher science: it uses the others as handmaids and is handmaid of none (Summa I, q. 1, a. 5, ad 2)"
+  }
+ ],
+ "property_subjects": {
+  "P5": [
+   "Q2",
+   "Q3",
+   "Q4"
+  ],
+  "P6": [
+   "Q2",
+   "Q3",
+   "Q4"
+  ],
+  "P41": [
+   "Q3",
+   "Q109"
+  ],
+  "P13": [
+   "Q3"
+  ],
+  "P62": [
+   "Q719",
+   "Q720",
+   "Q721"
+  ]
+ },
+ "property_values": {
+  "P5": [
+   "Q1"
+  ],
+  "P6": [
+   "Q1"
+  ],
+  "P41": [
+   "Q3",
+   "Q109"
+  ],
+  "P44": [
+   "Q93"
+  ],
+  "P62": [
+   "Q441",
+   "Q442",
+   "Q161"
+  ]
+ },
+ "exact_values": {
+  "Q2": {
+   "P9": [
+    "Q3"
+   ],
+   "P10": [],
+   "P11": []
+  },
+  "Q3": {
+   "P10": [
+    "Q2"
+   ],
+   "P9": [],
+   "P11": [],
+   "P12": [
+    "Q9",
+    "Q10"
+   ]
+  },
+  "Q4": {
+   "P9": [],
+   "P10": [],
+   "P11": [
+    "Q2",
+    "Q3"
+   ]
+  }
+ },
+ "no_subclass_of": [
+  "Q1",
+  "Q109",
+  "Q111",
+  "Q112",
+  "Q2",
+  "Q3",
+  "Q4",
+  "Q6",
+  "Q63",
+  "Q64",
+  "Q70",
+  "Q81",
+  "Q137",
+  "Q168"
+ ],
+ "closed_parts": [
+  {
+   "whole": "Q136",
+   "name": "Decalogue",
+   "members": [
+    "Q138",
+    "Q139",
+    "Q140",
+    "Q141",
+    "Q142",
+    "Q143",
+    "Q144",
+    "Q145",
+    "Q146",
+    "Q147"
+   ]
+  },
+  {
+   "whole": "Q167",
+   "name": "the Twelve",
+   "members": [
+    "Q170",
+    "Q171",
+    "Q172",
+    "Q173",
+    "Q174",
+    "Q175",
+    "Q176",
+    "Q177",
+    "Q178",
+    "Q179",
+    "Q180",
+    "Q181",
+    "Q182"
+   ]
+  },
+  {
+   "whole": "Q169",
+   "name": "the Four Evangelists",
+   "members": [
+    "Q173",
+    "Q177",
+    "Q185",
+    "Q186"
+   ]
+  }
+ ],
+ "class_requires": [
+  {
+   "classes": [
+    "Q149",
+    "Q150",
+    "Q151"
+   ],
+   "property": "P42"
+  }
+ ],
+ "property_excludes_class": [
+  {
+   "property": "P43",
+   "class": "Q81"
+  }
+ ],
+ "max_subjects": {
+  "P44": 3
+ },
+ "property_requires_class": [
+  {
+   "properties": [
+    "P48",
+    "P49",
+    "P50"
+   ],
+   "classes": [
+    "Q194",
+    "Q195",
+    "Q1093"
+   ]
+  },
+  {
+   "properties": [
+    "P53",
+    "P54"
+   ],
+   "classes": [
+    "Q262"
+   ]
+  },
+  {
+   "properties": [
+    "P63"
+   ],
+   "classes": [
+    "Q514"
+   ]
+  },
+  {
+   "properties": [
+    "P66",
+    "P69",
+    "P70"
+   ],
+   "classes": [
+    "Q1093"
+   ]
+  },
+  {
+   "properties": [
+    "P75"
+   ],
+   "classes": [
+    "Q7570"
+   ]
+  },
+  {
+   "properties": [
+    "P78",
+    "P79",
+    "P80",
+    "P81"
+   ],
+   "classes": [
+    "Q32"
+   ]
+  }
+ ],
+ "property_requires_property": [
+  {
+   "property": "P49",
+   "requires": "P48"
+  }
+ ],
+ "qualifiers": {
+  "P77": {
+   "of": [
+    "P76"
+   ],
+   "values": [
+    "Q7942",
+    "Q7943"
+   ],
+   "exactly_one": true,
+   "why": "citato in: where the eulogy names the person (its text or its footnote)"
+  }
+ }
+}

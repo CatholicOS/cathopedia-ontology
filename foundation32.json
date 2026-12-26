@@ -1,0 +1,1549 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q567",
+   "article": null,
+   "labels": {
+    "it": "decreto sulla celebrazione della beata Vergine Maria Madre della Chiesa",
+    "en": "Decree on the celebration of the Blessed Virgin Mary Mother of the Church",
+    "la": "Decretum de celebratione beatae Mariae Virginis Ecclesiae Matris",
+    "es": "Decreto sobre la celebración de la Bienaventurada Virgen María Madre de la Iglesia",
+    "fr": "Décret sur la célébration de la bienheureuse Vierge Marie Mère de l’Église",
+    "de": "Dekret über die Feier der seligen Jungfrau Maria, Mutter der Kirche",
+    "pt": "Decreto sobre a celebração da Bem-aventurada Virgem Maria Mãe da Igreja"
+   },
+   "descriptions": {
+    "it": "decreto della Congregazione per il Culto Divino che iscrive la memoria di Maria Madre della Chiesa nel Calendario romano generale, 11 febbraio 2018",
+    "en": "decree of the Congregation for Divine Worship inscribing the Memorial of Mary Mother of the Church in the General Roman Calendar, 11 February 2018",
+    "la": "decretum Congregationis de Cultu Divino quo memoria Mariae Ecclesiae Matris in Calendarium Romanum generale inscribitur, 11 februarii 2018",
+    "es": "decreto de la Congregación para el Culto Divino que inscribe la memoria de María Madre de la Iglesia en el Calendario romano general, 11 de febrero de 2018",
+    "fr": "décret de la Congrégation pour le culte divin inscrivant la mémoire de Marie Mère de l’Église au Calendrier romain général, 11 février 2018",
+    "de": "Dekret der Kongregation für den Gottesdienst, das den Gedenktag Maria, Mutter der Kirche, in den Römischen Generalkalender einschreibt, 11. Februar 2018",
+    "pt": "decreto da Congregação para o Culto Divino que inscreve a memória de Maria Mãe da Igreja no Calendário romano geral, 11 de fevereiro de 2018"
+   }
+  },
+  {
+   "id": "Q568",
+   "article": "Sacra Famiglia",
+   "labels": {
+    "it": "Sacra Famiglia",
+    "en": "Holy Family",
+    "la": "Sacra Familia",
+    "es": "Sagrada Familia",
+    "fr": "Sainte Famille",
+    "de": "Heilige Familie",
+    "pt": "Sagrada Família"
+   },
+   "descriptions": {
+    "it": "la famiglia di Nazaret in cui crebbe Gesù, formata da Gesù, Maria e Giuseppe",
+    "en": "the family of Nazareth in which Jesus grew up: Jesus, Mary and Joseph",
+    "la": "familia Nazarena in qua Iesus crevit: Iesus, Maria et Ioseph",
+    "es": "la familia de Nazaret en la que creció Jesús: Jesús, María y José",
+    "fr": "la famille de Nazareth où Jésus a grandi : Jésus, Marie et Joseph",
+    "de": "die Familie von Nazaret, in der Jesus aufwuchs: Jesus, Maria und Josef",
+    "pt": "a família de Nazaré em que Jesus cresceu: Jesus, Maria e José"
+   }
+  },
+  {
+   "id": "Q569",
+   "article": "Visita e adorazione dei Magi",
+   "labels": {
+    "it": "visita e adorazione dei Magi",
+    "en": "visit and adoration of the Magi",
+    "la": "adventus et adoratio Magorum",
+    "es": "visita y adoración de los Magos",
+    "fr": "visite et adoration des mages",
+    "de": "Besuch und Anbetung der Sterndeuter",
+    "pt": "visita e adoração dos Magos"
+   },
+   "descriptions": {
+    "it": "episodio del Vangelo di Matteo (Mt 2,1-12) in cui i Magi venuti dall’Oriente adorano Gesù: primizia delle nazioni che accolgono la salvezza",
+    "en": "the episode of the Gospel of Matthew (Mt 2:1-12) in which the Magi from the East adore Jesus: the first fruits of the nations who welcome salvation",
+    "la": "eventus Evangelii secundum Matthaeum (Mt 2,1-12) quo Magi ab Oriente Iesum adorant: primitiae gentium salutem accipientium",
+    "es": "episodio del Evangelio de Mateo (Mt 2,1-12) en el que los Magos venidos de Oriente adoran a Jesús: primicias de las naciones que acogen la salvación",
+    "fr": "épisode de l’Évangile de Matthieu (Mt 2,1-12) où les mages venus d’Orient adorent Jésus : prémices des nations qui accueillent le salut",
+    "de": "Begebenheit im Matthäusevangelium (Mt 2,1-12), in der die Sterndeuter aus dem Osten Jesus anbeten: Erstlinge der Völker, die das Heil annehmen",
+    "pt": "episódio do Evangelho de Mateus (Mt 2,1-12) em que os Magos vindos do Oriente adoram Jesus: primícias das nações que acolhem a salvação"
+   }
+  },
+  {
+   "id": "Q570",
+   "article": "Sacro Cuore di Cristo",
+   "labels": {
+    "it": "Sacro Cuore di Gesù",
+    "en": "Sacred Heart of Jesus",
+    "la": "Sacratissimum Cor Iesu",
+    "es": "Sagrado Corazón de Jesús",
+    "fr": "Sacré-Cœur de Jésus",
+    "de": "Heiligstes Herz Jesu",
+    "pt": "Sagrado Coração de Jesus"
+   },
+   "descriptions": {
+    "it": "il Cuore di Gesù, trafitto per i nostri peccati e per la nostra salvezza, segno e simbolo dell’amore con cui egli ama il Padre e ogni uomo",
+    "en": "the Heart of Jesus, pierced by our sins and for our salvation, the sign and symbol of the love with which he loves the Father and every human being",
+    "la": "Cor Iesu, peccatis nostris et pro nostra salute transfixum, signum et symbolum amoris quo Patrem et omnes homines diligit",
+    "es": "el Corazón de Jesús, traspasado por nuestros pecados y para nuestra salvación, signo y símbolo del amor con que ama al Padre y a cada hombre",
+    "fr": "le Cœur de Jésus, transpercé par nos péchés et pour notre salut, signe et symbole de l’amour dont il aime le Père et chaque homme",
+    "de": "das Herz Jesu, durchbohrt durch unsere Sünden und zu unserem Heil, Zeichen und Sinnbild der Liebe, mit der er den Vater und jeden Menschen liebt",
+    "pt": "o Coração de Jesus, trespassado pelos nossos pecados e para a nossa salvação, sinal e símbolo do amor com que ama o Pai e cada homem"
+   }
+  },
+  {
+   "id": "Q571",
+   "article": "Settimana Santa",
+   "labels": {
+    "it": "Settimana Santa",
+    "en": "Holy Week",
+    "la": "Hebdomada sancta",
+    "es": "Semana Santa",
+    "fr": "Semaine sainte",
+    "de": "Karwoche",
+    "pt": "Semana Santa"
+   },
+   "descriptions": {
+    "it": "la settimana che inizia con la domenica delle Palme, ordinata alla memoria della Passione di Cristo a partire dal suo ingresso messianico in Gerusalemme",
+    "en": "the week that begins with Palm Sunday, ordered to the commemoration of Christ’s Passion from his Messianic entrance into Jerusalem",
+    "la": "hebdomada quae a dominica in Palmis incipit, ad recolendam Passionem Christi inde ab eius ingressu messianico in Ierusalem ordinata",
+    "es": "la semana que comienza con el domingo de Ramos, ordenada a la memoria de la Pasión de Cristo desde su entrada mesiánica en Jerusalén",
+    "fr": "la semaine qui commence au dimanche des Rameaux, ordonnée à la mémoire de la Passion du Christ depuis son entrée messianique à Jérusalem",
+    "de": "die Woche, die mit dem Palmsonntag beginnt und dem Gedächtnis des Leidens Christi von seinem messianischen Einzug in Jerusalem an dient",
+    "pt": "a semana que começa com o domingo de Ramos, ordenada à memória da Paixão de Cristo desde a sua entrada messiânica em Jerusalém"
+   }
+  },
+  {
+   "id": "Q572",
+   "article": "Ottava di Pasqua",
+   "labels": {
+    "it": "Ottava di Pasqua",
+    "en": "Octave of Easter",
+    "la": "octava Paschae",
+    "es": "Octava de Pascua",
+    "fr": "octave de Pâques",
+    "de": "Osteroktav",
+    "pt": "Oitava da Páscoa"
+   },
+   "descriptions": {
+    "it": "i primi otto giorni del tempo di Pasqua, dalla domenica di Risurrezione alla II domenica di Pasqua, celebrati come solennità del Signore",
+    "en": "the first eight days of Easter Time, from the Sunday of the Resurrection to the Second Sunday of Easter, celebrated as Solemnities of the Lord",
+    "la": "primi octo dies temporis paschalis, a dominica Resurrectionis ad dominicam II Paschae, ut sollemnitates Domini celebrati",
+    "es": "los primeros ocho días del tiempo de Pascua, del domingo de Resurrección al II domingo de Pascua, celebrados como solemnidades del Señor",
+    "fr": "les huit premiers jours du temps pascal, du dimanche de la Résurrection au 2e dimanche de Pâques, célébrés comme solennités du Seigneur",
+    "de": "die ersten acht Tage der Osterzeit, vom Ostersonntag bis zum 2. Sonntag der Osterzeit, als Hochfeste des Herrn gefeiert",
+    "pt": "os primeiros oito dias do tempo pascal, do domingo da Ressurreição ao II domingo da Páscoa, celebrados como solenidades do Senhor"
+   }
+  },
+  {
+   "id": "Q573",
+   "article": null,
+   "labels": {
+    "it": "I domenica di Avvento",
+    "en": "First Sunday of Advent",
+    "la": "Dominica I Adventus",
+    "es": "I domingo de Adviento",
+    "fr": "1er dimanche de l’Avent",
+    "de": "1. Adventssonntag",
+    "pt": "I domingo do Advento"
+   },
+   "descriptions": {
+    "it": "domenica che cade il 30 novembre o nella data più vicina, con cui inizia l’Avvento",
+    "en": "the Sunday falling on or closest to 30 November, with which Advent begins",
+    "la": "dominica quae die 30 novembris vel ei proxima occurrit, qua Adventus incipit",
+    "es": "domingo que cae el 30 de noviembre o en la fecha más cercana, con el que comienza el Adviento",
+    "fr": "dimanche qui tombe le 30 novembre ou au plus près, par lequel commence l’Avent",
+    "de": "Sonntag am oder nächst dem 30. November, mit dem der Advent beginnt",
+    "pt": "domingo que cai a 30 de novembro ou na data mais próxima, com o qual começa o Advento"
+   },
+   "key": "Advent1"
+  },
+  {
+   "id": "Q574",
+   "article": null,
+   "labels": {
+    "it": "II domenica di Avvento",
+    "en": "Second Sunday of Advent",
+    "la": "Dominica II Adventus",
+    "es": "II domingo de Adviento",
+    "fr": "2e dimanche de l’Avent",
+    "de": "2. Adventssonntag",
+    "pt": "II domingo do Advento"
+   },
+   "descriptions": {
+    "it": "domenica del tempo di Avvento",
+    "en": "Sunday of Advent",
+    "la": "dominica temporis Adventus",
+    "es": "domingo del tiempo de Adviento",
+    "fr": "dimanche du temps de l’Avent",
+    "de": "Sonntag im Advent",
+    "pt": "domingo do tempo do Advento"
+   },
+   "key": "Advent2"
+  },
+  {
+   "id": "Q575",
+   "article": null,
+   "labels": {
+    "it": "III domenica di Avvento",
+    "en": "Third Sunday of Advent",
+    "la": "Dominica III Adventus",
+    "es": "III domingo de Adviento",
+    "fr": "3e dimanche de l’Avent",
+    "de": "3. Adventssonntag",
+    "pt": "III domingo do Advento"
+   },
+   "descriptions": {
+    "it": "domenica Gaudete, in cui si può usare il colore rosa",
+    "en": "Gaudete Sunday, on which rose may be used",
+    "la": "dominica Gaudete, qua color rosaceus adhiberi potest",
+    "es": "domingo Gaudete, en el que puede usarse el color rosa",
+    "fr": "dimanche Gaudete, où l’on peut utiliser le rose",
+    "de": "Sonntag Gaudete, an dem Rosa verwendet werden kann",
+    "pt": "domingo Gaudete, em que se pode usar a cor rosa"
+   },
+   "key": "Advent3"
+  },
+  {
+   "id": "Q576",
+   "article": null,
+   "labels": {
+    "it": "IV domenica di Avvento",
+    "en": "Fourth Sunday of Advent",
+    "la": "Dominica IV Adventus",
+    "es": "IV domingo de Adviento",
+    "fr": "4e dimanche de l’Avent",
+    "de": "4. Adventssonntag",
+    "pt": "IV domingo do Advento"
+   },
+   "descriptions": {
+    "it": "ultima domenica di Avvento, nei giorni ordinati più direttamente alla preparazione del Natale",
+    "en": "the last Sunday of Advent, within the days ordered more directly to preparing for the Nativity",
+    "la": "dominica ultima Adventus, intra dies ad Nativitatem praeparandam directius ordinatos",
+    "es": "último domingo de Adviento, en los días ordenados más directamente a preparar la Navidad",
+    "fr": "dernier dimanche de l’Avent, dans les jours ordonnés plus directement à la préparation de Noël",
+    "de": "letzter Adventssonntag, in den Tagen, die unmittelbarer auf Weihnachten vorbereiten",
+    "pt": "último domingo do Advento, nos dias ordenados mais diretamente à preparação do Natal"
+   },
+   "key": "Advent4"
+  },
+  {
+   "id": "Q577",
+   "article": null,
+   "labels": {
+    "it": "II domenica dopo Natale",
+    "en": "Second Sunday after the Nativity",
+    "la": "Dominica II post Nativitatem",
+    "es": "II domingo después de Navidad",
+    "fr": "2e dimanche après Noël",
+    "de": "2. Sonntag nach Weihnachten",
+    "pt": "II domingo depois do Natal"
+   },
+   "descriptions": {
+    "it": "domenica che cade tra il 2 e il 5 gennaio",
+    "en": "the Sunday falling between 2 and 5 January",
+    "la": "dominica quae inter diem 2 et 5 ianuarii occurrit",
+    "es": "domingo que cae entre el 2 y el 5 de enero",
+    "fr": "dimanche qui tombe entre le 2 et le 5 janvier",
+    "de": "Sonntag zwischen dem 2. und 5. Januar",
+    "pt": "domingo que cai entre 2 e 5 de janeiro"
+   },
+   "key": "Christmas2"
+  },
+  {
+   "id": "Q578",
+   "article": null,
+   "labels": {
+    "it": "I domenica di Quaresima",
+    "en": "First Sunday of Lent",
+    "la": "Dominica I Quadragesimae",
+    "es": "I domingo de Cuaresma",
+    "fr": "1er dimanche de Carême",
+    "de": "1. Fastensonntag",
+    "pt": "I domingo da Quaresma"
+   },
+   "descriptions": {
+    "it": "domenica del tempo di Quaresima",
+    "en": "Sunday of Lent",
+    "la": "dominica temporis Quadragesimae",
+    "es": "domingo del tiempo de Cuaresma",
+    "fr": "dimanche du temps du Carême",
+    "de": "Sonntag der Fastenzeit",
+    "pt": "domingo do tempo da Quaresma"
+   },
+   "key": "Lent1"
+  },
+  {
+   "id": "Q579",
+   "article": null,
+   "labels": {
+    "it": "II domenica di Quaresima",
+    "en": "Second Sunday of Lent",
+    "la": "Dominica II Quadragesimae",
+    "es": "II domingo de Cuaresma",
+    "fr": "2e dimanche de Carême",
+    "de": "2. Fastensonntag",
+    "pt": "II domingo da Quaresma"
+   },
+   "descriptions": {
+    "it": "domenica del tempo di Quaresima",
+    "en": "Sunday of Lent",
+    "la": "dominica temporis Quadragesimae",
+    "es": "domingo del tiempo de Cuaresma",
+    "fr": "dimanche du temps du Carême",
+    "de": "Sonntag der Fastenzeit",
+    "pt": "domingo do tempo da Quaresma"
+   },
+   "key": "Lent2"
+  },
+  {
+   "id": "Q580",
+   "article": null,
+   "labels": {
+    "it": "III domenica di Quaresima",
+    "en": "Third Sunday of Lent",
+    "la": "Dominica III Quadragesimae",
+    "es": "III domingo de Cuaresma",
+    "fr": "3e dimanche de Carême",
+    "de": "3. Fastensonntag",
+    "pt": "III domingo da Quaresma"
+   },
+   "descriptions": {
+    "it": "domenica del tempo di Quaresima",
+    "en": "Sunday of Lent",
+    "la": "dominica temporis Quadragesimae",
+    "es": "domingo del tiempo de Cuaresma",
+    "fr": "dimanche du temps du Carême",
+    "de": "Sonntag der Fastenzeit",
+    "pt": "domingo do tempo da Quaresma"
+   },
+   "key": "Lent3"
+  },
+  {
+   "id": "Q581",
+   "article": null,
+   "labels": {
+    "it": "IV domenica di Quaresima",
+    "en": "Fourth Sunday of Lent",
+    "la": "Dominica IV Quadragesimae",
+    "es": "IV domingo de Cuaresma",
+    "fr": "4e dimanche de Carême",
+    "de": "4. Fastensonntag",
+    "pt": "IV domingo da Quaresma"
+   },
+   "descriptions": {
+    "it": "domenica Laetare, in cui si può usare il colore rosa",
+    "en": "Laetare Sunday, on which rose may be used",
+    "la": "dominica Laetare, qua color rosaceus adhiberi potest",
+    "es": "domingo Laetare, en el que puede usarse el color rosa",
+    "fr": "dimanche Laetare, où l’on peut utiliser le rose",
+    "de": "Sonntag Laetare, an dem Rosa verwendet werden kann",
+    "pt": "domingo Laetare, em que se pode usar a cor rosa"
+   },
+   "key": "Lent4"
+  },
+  {
+   "id": "Q582",
+   "article": null,
+   "labels": {
+    "it": "V domenica di Quaresima",
+    "en": "Fifth Sunday of Lent",
+    "la": "Dominica V Quadragesimae",
+    "es": "V domingo de Cuaresma",
+    "fr": "5e dimanche de Carême",
+    "de": "5. Fastensonntag",
+    "pt": "V domingo da Quaresma"
+   },
+   "descriptions": {
+    "it": "domenica del tempo di Quaresima",
+    "en": "Sunday of Lent",
+    "la": "dominica temporis Quadragesimae",
+    "es": "domingo del tiempo de Cuaresma",
+    "fr": "dimanche du temps du Carême",
+    "de": "Sonntag der Fastenzeit",
+    "pt": "domingo do tempo da Quaresma"
+   },
+   "key": "Lent5"
+  },
+  {
+   "id": "Q583",
+   "article": null,
+   "labels": {
+    "it": "lunedì della Settimana Santa",
+    "en": "Monday of Holy Week",
+    "la": "Feria II Hebdomadae sanctae",
+    "es": "Lunes Santo",
+    "fr": "Lundi saint",
+    "de": "Montag der Karwoche",
+    "pt": "Segunda-feira Santa"
+   },
+   "descriptions": {
+    "it": "giorno feriale della Settimana Santa, che ha la precedenza su ogni altra celebrazione",
+    "en": "a weekday of Holy Week, which takes precedence over all other celebrations",
+    "la": "feria Hebdomadae sanctae, quae omnibus aliis celebrationibus praecedit",
+    "es": "día feria de la Semana Santa, que tiene precedencia sobre cualquier otra celebración",
+    "fr": "jour de semaine de la Semaine sainte, qui a la préséance sur toute autre célébration",
+    "de": "Wochentag der Karwoche, der allen anderen Feiern vorgeht",
+    "pt": "dia feriado da Semana Santa, que tem precedência sobre qualquer outra celebração"
+   },
+   "key": "MonHolyWeek"
+  },
+  {
+   "id": "Q584",
+   "article": null,
+   "labels": {
+    "it": "martedì della Settimana Santa",
+    "en": "Tuesday of Holy Week",
+    "la": "Feria III Hebdomadae sanctae",
+    "es": "Martes Santo",
+    "fr": "Mardi saint",
+    "de": "Dienstag der Karwoche",
+    "pt": "Terça-feira Santa"
+   },
+   "descriptions": {
+    "it": "giorno feriale della Settimana Santa, che ha la precedenza su ogni altra celebrazione",
+    "en": "a weekday of Holy Week, which takes precedence over all other celebrations",
+    "la": "feria Hebdomadae sanctae, quae omnibus aliis celebrationibus praecedit",
+    "es": "día feria de la Semana Santa, que tiene precedencia sobre cualquier otra celebración",
+    "fr": "jour de semaine de la Semaine sainte, qui a la préséance sur toute autre célébration",
+    "de": "Wochentag der Karwoche, der allen anderen Feiern vorgeht",
+    "pt": "dia feriado da Semana Santa, que tem precedência sobre qualquer outra celebração"
+   },
+   "key": "TueHolyWeek"
+  },
+  {
+   "id": "Q585",
+   "article": null,
+   "labels": {
+    "it": "mercoledì della Settimana Santa",
+    "en": "Wednesday of Holy Week",
+    "la": "Feria IV Hebdomadae sanctae",
+    "es": "Miércoles Santo",
+    "fr": "Mercredi saint",
+    "de": "Mittwoch der Karwoche",
+    "pt": "Quarta-feira Santa"
+   },
+   "descriptions": {
+    "it": "giorno feriale della Settimana Santa, che ha la precedenza su ogni altra celebrazione",
+    "en": "a weekday of Holy Week, which takes precedence over all other celebrations",
+    "la": "feria Hebdomadae sanctae, quae omnibus aliis celebrationibus praecedit",
+    "es": "día feria de la Semana Santa, que tiene precedencia sobre cualquier otra celebración",
+    "fr": "jour de semaine de la Semaine sainte, qui a la préséance sur toute autre célébration",
+    "de": "Wochentag der Karwoche, der allen anderen Feiern vorgeht",
+    "pt": "dia feriado da Semana Santa, que tem precedência sobre qualquer outra celebração"
+   },
+   "key": "WedHolyWeek"
+  },
+  {
+   "id": "Q586",
+   "article": "Messa Crismale",
+   "labels": {
+    "it": "Messa crismale",
+    "en": "Chrism Mass",
+    "la": "Missa chrismatis",
+    "es": "Misa crismal",
+    "fr": "Messe chrismale",
+    "de": "Chrisammesse",
+    "pt": "Missa crismal"
+   },
+   "descriptions": {
+    "it": "Messa che il vescovo concelebra con il suo presbiterio il mattino del Giovedì santo, in cui benedice gli oli santi e consacra il crisma",
+    "en": "the Mass the bishop concelebrates with his presbyterate on the morning of Holy Thursday, in which he blesses the holy oils and consecrates the chrism",
+    "la": "Missa quam Episcopus cum suo presbyterio feria V Hebdomadae sanctae mane concelebrat, in qua olea sancta benedicit et chrisma conficit",
+    "es": "Misa que el obispo concelebra con su presbiterio la mañana del Jueves Santo, en la que bendice los santos óleos y consagra el crisma",
+    "fr": "messe que l’évêque concélèbre avec son presbyterium le matin du Jeudi saint, où il bénit les saintes huiles et consacre le saint chrême",
+    "de": "Messe, die der Bischof am Morgen des Gründonnerstags mit seinem Presbyterium feiert und in der er die heiligen Öle weiht und den Chrisam konsekriert",
+    "pt": "Missa que o bispo concelebra com o seu presbitério na manhã de Quinta-feira Santa, em que benze os santos óleos e consagra o crisma"
+   },
+   "key": "HolyThursChrism"
+  },
+  {
+   "id": "Q587",
+   "article": "Lunedì dell'Angelo",
+   "labels": {
+    "it": "lunedì dell’Ottava di Pasqua",
+    "en": "Monday within the Octave of Easter",
+    "la": "Feria II infra octavam Paschae",
+    "es": "Lunes de la Octava de Pascua",
+    "fr": "Lundi dans l’octave de Pâques",
+    "de": "Montag der Osteroktav",
+    "pt": "Segunda-feira da Oitava da Páscoa"
+   },
+   "descriptions": {
+    "it": "giorno dell’Ottava di Pasqua, celebrato come solennità del Signore",
+    "en": "a day within the Octave of Easter, celebrated as a Solemnity of the Lord",
+    "la": "dies infra octavam Paschae, ut sollemnitas Domini celebratus",
+    "es": "día de la Octava de Pascua, celebrado como solemnidad del Señor",
+    "fr": "jour dans l’octave de Pâques, célébré comme solennité du Seigneur",
+    "de": "Tag der Osteroktav, als Hochfest des Herrn gefeiert",
+    "pt": "dia da Oitava da Páscoa, celebrado como solenidade do Senhor"
+   },
+   "key": "MonOctaveEaster"
+  },
+  {
+   "id": "Q588",
+   "article": null,
+   "labels": {
+    "it": "martedì dell’Ottava di Pasqua",
+    "en": "Tuesday within the Octave of Easter",
+    "la": "Feria III infra octavam Paschae",
+    "es": "Martes de la Octava de Pascua",
+    "fr": "Mardi dans l’octave de Pâques",
+    "de": "Dienstag der Osteroktav",
+    "pt": "Terça-feira da Oitava da Páscoa"
+   },
+   "descriptions": {
+    "it": "giorno dell’Ottava di Pasqua, celebrato come solennità del Signore",
+    "en": "a day within the Octave of Easter, celebrated as a Solemnity of the Lord",
+    "la": "dies infra octavam Paschae, ut sollemnitas Domini celebratus",
+    "es": "día de la Octava de Pascua, celebrado como solemnidad del Señor",
+    "fr": "jour dans l’octave de Pâques, célébré comme solennité du Seigneur",
+    "de": "Tag der Osteroktav, als Hochfest des Herrn gefeiert",
+    "pt": "dia da Oitava da Páscoa, celebrado como solenidade do Senhor"
+   },
+   "key": "TueOctaveEaster"
+  },
+  {
+   "id": "Q589",
+   "article": null,
+   "labels": {
+    "it": "mercoledì dell’Ottava di Pasqua",
+    "en": "Wednesday within the Octave of Easter",
+    "la": "Feria IV infra octavam Paschae",
+    "es": "Miércoles de la Octava de Pascua",
+    "fr": "Mercredi dans l’octave de Pâques",
+    "de": "Mittwoch der Osteroktav",
+    "pt": "Quarta-feira da Oitava da Páscoa"
+   },
+   "descriptions": {
+    "it": "giorno dell’Ottava di Pasqua, celebrato come solennità del Signore",
+    "en": "a day within the Octave of Easter, celebrated as a Solemnity of the Lord",
+    "la": "dies infra octavam Paschae, ut sollemnitas Domini celebratus",
+    "es": "día de la Octava de Pascua, celebrado como solemnidad del Señor",
+    "fr": "jour dans l’octave de Pâques, célébré comme solennité du Seigneur",
+    "de": "Tag der Osteroktav, als Hochfest des Herrn gefeiert",
+    "pt": "dia da Oitava da Páscoa, celebrado como solenidade do Senhor"
+   },
+   "key": "WedOctaveEaster"
+  },
+  {
+   "id": "Q590",
+   "article": null,
+   "labels": {
+    "it": "giovedì dell’Ottava di Pasqua",
+    "en": "Thursday within the Octave of Easter",
+    "la": "Feria V infra octavam Paschae",
+    "es": "Jueves de la Octava de Pascua",
+    "fr": "Jeudi dans l’octave de Pâques",
+    "de": "Donnerstag der Osteroktav",
+    "pt": "Quinta-feira da Oitava da Páscoa"
+   },
+   "descriptions": {
+    "it": "giorno dell’Ottava di Pasqua, celebrato come solennità del Signore",
+    "en": "a day within the Octave of Easter, celebrated as a Solemnity of the Lord",
+    "la": "dies infra octavam Paschae, ut sollemnitas Domini celebratus",
+    "es": "día de la Octava de Pascua, celebrado como solemnidad del Señor",
+    "fr": "jour dans l’octave de Pâques, célébré comme solennité du Seigneur",
+    "de": "Tag der Osteroktav, als Hochfest des Herrn gefeiert",
+    "pt": "dia da Oitava da Páscoa, celebrado como solenidade do Senhor"
+   },
+   "key": "ThuOctaveEaster"
+  },
+  {
+   "id": "Q591",
+   "article": null,
+   "labels": {
+    "it": "venerdì dell’Ottava di Pasqua",
+    "en": "Friday within the Octave of Easter",
+    "la": "Feria VI infra octavam Paschae",
+    "es": "Viernes de la Octava de Pascua",
+    "fr": "Vendredi dans l’octave de Pâques",
+    "de": "Freitag der Osteroktav",
+    "pt": "Sexta-feira da Oitava da Páscoa"
+   },
+   "descriptions": {
+    "it": "giorno dell’Ottava di Pasqua, celebrato come solennità del Signore",
+    "en": "a day within the Octave of Easter, celebrated as a Solemnity of the Lord",
+    "la": "dies infra octavam Paschae, ut sollemnitas Domini celebratus",
+    "es": "día de la Octava de Pascua, celebrado como solemnidad del Señor",
+    "fr": "jour dans l’octave de Pâques, célébré comme solennité du Seigneur",
+    "de": "Tag der Osteroktav, als Hochfest des Herrn gefeiert",
+    "pt": "dia da Oitava da Páscoa, celebrado como solenidade do Senhor"
+   },
+   "key": "FriOctaveEaster"
+  },
+  {
+   "id": "Q592",
+   "article": null,
+   "labels": {
+    "it": "sabato dell’Ottava di Pasqua",
+    "en": "Saturday within the Octave of Easter",
+    "la": "Sabbato infra octavam Paschae",
+    "es": "Sábado de la Octava de Pascua",
+    "fr": "Samedi dans l’octave de Pâques",
+    "de": "Samstag der Osteroktav",
+    "pt": "Sábado da Oitava da Páscoa"
+   },
+   "descriptions": {
+    "it": "giorno dell’Ottava di Pasqua, celebrato come solennità del Signore",
+    "en": "a day within the Octave of Easter, celebrated as a Solemnity of the Lord",
+    "la": "dies infra octavam Paschae, ut sollemnitas Domini celebratus",
+    "es": "día de la Octava de Pascua, celebrado como solemnidad del Señor",
+    "fr": "jour dans l’octave de Pâques, célébré comme solennité du Seigneur",
+    "de": "Tag der Osteroktav, als Hochfest des Herrn gefeiert",
+    "pt": "dia da Oitava da Páscoa, celebrado como solenidade do Senhor"
+   },
+   "key": "SatOctaveEaster"
+  },
+  {
+   "id": "Q593",
+   "article": "Domenica in Albis",
+   "labels": {
+    "it": "II domenica di Pasqua",
+    "en": "Second Sunday of Easter",
+    "la": "Dominica II Paschae",
+    "es": "II domingo de Pascua",
+    "fr": "2e dimanche de Pâques",
+    "de": "2. Sonntag der Osterzeit",
+    "pt": "II domingo da Páscoa"
+   },
+   "descriptions": {
+    "it": "domenica che conclude l’Ottava di Pasqua",
+    "en": "the Sunday that concludes the Octave of Easter",
+    "la": "dominica qua octava Paschae concluditur",
+    "es": "domingo que concluye la Octava de Pascua",
+    "fr": "dimanche qui conclut l’octave de Pâques",
+    "de": "Sonntag, der die Osteroktav abschließt",
+    "pt": "domingo que conclui a Oitava da Páscoa"
+   },
+   "key": "Easter2"
+  },
+  {
+   "id": "Q594",
+   "article": null,
+   "labels": {
+    "it": "III domenica di Pasqua",
+    "en": "Third Sunday of Easter",
+    "la": "Dominica III Paschae",
+    "es": "III domingo de Pascua",
+    "fr": "3e dimanche de Pâques",
+    "de": "3. Sonntag der Osterzeit",
+    "pt": "III domingo da Páscoa"
+   },
+   "descriptions": {
+    "it": "domenica del tempo di Pasqua",
+    "en": "Sunday of Easter",
+    "la": "dominica temporis paschalis",
+    "es": "domingo del tiempo de Pascua",
+    "fr": "dimanche du temps pascal",
+    "de": "Sonntag der Osterzeit",
+    "pt": "domingo do tempo pascal"
+   },
+   "key": "Easter3"
+  },
+  {
+   "id": "Q595",
+   "article": null,
+   "labels": {
+    "it": "IV domenica di Pasqua",
+    "en": "Fourth Sunday of Easter",
+    "la": "Dominica IV Paschae",
+    "es": "IV domingo de Pascua",
+    "fr": "4e dimanche de Pâques",
+    "de": "4. Sonntag der Osterzeit",
+    "pt": "IV domingo da Páscoa"
+   },
+   "descriptions": {
+    "it": "domenica del tempo di Pasqua",
+    "en": "Sunday of Easter",
+    "la": "dominica temporis paschalis",
+    "es": "domingo del tiempo de Pascua",
+    "fr": "dimanche du temps pascal",
+    "de": "Sonntag der Osterzeit",
+    "pt": "domingo do tempo pascal"
+   },
+   "key": "Easter4"
+  },
+  {
+   "id": "Q596",
+   "article": null,
+   "labels": {
+    "it": "V domenica di Pasqua",
+    "en": "Fifth Sunday of Easter",
+    "la": "Dominica V Paschae",
+    "es": "V domingo de Pascua",
+    "fr": "5e dimanche de Pâques",
+    "de": "5. Sonntag der Osterzeit",
+    "pt": "V domingo da Páscoa"
+   },
+   "descriptions": {
+    "it": "domenica del tempo di Pasqua",
+    "en": "Sunday of Easter",
+    "la": "dominica temporis paschalis",
+    "es": "domingo del tiempo de Pascua",
+    "fr": "dimanche du temps pascal",
+    "de": "Sonntag der Osterzeit",
+    "pt": "domingo do tempo pascal"
+   },
+   "key": "Easter5"
+  },
+  {
+   "id": "Q597",
+   "article": null,
+   "labels": {
+    "it": "VI domenica di Pasqua",
+    "en": "Sixth Sunday of Easter",
+    "la": "Dominica VI Paschae",
+    "es": "VI domingo de Pascua",
+    "fr": "6e dimanche de Pâques",
+    "de": "6. Sonntag der Osterzeit",
+    "pt": "VI domingo da Páscoa"
+   },
+   "descriptions": {
+    "it": "domenica del tempo di Pasqua",
+    "en": "Sunday of Easter",
+    "la": "dominica temporis paschalis",
+    "es": "domingo del tiempo de Pascua",
+    "fr": "dimanche du temps pascal",
+    "de": "Sonntag der Osterzeit",
+    "pt": "domingo do tempo pascal"
+   },
+   "key": "Easter6"
+  },
+  {
+   "id": "Q598",
+   "article": null,
+   "labels": {
+    "it": "VII domenica di Pasqua",
+    "en": "Seventh Sunday of Easter",
+    "la": "Dominica VII Paschae",
+    "es": "VII domingo de Pascua",
+    "fr": "7e dimanche de Pâques",
+    "de": "7. Sonntag der Osterzeit",
+    "pt": "VII domingo da Páscoa"
+   },
+   "descriptions": {
+    "it": "ultima domenica prima di Pentecoste; dove l’Ascensione non è di precetto, vi si celebra l’Ascensione del Signore",
+    "en": "the last Sunday before Pentecost; where the Ascension is not a holyday of obligation, the Ascension of the Lord is celebrated on it",
+    "la": "ultima dominica ante Pentecosten; ubi Ascensio de praecepto non est, in ea Ascensio Domini celebratur",
+    "es": "último domingo antes de Pentecostés; donde la Ascensión no es de precepto, se celebra en él la Ascensión del Señor",
+    "fr": "dernier dimanche avant la Pentecôte ; là où l’Ascension n’est pas de précepte, on y célèbre l’Ascension du Seigneur",
+    "de": "letzter Sonntag vor Pfingsten; wo Christi Himmelfahrt kein gebotener Feiertag ist, wird an ihm die Himmelfahrt gefeiert",
+    "pt": "último domingo antes do Pentecostes; onde a Ascensão não é de preceito, celebra-se nele a Ascensão do Senhor"
+   },
+   "key": "Easter7"
+  },
+  {
+   "id": "Q599",
+   "article": null,
+   "labels": {
+    "it": "II domenica del tempo ordinario",
+    "en": "Second Sunday in Ordinary Time",
+    "la": "Dominica II per annum",
+    "es": "II domingo del tiempo ordinario",
+    "fr": "2e dimanche du temps ordinaire",
+    "de": "2. Sonntag im Jahreskreis",
+    "pt": "II domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday2"
+  },
+  {
+   "id": "Q600",
+   "article": null,
+   "labels": {
+    "it": "III domenica del tempo ordinario",
+    "en": "Third Sunday in Ordinary Time",
+    "la": "Dominica III per annum",
+    "es": "III domingo del tiempo ordinario",
+    "fr": "3e dimanche du temps ordinaire",
+    "de": "3. Sonntag im Jahreskreis",
+    "pt": "III domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday3"
+  },
+  {
+   "id": "Q601",
+   "article": null,
+   "labels": {
+    "it": "IV domenica del tempo ordinario",
+    "en": "Fourth Sunday in Ordinary Time",
+    "la": "Dominica IV per annum",
+    "es": "IV domingo del tiempo ordinario",
+    "fr": "4e dimanche du temps ordinaire",
+    "de": "4. Sonntag im Jahreskreis",
+    "pt": "IV domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday4"
+  },
+  {
+   "id": "Q602",
+   "article": null,
+   "labels": {
+    "it": "V domenica del tempo ordinario",
+    "en": "Fifth Sunday in Ordinary Time",
+    "la": "Dominica V per annum",
+    "es": "V domingo del tiempo ordinario",
+    "fr": "5e dimanche du temps ordinaire",
+    "de": "5. Sonntag im Jahreskreis",
+    "pt": "V domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday5"
+  },
+  {
+   "id": "Q603",
+   "article": null,
+   "labels": {
+    "it": "VI domenica del tempo ordinario",
+    "en": "Sixth Sunday in Ordinary Time",
+    "la": "Dominica VI per annum",
+    "es": "VI domingo del tiempo ordinario",
+    "fr": "6e dimanche du temps ordinaire",
+    "de": "6. Sonntag im Jahreskreis",
+    "pt": "VI domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday6"
+  },
+  {
+   "id": "Q604",
+   "article": null,
+   "labels": {
+    "it": "VII domenica del tempo ordinario",
+    "en": "Seventh Sunday in Ordinary Time",
+    "la": "Dominica VII per annum",
+    "es": "VII domingo del tiempo ordinario",
+    "fr": "7e dimanche du temps ordinaire",
+    "de": "7. Sonntag im Jahreskreis",
+    "pt": "VII domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday7"
+  },
+  {
+   "id": "Q605",
+   "article": null,
+   "labels": {
+    "it": "VIII domenica del tempo ordinario",
+    "en": "Eighth Sunday in Ordinary Time",
+    "la": "Dominica VIII per annum",
+    "es": "VIII domingo del tiempo ordinario",
+    "fr": "8e dimanche du temps ordinaire",
+    "de": "8. Sonntag im Jahreskreis",
+    "pt": "VIII domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday8"
+  },
+  {
+   "id": "Q606",
+   "article": null,
+   "labels": {
+    "it": "IX domenica del tempo ordinario",
+    "en": "Ninth Sunday in Ordinary Time",
+    "la": "Dominica IX per annum",
+    "es": "IX domingo del tiempo ordinario",
+    "fr": "9e dimanche du temps ordinaire",
+    "de": "9. Sonntag im Jahreskreis",
+    "pt": "IX domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday9"
+  },
+  {
+   "id": "Q607",
+   "article": null,
+   "labels": {
+    "it": "X domenica del tempo ordinario",
+    "en": "Tenth Sunday in Ordinary Time",
+    "la": "Dominica X per annum",
+    "es": "X domingo del tiempo ordinario",
+    "fr": "10e dimanche du temps ordinaire",
+    "de": "10. Sonntag im Jahreskreis",
+    "pt": "X domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday10"
+  },
+  {
+   "id": "Q608",
+   "article": null,
+   "labels": {
+    "it": "XI domenica del tempo ordinario",
+    "en": "Eleventh Sunday in Ordinary Time",
+    "la": "Dominica XI per annum",
+    "es": "XI domingo del tiempo ordinario",
+    "fr": "11e dimanche du temps ordinaire",
+    "de": "11. Sonntag im Jahreskreis",
+    "pt": "XI domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday11"
+  },
+  {
+   "id": "Q609",
+   "article": null,
+   "labels": {
+    "it": "XII domenica del tempo ordinario",
+    "en": "Twelfth Sunday in Ordinary Time",
+    "la": "Dominica XII per annum",
+    "es": "XII domingo del tiempo ordinario",
+    "fr": "12e dimanche du temps ordinaire",
+    "de": "12. Sonntag im Jahreskreis",
+    "pt": "XII domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday12"
+  },
+  {
+   "id": "Q610",
+   "article": null,
+   "labels": {
+    "it": "XIII domenica del tempo ordinario",
+    "en": "Thirteenth Sunday in Ordinary Time",
+    "la": "Dominica XIII per annum",
+    "es": "XIII domingo del tiempo ordinario",
+    "fr": "13e dimanche du temps ordinaire",
+    "de": "13. Sonntag im Jahreskreis",
+    "pt": "XIII domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday13"
+  },
+  {
+   "id": "Q611",
+   "article": null,
+   "labels": {
+    "it": "XIV domenica del tempo ordinario",
+    "en": "Fourteenth Sunday in Ordinary Time",
+    "la": "Dominica XIV per annum",
+    "es": "XIV domingo del tiempo ordinario",
+    "fr": "14e dimanche du temps ordinaire",
+    "de": "14. Sonntag im Jahreskreis",
+    "pt": "XIV domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday14"
+  },
+  {
+   "id": "Q612",
+   "article": null,
+   "labels": {
+    "it": "XV domenica del tempo ordinario",
+    "en": "Fifteenth Sunday in Ordinary Time",
+    "la": "Dominica XV per annum",
+    "es": "XV domingo del tiempo ordinario",
+    "fr": "15e dimanche du temps ordinaire",
+    "de": "15. Sonntag im Jahreskreis",
+    "pt": "XV domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday15"
+  },
+  {
+   "id": "Q613",
+   "article": null,
+   "labels": {
+    "it": "XVI domenica del tempo ordinario",
+    "en": "Sixteenth Sunday in Ordinary Time",
+    "la": "Dominica XVI per annum",
+    "es": "XVI domingo del tiempo ordinario",
+    "fr": "16e dimanche du temps ordinaire",
+    "de": "16. Sonntag im Jahreskreis",
+    "pt": "XVI domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday16"
+  },
+  {
+   "id": "Q614",
+   "article": null,
+   "labels": {
+    "it": "XVII domenica del tempo ordinario",
+    "en": "Seventeenth Sunday in Ordinary Time",
+    "la": "Dominica XVII per annum",
+    "es": "XVII domingo del tiempo ordinario",
+    "fr": "17e dimanche du temps ordinaire",
+    "de": "17. Sonntag im Jahreskreis",
+    "pt": "XVII domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday17"
+  },
+  {
+   "id": "Q615",
+   "article": null,
+   "labels": {
+    "it": "XVIII domenica del tempo ordinario",
+    "en": "Eighteenth Sunday in Ordinary Time",
+    "la": "Dominica XVIII per annum",
+    "es": "XVIII domingo del tiempo ordinario",
+    "fr": "18e dimanche du temps ordinaire",
+    "de": "18. Sonntag im Jahreskreis",
+    "pt": "XVIII domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday18"
+  },
+  {
+   "id": "Q616",
+   "article": null,
+   "labels": {
+    "it": "XIX domenica del tempo ordinario",
+    "en": "Nineteenth Sunday in Ordinary Time",
+    "la": "Dominica XIX per annum",
+    "es": "XIX domingo del tiempo ordinario",
+    "fr": "19e dimanche du temps ordinaire",
+    "de": "19. Sonntag im Jahreskreis",
+    "pt": "XIX domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday19"
+  },
+  {
+   "id": "Q617",
+   "article": null,
+   "labels": {
+    "it": "XX domenica del tempo ordinario",
+    "en": "Twentieth Sunday in Ordinary Time",
+    "la": "Dominica XX per annum",
+    "es": "XX domingo del tiempo ordinario",
+    "fr": "20e dimanche du temps ordinaire",
+    "de": "20. Sonntag im Jahreskreis",
+    "pt": "XX domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday20"
+  },
+  {
+   "id": "Q618",
+   "article": null,
+   "labels": {
+    "it": "XXI domenica del tempo ordinario",
+    "en": "Twenty-first Sunday in Ordinary Time",
+    "la": "Dominica XXI per annum",
+    "es": "XXI domingo del tiempo ordinario",
+    "fr": "21e dimanche du temps ordinaire",
+    "de": "21. Sonntag im Jahreskreis",
+    "pt": "XXI domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday21"
+  },
+  {
+   "id": "Q619",
+   "article": null,
+   "labels": {
+    "it": "XXII domenica del tempo ordinario",
+    "en": "Twenty-second Sunday in Ordinary Time",
+    "la": "Dominica XXII per annum",
+    "es": "XXII domingo del tiempo ordinario",
+    "fr": "22e dimanche du temps ordinaire",
+    "de": "22. Sonntag im Jahreskreis",
+    "pt": "XXII domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday22"
+  },
+  {
+   "id": "Q620",
+   "article": null,
+   "labels": {
+    "it": "XXIII domenica del tempo ordinario",
+    "en": "Twenty-third Sunday in Ordinary Time",
+    "la": "Dominica XXIII per annum",
+    "es": "XXIII domingo del tiempo ordinario",
+    "fr": "23e dimanche du temps ordinaire",
+    "de": "23. Sonntag im Jahreskreis",
+    "pt": "XXIII domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday23"
+  },
+  {
+   "id": "Q621",
+   "article": null,
+   "labels": {
+    "it": "XXIV domenica del tempo ordinario",
+    "en": "Twenty-fourth Sunday in Ordinary Time",
+    "la": "Dominica XXIV per annum",
+    "es": "XXIV domingo del tiempo ordinario",
+    "fr": "24e dimanche du temps ordinaire",
+    "de": "24. Sonntag im Jahreskreis",
+    "pt": "XXIV domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday24"
+  },
+  {
+   "id": "Q622",
+   "article": null,
+   "labels": {
+    "it": "XXV domenica del tempo ordinario",
+    "en": "Twenty-fifth Sunday in Ordinary Time",
+    "la": "Dominica XXV per annum",
+    "es": "XXV domingo del tiempo ordinario",
+    "fr": "25e dimanche du temps ordinaire",
+    "de": "25. Sonntag im Jahreskreis",
+    "pt": "XXV domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday25"
+  },
+  {
+   "id": "Q623",
+   "article": null,
+   "labels": {
+    "it": "XXVI domenica del tempo ordinario",
+    "en": "Twenty-sixth Sunday in Ordinary Time",
+    "la": "Dominica XXVI per annum",
+    "es": "XXVI domingo del tiempo ordinario",
+    "fr": "26e dimanche du temps ordinaire",
+    "de": "26. Sonntag im Jahreskreis",
+    "pt": "XXVI domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday26"
+  },
+  {
+   "id": "Q624",
+   "article": null,
+   "labels": {
+    "it": "XXVII domenica del tempo ordinario",
+    "en": "Twenty-seventh Sunday in Ordinary Time",
+    "la": "Dominica XXVII per annum",
+    "es": "XXVII domingo del tiempo ordinario",
+    "fr": "27e dimanche du temps ordinaire",
+    "de": "27. Sonntag im Jahreskreis",
+    "pt": "XXVII domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday27"
+  },
+  {
+   "id": "Q625",
+   "article": null,
+   "labels": {
+    "it": "XXVIII domenica del tempo ordinario",
+    "en": "Twenty-eighth Sunday in Ordinary Time",
+    "la": "Dominica XXVIII per annum",
+    "es": "XXVIII domingo del tiempo ordinario",
+    "fr": "28e dimanche du temps ordinaire",
+    "de": "28. Sonntag im Jahreskreis",
+    "pt": "XXVIII domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday28"
+  },
+  {
+   "id": "Q626",
+   "article": null,
+   "labels": {
+    "it": "XXIX domenica del tempo ordinario",
+    "en": "Twenty-ninth Sunday in Ordinary Time",
+    "la": "Dominica XXIX per annum",
+    "es": "XXIX domingo del tiempo ordinario",
+    "fr": "29e dimanche du temps ordinaire",
+    "de": "29. Sonntag im Jahreskreis",
+    "pt": "XXIX domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday29"
+  },
+  {
+   "id": "Q627",
+   "article": null,
+   "labels": {
+    "it": "XXX domenica del tempo ordinario",
+    "en": "Thirtieth Sunday in Ordinary Time",
+    "la": "Dominica XXX per annum",
+    "es": "XXX domingo del tiempo ordinario",
+    "fr": "30e dimanche du temps ordinaire",
+    "de": "30. Sonntag im Jahreskreis",
+    "pt": "XXX domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday30"
+  },
+  {
+   "id": "Q628",
+   "article": null,
+   "labels": {
+    "it": "XXXI domenica del tempo ordinario",
+    "en": "Thirty-first Sunday in Ordinary Time",
+    "la": "Dominica XXXI per annum",
+    "es": "XXXI domingo del tiempo ordinario",
+    "fr": "31e dimanche du temps ordinaire",
+    "de": "31. Sonntag im Jahreskreis",
+    "pt": "XXXI domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday31"
+  },
+  {
+   "id": "Q629",
+   "article": null,
+   "labels": {
+    "it": "XXXII domenica del tempo ordinario",
+    "en": "Thirty-second Sunday in Ordinary Time",
+    "la": "Dominica XXXII per annum",
+    "es": "XXXII domingo del tiempo ordinario",
+    "fr": "32e dimanche du temps ordinaire",
+    "de": "32. Sonntag im Jahreskreis",
+    "pt": "XXXII domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday32"
+  },
+  {
+   "id": "Q630",
+   "article": null,
+   "labels": {
+    "it": "XXXIII domenica del tempo ordinario",
+    "en": "Thirty-third Sunday in Ordinary Time",
+    "la": "Dominica XXXIII per annum",
+    "es": "XXXIII domingo del tiempo ordinario",
+    "fr": "33e dimanche du temps ordinaire",
+    "de": "33. Sonntag im Jahreskreis",
+    "pt": "XXXIII domingo do tempo comum"
+   },
+   "descriptions": {
+    "it": "domenica del tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "Sunday in Ordinary Time, on which the mystery of Christ is honoured in its fullness",
+    "la": "dominica per annum, qua mysterium Christi in sua plenitudine colitur",
+    "es": "domingo del tiempo ordinario, en el que se honra el misterio de Cristo en su plenitud",
+    "fr": "dimanche du temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Sonntag im Jahreskreis, an dem das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "domingo do tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   },
+   "key": "OrdSunday33"
+  },
+  {
+   "id": "Q631",
+   "article": "Sacratissimo Cuore di Gesù (Solennità)",
+   "labels": {
+    "it": "Sacratissimo Cuore di Gesù",
+    "en": "Most Sacred Heart of Jesus",
+    "la": "Sacratissimum Cor Iesu",
+    "es": "Sagrado Corazón de Jesús",
+    "fr": "Sacré-Cœur de Jésus",
+    "de": "Heiligstes Herz Jesu",
+    "pt": "Sagrado Coração de Jesus"
+   },
+   "descriptions": {
+    "it": "solennità del venerdì dopo la II domenica dopo Pentecoste",
+    "en": "solemnity of the Friday after the Second Sunday after Pentecost",
+    "la": "sollemnitas feriae VI post dominicam II post Pentecosten",
+    "es": "solemnidad del viernes después del II domingo después de Pentecostés",
+    "fr": "solennité du vendredi après le 2e dimanche après la Pentecôte",
+    "de": "Hochfest am Freitag nach dem 2. Sonntag nach Pfingsten",
+    "pt": "solenidade da sexta-feira depois do II domingo depois do Pentecostes"
+   },
+   "key": "SacredHeart"
+  },
+  {
+   "id": "Q632",
+   "article": "Cuore Immacolato di Maria",
+   "labels": {
+    "it": "Cuore Immacolato della Beata Vergine Maria",
+    "en": "Immaculate Heart of the Blessed Virgin Mary",
+    "la": "Immaculatum Cor beatae Mariae Virginis",
+    "es": "Inmaculado Corazón de la Bienaventurada Virgen María",
+    "fr": "Cœur immaculé de la Vierge Marie",
+    "de": "Unbeflecktes Herz Mariä",
+    "pt": "Imaculado Coração da Bem-aventurada Virgem Maria"
+   },
+   "descriptions": {
+    "it": "memoria del sabato dopo la II domenica dopo Pentecoste",
+    "en": "memorial of the Saturday after the Second Sunday after Pentecost",
+    "la": "memoria sabbati post dominicam II post Pentecosten",
+    "es": "memoria del sábado después del II domingo después de Pentecostés",
+    "fr": "mémoire du samedi après le 2e dimanche après la Pentecôte",
+    "de": "Gedenktag am Samstag nach dem 2. Sonntag nach Pfingsten",
+    "pt": "memória do sábado depois do II domingo depois do Pentecostes"
+   },
+   "key": "ImmaculateHeart"
+  },
+  {
+   "id": "Q633",
+   "article": "Beata Vergine Maria Madre della Chiesa",
+   "labels": {
+    "it": "Beata Vergine Maria Madre della Chiesa",
+    "en": "Blessed Virgin Mary, Mother of the Church",
+    "la": "Beata Maria Virgo Ecclesiae Mater",
+    "es": "Bienaventurada Virgen María, Madre de la Iglesia",
+    "fr": "Bienheureuse Vierge Marie, Mère de l’Église",
+    "de": "Maria, Mutter der Kirche",
+    "pt": "Bem-aventurada Virgem Maria, Mãe da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria del lunedì dopo Pentecoste, iscritta nel Calendario romano generale nel 2018",
+    "en": "memorial of the Monday after Pentecost, inscribed in the General Roman Calendar in 2018",
+    "la": "memoria feriae II post Pentecosten, anno 2018 in Calendarium Romanum generale inscripta",
+    "es": "memoria del lunes después de Pentecostés, inscrita en el Calendario romano general en 2018",
+    "fr": "mémoire du lundi après la Pentecôte, inscrite au Calendrier romain général en 2018",
+    "de": "Gedenktag am Montag nach Pfingsten, 2018 in den Römischen Generalkalender aufgenommen",
+    "pt": "memória da segunda-feira depois do Pentecostes, inscrita no Calendário romano geral em 2018"
+   },
+   "key": "MaryMotherChurch"
+  }
+ ]
+}

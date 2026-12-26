@@ -1,0 +1,589 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q461",
+   "article": "Liturgia",
+   "head": "CCC 1066-1075",
+   "labels": {
+    "it": "liturgia",
+    "en": "liturgy",
+    "la": "liturgia",
+    "es": "liturgia",
+    "fr": "liturgie",
+    "de": "Liturgie",
+    "pt": "liturgia"
+   },
+   "descriptions": {
+    "it": "partecipazione del popolo di Dio all’opera di Dio: in essa Cristo continua l’opera della redenzione e il suo Corpo mistico rende a Dio il culto pubblico integrale",
+    "en": "the participation of the People of God in the work of God: in it Christ continues the work of redemption and his Mystical Body offers God full public worship",
+    "la": "participatio populi Dei in opere Dei: in ea Christus opus redemptionis prosequitur et Corpus eius mysticum integrum cultum publicum Deo exercet",
+    "es": "participación del pueblo de Dios en la obra de Dios: en ella Cristo continúa la obra de la redención y su Cuerpo místico tributa a Dios el culto público íntegro",
+    "fr": "participation du peuple de Dieu à l’œuvre de Dieu : en elle le Christ continue l’œuvre de la rédemption et son Corps mystique rend à Dieu le culte public intégral",
+    "de": "Teilnahme des Volkes Gottes am Werk Gottes: in ihr setzt Christus das Werk der Erlösung fort, und sein mystischer Leib vollzieht den vollständigen öffentlichen Gottesdienst",
+    "pt": "participação do povo de Deus na obra de Deus: nela Cristo continua a obra da redenção e o seu Corpo místico presta a Deus o culto público integral"
+   }
+  },
+  {
+   "id": "Q462",
+   "article": "Anno Liturgico",
+   "head": "CCC 1163-1173",
+   "labels": {
+    "it": "anno liturgico",
+    "en": "liturgical year",
+    "la": "annus liturgicus",
+    "es": "año litúrgico",
+    "fr": "année liturgique",
+    "de": "Kirchenjahr",
+    "pt": "ano litúrgico"
+   },
+   "descriptions": {
+    "it": "ciclo annuale in cui la Chiesa celebra il mistero di Cristo, dall’Incarnazione alla Pentecoste e all’attesa del suo ritorno, con il Triduo pasquale come sorgente",
+    "en": "the yearly cycle in which the Church celebrates the mystery of Christ, from the Incarnation to Pentecost and the expectation of his return, with the Easter Triduum as its source",
+    "la": "cyclus annuus quo Ecclesia mysterium Christi celebrat, ab Incarnatione ad Pentecosten et exspectationem eius reditus, Triduo paschali ut fonte",
+    "es": "ciclo anual en que la Iglesia celebra el misterio de Cristo, desde la Encarnación hasta Pentecostés y la espera de su vuelta, con el Triduo pascual como fuente",
+    "fr": "cycle annuel où l’Église célèbre le mystère du Christ, de l’Incarnation à la Pentecôte et à l’attente de son retour, avec le Triduum pascal pour source",
+    "de": "jährlicher Kreis, in dem die Kirche das Mysterium Christi feiert, von der Menschwerdung bis Pfingsten und zur Erwartung seiner Wiederkunft, mit den Drei Österlichen Tagen als Quelle",
+    "pt": "ciclo anual em que a Igreja celebra o mistério de Cristo, desde a Encarnação ao Pentecostes e à espera do seu regresso, com o Tríduo pascal como fonte"
+   }
+  },
+  {
+   "id": "Q463",
+   "article": "Liturgia delle Ore",
+   "head": "CCC 1174-1178",
+   "labels": {
+    "it": "Liturgia delle Ore",
+    "en": "Liturgy of the Hours",
+    "la": "Liturgia Horarum",
+    "es": "Liturgia de las Horas",
+    "fr": "Liturgie des Heures",
+    "de": "Stundengebet",
+    "pt": "Liturgia das Horas"
+   },
+   "descriptions": {
+    "it": "preghiera pubblica della Chiesa, detta anche ufficio divino, che santifica con la lode di Dio tutto il corso del giorno e della notte",
+    "en": "the public prayer of the Church, also called the divine office, which makes the whole course of the day and night holy by the praise of God",
+    "la": "publica Ecclesiae oratio, etiam officium divinum dicta, qua totus cursus diei et noctis per laudem Dei sanctificatur",
+    "es": "oración pública de la Iglesia, llamada también oficio divino, que santifica con la alabanza de Dios todo el curso del día y de la noche",
+    "fr": "prière publique de l’Église, appelée aussi office divin, qui sanctifie par la louange de Dieu tout le cours du jour et de la nuit",
+    "de": "öffentliches Gebet der Kirche, auch Offizium genannt, das den ganzen Lauf des Tages und der Nacht durch das Lob Gottes heiligt",
+    "pt": "oração pública da Igreja, chamada também ofício divino, que santifica com o louvor de Deus todo o curso do dia e da noite"
+   }
+  },
+  {
+   "id": "Q464",
+   "article": "Rito liturgico",
+   "head": "CCC 1200-1206",
+   "labels": {
+    "it": "rito liturgico",
+    "en": "liturgical rite",
+    "la": "ritus liturgicus",
+    "es": "rito litúrgico",
+    "fr": "rite liturgique",
+    "de": "liturgischer Ritus",
+    "pt": "rito litúrgico"
+   },
+   "descriptions": {
+    "it": "tradizione liturgica in cui l’unico mistero di Cristo è celebrato secondo il genio e la cultura di un popolo, come il rito romano o il bizantino; tutti hanno uguale dignità",
+    "en": "a liturgical tradition in which the one mystery of Christ is celebrated according to the genius and culture of a people, such as the Roman or Byzantine rite; all are of equal dignity",
+    "la": "traditio liturgica qua unum mysterium Christi secundum ingenium et culturam populi celebratur, ut ritus Romanus vel Byzantinus; omnes aequali dignitate gaudent",
+    "es": "tradición litúrgica en la que el único misterio de Cristo se celebra según el genio y la cultura de un pueblo, como el rito romano o el bizantino; todos tienen igual dignidad",
+    "fr": "tradition liturgique où l’unique mystère du Christ est célébré selon le génie et la culture d’un peuple, comme le rite romain ou byzantin ; tous ont une égale dignité",
+    "de": "liturgische Tradition, in der das eine Mysterium Christi nach der Eigenart und Kultur eines Volkes gefeiert wird, wie der römische oder byzantinische Ritus; alle sind gleichberechtigt",
+    "pt": "tradição litúrgica em que o único mistério de Cristo é celebrado segundo o génio e a cultura de um povo, como o rito romano ou o bizantino; todos têm igual dignidade"
+   }
+  },
+  {
+   "id": "Q465",
+   "article": "Musica sacra",
+   "head": "CCC 1156-1158",
+   "labels": {
+    "it": "musica sacra",
+    "en": "sacred music",
+    "la": "musica sacra",
+    "es": "música sacra",
+    "fr": "musique sacrée",
+    "de": "Kirchenmusik",
+    "pt": "música sacra"
+   },
+   "descriptions": {
+    "it": "canto e musica uniti alle parole della liturgia, di cui sono parte necessaria o integrante; tesoro di valore inestimabile della tradizione della Chiesa",
+    "en": "song and music joined to the words of the liturgy, of which they form a necessary or integral part; a treasure of inestimable value in the Church’s tradition",
+    "la": "cantus et musica verbis liturgiae coniuncti, cuius partem necessariam vel integralem efficiunt; thesaurus pretii inaestimabilis in traditione Ecclesiae",
+    "es": "canto y música unidos a las palabras de la liturgia, de la que forman parte necesaria o integral; tesoro de valor inestimable de la tradición de la Iglesia",
+    "fr": "chant et musique unis aux paroles de la liturgie, dont ils sont partie nécessaire ou intégrante ; trésor d’une valeur inestimable de la tradition de l’Église",
+    "de": "Gesang und Musik, verbunden mit den Worten der Liturgie, deren notwendigen oder integrierenden Bestandteil sie bilden; ein Schatz von unschätzbarem Wert in der Überlieferung der Kirche",
+    "pt": "canto e música unidos às palavras da liturgia, de que são parte necessária ou integrante; tesouro de valor inestimável da tradição da Igreja"
+   }
+  },
+  {
+   "id": "Q466",
+   "article": "Chiesa (edificio)",
+   "head": "CCC 1179-1186",
+   "labels": {
+    "it": "chiesa (edificio)",
+    "en": "church (building)",
+    "la": "ecclesia (aedificium)",
+    "es": "iglesia (edificio)",
+    "fr": "église (édifice)",
+    "de": "Kirche (Gebäude)",
+    "pt": "igreja (edifício)"
+   },
+   "descriptions": {
+    "it": "casa di preghiera in cui si celebra e si custodisce l’Eucaristia, si raduna la comunità dei fedeli e si adora la presenza del Figlio di Dio",
+    "en": "a house of prayer in which the Eucharist is celebrated and reserved, where the faithful assemble and the presence of the Son of God is worshipped",
+    "la": "domus orationis in qua Eucharistia celebratur et asservatur, fideles congregantur et praesentia Filii Dei adoratur",
+    "es": "casa de oración en la que se celebra y se reserva la Eucaristía, se reúnen los fieles y se adora la presencia del Hijo de Dios",
+    "fr": "maison de prière où l’Eucharistie est célébrée et conservée, où les fidèles se rassemblent et où est adorée la présence du Fils de Dieu",
+    "de": "Haus des Gebetes, in dem die Eucharistie gefeiert und aufbewahrt wird, die Gläubigen sich versammeln und die Gegenwart des Sohnes Gottes angebetet wird",
+    "pt": "casa de oração em que se celebra e se reserva a Eucaristia, se reúnem os fiéis e se adora a presença do Filho de Deus"
+   }
+  },
+  {
+   "id": "Q467",
+   "article": "Celebrazione Eucaristica",
+   "head": "CCC 1332, 1345-1355",
+   "labels": {
+    "it": "Messa",
+    "en": "Mass",
+    "la": "Missa",
+    "es": "misa",
+    "fr": "messe",
+    "de": "Messe",
+    "pt": "missa"
+   },
+   "descriptions": {
+    "it": "celebrazione dell’Eucaristia, con la liturgia della Parola e la liturgia eucaristica; il nome viene dall’invio (missio) dei fedeli a compiere la volontà di Dio",
+    "en": "the celebration of the Eucharist, with the liturgy of the Word and the liturgy of the Eucharist; the name comes from the sending forth (missio) of the faithful to fulfil God’s will",
+    "la": "celebratio Eucharistiae, cum liturgia verbi et liturgia eucharistica; nomen ducitur a missione fidelium ad voluntatem Dei implendam",
+    "es": "celebración de la Eucaristía, con la liturgia de la Palabra y la liturgia eucarística; el nombre viene del envío (missio) de los fieles a cumplir la voluntad de Dios",
+    "fr": "célébration de l’Eucharistie, avec la liturgie de la Parole et la liturgie eucharistique ; le nom vient de l’envoi (missio) des fidèles pour accomplir la volonté de Dieu",
+    "de": "Feier der Eucharistie mit Wortgottesdienst und Eucharistiefeier; der Name kommt von der Sendung (missio) der Gläubigen, den Willen Gottes zu erfüllen",
+    "pt": "celebração da Eucaristia, com a liturgia da Palavra e a liturgia eucarística; o nome vem do envio (missio) dos fiéis para cumprirem a vontade de Deus"
+   }
+  },
+  {
+   "id": "Q468",
+   "article": "Anamnesi",
+   "head": "CCC 1354, 1362-1363",
+   "labels": {
+    "it": "anamnesi",
+    "en": "anamnesis",
+    "la": "anamnesis",
+    "es": "anámnesis",
+    "fr": "anamnèse",
+    "de": "Anamnese",
+    "pt": "anamnese"
+   },
+   "descriptions": {
+    "it": "memoriale: la parte della preghiera eucaristica in cui la Chiesa fa memoria della passione, risurrezione e ritorno glorioso di Cristo e offre al Padre l’offerta del Figlio",
+    "en": "memorial: the part of the Eucharistic prayer in which the Church calls to mind the Passion, Resurrection and glorious return of Christ and presents to the Father the offering of his Son",
+    "la": "memoriale: pars precis eucharisticae qua Ecclesia passionis, resurrectionis et gloriosi reditus Christi meminit et Patri oblationem Filii offert",
+    "es": "memorial: la parte de la plegaria eucarística en la que la Iglesia hace memoria de la pasión, resurrección y vuelta gloriosa de Cristo y presenta al Padre la ofrenda del Hijo",
+    "fr": "mémorial : la partie de la prière eucharistique où l’Église fait mémoire de la passion, de la résurrection et du retour glorieux du Christ et présente au Père l’offrande du Fils",
+    "de": "Gedächtnis: der Teil des Eucharistischen Hochgebets, in dem die Kirche des Leidens, der Auferstehung und der Wiederkunft Christi gedenkt und dem Vater die Opfergabe des Sohnes darbringt",
+    "pt": "memorial: a parte da oração eucarística em que a Igreja faz memória da paixão, ressurreição e regresso glorioso de Cristo e apresenta ao Pai a oferta do Filho"
+   }
+  },
+  {
+   "id": "Q469",
+   "article": "Comunione eucaristica",
+   "head": "CCC 1331, 1384-1390",
+   "labels": {
+    "it": "comunione eucaristica",
+    "en": "Holy Communion",
+    "la": "communio eucharistica",
+    "es": "comunión eucarística",
+    "fr": "communion eucharistique",
+    "de": "Kommunion",
+    "pt": "comunhão eucarística"
+   },
+   "descriptions": {
+    "it": "ricezione del Corpo e del Sangue di Cristo, con cui il fedele si unisce a Cristo e diventa con gli altri un solo corpo; richiede lo stato di grazia",
+    "en": "the reception of the Body and Blood of Christ, by which the faithful are united to Christ and with one another form a single body; it requires the state of grace",
+    "la": "sumptio Corporis et Sanguinis Christi, qua fidelis Christo unitur et cum aliis unum corpus efficitur; statum gratiae requirit",
+    "es": "recepción del Cuerpo y la Sangre de Cristo, por la que el fiel se une a Cristo y forma con los demás un solo cuerpo; requiere el estado de gracia",
+    "fr": "réception du Corps et du Sang du Christ, par laquelle le fidèle s’unit au Christ et forme avec les autres un seul corps ; elle requiert l’état de grâce",
+    "de": "Empfang des Leibes und Blutes Christi, durch den der Gläubige mit Christus vereint und mit den anderen ein Leib wird; setzt den Stand der Gnade voraus",
+    "pt": "receção do Corpo e do Sangue de Cristo, pela qual o fiel se une a Cristo e forma com os outros um só corpo; requer o estado de graça"
+   }
+  },
+  {
+   "id": "Q470",
+   "article": "Ultima Cena",
+   "head": "CCC 610-611, 1323, 1337-1340",
+   "labels": {
+    "it": "Ultima Cena",
+    "en": "Last Supper",
+    "la": "Cena Domini",
+    "es": "Última Cena",
+    "fr": "Cène",
+    "de": "Letztes Abendmahl",
+    "pt": "Última Ceia"
+   },
+   "descriptions": {
+    "it": "cena di Gesù con i Dodici la notte in cui fu tradito: vi istituì l’Eucaristia come memoriale della sua offerta al Padre per la salvezza degli uomini",
+    "en": "Jesus’ meal with the Twelve on the night he was betrayed: there he instituted the Eucharist as the memorial of his offering to the Father for the salvation of men",
+    "la": "cena Iesu cum Duodecim nocte qua tradebatur: in ea Eucharistiam instituit ut memoriale oblationis suae Patri pro salute hominum",
+    "es": "cena de Jesús con los Doce la noche en que fue entregado: en ella instituyó la Eucaristía como memorial de su ofrenda al Padre por la salvación de los hombres",
+    "fr": "repas de Jésus avec les Douze la nuit où il fut livré : il y institua l’Eucharistie comme mémorial de son offrande au Père pour le salut des hommes",
+    "de": "Mahl Jesu mit den Zwölf in der Nacht, in der er verraten wurde: er setzte darin die Eucharistie als Gedächtnis seiner Hingabe an den Vater zum Heil der Menschen ein",
+    "pt": "ceia de Jesus com os Doze na noite em que foi entregue: nela instituiu a Eucaristia como memorial da sua oferta ao Pai pela salvação dos homens"
+   }
+  },
+  {
+   "id": "Q471",
+   "article": "Altare",
+   "head": "CCC 1182, 1383",
+   "labels": {
+    "it": "altare",
+    "en": "altar",
+    "la": "altare",
+    "es": "altar",
+    "fr": "autel",
+    "de": "Altar",
+    "pt": "altar"
+   },
+   "descriptions": {
+    "it": "mensa attorno a cui la Chiesa si raduna nell’Eucaristia: altare del sacrificio e mensa del Signore, simbolo di Cristo stesso",
+    "en": "the table around which the Church gathers in the Eucharist: altar of the sacrifice and table of the Lord, a symbol of Christ himself",
+    "la": "mensa circa quam Ecclesia in Eucharistia congregatur: altare sacrificii et mensa Domini, symbolum ipsius Christi",
+    "es": "mesa en torno a la cual la Iglesia se reúne en la Eucaristía: altar del sacrificio y mesa del Señor, símbolo de Cristo mismo",
+    "fr": "table autour de laquelle l’Église se rassemble dans l’Eucharistie : autel du sacrifice et table du Seigneur, symbole du Christ lui-même",
+    "de": "Tisch, um den sich die Kirche in der Eucharistie versammelt: Altar des Opfers und Tisch des Herrn, Symbol Christi selbst",
+    "pt": "mesa em torno da qual a Igreja se reúne na Eucaristia: altar do sacrifício e mesa do Senhor, símbolo do próprio Cristo"
+   }
+  },
+  {
+   "id": "Q472",
+   "article": "Tabernacolo",
+   "head": "CCC 1183, 1379",
+   "labels": {
+    "it": "tabernacolo",
+    "en": "tabernacle",
+    "la": "tabernaculum",
+    "es": "sagrario",
+    "fr": "tabernacle",
+    "de": "Tabernakel",
+    "pt": "sacrário"
+   },
+   "descriptions": {
+    "it": "luogo degno in cui si custodisce l’Eucaristia, per portarla ai malati e agli assenti e per l’adorazione silenziosa del Signore presente",
+    "en": "the worthy place in which the Eucharist is reserved, to be brought to the sick and the absent and for silent adoration of the Lord present",
+    "la": "locus dignus in quo Eucharistia asservatur, ut infirmis et absentibus deferatur et ad silentem adorationem Domini praesentis",
+    "es": "lugar digno en el que se reserva la Eucaristía, para llevarla a los enfermos y ausentes y para la adoración silenciosa del Señor presente",
+    "fr": "lieu digne où l’Eucharistie est conservée, pour être portée aux malades et aux absents et pour l’adoration silencieuse du Seigneur présent",
+    "de": "würdiger Ort, an dem die Eucharistie aufbewahrt wird, um sie zu den Kranken und Abwesenden zu bringen und zur stillen Anbetung des gegenwärtigen Herrn",
+    "pt": "lugar digno em que se reserva a Eucaristia, para a levar aos doentes e ausentes e para a adoração silenciosa do Senhor presente"
+   }
+  },
+  {
+   "id": "Q473",
+   "article": "Genuflessione",
+   "head": "CCC 1378",
+   "labels": {
+    "it": "genuflessione",
+    "en": "genuflection",
+    "la": "genuflexio",
+    "es": "genuflexión",
+    "fr": "génuflexion",
+    "de": "Kniebeuge",
+    "pt": "genuflexão"
+   },
+   "descriptions": {
+    "it": "gesto con cui si piega il ginocchio fino a terra, in segno di adorazione del Signore realmente presente nell’Eucaristia",
+    "en": "the gesture of bending the knee to the ground as a sign of adoration of the Lord really present in the Eucharist",
+    "la": "gestus quo genu ad terram flectitur, in signum adorationis Domini in Eucharistia realiter praesentis",
+    "es": "gesto con el que se dobla la rodilla hasta el suelo, en signo de adoración del Señor realmente presente en la Eucaristía",
+    "fr": "geste par lequel on fléchit le genou jusqu’à terre, en signe d’adoration du Seigneur réellement présent dans l’Eucharistie",
+    "de": "Geste, bei der man das Knie bis zum Boden beugt, als Zeichen der Anbetung des in der Eucharistie wirklich gegenwärtigen Herrn",
+    "pt": "gesto pelo qual se dobra o joelho até ao chão, em sinal de adoração do Senhor realmente presente na Eucaristia"
+   }
+  },
+  {
+   "id": "Q474",
+   "article": "Azzimi",
+   "head": "CCC 1334; CIC can. 926",
+   "labels": {
+    "it": "pane azzimo",
+    "en": "unleavened bread",
+    "la": "panis azymus",
+    "es": "pan ázimo",
+    "fr": "pain azyme",
+    "de": "ungesäuertes Brot",
+    "pt": "pão ázimo"
+   },
+   "descriptions": {
+    "it": "pane non lievitato della Pasqua d’Israele, memoria della partenza dall’Egitto; la Chiesa latina lo usa nella celebrazione dell’Eucaristia",
+    "en": "the unleavened bread of Israel’s Passover, recalling the departure from Egypt; the Latin Church uses it in celebrating the Eucharist",
+    "la": "panis non fermentatus Paschatis Israel, memoria egressus ex Aegypto; Ecclesia latina eo in Eucharistia celebranda utitur",
+    "es": "pan sin levadura de la Pascua de Israel, memoria de la salida de Egipto; la Iglesia latina lo usa en la celebración de la Eucaristía",
+    "fr": "pain sans levain de la Pâque d’Israël, mémoire de la sortie d’Égypte ; l’Église latine l’emploie pour célébrer l’Eucharistie",
+    "de": "ungesäuertes Brot des Pascha Israels, Gedächtnis des Auszugs aus Ägypten; die lateinische Kirche verwendet es bei der Feier der Eucharistie",
+    "pt": "pão sem fermento da Páscoa de Israel, memória da saída do Egito; a Igreja latina usa-o na celebração da Eucaristia"
+   }
+  },
+  {
+   "id": "Q475",
+   "article": "Catecumenato",
+   "head": "CCC 1229-1233, 1247-1249",
+   "labels": {
+    "it": "catecumenato",
+    "en": "catechumenate",
+    "la": "catechumenatus",
+    "es": "catecumenado",
+    "fr": "catéchuménat",
+    "de": "Katechumenat",
+    "pt": "catecumenado"
+   },
+   "descriptions": {
+    "it": "formazione di chi si prepara al Battesimo, per portare a maturità la sua conversione e la sua fede e introdurlo nella vita della Chiesa",
+    "en": "the formation of those preparing for Baptism, to bring their conversion and faith to maturity and introduce them into the life of the Church",
+    "la": "formatio eorum qui ad Baptismum se praeparant, ut conversio et fides eorum ad maturitatem perducantur et in vitam Ecclesiae introducantur",
+    "es": "formación de quienes se preparan al Bautismo, para llevar a madurez su conversión y su fe e introducirlos en la vida de la Iglesia",
+    "fr": "formation de ceux qui se préparent au Baptême, pour mener à maturité leur conversion et leur foi et les introduire dans la vie de l’Église",
+    "de": "Ausbildung derer, die sich auf die Taufe vorbereiten, um ihre Bekehrung und ihren Glauben zur Reife zu bringen und sie in das Leben der Kirche einzuführen",
+    "pt": "formação de quem se prepara para o Batismo, para levar à maturidade a sua conversão e a sua fé e introduzi-lo na vida da Igreja"
+   }
+  },
+  {
+   "id": "Q476",
+   "article": "Padrino",
+   "head": "CCC 1255",
+   "labels": {
+    "it": "padrino",
+    "en": "godparent",
+    "la": "patrinus",
+    "es": "padrino",
+    "fr": "parrain",
+    "de": "Pate",
+    "pt": "padrinho"
+   },
+   "descriptions": {
+    "it": "fedele saldo nella fede che aiuta il battezzato, bambino o adulto, nel cammino della vita cristiana; il suo è un vero ufficio ecclesiale",
+    "en": "a firm believer who helps the newly baptized, child or adult, on the road of Christian life; theirs is a truly ecclesial office",
+    "la": "christifidelis in fide firmus qui baptizatum, sive infantem sive adultum, in via vitae christianae adiuvat; eius munus vere ecclesiale est",
+    "es": "fiel firme en la fe que ayuda al bautizado, niño o adulto, en el camino de la vida cristiana; su tarea es un verdadero oficio eclesial",
+    "fr": "fidèle ferme dans la foi qui aide le baptisé, enfant ou adulte, sur le chemin de la vie chrétienne ; sa tâche est une véritable fonction ecclésiale",
+    "de": "glaubensfester Christ, der dem Getauften, Kind oder Erwachsenem, auf dem Weg des christlichen Lebens hilft; seine Aufgabe ist ein echtes kirchliches Amt",
+    "pt": "fiel firme na fé que ajuda o batizado, criança ou adulto, no caminho da vida cristã; a sua tarefa é um verdadeiro ofício eclesial"
+   }
+  },
+  {
+   "id": "Q477",
+   "article": "Olio dei Catecumeni",
+   "head": "CCC 1237, 1294",
+   "labels": {
+    "it": "olio dei catecumeni",
+    "en": "oil of catechumens",
+    "la": "oleum catechumenorum",
+    "es": "óleo de los catecúmenos",
+    "fr": "huile des catéchumènes",
+    "de": "Katechumenenöl",
+    "pt": "óleo dos catecúmenos"
+   },
+   "descriptions": {
+    "it": "olio santo con cui si unge il candidato prima del Battesimo, in segno di purificazione e di forza contro il male",
+    "en": "the holy oil with which the candidate is anointed before Baptism, as a sign of cleansing and strengthening against evil",
+    "la": "oleum sanctum quo candidatus ante Baptismum ungitur, in signum purificationis et roborationis contra malum",
+    "es": "óleo santo con el que se unge al candidato antes del Bautismo, en signo de purificación y de fortaleza contra el mal",
+    "fr": "huile sainte dont on oint le candidat avant le Baptême, en signe de purification et de force contre le mal",
+    "de": "heiliges Öl, mit dem der Taufbewerber vor der Taufe gesalbt wird, als Zeichen der Reinigung und Stärkung gegen das Böse",
+    "pt": "óleo santo com que se unge o candidato antes do Batismo, em sinal de purificação e de fortaleza contra o mal"
+   }
+  },
+  {
+   "id": "Q478",
+   "article": "Crisma",
+   "head": "CCC 1241, 1289, 1294-1297",
+   "labels": {
+    "it": "sacro crisma",
+    "en": "sacred chrism",
+    "la": "sanctum chrisma",
+    "es": "santo crisma",
+    "fr": "saint chrême",
+    "de": "Chrisam",
+    "pt": "santo crisma"
+   },
+   "descriptions": {
+    "it": "olio profumato consacrato dal vescovo, con cui si ungono i neobattezzati, i cresimati e gli ordinati, in segno di consacrazione e del dono dello Spirito",
+    "en": "perfumed oil consecrated by the bishop, with which the newly baptized, the confirmed and the ordained are anointed, as a sign of consecration and of the gift of the Spirit",
+    "la": "oleum odoratum ab Episcopo consecratum, quo neophyti, confirmati et ordinati unguntur, in signum consecrationis et doni Spiritus",
+    "es": "aceite perfumado consagrado por el obispo, con el que se unge a los recién bautizados, a los confirmados y a los ordenados, en signo de consagración y del don del Espíritu",
+    "fr": "huile parfumée consacrée par l’évêque, dont on oint les nouveaux baptisés, les confirmés et les ordonnés, en signe de consécration et du don de l’Esprit",
+    "de": "vom Bischof geweihtes duftendes Öl, mit dem Neugetaufte, Gefirmte und Geweihte gesalbt werden, als Zeichen der Weihe und der Gabe des Geistes",
+    "pt": "óleo perfumado consagrado pelo bispo, com que se ungem os recém-batizados, os crismados e os ordenados, em sinal de consagração e do dom do Espírito"
+   }
+  },
+  {
+   "id": "Q479",
+   "article": "Olio degli Infermi",
+   "head": "CCC 1294, 1519",
+   "labels": {
+    "it": "olio degli infermi",
+    "en": "oil of the sick",
+    "la": "oleum infirmorum",
+    "es": "óleo de los enfermos",
+    "fr": "huile des malades",
+    "de": "Krankenöl",
+    "pt": "óleo dos enfermos"
+   },
+   "descriptions": {
+    "it": "olio santo benedetto dal vescovo con cui si amministra l’Unzione degli infermi, in segno di guarigione e di conforto",
+    "en": "the holy oil blessed by the bishop with which the Anointing of the Sick is administered, as a sign of healing and comfort",
+    "la": "oleum sanctum ab Episcopo benedictum quo Unctio infirmorum ministratur, in signum sanationis et confortationis",
+    "es": "óleo santo bendecido por el obispo con el que se administra la Unción de los enfermos, en signo de curación y de consuelo",
+    "fr": "huile sainte bénite par l’évêque avec laquelle on administre l’Onction des malades, en signe de guérison et de réconfort",
+    "de": "vom Bischof gesegnetes heiliges Öl, mit dem die Krankensalbung gespendet wird, als Zeichen der Heilung und Stärkung",
+    "pt": "óleo santo bento pelo bispo com que se administra a Unção dos enfermos, em sinal de cura e de conforto"
+   }
+  },
+  {
+   "id": "Q480",
+   "article": "Sacerdozio dei fedeli",
+   "head": "CCC 1268, 1546-1547",
+   "labels": {
+    "it": "sacerdozio comune dei fedeli",
+    "en": "common priesthood of the faithful",
+    "la": "sacerdotium commune fidelium",
+    "es": "sacerdocio común de los fieles",
+    "fr": "sacerdoce commun des fidèles",
+    "de": "gemeinsames Priestertum der Gläubigen",
+    "pt": "sacerdócio comum dos fiéis"
+   },
+   "descriptions": {
+    "it": "partecipazione di tutti i battezzati al sacerdozio di Cristo, esercitata nello sviluppo della grazia battesimale: una vita di fede, speranza e carità",
+    "en": "the share of all the baptized in the priesthood of Christ, exercised by the unfolding of baptismal grace: a life of faith, hope and charity",
+    "la": "participatio omnium baptizatorum sacerdotii Christi, quae per gratiae baptismalis explicationem exercetur: vita fidei, spei et caritatis",
+    "es": "participación de todos los bautizados en el sacerdocio de Cristo, ejercida en el desarrollo de la gracia bautismal: una vida de fe, esperanza y caridad",
+    "fr": "participation de tous les baptisés au sacerdoce du Christ, exercée par le déploiement de la grâce baptismale : une vie de foi, d’espérance et de charité",
+    "de": "Teilhabe aller Getauften am Priestertum Christi, ausgeübt in der Entfaltung der Taufgnade: in einem Leben des Glaubens, der Hoffnung und der Liebe",
+    "pt": "participação de todos os batizados no sacerdócio de Cristo, exercida no desenvolvimento da graça batismal: uma vida de fé, esperança e caridade"
+   }
+  },
+  {
+   "id": "Q481",
+   "article": "Conversione",
+   "head": "CCC 1427-1433",
+   "labels": {
+    "it": "conversione",
+    "en": "conversion",
+    "la": "conversio",
+    "es": "conversión",
+    "fr": "conversion",
+    "de": "Bekehrung",
+    "pt": "conversão"
+   },
+   "descriptions": {
+    "it": "movimento del cuore che, sotto la grazia, si volge a Dio e si allontana dal male; la prima nel Battesimo, la seconda continua nella vita della Chiesa",
+    "en": "the movement of the heart that, under grace, turns to God and away from evil; first in Baptism, then a second, continual conversion in the life of the Church",
+    "la": "motus cordis qui, sub gratia, ad Deum convertitur et a malo avertitur; prima in Baptismo, secunda continua in vita Ecclesiae",
+    "es": "movimiento del corazón que, bajo la gracia, se vuelve a Dios y se aparta del mal; la primera en el Bautismo, la segunda continua en la vida de la Iglesia",
+    "fr": "mouvement du cœur qui, sous la grâce, se tourne vers Dieu et se détourne du mal ; la première au Baptême, la seconde continue dans la vie de l’Église",
+    "de": "Bewegung des Herzens, das sich unter der Gnade Gott zu- und vom Bösen abwendet; die erste in der Taufe, die zweite fortwährend im Leben der Kirche",
+    "pt": "movimento do coração que, sob a graça, se volta para Deus e se afasta do mal; a primeira no Batismo, a segunda contínua na vida da Igreja"
+   }
+  },
+  {
+   "id": "Q482",
+   "article": "Digiuno",
+   "head": "CCC 1387, 1434, 2043",
+   "labels": {
+    "it": "digiuno",
+    "en": "fasting",
+    "la": "ieiunium",
+    "es": "ayuno",
+    "fr": "jeûne",
+    "de": "Fasten",
+    "pt": "jejum"
+   },
+   "descriptions": {
+    "it": "privazione del cibo per penitenza, che con la preghiera e l’elemosina esprime la conversione; la Chiesa ne fissa i giorni e il digiuno eucaristico",
+    "en": "abstaining from food as penance, which with prayer and almsgiving expresses conversion; the Church sets its days and the Eucharistic fast",
+    "la": "abstinentia a cibo ad paenitentiam, quae cum oratione et eleemosyna conversionem exprimit; Ecclesia eius dies et ieiunium eucharisticum statuit",
+    "es": "privación del alimento por penitencia, que con la oración y la limosna expresa la conversión; la Iglesia fija sus días y el ayuno eucarístico",
+    "fr": "privation de nourriture par pénitence, qui avec la prière et l’aumône exprime la conversion ; l’Église en fixe les jours et le jeûne eucharistique",
+    "de": "Verzicht auf Speise als Buße, der mit Gebet und Almosen die Umkehr ausdrückt; die Kirche legt die Fasttage und die eucharistische Nüchternheit fest",
+    "pt": "privação do alimento por penitência, que com a oração e a esmola exprime a conversão; a Igreja fixa os seus dias e o jejum eucarístico"
+   }
+  },
+  {
+   "id": "Q483",
+   "article": null,
+   "head": "CCC 1667-1679",
+   "labels": {
+    "it": "sacramentale",
+    "en": "sacramental",
+    "la": "sacramentale",
+    "es": "sacramental",
+    "fr": "sacramental",
+    "de": "Sakramentale",
+    "pt": "sacramental"
+   },
+   "descriptions": {
+    "it": "segno sacro istituito dalla Chiesa, che ottiene effetti spirituali per la sua intercessione; non conferisce la grazia come i sacramenti, ma dispone a riceverla",
+    "en": "a sacred sign instituted by the Church that obtains spiritual effects through her intercession; it does not confer grace as the sacraments do, but disposes us to receive it",
+    "la": "signum sacrum ab Ecclesia institutum quod effectus spirituales eius impetratione obtinet; gratiam non confert ut sacramenta, sed ad eam recipiendam disponit",
+    "es": "signo sagrado instituido por la Iglesia que obtiene efectos espirituales por su intercesión; no confiere la gracia como los sacramentos, pero dispone a recibirla",
+    "fr": "signe sacré institué par l’Église, qui obtient des effets spirituels par son intercession ; il ne confère pas la grâce comme les sacrements, mais y dispose",
+    "de": "von der Kirche eingesetztes heiliges Zeichen, das durch ihre Fürbitte geistliche Wirkungen erlangt; es verleiht die Gnade nicht wie die Sakramente, sondern bereitet auf sie vor",
+    "pt": "sinal sagrado instituído pela Igreja que obtém efeitos espirituais pela sua intercessão; não confere a graça como os sacramentos, mas dispõe a recebê-la"
+   }
+  },
+  {
+   "id": "Q484",
+   "article": "Benedizione",
+   "head": "CCC 1671-1672",
+   "labels": {
+    "it": "benedizione",
+    "en": "blessing",
+    "la": "benedictio",
+    "es": "bendición",
+    "fr": "bénédiction",
+    "de": "Segnung",
+    "pt": "bênção"
+   },
+   "descriptions": {
+    "it": "sacramentale con cui la Chiesa loda Dio e invoca i suoi doni su persone, pasti, oggetti e luoghi, nel nome di Gesù e con il segno della croce",
+    "en": "a sacramental by which the Church praises God and prays for his gifts on persons, meals, objects and places, in the name of Jesus and with the sign of the cross",
+    "la": "sacramentale quo Ecclesia Deum laudat et dona eius super personas, cibos, res et loca invocat, in nomine Iesu et signo crucis",
+    "es": "sacramental con el que la Iglesia alaba a Dios e invoca sus dones sobre personas, comidas, objetos y lugares, en el nombre de Jesús y con la señal de la cruz",
+    "fr": "sacramental par lequel l’Église loue Dieu et appelle ses dons sur des personnes, des repas, des objets et des lieux, au nom de Jésus et par le signe de la croix",
+    "de": "Sakramentale, mit dem die Kirche Gott lobt und seine Gaben auf Personen, Mahlzeiten, Gegenstände und Orte herabruft, im Namen Jesu und mit dem Kreuzzeichen",
+    "pt": "sacramental com que a Igreja louva a Deus e invoca os seus dons sobre pessoas, refeições, objetos e lugares, em nome de Jesus e com o sinal da cruz"
+   }
+  },
+  {
+   "id": "Q485",
+   "article": "Esorcismo",
+   "head": "CCC 1673",
+   "labels": {
+    "it": "esorcismo",
+    "en": "exorcism",
+    "la": "exorcismus",
+    "es": "exorcismo",
+    "fr": "exorcisme",
+    "de": "Exorzismus",
+    "pt": "exorcismo"
+   },
+   "descriptions": {
+    "it": "richiesta pubblica e autorevole della Chiesa, nel nome di Cristo, che una persona o un oggetto sia protetto dal Maligno e sottratto al suo dominio",
+    "en": "the Church’s public and authoritative request, in the name of Christ, that a person or object be protected against the Evil One and withdrawn from his dominion",
+    "la": "publica et auctoritativa Ecclesiae petitio, in nomine Christi, ut persona vel res contra Malignum protegatur et ab eius dominio subtrahatur",
+    "es": "petición pública y autoritativa de la Iglesia, en nombre de Cristo, de que una persona o un objeto sea protegido contra el Maligno y sustraído a su dominio",
+    "fr": "demande publique et autoritaire de l’Église, au nom du Christ, qu’une personne ou un objet soit protégé contre le Malin et soustrait à son emprise",
+    "de": "öffentliche und autoritative Bitte der Kirche im Namen Christi, dass eine Person oder ein Gegenstand gegen den Bösen geschützt und seiner Herrschaft entrissen werde",
+    "pt": "pedido público e autorizado da Igreja, em nome de Cristo, para que uma pessoa ou um objeto seja protegido contra o Maligno e subtraído ao seu domínio"
+   }
+  }
+ ]
+}

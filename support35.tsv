@@ -1,0 +1,274 @@
+Q729	P1	Q85				
+Q730	P3	s:Q578963				
+Q731	P3	s:Q1057218				
+Q732	P1	Q32	stated	Q635|p. 517		
+Q732	P1	Q719	stated	Q534|2 gennaio		
+Q732	P1	Q723	stated	Q534|2 gennaio		
+Q732	P3	s:Q44258				
+Q733	P1	Q32	stated	Q635|p. 517		
+Q733	P1	Q719	stated	Q534|2 gennaio		
+Q733	P1	Q723	stated	Q534|2 gennaio		
+Q733	P3	s:Q44011				
+Q734	P1	Q32	stated	Q635|p. 519		
+Q734	P1	Q720	stated	Q534|7 gennaio		
+Q734	P3	s:Q318980				
+Q735	P1	Q32	stated	Q635|p. 519		
+Q735	P1	Q719	stated	Q534|13 gennaio		
+Q735	P1	Q723	stated	Q534|13 gennaio		
+Q735	P3	s:Q44344				
+Q736	P1	Q32	stated	Q635|p. 520		
+Q736	P1	Q727	stated	Q534|17 gennaio		
+Q736	P3	s:Q170547				
+Q737	P1	Q32	stated	Q635|p. 521		
+Q737	P1	Q722	stated	Q534|20 gennaio		
+Q737	P1	Q692	stated	Q534|20 gennaio		
+Q737	P3	s:Q131159				
+Q738	P1	Q32	stated	Q635|p. 521		
+Q738	P1	Q692	stated	Q534|20 gennaio		
+Q738	P3	s:Q183332				
+Q739	P1	Q32	stated	Q635|p. 521		
+Q739	P1	Q724	stated	Q534|21 gennaio		
+Q739	P1	Q692	stated	Q534|21 gennaio		
+Q739	P3	s:Q210096				
+Q740	P1	Q32	stated	Q635|p. 522		
+Q740	P1	Q721	stated	Q534|22 gennaio		
+Q740	P1	Q692	stated	Q534|22 gennaio		
+Q740	P3	s:Q318974				
+Q741	P1	Q32	stated	Q635|p. 522		
+Q741	P1	Q719	stated	Q534|24 gennaio		
+Q741	P1	Q723	stated	Q534|24 gennaio		
+Q741	P3	s:Q231256				
+Q742	P1	Q32	stated	Q635|p. 525		
+Q742	P1	Q724	stated	Q534|27 gennaio		
+Q742	P3	s:Q236216				
+Q743	P1	Q32	stated	Q635|p. 526		
+Q743	P1	Q720	stated	Q534|28 gennaio		
+Q743	P1	Q723	stated	Q534|28 gennaio		
+Q743	P3	s:Q9438				
+Q744	P1	Q32	stated	Q635|p. 526		
+Q744	P1	Q720	stated	Q534|31 gennaio		
+Q744	P3	s:Q146183				
+Q745	P1	Q32	stated	Q635|p. 531		
+Q745	P1	Q719	stated	Q534|3 febbraio		
+Q745	P1	Q692	stated	Q534|3 febbraio		
+Q745	P3	s:Q151967				
+Q746	P1	Q32	stated	Q635|p. 532		
+Q746	P1	Q719	stated	Q534|3 febbraio		
+Q746	P3	s:Q110299				
+Q747	P1	Q32	stated	Q635|p. 532		
+Q747	P1	Q724	stated	Q534|5 febbraio		
+Q747	P1	Q692	stated	Q534|5 febbraio		
+Q747	P3	s:Q200895				
+Q748	P1	Q32	stated	Q635|p. 532		
+Q748	P1	Q692	stated	Q534|6 febbraio		
+Q748	P39	Q730	stated	Q534|6 febbraio ; Q635|p. 532		
+Q748	P3	s:Q380649				
+Q749	P1	Q32	stated	Q635|p. 533		
+Q749	P3	s:Q451914				
+Q750	P1	Q32	stated	Q635|p. 533		
+Q750	P1	Q724	stated	Q534|8 febbraio		
+Q750	P3	s:Q236030				
+Q751	P1	Q32	stated	Q635|p. 534		
+Q751	P1	Q724	stated	Q534|10 febbraio		
+Q751	P3	s:Q231300				
+Q752	P1	Q32	stated	Q635|p. 535		
+Q752	P1	Q726	stated	Q534|14 febbraio		
+Q752	P3	s:Q351026				
+Q753	P1	Q32	stated	Q635|p. 535		
+Q753	P1	Q719	stated	Q534|14 febbraio		
+Q753	P3	s:Q470621				
+Q754	P1	Q32	stated	Q635|p. 536		
+Q754	P1	Q719	stated	Q534|21 febbraio		
+Q754	P1	Q723	stated	Q534|21 febbraio		
+Q754	P3	s:Q258369				
+Q755	P1	Q32	stated	Q635|p. 538		
+Q755	P1	Q719	stated	Q534|23 febbraio		
+Q755	P1	Q692	stated	Q534|23 febbraio		
+Q755	P3	s:Q192371				
+Q756	P1	Q32	stated	Q729		
+Q756	P1	Q727	stated	Q534|27 febbraio		
+Q756	P1	Q723	stated	Q534|27 febbraio		
+Q756	P3	s:Q969758				
+Q757	P1	Q514				
+Q757	P57	Q520	stated	Q534|2 gennaio		
+Q757	P39	Q526	derived	Q511|n. 33		
+Q757	P39	Q532				
+Q757	P58	Q732	derived	Q534|2 gennaio		
+Q757	P58	Q733	derived	Q534|2 gennaio		
+Q757	P59	s:StsBasilGreg				
+Q757	P60	s:10	derived	Q511|n. 59 ; Q534|2 gennaio		
+Q757	P61	Q536	stated	Q533|n. 346 a		
+Q758	P1	Q514				
+Q758	P57	Q521	derived	Q534|7 gennaio		
+Q758	P39	Q526	derived	Q511|n. 33		
+Q758	P39	Q532				
+Q758	P58	Q734	derived	Q534|7 gennaio		
+Q758	P59	s:StRayPenyafort				
+Q758	P60	s:12	derived	Q511|n. 59 ; Q534|7 gennaio		
+Q758	P61	Q536	stated	Q533|n. 346 a		
+Q759	P1	Q514				
+Q759	P57	Q521	derived	Q534|13 gennaio		
+Q759	P39	Q532				
+Q759	P58	Q735	derived	Q534|13 gennaio		
+Q759	P59	s:StHilaryPoitiers				
+Q759	P60	s:12	derived	Q511|n. 59 ; Q534|13 gennaio		
+Q759	P61	Q536	stated	Q533|n. 346 a		
+Q760	P1	Q514				
+Q760	P57	Q520	stated	Q534|17 gennaio		
+Q760	P39	Q530	derived	Q511|n. 44		
+Q760	P39	Q532				
+Q760	P58	Q736	derived	Q534|17 gennaio		
+Q760	P59	s:StAnthonyEgypt				
+Q760	P60	s:10	derived	Q511|n. 59 ; Q534|17 gennaio		
+Q760	P61	Q536	stated	Q533|n. 346 a		
+Q761	P1	Q514				
+Q761	P57	Q521	derived	Q534|20 gennaio		
+Q761	P39	Q530	derived	Q511|n. 44		
+Q761	P39	Q532				
+Q761	P58	Q737	derived	Q534|20 gennaio		
+Q761	P59	s:StFabianPope				
+Q761	P60	s:12	derived	Q511|n. 59 ; Q534|20 gennaio		
+Q761	P61	Q537	stated	Q533|n. 346 b		
+Q762	P1	Q514				
+Q762	P57	Q521	derived	Q534|20 gennaio		
+Q762	P39	Q530	derived	Q511|n. 44		
+Q762	P39	Q532				
+Q762	P58	Q738	derived	Q534|20 gennaio		
+Q762	P59	s:StSebastian				
+Q762	P60	s:12	derived	Q511|n. 59 ; Q534|20 gennaio		
+Q762	P61	Q537	stated	Q533|n. 346 b		
+Q763	P1	Q514				
+Q763	P57	Q520	stated	Q534|21 gennaio		
+Q763	P39	Q530	derived	Q511|n. 44		
+Q763	P39	Q532				
+Q763	P58	Q739	derived	Q534|21 gennaio		
+Q763	P59	s:StAgnes				
+Q763	P60	s:10	derived	Q511|n. 59 ; Q534|21 gennaio		
+Q763	P61	Q537	stated	Q533|n. 346 b		
+Q764	P1	Q514				
+Q764	P57	Q521	derived	Q534|22 gennaio		
+Q764	P39	Q530	derived	Q511|n. 44		
+Q764	P39	Q532				
+Q764	P58	Q740	derived	Q534|22 gennaio		
+Q764	P59	s:StVincentDeacon				
+Q764	P60	s:12	derived	Q511|n. 59 ; Q534|22 gennaio		
+Q764	P61	Q537	stated	Q533|n. 346 b		
+Q765	P1	Q514				
+Q765	P57	Q520	stated	Q534|24 gennaio		
+Q765	P39	Q530	derived	Q511|n. 44		
+Q765	P39	Q532				
+Q765	P58	Q741	derived	Q534|24 gennaio		
+Q765	P59	s:StFrancisDeSales				
+Q765	P60	s:10	derived	Q511|n. 59 ; Q534|24 gennaio		
+Q765	P61	Q536	stated	Q533|n. 346 a		
+Q766	P1	Q514				
+Q766	P57	Q521	derived	Q534|27 gennaio		
+Q766	P39	Q530	derived	Q511|n. 44		
+Q766	P39	Q532				
+Q766	P58	Q742	derived	Q534|27 gennaio		
+Q766	P59	s:StAngelaMerici				
+Q766	P60	s:12	derived	Q511|n. 59 ; Q534|27 gennaio		
+Q766	P61	Q536	stated	Q533|n. 346 a		
+Q767	P1	Q514				
+Q767	P57	Q520	stated	Q534|28 gennaio		
+Q767	P39	Q530	derived	Q511|n. 44		
+Q767	P39	Q532				
+Q767	P58	Q743	derived	Q534|28 gennaio		
+Q767	P59	s:StThomasAquinas				
+Q767	P60	s:10	derived	Q511|n. 59 ; Q534|28 gennaio		
+Q767	P61	Q536	stated	Q533|n. 346 a		
+Q768	P1	Q514				
+Q768	P57	Q520	stated	Q534|31 gennaio		
+Q768	P39	Q530	derived	Q511|n. 44		
+Q768	P39	Q532				
+Q768	P58	Q744	derived	Q534|31 gennaio		
+Q768	P59	s:StJohnBosco				
+Q768	P60	s:10	derived	Q511|n. 59 ; Q534|31 gennaio		
+Q768	P61	Q536	stated	Q533|n. 346 a		
+Q769	P1	Q514				
+Q769	P57	Q521	derived	Q534|3 febbraio		
+Q769	P39	Q530	derived	Q511|n. 44		
+Q769	P39	Q532				
+Q769	P58	Q745	derived	Q534|3 febbraio		
+Q769	P59	s:StBlase				
+Q769	P60	s:12	derived	Q511|n. 59 ; Q534|3 febbraio		
+Q769	P61	Q537	stated	Q533|n. 346 b		
+Q770	P1	Q514				
+Q770	P57	Q521	derived	Q534|3 febbraio		
+Q770	P39	Q530	derived	Q511|n. 44		
+Q770	P39	Q532				
+Q770	P58	Q746	derived	Q534|3 febbraio		
+Q770	P59	s:StAnsgar				
+Q770	P60	s:12	derived	Q511|n. 59 ; Q534|3 febbraio		
+Q770	P61	Q536	stated	Q533|n. 346 a		
+Q771	P1	Q514				
+Q771	P57	Q520	stated	Q534|5 febbraio		
+Q771	P39	Q532				
+Q771	P58	Q747	derived	Q534|5 febbraio		
+Q771	P59	s:StAgatha				
+Q771	P60	s:10	derived	Q511|n. 59 ; Q534|5 febbraio		
+Q771	P61	Q537	stated	Q533|n. 346 b		
+Q772	P1	Q514				
+Q772	P57	Q520	stated	Q534|6 febbraio		
+Q772	P39	Q532				
+Q772	P58	Q730	derived	Q534|6 febbraio		
+Q772	P59	s:StsPaulMiki				
+Q772	P60	s:10	derived	Q511|n. 59 ; Q534|6 febbraio		
+Q772	P61	Q537	stated	Q533|n. 346 b		
+Q773	P1	Q514				
+Q773	P57	Q521	derived	Q534|8 febbraio		
+Q773	P39	Q532				
+Q773	P58	Q749	derived	Q534|8 febbraio		
+Q773	P59	s:StJeromeEmiliani				
+Q773	P60	s:12	derived	Q511|n. 59 ; Q534|8 febbraio		
+Q773	P61	Q536	stated	Q533|n. 346 a		
+Q774	P1	Q514				
+Q774	P57	Q521	derived	Q534|8 febbraio		
+Q774	P39	Q532				
+Q774	P58	Q750	derived	Q534|8 febbraio		
+Q774	P59	s:StJosephineBakhita				
+Q774	P60	s:12	derived	Q511|n. 59 ; Q534|8 febbraio		
+Q774	P61	Q536	stated	Q533|n. 346 a		
+Q775	P1	Q514				
+Q775	P57	Q520	stated	Q534|10 febbraio		
+Q775	P39	Q532				
+Q775	P58	Q751	derived	Q534|10 febbraio		
+Q775	P59	s:StScholastica				
+Q775	P60	s:10	derived	Q511|n. 59 ; Q534|10 febbraio		
+Q775	P61	Q536	stated	Q533|n. 346 a		
+Q776	P1	Q514				
+Q776	P57	Q520	stated	Q534|14 febbraio		
+Q776	P39	Q532				
+Q776	P58	Q752	derived	Q534|14 febbraio		
+Q776	P58	Q753	derived	Q534|14 febbraio		
+Q776	P59	s:StsCyrilMethodius				
+Q776	P60	s:10	derived	Q511|n. 59 ; Q534|14 febbraio		
+Q776	P61	Q536	stated	Q533|n. 346 a		
+Q777	P1	Q514				
+Q777	P57	Q521	derived	Q534|17 febbraio		
+Q777	P39	Q532				
+Q777	P58	Q731	derived	Q534|17 febbraio		
+Q777	P59	s:SevenHolyFounders				
+Q777	P60	s:12	derived	Q511|n. 59 ; Q534|17 febbraio		
+Q777	P61	Q536	stated	Q533|n. 346 a		
+Q778	P1	Q514				
+Q778	P57	Q521	derived	Q534|21 febbraio		
+Q778	P39	Q532				
+Q778	P58	Q754	derived	Q534|21 febbraio		
+Q778	P59	s:StPeterDamian				
+Q778	P60	s:12	derived	Q511|n. 59 ; Q534|21 febbraio		
+Q778	P61	Q536	stated	Q533|n. 346 a		
+Q779	P1	Q514				
+Q779	P57	Q520	stated	Q534|23 febbraio		
+Q779	P39	Q532				
+Q779	P58	Q755	derived	Q534|23 febbraio		
+Q779	P59	s:StPolycarp				
+Q779	P60	s:10	derived	Q511|n. 59 ; Q534|23 febbraio		
+Q779	P61	Q537	stated	Q533|n. 346 b		
+Q780	P1	Q514				
+Q780	P57	Q521	derived	Q534|27 febbraio ; Q729		
+Q780	P39	Q532				
+Q780	P58	Q756	derived	Q534|27 febbraio ; Q729		
+Q780	P59	s:StGregoryNarek				
+Q780	P60	s:12	derived	Q511|n. 59 ; Q534|27 febbraio ; Q729		
+Q780	P61	Q536	stated	Q533|n. 346 a		

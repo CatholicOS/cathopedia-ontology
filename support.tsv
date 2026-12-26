@@ -1,0 +1,44 @@
+Q1	P16	Q11	stated	Q20|I, q. 4, a. 3 ad 3 ; Q19|213
+Q1	P22	la:Qui est	stated	Q20|I, q. 13, a. 11 ; Q19|213
+Q1	P18	Q13	stated	Q20|I, q. 44, a. 1 ; Q19|290
+Q2	P1	Q6	stated	Q19|253-254
+Q3	P1	Q6	stated	Q19|466 ; Q19|253-254
+Q4	P1	Q6	stated	Q19|253-254
+Q2	P5	Q1	stated	Q19|253
+Q3	P5	Q1	stated	Q19|253
+Q4	P5	Q1	stated	Q19|253
+Q2	P6	Q1	stated	Q19|253-254
+Q3	P6	Q1	stated	Q19|253-254
+Q4	P6	Q1	stated	Q19|253-254
+Q2	P7	Q3	stated	Q19|254
+Q2	P7	Q4	stated	Q19|254
+Q3	P7	Q2	stated	Q19|254
+Q3	P7	Q4	stated	Q19|254
+Q4	P7	Q2	stated	Q19|254
+Q4	P7	Q3	stated	Q19|254
+Q3	P8	Q2	stated	Q19|242
+Q4	P8	Q2	stated	Q19|245
+Q4	P8	Q3	stated	Q19|245
+Q2	P9	Q3	stated	Q19|254
+Q3	P10	Q2	stated	Q19|242 ; Q19|254
+Q4	P11	Q2	stated	Q19|245-248 ; Q30|DB 691 (Q21)
+Q4	P11	Q3	stated	Q19|246-248 ; Q30|DB 691 (Q21) ; Q20|I, q. 36, a. 4
+Q3	P12	Q9	stated	Q19|467 ; Q19|481
+Q3	P12	Q10	stated	Q19|467 ; Q19|481
+Q3	P13	Q33	stated	Q19|461 ; Q19|470
+Q3	P25	Q5	stated	Q19|466 ; Q25|DB 113 (Q21)
+Q3	P26	Q16	stated	Q19|468 ; Q27|DB 222 (Q21)
+Q3	P27	Q17	stated	Q19|638-639 ; Q19|646 ; Q19|650
+Q17	P20	Q2	stated	Q19|648
+Q17	P20	Q3	stated	Q19|648-649
+Q17	P20	Q4	stated	Q19|648
+Q17	P21	Q2	stated	Q19|648
+Q17	P21	Q3	stated	Q19|649
+Q17	P21	Q4	stated	Q19|648
+Q9	P15	Q1	stated	Q19|253 ; Q28|DB 432 (Q21) ; Q20|I, q. 39, a. 1
+Q9	P1	Q8	stated	Q19|252
+Q10	P1	Q8	stated	Q19|481
+Q6	P23	Q7	derived	Q20|I, q. 29, a. 3
+Q13	P17	Q11	stated	Q20|I, q. 44, a. 1
+Q32	P2	Q7	derived	Q20|III, q. 16, a. 12 ad 1
+Q33	P1	Q10	stated	Q20|III, q. 2, a. 2 ad 3

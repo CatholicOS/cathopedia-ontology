@@ -1,0 +1,10 @@
+{"languages": ["it", "en", "la", "es", "fr", "de", "pt"],
+ "labels": {"it": "Bollettino della Sala Stampa della Santa Sede", "en": "Bulletin of the Holy See Press Office", "la": "Bollettino della Sala Stampa della Santa Sede",
+  "es": "Boletín de la Oficina de Prensa de la Santa Sede", "fr": "Bulletin du Bureau de presse du Saint-Siège", "de": "Bulletin des Presseamts des Heiligen Stuhls", "pt": "Boletim da Sala de Imprensa da Santa Sé"},
+ "descriptions": {"it": "bollettino quotidiano della Sala Stampa della Santa Sede, che pubblica gli atti e i comunicati ufficiali",
+  "en": "daily bulletin of the Holy See Press Office, publishing official acts and communiqués",
+  "la": "commentarium cotidianum Officii Sanctae Sedis nuntiis divulgandis, acta et nuntia officialia edens",
+  "es": "boletín diario de la Oficina de Prensa de la Santa Sede, que publica las actas y los comunicados oficiales",
+  "fr": "bulletin quotidien du Bureau de presse du Saint-Siège, publiant les actes et communiqués officiels",
+  "de": "tägliches Bulletin des Presseamts des Heiligen Stuhls mit amtlichen Akten und Mitteilungen",
+  "pt": "boletim diário da Sala de Imprensa da Santa Sé, que publica os atos e comunicados oficiais"}}

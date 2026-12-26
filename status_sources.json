@@ -1,0 +1,25 @@
+{
+ "languages": ["it", "en", "la", "es", "fr", "de", "pt"],
+ "items": [
+  {"key": "AAS", "p3": "Q343141",
+   "labels": {"it": "Acta Apostolicae Sedis", "en": "Acta Apostolicae Sedis", "la": "Acta Apostolicae Sedis", "es": "Acta Apostolicae Sedis", "fr": "Acta Apostolicae Sedis", "de": "Acta Apostolicae Sedis", "pt": "Acta Apostolicae Sedis"},
+   "descriptions": {
+    "it": "gazzetta ufficiale della Santa Sede, pubblicata dal 1909",
+    "en": "official gazette of the Holy See, published since 1909",
+    "la": "commentarium officiale Sanctae Sedis, ab anno 1909 editum",
+    "es": "boletín oficial de la Santa Sede, publicado desde 1909",
+    "fr": "journal officiel du Saint-Siège, publié depuis 1909",
+    "de": "Amtsblatt des Heiligen Stuhls, erscheint seit 1909",
+    "pt": "boletim oficial da Santa Sé, publicado desde 1909"}},
+  {"key": "ASS", "p3": "Q2269487",
+   "labels": {"it": "Acta Sanctae Sedis", "en": "Acta Sanctae Sedis", "la": "Acta Sanctae Sedis", "es": "Acta Sanctae Sedis", "fr": "Acta Sanctae Sedis", "de": "Acta Sanctae Sedis", "pt": "Acta Sanctae Sedis"},
+   "descriptions": {
+    "it": "raccolta degli atti della Santa Sede pubblicata dal 1865 al 1908, che precedette gli Acta Apostolicae Sedis",
+    "en": "collection of the acts of the Holy See published from 1865 to 1908, the predecessor of the Acta Apostolicae Sedis",
+    "la": "collectio actorum Sanctae Sedis ab anno 1865 ad 1908 edita, quae Acta Apostolicae Sedis praecessit",
+    "es": "colección de las actas de la Santa Sede publicada de 1865 a 1908, predecesora de las Acta Apostolicae Sedis",
+    "fr": "recueil des actes du Saint-Siège publié de 1865 à 1908, prédécesseur des Acta Apostolicae Sedis",
+    "de": "von 1865 bis 1908 erschienene Sammlung der Akten des Heiligen Stuhls, Vorläufer der Acta Apostolicae Sedis",
+    "pt": "coletânea dos atos da Santa Sé publicada de 1865 a 1908, predecessora das Acta Apostolicae Sedis"}}
+ ]
+}

@@ -1,0 +1,844 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P61",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "colore liturgico",
+    "en": "liturgical colour",
+    "la": "color liturgicus",
+    "es": "color litúrgico",
+    "fr": "couleur liturgique",
+    "de": "liturgische Farbe",
+    "pt": "cor litúrgica"
+   },
+   "descriptions": {
+    "it": "colore delle vesti sacre proprio di una celebrazione o di un tempo dell’anno liturgico, secondo l’Ordinamento generale del Messale Romano (n. 346)",
+    "en": "the colour of the sacred vestments proper to a celebration or a season of the liturgical year, according to the General Instruction of the Roman Missal (no. 346)",
+    "la": "color sacrarum vestium proprius celebrationis vel temporis anni liturgici, secundum Institutionem generalem Missalis Romani (n. 346)",
+    "es": "color de las vestiduras sagradas propio de una celebración o de un tiempo del año litúrgico, según la Instrucción general del Misal Romano (n. 346)",
+    "fr": "couleur des vêtements sacrés propre à une célébration ou à un temps de l’année liturgique, selon la Présentation générale du Missel romain (n° 346)",
+    "de": "Farbe der liturgischen Gewänder, die einer Feier oder einer Zeit des Kirchenjahres eigen ist, nach der Grundordnung des Römischen Messbuchs (Nr. 346)",
+    "pt": "cor das vestes sagradas própria de uma celebração ou de um tempo do ano litúrgico, segundo a Instrução geral do Missal Romano (n. 346)"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "Q533",
+   "article": null,
+   "head": "IGMR",
+   "labels": {
+    "it": "Ordinamento generale del Messale Romano",
+    "en": "General Instruction of the Roman Missal",
+    "la": "Institutio generalis Missalis Romani",
+    "es": "Instrucción general del Misal Romano",
+    "fr": "Présentation générale du Missel romain",
+    "de": "Grundordnung des Römischen Messbuchs",
+    "pt": "Instrução geral do Missal Romano"
+   },
+   "descriptions": {
+    "it": "istruzione posta all’inizio del Messale Romano sulla celebrazione della Messa, nella terza edizione tipica (2002)",
+    "en": "the instruction at the beginning of the Roman Missal on the celebration of Mass, in the third typical edition (2002)",
+    "la": "institutio Missali Romano praeposita de Missae celebratione, in editione typica tertia (2002)",
+    "es": "instrucción al comienzo del Misal Romano sobre la celebración de la Misa, en la tercera edición típica (2002)",
+    "fr": "instruction placée au début du Missel romain sur la célébration de la messe, dans la troisième édition typique (2002)",
+    "de": "dem Römischen Messbuch vorangestellte Ordnung der Messfeier, in der dritten typischen Ausgabe (2002)",
+    "pt": "instrução no início do Missal Romano sobre a celebração da Missa, na terceira edição típica (2002)"
+   }
+  },
+  {
+   "id": "Q534",
+   "article": null,
+   "head": "GRC",
+   "labels": {
+    "it": "Calendario romano generale",
+    "en": "General Roman Calendar",
+    "la": "Calendarium Romanum generale",
+    "es": "Calendario romano general",
+    "fr": "Calendrier romain général",
+    "de": "Römischer Generalkalender",
+    "pt": "Calendário romano geral"
+   },
+   "descriptions": {
+    "it": "calendario delle celebrazioni di tutta la Chiesa di rito romano, con il loro grado, approvato da Paolo VI con Mysterii Paschalis (1969) e aggiornato dalla Santa Sede",
+    "en": "the calendar of the celebrations of the whole Church of the Roman Rite, with their rank, approved by Paul VI with Mysterii Paschalis (1969) and updated by the Holy See",
+    "la": "calendarium celebrationum totius Ecclesiae ritus Romani, cum earum gradu, a Paulo VI per Mysterii Paschalis (1969) approbatum et a Sancta Sede renovatum",
+    "es": "calendario de las celebraciones de toda la Iglesia de rito romano, con su grado, aprobado por Pablo VI con Mysterii Paschalis (1969) y actualizado por la Santa Sede",
+    "fr": "calendrier des célébrations de toute l’Église de rite romain, avec leur degré, approuvé par Paul VI par Mysterii Paschalis (1969) et mis à jour par le Saint-Siège",
+    "de": "Kalender der Feiern der ganzen Kirche des römischen Ritus mit ihrem Rang, von Paul VI. mit Mysterii Paschalis (1969) approbiert und vom Heiligen Stuhl fortgeschrieben",
+    "pt": "calendário das celebrações de toda a Igreja de rito romano, com o seu grau, aprovado por Paulo VI com Mysterii Paschalis (1969) e atualizado pela Santa Sé"
+   }
+  },
+  {
+   "id": "Q535",
+   "article": "Colori liturgici",
+   "head": "IGMR 345",
+   "labels": {
+    "it": "colore liturgico",
+    "en": "liturgical colour",
+    "la": "color liturgicus",
+    "es": "color litúrgico",
+    "fr": "couleur liturgique",
+    "de": "liturgische Farbe",
+    "pt": "cor litúrgica"
+   },
+   "descriptions": {
+    "it": "colore delle vesti sacre, che esprime anche esteriormente la caratteristica dei misteri della fede celebrati e il cammino della vita cristiana lungo l’anno liturgico",
+    "en": "the colour of the sacred vestments, which expresses outwardly the specific character of the mysteries of faith celebrated and the course of Christian life through the liturgical year",
+    "la": "color sacrarum vestium, qui etiam exterius indolem propriam mysteriorum fidei celebratorum et sensum vitae christianae per anni liturgici cursum exprimit",
+    "es": "color de las vestiduras sagradas, que expresa también exteriormente el carácter propio de los misterios de la fe celebrados y el camino de la vida cristiana a lo largo del año litúrgico",
+    "fr": "couleur des vêtements sacrés, qui exprime aussi extérieurement le caractère propre des mystères de la foi célébrés et le cheminement de la vie chrétienne au long de l’année liturgique",
+    "de": "Farbe der liturgischen Gewänder, die auch äußerlich die Eigenart der gefeierten Glaubensgeheimnisse und den Weg des christlichen Lebens durch das Kirchenjahr ausdrückt",
+    "pt": "cor das vestes sagradas, que exprime também exteriormente o caráter próprio dos mistérios da fé celebrados e o caminho da vida cristã ao longo do ano litúrgico"
+   }
+  },
+  {
+   "id": "Q536",
+   "article": null,
+   "head": "IGMR 346a",
+   "labels": {
+    "it": "bianco",
+    "en": "white",
+    "la": "albus",
+    "es": "blanco",
+    "fr": "blanc",
+    "de": "Weiß",
+    "pt": "branco"
+   },
+   "descriptions": {
+    "it": "colore liturgico del tempo di Natale e del tempo di Pasqua, delle celebrazioni del Signore (eccetto quelle della Passione), della Vergine Maria, degli angeli e dei santi non martiri",
+    "en": "the liturgical colour of Christmas Time and Easter Time, of celebrations of the Lord (other than of his Passion), of the Virgin Mary, of the angels and of saints who were not martyrs",
+    "la": "color liturgicus temporis Nativitatis et temporis paschalis, celebrationum Domini (praeter eas Passionis), beatae Mariae Virginis, Angelorum et Sanctorum non Martyrum",
+    "es": "color litúrgico del tiempo de Navidad y del tiempo de Pascua, de las celebraciones del Señor (excepto las de la Pasión), de la Virgen María, de los ángeles y de los santos no mártires",
+    "fr": "couleur liturgique du temps de Noël et du temps pascal, des célébrations du Seigneur (sauf celles de la Passion), de la Vierge Marie, des anges et des saints non martyrs",
+    "de": "liturgische Farbe der Weihnachts- und der Osterzeit, der Herrenfeste (außer denen des Leidens), der Jungfrau Maria, der Engel und der Heiligen, die nicht Märtyrer sind",
+    "pt": "cor litúrgica do tempo do Natal e do tempo pascal, das celebrações do Senhor (exceto as da Paixão), da Virgem Maria, dos anjos e dos santos não mártires"
+   }
+  },
+  {
+   "id": "Q537",
+   "article": null,
+   "head": "IGMR 346b",
+   "labels": {
+    "it": "rosso",
+    "en": "red",
+    "la": "ruber",
+    "es": "rojo",
+    "fr": "rouge",
+    "de": "Rot",
+    "pt": "vermelho"
+   },
+   "descriptions": {
+    "it": "colore liturgico della domenica delle Palme, del Venerdì santo, della Pentecoste, delle celebrazioni della Passione del Signore, degli apostoli, degli evangelisti e dei martiri",
+    "en": "the liturgical colour of Palm Sunday, Good Friday, Pentecost, celebrations of the Lord’s Passion, and of the apostles, evangelists and martyrs",
+    "la": "color liturgicus dominicae in Palmis, feriae VI in Passione Domini, Pentecostes, celebrationum Passionis Domini, Apostolorum, Evangelistarum et Martyrum",
+    "es": "color litúrgico del domingo de Ramos, del Viernes Santo, de Pentecostés, de las celebraciones de la Pasión del Señor, de los apóstoles, los evangelistas y los mártires",
+    "fr": "couleur liturgique du dimanche des Rameaux, du Vendredi saint, de la Pentecôte, des célébrations de la Passion du Seigneur, des apôtres, des évangélistes et des martyrs",
+    "de": "liturgische Farbe des Palmsonntags, des Karfreitags, des Pfingstfestes, der Feiern des Leidens des Herrn, der Apostel, der Evangelisten und der Märtyrer",
+    "pt": "cor litúrgica do domingo de Ramos, da Sexta-feira Santa, do Pentecostes, das celebrações da Paixão do Senhor, dos apóstolos, dos evangelistas e dos mártires"
+   }
+  },
+  {
+   "id": "Q538",
+   "article": null,
+   "head": "IGMR 346c",
+   "labels": {
+    "it": "verde",
+    "en": "green",
+    "la": "viridis",
+    "es": "verde",
+    "fr": "vert",
+    "de": "Grün",
+    "pt": "verde"
+   },
+   "descriptions": {
+    "it": "colore liturgico del tempo ordinario",
+    "en": "the liturgical colour of Ordinary Time",
+    "la": "color liturgicus temporis per annum",
+    "es": "color litúrgico del tiempo ordinario",
+    "fr": "couleur liturgique du temps ordinaire",
+    "de": "liturgische Farbe der Zeit im Jahreskreis",
+    "pt": "cor litúrgica do tempo comum"
+   }
+  },
+  {
+   "id": "Q539",
+   "article": null,
+   "head": "IGMR 346d",
+   "labels": {
+    "it": "viola",
+    "en": "violet",
+    "la": "violaceus",
+    "es": "morado",
+    "fr": "violet",
+    "de": "Violett",
+    "pt": "roxo"
+   },
+   "descriptions": {
+    "it": "colore liturgico dell’Avvento e della Quaresima; si può usare anche negli Uffici e nelle Messe per i defunti",
+    "en": "the liturgical colour of Advent and Lent; it may also be used in the Offices and Masses for the dead",
+    "la": "color liturgicus temporis Adventus et Quadragesimae; adhiberi potest etiam in Officiis et Missis pro defunctis",
+    "es": "color litúrgico del Adviento y de la Cuaresma; puede usarse también en los Oficios y las Misas de difuntos",
+    "fr": "couleur liturgique de l’Avent et du Carême ; elle peut aussi être utilisée aux offices et aux messes pour les défunts",
+    "de": "liturgische Farbe des Advents und der Fastenzeit; sie kann auch in den Stundengebeten und Messen für die Verstorbenen verwendet werden",
+    "pt": "cor litúrgica do Advento e da Quaresma; pode usar-se também nos Ofícios e nas Missas pelos defuntos"
+   }
+  },
+  {
+   "id": "Q540",
+   "article": null,
+   "head": "IGMR 346f",
+   "labels": {
+    "it": "rosa",
+    "en": "rose",
+    "la": "rosaceus",
+    "es": "rosa",
+    "fr": "rose",
+    "de": "Rosa",
+    "pt": "rosa"
+   },
+   "descriptions": {
+    "it": "colore liturgico che si può usare, dove è tradizione, nelle domeniche Gaudete (III di Avvento) e Laetare (IV di Quaresima)",
+    "en": "a liturgical colour that may be used, where it is the practice, on Gaudete Sunday (Third of Advent) and Laetare Sunday (Fourth of Lent)",
+    "la": "color liturgicus qui adhiberi potest, ubi mos est, dominicis Gaudete (III Adventus) et Laetare (IV Quadragesimae)",
+    "es": "color litúrgico que puede usarse, donde es costumbre, en los domingos Gaudete (III de Adviento) y Laetare (IV de Cuaresma)",
+    "fr": "couleur liturgique qui peut être utilisée, là où c’est l’usage, aux dimanches Gaudete (IIIe de l’Avent) et Laetare (IVe de Carême)",
+    "de": "liturgische Farbe, die, wo es Brauch ist, an den Sonntagen Gaudete (3. Advent) und Laetare (4. Fastensonntag) verwendet werden kann",
+    "pt": "cor litúrgica que se pode usar, onde é tradição, nos domingos Gaudete (III do Advento) e Laetare (IV da Quaresma)"
+   }
+  },
+  {
+   "id": "Q541",
+   "article": null,
+   "head": "IGMR 346e",
+   "labels": {
+    "it": "nero",
+    "en": "black",
+    "la": "niger",
+    "es": "negro",
+    "fr": "noir",
+    "de": "Schwarz",
+    "pt": "preto"
+   },
+   "descriptions": {
+    "it": "colore liturgico che si può usare, dove è prassi consueta, nelle Messe per i defunti",
+    "en": "a liturgical colour that may be used, where it is the practice, in Masses for the dead",
+    "la": "color liturgicus qui adhiberi potest, ubi mos est, in Missis pro defunctis",
+    "es": "color litúrgico que puede usarse, donde es costumbre, en las Misas de difuntos",
+    "fr": "couleur liturgique qui peut être utilisée, là où c’est l’usage, aux messes pour les défunts",
+    "de": "liturgische Farbe, die, wo es Brauch ist, in den Messen für die Verstorbenen verwendet werden kann",
+    "pt": "cor litúrgica que se pode usar, onde é costume, nas Missas pelos defuntos"
+   }
+  },
+  {
+   "id": "Q542",
+   "article": "Natale",
+   "head": "LitCal Christmas",
+   "labels": {
+    "it": "Natale del Signore",
+    "en": "Nativity of the Lord",
+    "la": "In Nativitate Domini",
+    "es": "Natividad del Señor",
+    "fr": "Nativité du Seigneur",
+    "de": "Geburt des Herrn",
+    "pt": "Natal do Senhor"
+   },
+   "descriptions": {
+    "it": "solennità del 25 dicembre che celebra la nascita di Gesù Cristo",
+    "en": "solemnity of 25 December that celebrates the birth of Jesus Christ",
+    "la": "sollemnitas diei 25 decembris qua nativitas Iesu Christi celebratur",
+    "es": "solemnidad del 25 de diciembre que celebra el nacimiento de Jesucristo",
+    "fr": "solennité du 25 décembre qui célèbre la naissance de Jésus-Christ",
+    "de": "Hochfest am 25. Dezember, das die Geburt Jesu Christi feiert",
+    "pt": "solenidade de 25 de dezembro que celebra o nascimento de Jesus Cristo"
+   },
+   "key": "Christmas"
+  },
+  {
+   "id": "Q543",
+   "article": "Maria Santissima Madre di Dio",
+   "head": "LitCal MaryMotherOfGod",
+   "labels": {
+    "it": "Maria Santissima Madre di Dio",
+    "en": "Mary, the Holy Mother of God",
+    "la": "Sancta Dei Genetrix Maria",
+    "es": "Santa María, Madre de Dios",
+    "fr": "Sainte Marie, Mère de Dieu",
+    "de": "Hochfest der Gottesmutter Maria",
+    "pt": "Santa Maria, Mãe de Deus"
+   },
+   "descriptions": {
+    "it": "solennità del 1º gennaio, giorno dell’ottava di Natale, che celebra la divina maternità di Maria",
+    "en": "solemnity of 1 January, the Octave Day of Christmas, that celebrates the divine motherhood of Mary",
+    "la": "sollemnitas diei 1 ianuarii, in octava Nativitatis, qua divina maternitas Mariae celebratur",
+    "es": "solemnidad del 1 de enero, día de la octava de Navidad, que celebra la maternidad divina de María",
+    "fr": "solennité du 1er janvier, jour octave de Noël, qui célèbre la maternité divine de Marie",
+    "de": "Hochfest am 1. Januar, dem Oktavtag von Weihnachten, das die Gottesmutterschaft Marias feiert",
+    "pt": "solenidade de 1 de janeiro, dia da oitava do Natal, que celebra a maternidade divina de Maria"
+   },
+   "key": "MaryMotherOfGod"
+  },
+  {
+   "id": "Q544",
+   "article": "Epifania del Signore",
+   "head": "LitCal Epiphany",
+   "labels": {
+    "it": "Epifania del Signore",
+    "en": "Epiphany of the Lord",
+    "la": "In Epiphania Domini",
+    "es": "Epifanía del Señor",
+    "fr": "Épiphanie du Seigneur",
+    "de": "Erscheinung des Herrn",
+    "pt": "Epifania do Senhor"
+   },
+   "descriptions": {
+    "it": "solennità del 6 gennaio (o della domenica tra il 2 e l’8 gennaio) che celebra la manifestazione del Signore alle genti",
+    "en": "solemnity of 6 January (or of the Sunday between 2 and 8 January) that celebrates the manifestation of the Lord to the nations",
+    "la": "sollemnitas diei 6 ianuarii (vel dominicae inter 2 et 8 ianuarii) qua manifestatio Domini gentibus celebratur",
+    "es": "solemnidad del 6 de enero (o del domingo entre el 2 y el 8 de enero) que celebra la manifestación del Señor a las naciones",
+    "fr": "solennité du 6 janvier (ou du dimanche entre le 2 et le 8 janvier) qui célèbre la manifestation du Seigneur aux nations",
+    "de": "Hochfest am 6. Januar (oder am Sonntag zwischen dem 2. und 8. Januar), das die Erscheinung des Herrn vor den Völkern feiert",
+    "pt": "solenidade de 6 de janeiro (ou do domingo entre 2 e 8 de janeiro) que celebra a manifestação do Senhor aos povos"
+   },
+   "key": "Epiphany"
+  },
+  {
+   "id": "Q545",
+   "article": "Battesimo del Signore",
+   "head": "LitCal BaptismLord",
+   "labels": {
+    "it": "Battesimo del Signore",
+    "en": "Baptism of the Lord",
+    "la": "In Baptismate Domini",
+    "es": "Bautismo del Señor",
+    "fr": "Baptême du Seigneur",
+    "de": "Taufe des Herrn",
+    "pt": "Batismo do Senhor"
+   },
+   "descriptions": {
+    "it": "festa della domenica dopo il 6 gennaio, con cui si conclude il tempo di Natale",
+    "en": "feast of the Sunday after 6 January, which closes Christmas Time",
+    "la": "festum dominicae post diem 6 ianuarii, quo tempus Nativitatis concluditur",
+    "es": "fiesta del domingo después del 6 de enero, con la que concluye el tiempo de Navidad",
+    "fr": "fête du dimanche après le 6 janvier, qui clôt le temps de Noël",
+    "de": "Fest am Sonntag nach dem 6. Januar, mit dem die Weihnachtszeit endet",
+    "pt": "festa do domingo depois de 6 de janeiro, com a qual termina o tempo do Natal"
+   },
+   "key": "BaptismLord"
+  },
+  {
+   "id": "Q546",
+   "article": "Santa Famiglia di Gesù, Maria e Giuseppe",
+   "head": "LitCal HolyFamily",
+   "labels": {
+    "it": "Santa Famiglia di Gesù, Maria e Giuseppe",
+    "en": "Holy Family of Jesus, Mary and Joseph",
+    "la": "Sancta Familia Iesu, Mariae et Ioseph",
+    "es": "Sagrada Familia de Jesús, María y José",
+    "fr": "Sainte Famille de Jésus, Marie et Joseph",
+    "de": "Heilige Familie Jesus, Maria und Josef",
+    "pt": "Sagrada Família de Jesus, Maria e José"
+   },
+   "descriptions": {
+    "it": "festa della domenica fra l’ottava di Natale (o, se non c’è domenica, del 30 dicembre) che celebra la famiglia di Nazaret",
+    "en": "feast of the Sunday within the Octave of Christmas (or, if there is none, of 30 December) that celebrates the family of Nazareth",
+    "la": "festum dominicae infra octavam Nativitatis (vel, si dominica deest, diei 30 decembris) quo familia Nazarena celebratur",
+    "es": "fiesta del domingo dentro de la octava de Navidad (o, si no lo hay, del 30 de diciembre) que celebra la familia de Nazaret",
+    "fr": "fête du dimanche dans l’octave de Noël (ou, s’il n’y en a pas, du 30 décembre) qui célèbre la famille de Nazareth",
+    "de": "Fest am Sonntag in der Weihnachtsoktav (oder, wenn keiner fällt, am 30. Dezember), das die Familie von Nazaret feiert",
+    "pt": "festa do domingo dentro da oitava do Natal (ou, se não houver, de 30 de dezembro) que celebra a família de Nazaré"
+   },
+   "key": "HolyFamily"
+  },
+  {
+   "id": "Q547",
+   "article": "Mercoledì delle Ceneri",
+   "head": "LitCal AshWednesday",
+   "labels": {
+    "it": "Mercoledì delle Ceneri",
+    "en": "Ash Wednesday",
+    "la": "Feria IV Cinerum",
+    "es": "Miércoles de Ceniza",
+    "fr": "Mercredi des Cendres",
+    "de": "Aschermittwoch",
+    "pt": "Quarta-feira de Cinzas"
+   },
+   "descriptions": {
+    "it": "primo giorno della Quaresima, giorno di digiuno in tutta la Chiesa, in cui si impongono le ceneri",
+    "en": "the first day of Lent, a day of fasting everywhere, on which ashes are distributed",
+    "la": "primus dies Quadragesimae, ubique ieiunio servatus, quo cineres imponuntur",
+    "es": "primer día de la Cuaresma, día de ayuno en toda la Iglesia, en el que se imponen las cenizas",
+    "fr": "premier jour du Carême, jour de jeûne dans toute l’Église, où sont imposées les cendres",
+    "de": "erster Tag der Fastenzeit, überall als Fasttag begangen, an dem die Asche aufgelegt wird",
+    "pt": "primeiro dia da Quaresma, dia de jejum em toda a Igreja, em que se impõem as cinzas"
+   },
+   "key": "AshWednesday"
+  },
+  {
+   "id": "Q548",
+   "article": "Domenica delle Palme",
+   "head": "LitCal PalmSun",
+   "labels": {
+    "it": "Domenica delle Palme e della Passione del Signore",
+    "en": "Palm Sunday of the Passion of the Lord",
+    "la": "Dominica in Palmis de Passione Domini",
+    "es": "Domingo de Ramos en la Pasión del Señor",
+    "fr": "Dimanche des Rameaux et de la Passion du Seigneur",
+    "de": "Palmsonntag vom Leiden des Herrn",
+    "pt": "Domingo de Ramos e da Paixão do Senhor"
+   },
+   "descriptions": {
+    "it": "sesta domenica di Quaresima, con cui inizia la Settimana Santa, che fa memoria della Passione di Cristo a partire dal suo ingresso messianico in Gerusalemme",
+    "en": "the Sixth Sunday of Lent, on which Holy Week begins, commemorating Christ’s Passion from his Messianic entrance into Jerusalem",
+    "la": "dominica VI Quadragesimae, qua Hebdomada sancta incipit, Passionem Christi inde ab eius ingressu messianico in Ierusalem recolens",
+    "es": "sexto domingo de Cuaresma, con el que comienza la Semana Santa, que conmemora la Pasión de Cristo desde su entrada mesiánica en Jerusalén",
+    "fr": "sixième dimanche de Carême, où commence la Semaine sainte, qui fait mémoire de la Passion du Christ depuis son entrée messianique à Jérusalem",
+    "de": "sechster Fastensonntag, mit dem die Karwoche beginnt; er gedenkt des Leidens Christi von seinem messianischen Einzug in Jerusalem an",
+    "pt": "sexto domingo da Quaresma, com que começa a Semana Santa, que faz memória da Paixão de Cristo desde a sua entrada messiânica em Jerusalém"
+   },
+   "key": "PalmSun"
+  },
+  {
+   "id": "Q549",
+   "article": "Giovedì Santo",
+   "head": "LitCal HolyThurs",
+   "labels": {
+    "it": "Giovedì santo",
+    "en": "Holy Thursday",
+    "la": "Feria V Hebdomadae sanctae",
+    "es": "Jueves Santo",
+    "fr": "Jeudi saint",
+    "de": "Gründonnerstag",
+    "pt": "Quinta-feira Santa"
+   },
+   "descriptions": {
+    "it": "giovedì della Settimana Santa: al mattino la Messa del crisma, alla sera la Messa nella Cena del Signore, con cui inizia il Triduo pasquale",
+    "en": "Thursday of Holy Week: the Chrism Mass in the morning, and in the evening the Mass of the Lord’s Supper, with which the Paschal Triduum begins",
+    "la": "feria V Hebdomadae sanctae: mane Missa chrismatis, vespere Missa in Cena Domini, qua Triduum paschale incipit",
+    "es": "jueves de la Semana Santa: por la mañana la Misa crismal, por la tarde la Misa de la Cena del Señor, con la que comienza el Triduo pascual",
+    "fr": "jeudi de la Semaine sainte : le matin la messe chrismale, le soir la messe en mémoire de la Cène du Seigneur, qui ouvre le Triduum pascal",
+    "de": "Donnerstag der Karwoche: morgens die Chrisam-Messe, abends die Messe vom Letzten Abendmahl, mit der die drei Österlichen Tage beginnen",
+    "pt": "quinta-feira da Semana Santa: de manhã a Missa crismal, à tarde a Missa da Ceia do Senhor, com a qual começa o Tríduo pascal"
+   },
+   "key": "HolyThurs"
+  },
+  {
+   "id": "Q550",
+   "article": "Venerdì Santo",
+   "head": "LitCal GoodFri",
+   "labels": {
+    "it": "Venerdì santo della Passione del Signore",
+    "en": "Good Friday of the Passion of the Lord",
+    "la": "Feria VI in Passione Domini",
+    "es": "Viernes Santo de la Pasión del Señor",
+    "fr": "Vendredi saint de la Passion du Seigneur",
+    "de": "Karfreitag vom Leiden und Sterben des Herrn",
+    "pt": "Sexta-feira Santa da Paixão do Senhor"
+   },
+   "descriptions": {
+    "it": "venerdì del Triduo pasquale, in cui la Chiesa celebra la Passione e la morte del Signore e osserva il digiuno pasquale",
+    "en": "the Friday of the Paschal Triduum, on which the Church celebrates the Passion and death of the Lord and keeps the Paschal fast",
+    "la": "feria VI Tridui paschalis, qua Ecclesia Passionem et mortem Domini celebrat et ieiunium paschale servat",
+    "es": "viernes del Triduo pascual, en el que la Iglesia celebra la Pasión y muerte del Señor y observa el ayuno pascual",
+    "fr": "vendredi du Triduum pascal, où l’Église célèbre la Passion et la mort du Seigneur et observe le jeûne pascal",
+    "de": "Freitag der drei Österlichen Tage, an dem die Kirche das Leiden und Sterben des Herrn feiert und das österliche Fasten hält",
+    "pt": "sexta-feira do Tríduo pascal, em que a Igreja celebra a Paixão e morte do Senhor e observa o jejum pascal"
+   },
+   "key": "GoodFri"
+  },
+  {
+   "id": "Q551",
+   "article": "Veglia Pasquale",
+   "head": "LitCal EasterVigil",
+   "labels": {
+    "it": "Veglia pasquale nella notte santa",
+    "en": "Easter Vigil in the Holy Night",
+    "la": "Vigilia paschalis in nocte sancta",
+    "es": "Vigilia pascual en la noche santa",
+    "fr": "Vigile pascale dans la nuit sainte",
+    "de": "Feier der Osternacht",
+    "pt": "Vigília pascal na noite santa"
+   },
+   "descriptions": {
+    "it": "la «madre di tutte le sante veglie», centro del Triduo pasquale, in cui la Chiesa attende vegliando la risurrezione di Cristo e la celebra nei sacramenti",
+    "en": "the ‘mother of all holy Vigils’, centre of the Paschal Triduum, in which the Church keeps watch for the Resurrection of Christ and celebrates it in the sacraments",
+    "la": "«mater omnium sanctarum Vigiliarum», centrum Tridui paschalis, qua Ecclesia vigilans Resurrectionem Christi exspectat eamque in sacramentis celebrat",
+    "es": "la «madre de todas las santas vigilias», centro del Triduo pascual, en la que la Iglesia aguarda en vela la resurrección de Cristo y la celebra en los sacramentos",
+    "fr": "la « mère de toutes les saintes veilles », centre du Triduum pascal, où l’Église attend en veillant la résurrection du Christ et la célèbre dans les sacrements",
+    "de": "die „Mutter aller heiligen Vigilien“, Mitte der drei Österlichen Tage, in der die Kirche wachend die Auferstehung Christi erwartet und sie in den Sakramenten feiert",
+    "pt": "a «mãe de todas as santas vigílias», centro do Tríduo pascal, em que a Igreja aguarda vigilante a ressurreição de Cristo e a celebra nos sacramentos"
+   },
+   "key": "EasterVigil"
+  },
+  {
+   "id": "Q552",
+   "article": "Pasqua",
+   "head": "LitCal Easter",
+   "labels": {
+    "it": "Domenica di Pasqua nella Risurrezione del Signore",
+    "en": "Easter Sunday of the Resurrection of the Lord",
+    "la": "Dominica Paschae in Resurrectione Domini",
+    "es": "Domingo de Pascua de la Resurrección del Señor",
+    "fr": "Dimanche de Pâques de la Résurrection du Seigneur",
+    "de": "Ostersonntag – Hochfest der Auferstehung des Herrn",
+    "pt": "Domingo de Páscoa da Ressurreição do Senhor"
+   },
+   "descriptions": {
+    "it": "solennità della Risurrezione del Signore, che nell’anno liturgico ha la preminenza che la domenica ha nella settimana",
+    "en": "the solemnity of the Lord’s Resurrection, which has in the liturgical year the pre-eminence that Sunday has in the week",
+    "la": "sollemnitas Resurrectionis Domini, quae in anno liturgico eminentiam habet quam dominica in hebdomada",
+    "es": "solemnidad de la Resurrección del Señor, que tiene en el año litúrgico la preeminencia que el domingo tiene en la semana",
+    "fr": "solennité de la Résurrection du Seigneur, qui a dans l’année liturgique la prééminence que le dimanche a dans la semaine",
+    "de": "Hochfest der Auferstehung des Herrn, das im Kirchenjahr den Vorrang hat, den der Sonntag in der Woche hat",
+    "pt": "solenidade da Ressurreição do Senhor, que tem no ano litúrgico a preeminência que o domingo tem na semana"
+   },
+   "key": "Easter"
+  },
+  {
+   "id": "Q553",
+   "article": "Ascensione del Signore",
+   "head": "LitCal Ascension",
+   "labels": {
+    "it": "Ascensione del Signore",
+    "en": "Ascension of the Lord",
+    "la": "In Ascensione Domini",
+    "es": "Ascensión del Señor",
+    "fr": "Ascension du Seigneur",
+    "de": "Christi Himmelfahrt",
+    "pt": "Ascensão do Senhor"
+   },
+   "descriptions": {
+    "it": "solennità del quarantesimo giorno dopo Pasqua o, dove è stata trasferita, della VII domenica di Pasqua",
+    "en": "solemnity of the fortieth day after Easter or, where it has been transferred, of the Seventh Sunday of Easter",
+    "la": "sollemnitas diei quadragesimi post Pascha vel, ubi translata est, dominicae VII Paschae",
+    "es": "solemnidad del cuadragésimo día después de Pascua o, donde se ha trasladado, del VII domingo de Pascua",
+    "fr": "solennité du quarantième jour après Pâques ou, là où elle est transférée, du VIIe dimanche de Pâques",
+    "de": "Hochfest am vierzigsten Tag nach Ostern oder, wo es verlegt ist, am 7. Sonntag der Osterzeit",
+    "pt": "solenidade do quadragésimo dia depois da Páscoa ou, onde foi transferida, do VII domingo da Páscoa"
+   },
+   "key": "Ascension"
+  },
+  {
+   "id": "Q554",
+   "article": "Solennità di Pentecoste",
+   "head": "LitCal Pentecost",
+   "labels": {
+    "it": "Domenica di Pentecoste",
+    "en": "Pentecost Sunday",
+    "la": "Dominica Pentecostes",
+    "es": "Domingo de Pentecostés",
+    "fr": "Dimanche de la Pentecôte",
+    "de": "Pfingstsonntag",
+    "pt": "Domingo de Pentecostes"
+   },
+   "descriptions": {
+    "it": "solennità con cui si concludono i cinquanta giorni del tempo di Pasqua, preparata dai giorni di attesa della venuta dello Spirito Santo",
+    "en": "the solemnity that concludes the fifty days of Easter Time, prepared by the days of waiting for the coming of the Holy Spirit",
+    "la": "sollemnitas qua quinquaginta dies temporis paschalis concluduntur, diebus exspectationis adventus Spiritus Sancti praeparata",
+    "es": "solemnidad con la que concluyen los cincuenta días del tiempo de Pascua, preparada por los días de espera de la venida del Espíritu Santo",
+    "fr": "solennité qui conclut les cinquante jours du temps pascal, préparée par les jours d’attente de la venue de l’Esprit Saint",
+    "de": "Hochfest, das die fünfzig Tage der Osterzeit abschließt, vorbereitet durch die Tage der Erwartung des Heiligen Geistes",
+    "pt": "solenidade com que terminam os cinquenta dias do tempo pascal, preparada pelos dias de espera da vinda do Espírito Santo"
+   },
+   "key": "Pentecost"
+  },
+  {
+   "id": "Q555",
+   "article": "Solennità della Santissima Trinità",
+   "head": "LitCal Trinity",
+   "labels": {
+    "it": "Santissima Trinità",
+    "en": "Most Holy Trinity",
+    "la": "Sanctissima Trinitas",
+    "es": "Santísima Trinidad",
+    "fr": "Sainte Trinité",
+    "de": "Dreifaltigkeitssonntag",
+    "pt": "Santíssima Trindade"
+   },
+   "descriptions": {
+    "it": "solennità della prima domenica dopo Pentecoste",
+    "en": "solemnity of the first Sunday after Pentecost",
+    "la": "sollemnitas dominicae primae post Pentecosten",
+    "es": "solemnidad del primer domingo después de Pentecostés",
+    "fr": "solennité du premier dimanche après la Pentecôte",
+    "de": "Hochfest am ersten Sonntag nach Pfingsten",
+    "pt": "solenidade do primeiro domingo depois do Pentecostes"
+   },
+   "key": "Trinity"
+  },
+  {
+   "id": "Q556",
+   "article": "Corpus Domini",
+   "head": "LitCal CorpusChristi",
+   "labels": {
+    "it": "Santissimo Corpo e Sangue di Cristo",
+    "en": "Most Holy Body and Blood of Christ",
+    "la": "Sanctissimum Corpus et Sanguis Christi",
+    "es": "Santísimo Cuerpo y Sangre de Cristo",
+    "fr": "Saint-Sacrement du Corps et du Sang du Christ",
+    "de": "Hochfest des Leibes und Blutes Christi",
+    "pt": "Santíssimo Corpo e Sangue de Cristo"
+   },
+   "descriptions": {
+    "it": "solennità del giovedì dopo la Santissima Trinità o, dove è stata trasferita, della domenica seguente",
+    "en": "solemnity of the Thursday after Trinity Sunday or, where it has been transferred, of the following Sunday",
+    "la": "sollemnitas feriae V post dominicam Sanctissimae Trinitatis vel, ubi translata est, dominicae sequentis",
+    "es": "solemnidad del jueves después de la Santísima Trinidad o, donde se ha trasladado, del domingo siguiente",
+    "fr": "solennité du jeudi après la Sainte Trinité ou, là où elle est transférée, du dimanche suivant",
+    "de": "Hochfest am Donnerstag nach dem Dreifaltigkeitssonntag oder, wo es verlegt ist, am folgenden Sonntag",
+    "pt": "solenidade da quinta-feira depois da Santíssima Trindade ou, onde foi transferida, do domingo seguinte"
+   },
+   "key": "CorpusChristi"
+  },
+  {
+   "id": "Q557",
+   "article": "Nostro Signore Gesù Cristo Re dell'Universo",
+   "head": "LitCal ChristKing",
+   "labels": {
+    "it": "Nostro Signore Gesù Cristo Re dell’universo",
+    "en": "Our Lord Jesus Christ, King of the Universe",
+    "la": "Dominus noster Iesus Christus universorum Rex",
+    "es": "Nuestro Señor Jesucristo, Rey del Universo",
+    "fr": "Notre-Seigneur Jésus Christ, Roi de l’univers",
+    "de": "Christkönigssonntag",
+    "pt": "Nosso Senhor Jesus Cristo, Rei do Universo"
+   },
+   "descriptions": {
+    "it": "solennità dell’ultima domenica del tempo ordinario",
+    "en": "solemnity of the Last Sunday in Ordinary Time",
+    "la": "sollemnitas dominicae ultimae per annum",
+    "es": "solemnidad del último domingo del tiempo ordinario",
+    "fr": "solennité du dernier dimanche du temps ordinaire",
+    "de": "Hochfest am letzten Sonntag im Jahreskreis",
+    "pt": "solenidade do último domingo do tempo comum"
+   },
+   "key": "ChristKing"
+  },
+  {
+   "id": "Q558",
+   "article": "Presentazione del Signore",
+   "head": "LitCal Presentation",
+   "labels": {
+    "it": "Presentazione del Signore",
+    "en": "Presentation of the Lord",
+    "la": "In Praesentatione Domini",
+    "es": "Presentación del Señor",
+    "fr": "Présentation du Seigneur",
+    "de": "Darstellung des Herrn",
+    "pt": "Apresentação do Senhor"
+   },
+   "descriptions": {
+    "it": "festa del 2 febbraio che celebra la presentazione di Gesù al Tempio",
+    "en": "feast of 2 February that celebrates the presentation of Jesus in the Temple",
+    "la": "festum diei 2 februarii quo praesentatio Iesu in Templo celebratur",
+    "es": "fiesta del 2 de febrero que celebra la presentación de Jesús en el Templo",
+    "fr": "fête du 2 février qui célèbre la présentation de Jésus au Temple",
+    "de": "Fest am 2. Februar, das die Darstellung Jesu im Tempel feiert",
+    "pt": "festa de 2 de fevereiro que celebra a apresentação de Jesus no Templo"
+   },
+   "key": "Presentation"
+  },
+  {
+   "id": "Q559",
+   "article": "Annunciazione del Signore",
+   "head": "LitCal Annunciation",
+   "labels": {
+    "it": "Annunciazione del Signore",
+    "en": "Annunciation of the Lord",
+    "la": "In Annuntiatione Domini",
+    "es": "Anunciación del Señor",
+    "fr": "Annonciation du Seigneur",
+    "de": "Verkündigung des Herrn",
+    "pt": "Anunciação do Senhor"
+   },
+   "descriptions": {
+    "it": "solennità del 25 marzo che celebra l’annuncio a Maria e l’incarnazione del Figlio di Dio; se cade nella Settimana Santa, si trasferisce dopo l’ottava di Pasqua",
+    "en": "solemnity of 25 March that celebrates the annunciation to Mary and the Incarnation of the Son of God; in Holy Week it is moved after the Octave of Easter",
+    "la": "sollemnitas diei 25 martii qua annuntiatio Mariae et incarnatio Filii Dei celebrantur; in Hebdomada sancta post octavam Paschae transfertur",
+    "es": "solemnidad del 25 de marzo que celebra la anunciación a María y la encarnación del Hijo de Dios; en Semana Santa se traslada después de la octava de Pascua",
+    "fr": "solennité du 25 mars qui célèbre l’annonce faite à Marie et l’incarnation du Fils de Dieu ; pendant la Semaine sainte, elle est reportée après l’octave de Pâques",
+    "de": "Hochfest am 25. März, das die Verkündigung an Maria und die Menschwerdung des Sohnes Gottes feiert; in der Karwoche wird es auf die Zeit nach der Osteroktav verlegt",
+    "pt": "solenidade de 25 de março que celebra a anunciação a Maria e a encarnação do Filho de Deus; na Semana Santa transfere-se para depois da oitava da Páscoa"
+   },
+   "key": "Annunciation"
+  },
+  {
+   "id": "Q560",
+   "article": "Trasfigurazione del Signore",
+   "head": "LitCal Transfiguration",
+   "labels": {
+    "it": "Trasfigurazione del Signore",
+    "en": "Transfiguration of the Lord",
+    "la": "In Transfiguratione Domini",
+    "es": "Transfiguración del Señor",
+    "fr": "Transfiguration du Seigneur",
+    "de": "Verklärung des Herrn",
+    "pt": "Transfiguração do Senhor"
+   },
+   "descriptions": {
+    "it": "festa del 6 agosto che celebra la trasfigurazione di Gesù sul monte",
+    "en": "feast of 6 August that celebrates the transfiguration of Jesus on the mountain",
+    "la": "festum diei 6 augusti quo transfiguratio Iesu in monte celebratur",
+    "es": "fiesta del 6 de agosto que celebra la transfiguración de Jesús en el monte",
+    "fr": "fête du 6 août qui célèbre la transfiguration de Jésus sur la montagne",
+    "de": "Fest am 6. August, das die Verklärung Jesu auf dem Berg feiert",
+    "pt": "festa de 6 de agosto que celebra a transfiguração de Jesus no monte"
+   },
+   "key": "Transfiguration"
+  },
+  {
+   "id": "Q561",
+   "article": "Assunzione della Beata Vergine Maria",
+   "head": "LitCal Assumption",
+   "labels": {
+    "it": "Assunzione della Beata Vergine Maria",
+    "en": "Assumption of the Blessed Virgin Mary",
+    "la": "In Assumptione beatae Mariae Virginis",
+    "es": "Asunción de la Bienaventurada Virgen María",
+    "fr": "Assomption de la Vierge Marie",
+    "de": "Mariä Aufnahme in den Himmel",
+    "pt": "Assunção da Bem-aventurada Virgem Maria"
+   },
+   "descriptions": {
+    "it": "solennità del 15 agosto che celebra l’assunzione di Maria, in anima e corpo, alla gloria del cielo",
+    "en": "solemnity of 15 August that celebrates the assumption of Mary, body and soul, into heavenly glory",
+    "la": "sollemnitas diei 15 augusti qua assumptio Mariae corpore et anima ad caelestem gloriam celebratur",
+    "es": "solemnidad del 15 de agosto que celebra la asunción de María, en cuerpo y alma, a la gloria del cielo",
+    "fr": "solennité du 15 août qui célèbre l’assomption de Marie, corps et âme, dans la gloire du ciel",
+    "de": "Hochfest am 15. August, das die Aufnahme Marias mit Leib und Seele in die himmlische Herrlichkeit feiert",
+    "pt": "solenidade de 15 de agosto que celebra a assunção de Maria, em corpo e alma, à glória do céu"
+   },
+   "key": "Assumption"
+  },
+  {
+   "id": "Q562",
+   "article": "Esaltazione della Santa Croce",
+   "head": "LitCal ExaltationCross",
+   "labels": {
+    "it": "Esaltazione della Santa Croce",
+    "en": "Exaltation of the Holy Cross",
+    "la": "In Exaltatione Sanctae Crucis",
+    "es": "Exaltación de la Santa Cruz",
+    "fr": "La Croix glorieuse",
+    "de": "Kreuzerhöhung",
+    "pt": "Exaltação da Santa Cruz"
+   },
+   "descriptions": {
+    "it": "festa del 14 settembre che onora la croce di Cristo, strumento della redenzione",
+    "en": "feast of 14 September that honours the Cross of Christ, the instrument of redemption",
+    "la": "festum diei 14 septembris quo Crux Christi, instrumentum redemptionis, honoratur",
+    "es": "fiesta del 14 de septiembre que honra la cruz de Cristo, instrumento de la redención",
+    "fr": "fête du 14 septembre qui honore la croix du Christ, instrument de la rédemption",
+    "de": "Fest am 14. September, das das Kreuz Christi als Werkzeug der Erlösung ehrt",
+    "pt": "festa de 14 de setembro que honra a cruz de Cristo, instrumento da redenção"
+   },
+   "key": "ExaltationCross"
+  },
+  {
+   "id": "Q563",
+   "article": "Natività della Beata Vergine Maria",
+   "head": "LitCal NativityVirginMary",
+   "labels": {
+    "it": "Natività della Beata Vergine Maria",
+    "en": "Nativity of the Blessed Virgin Mary",
+    "la": "In Nativitate beatae Mariae Virginis",
+    "es": "Natividad de la Bienaventurada Virgen María",
+    "fr": "Nativité de la Vierge Marie",
+    "de": "Mariä Geburt",
+    "pt": "Natividade da Bem-aventurada Virgem Maria"
+   },
+   "descriptions": {
+    "it": "festa dell’8 settembre che celebra la nascita della Vergine Maria",
+    "en": "feast of 8 September that celebrates the birth of the Virgin Mary",
+    "la": "festum diei 8 septembris quo nativitas beatae Mariae Virginis celebratur",
+    "es": "fiesta del 8 de septiembre que celebra el nacimiento de la Virgen María",
+    "fr": "fête du 8 septembre qui célèbre la naissance de la Vierge Marie",
+    "de": "Fest am 8. September, das die Geburt der Jungfrau Maria feiert",
+    "pt": "festa de 8 de setembro que celebra o nascimento da Virgem Maria"
+   },
+   "key": "NativityVirginMary"
+  },
+  {
+   "id": "Q564",
+   "article": "Tutti i Santi",
+   "head": "LitCal AllSaints",
+   "labels": {
+    "it": "Tutti i Santi",
+    "en": "All Saints",
+    "la": "Omnium Sanctorum",
+    "es": "Todos los Santos",
+    "fr": "Toussaint",
+    "de": "Allerheiligen",
+    "pt": "Todos os Santos"
+   },
+   "descriptions": {
+    "it": "solennità del 1º novembre che onora insieme tutti i santi",
+    "en": "solemnity of 1 November that honours all the saints together",
+    "la": "sollemnitas diei 1 novembris qua omnes Sancti simul honorantur",
+    "es": "solemnidad del 1 de noviembre que honra juntos a todos los santos",
+    "fr": "solennité du 1er novembre qui honore ensemble tous les saints",
+    "de": "Hochfest am 1. November, das alle Heiligen zusammen ehrt",
+    "pt": "solenidade de 1 de novembro que honra juntos todos os santos"
+   },
+   "key": "AllSaints"
+  },
+  {
+   "id": "Q565",
+   "article": "Commemorazione di tutti i fedeli defunti",
+   "head": "LitCal AllSouls",
+   "labels": {
+    "it": "Commemorazione di tutti i fedeli defunti",
+    "en": "Commemoration of All the Faithful Departed",
+    "la": "Commemoratio omnium fidelium defunctorum",
+    "es": "Conmemoración de todos los fieles difuntos",
+    "fr": "Commémoration de tous les fidèles défunts",
+    "de": "Allerseelen",
+    "pt": "Comemoração de todos os fiéis defuntos"
+   },
+   "descriptions": {
+    "it": "giorno del 2 novembre in cui la Chiesa prega per tutti i fedeli defunti; ha la stessa precedenza delle solennità del Calendario generale",
+    "en": "day of 2 November on which the Church prays for all the faithful departed; it has the same precedence as the solemnities of the General Calendar",
+    "la": "dies 2 novembris quo Ecclesia pro omnibus fidelibus defunctis orat; eandem praecedentiam habet ac sollemnitates Calendarii generalis",
+    "es": "día del 2 de noviembre en que la Iglesia ora por todos los fieles difuntos; tiene la misma precedencia que las solemnidades del Calendario general",
+    "fr": "jour du 2 novembre où l’Église prie pour tous les fidèles défunts ; il a la même préséance que les solennités du Calendrier général",
+    "de": "Tag am 2. November, an dem die Kirche für alle verstorbenen Gläubigen betet; er hat den gleichen Rang wie die Hochfeste des Generalkalenders",
+    "pt": "dia 2 de novembro em que a Igreja reza por todos os fiéis defuntos; tem a mesma precedência das solenidades do Calendário geral"
+   },
+   "key": "AllSouls"
+  },
+  {
+   "id": "Q566",
+   "article": "Immacolata Concezione della Beata Vergine Maria (Solennità)",
+   "head": "LitCal ImmaculateConception",
+   "labels": {
+    "it": "Immacolata Concezione della Beata Vergine Maria",
+    "en": "Immaculate Conception of the Blessed Virgin Mary",
+    "la": "In Conceptione Immaculata beatae Mariae Virginis",
+    "es": "Inmaculada Concepción de la Bienaventurada Virgen María",
+    "fr": "Immaculée Conception de la Vierge Marie",
+    "de": "Hochfest der ohne Erbsünde empfangenen Jungfrau und Gottesmutter Maria",
+    "pt": "Imaculada Conceição da Bem-aventurada Virgem Maria"
+   },
+   "descriptions": {
+    "it": "solennità dell’8 dicembre, nel tempo di Avvento, che celebra Maria preservata dal peccato originale fin dal primo istante della sua concezione",
+    "en": "solemnity of 8 December, in Advent, that celebrates Mary preserved from original sin from the first moment of her conception",
+    "la": "sollemnitas diei 8 decembris, tempore Adventus, qua Maria a primo conceptionis suae instanti a peccato originali praeservata celebratur",
+    "es": "solemnidad del 8 de diciembre, en Adviento, que celebra a María preservada del pecado original desde el primer instante de su concepción",
+    "fr": "solennité du 8 décembre, pendant l’Avent, qui célèbre Marie préservée du péché originel dès le premier instant de sa conception",
+    "de": "Hochfest am 8. Dezember im Advent, das Maria feiert, die vom ersten Augenblick ihrer Empfängnis an vor der Erbsünde bewahrt wurde",
+    "pt": "solenidade de 8 de dezembro, no Advento, que celebra Maria preservada do pecado original desde o primeiro instante da sua conceição"
+   },
+   "key": "ImmaculateConception"
+  }
+ ]
+}

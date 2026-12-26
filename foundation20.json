@@ -1,0 +1,1755 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P53",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "argomento principale della categoria",
+    "en": "category's main topic",
+    "la": "argumentum principale categoriae",
+    "es": "tema principal de la categoría",
+    "fr": "sujet principal de la catégorie",
+    "de": "Hauptthema der Kategorie",
+    "pt": "tema principal da categoria"
+   },
+   "descriptions": {
+    "it": "l’elemento di cui tratta, nel suo insieme, la categoria di Cathopedia",
+    "en": "the item that the Cathopedia category as a whole is about",
+    "la": "res de qua categoria Cathopediae universe agit",
+    "es": "el elemento del que trata, en su conjunto, la categoría de Cathopedia",
+    "fr": "l’élément dont traite, dans son ensemble, la catégorie de Cathopedia",
+    "de": "das Element, von dem die Cathopedia-Kategorie als Ganzes handelt",
+    "pt": "o elemento de que trata, no seu conjunto, a categoria da Cathopedia"
+   }
+  },
+  {
+   "id": "P54",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "la categoria contiene",
+    "en": "category contains",
+    "la": "categoria continet",
+    "es": "la categoría contiene",
+    "fr": "la catégorie contient",
+    "de": "Kategorie enthält",
+    "pt": "a categoria contém"
+   },
+   "descriptions": {
+    "it": "la classe di cui sono istanze i soggetti delle voci della categoria",
+    "en": "the class whose instances are the subjects of the category’s articles",
+    "la": "classis cuius instantiae sunt argumenta vocum categoriae",
+    "es": "la clase de la que son instancias los temas de las voces de la categoría",
+    "fr": "la classe dont les sujets des articles de la catégorie sont des instances",
+    "de": "die Klasse, deren Instanzen die Gegenstände der Artikel der Kategorie sind",
+    "pt": "a classe de que são instâncias os temas dos verbetes da categoria"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "Q262",
+   "article": null,
+   "labels": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "descriptions": {
+    "it": "pagina di Cathopedia che raggruppa le voci su un argomento o su una classe di soggetti",
+    "en": "Cathopedia page that groups the articles on a subject or on a class of subjects",
+    "la": "pagina Cathopediae quae voces de aliquo argumento vel de aliqua classe argumentorum colligit",
+    "es": "página de Cathopedia que agrupa las voces sobre un tema o sobre una clase de temas",
+    "fr": "page de Cathopedia qui regroupe les articles sur un sujet ou sur une classe de sujets",
+    "de": "Cathopedia-Seite, die die Artikel zu einem Thema oder einer Klasse von Gegenständen zusammenfasst",
+    "pt": "página da Cathopedia que agrupa os verbetes sobre um tema ou sobre uma classe de temas"
+   }
+  },
+  {
+   "id": "Q263",
+   "article": "Categoria:Teologia",
+   "cat": "Categoria:Teologia",
+   "labels": {
+    "it": "Categoria:Teologia",
+    "en": "Categoria:Teologia",
+    "la": "Categoria:Teologia",
+    "es": "Categoria:Teologia",
+    "fr": "Categoria:Teologia",
+    "de": "Categoria:Teologia",
+    "pt": "Categoria:Teologia"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q227"
+   ]
+  },
+  {
+   "id": "Q264",
+   "article": "Categoria:Teologia dogmatica",
+   "cat": "Categoria:Teologia dogmatica",
+   "labels": {
+    "it": "Categoria:Teologia dogmatica",
+    "en": "Categoria:Teologia dogmatica",
+    "la": "Categoria:Teologia dogmatica",
+    "es": "Categoria:Teologia dogmatica",
+    "fr": "Categoria:Teologia dogmatica",
+    "de": "Categoria:Teologia dogmatica",
+    "pt": "Categoria:Teologia dogmatica"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q228"
+   ]
+  },
+  {
+   "id": "Q265",
+   "article": "Categoria:Dogmatica",
+   "cat": "Categoria:Dogmatica",
+   "labels": {
+    "it": "Categoria:Dogmatica",
+    "en": "Categoria:Dogmatica",
+    "la": "Categoria:Dogmatica",
+    "es": "Categoria:Dogmatica",
+    "fr": "Categoria:Dogmatica",
+    "de": "Categoria:Dogmatica",
+    "pt": "Categoria:Dogmatica"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q228"
+   ]
+  },
+  {
+   "id": "Q266",
+   "article": "Categoria:Teologia fondamentale",
+   "cat": "Categoria:Teologia fondamentale",
+   "labels": {
+    "it": "Categoria:Teologia fondamentale",
+    "en": "Categoria:Teologia fondamentale",
+    "la": "Categoria:Teologia fondamentale",
+    "es": "Categoria:Teologia fondamentale",
+    "fr": "Categoria:Teologia fondamentale",
+    "de": "Categoria:Teologia fondamentale",
+    "pt": "Categoria:Teologia fondamentale"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q229"
+   ]
+  },
+  {
+   "id": "Q267",
+   "article": "Categoria:Teologia spirituale",
+   "cat": "Categoria:Teologia spirituale",
+   "labels": {
+    "it": "Categoria:Teologia spirituale",
+    "en": "Categoria:Teologia spirituale",
+    "la": "Categoria:Teologia spirituale",
+    "es": "Categoria:Teologia spirituale",
+    "fr": "Categoria:Teologia spirituale",
+    "de": "Categoria:Teologia spirituale",
+    "pt": "Categoria:Teologia spirituale"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q230"
+   ]
+  },
+  {
+   "id": "Q268",
+   "article": "Categoria:Antropologia teologica",
+   "cat": "Categoria:Antropologia teologica",
+   "labels": {
+    "it": "Categoria:Antropologia teologica",
+    "en": "Categoria:Antropologia teologica",
+    "la": "Categoria:Antropologia teologica",
+    "es": "Categoria:Antropologia teologica",
+    "fr": "Categoria:Antropologia teologica",
+    "de": "Categoria:Antropologia teologica",
+    "pt": "Categoria:Antropologia teologica"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q232"
+   ]
+  },
+  {
+   "id": "Q269",
+   "article": "Categoria:Apologetica",
+   "cat": "Categoria:Apologetica",
+   "labels": {
+    "it": "Categoria:Apologetica",
+    "en": "Categoria:Apologetica",
+    "la": "Categoria:Apologetica",
+    "es": "Categoria:Apologetica",
+    "fr": "Categoria:Apologetica",
+    "de": "Categoria:Apologetica",
+    "pt": "Categoria:Apologetica"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q233"
+   ]
+  },
+  {
+   "id": "Q270",
+   "article": "Categoria:Cristologia",
+   "cat": "Categoria:Cristologia",
+   "labels": {
+    "it": "Categoria:Cristologia",
+    "en": "Categoria:Cristologia",
+    "la": "Categoria:Cristologia",
+    "es": "Categoria:Cristologia",
+    "fr": "Categoria:Cristologia",
+    "de": "Categoria:Cristologia",
+    "pt": "Categoria:Cristologia"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q235"
+   ]
+  },
+  {
+   "id": "Q271",
+   "article": "Categoria:Escatologia",
+   "cat": "Categoria:Escatologia",
+   "labels": {
+    "it": "Categoria:Escatologia",
+    "en": "Categoria:Escatologia",
+    "la": "Categoria:Escatologia",
+    "es": "Categoria:Escatologia",
+    "fr": "Categoria:Escatologia",
+    "de": "Categoria:Escatologia",
+    "pt": "Categoria:Escatologia"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q237"
+   ]
+  },
+  {
+   "id": "Q272",
+   "article": "Categoria:Mariologia",
+   "cat": "Categoria:Mariologia",
+   "labels": {
+    "it": "Categoria:Mariologia",
+    "en": "Categoria:Mariologia",
+    "la": "Categoria:Mariologia",
+    "es": "Categoria:Mariologia",
+    "fr": "Categoria:Mariologia",
+    "de": "Categoria:Mariologia",
+    "pt": "Categoria:Mariologia"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q238"
+   ]
+  },
+  {
+   "id": "Q273",
+   "article": "Categoria:Filosofia",
+   "cat": "Categoria:Filosofia",
+   "labels": {
+    "it": "Categoria:Filosofia",
+    "en": "Categoria:Filosofia",
+    "la": "Categoria:Filosofia",
+    "es": "Categoria:Filosofia",
+    "fr": "Categoria:Filosofia",
+    "de": "Categoria:Filosofia",
+    "pt": "Categoria:Filosofia"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q249"
+   ]
+  },
+  {
+   "id": "Q274",
+   "article": "Categoria:Metafisica",
+   "cat": "Categoria:Metafisica",
+   "labels": {
+    "it": "Categoria:Metafisica",
+    "en": "Categoria:Metafisica",
+    "la": "Categoria:Metafisica",
+    "es": "Categoria:Metafisica",
+    "fr": "Categoria:Metafisica",
+    "de": "Categoria:Metafisica",
+    "pt": "Categoria:Metafisica"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q251"
+   ]
+  },
+  {
+   "id": "Q275",
+   "article": "Categoria:Etica",
+   "cat": "Categoria:Etica",
+   "labels": {
+    "it": "Categoria:Etica",
+    "en": "Categoria:Etica",
+    "la": "Categoria:Etica",
+    "es": "Categoria:Etica",
+    "fr": "Categoria:Etica",
+    "de": "Categoria:Etica",
+    "pt": "Categoria:Etica"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q256"
+   ]
+  },
+  {
+   "id": "Q276",
+   "article": "Categoria:Gnoseologia",
+   "cat": "Categoria:Gnoseologia",
+   "labels": {
+    "it": "Categoria:Gnoseologia",
+    "en": "Categoria:Gnoseologia",
+    "la": "Categoria:Gnoseologia",
+    "es": "Categoria:Gnoseologia",
+    "fr": "Categoria:Gnoseologia",
+    "de": "Categoria:Gnoseologia",
+    "pt": "Categoria:Gnoseologia"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q259"
+   ]
+  },
+  {
+   "id": "Q277",
+   "article": "Categoria:Diritto canonico",
+   "cat": "Categoria:Diritto canonico",
+   "labels": {
+    "it": "Categoria:Diritto canonico",
+    "en": "Categoria:Diritto canonico",
+    "la": "Categoria:Diritto canonico",
+    "es": "Categoria:Diritto canonico",
+    "fr": "Categoria:Diritto canonico",
+    "de": "Categoria:Diritto canonico",
+    "pt": "Categoria:Diritto canonico"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q191"
+   ]
+  },
+  {
+   "id": "Q278",
+   "article": "Categoria:Dio",
+   "cat": "Categoria:Dio",
+   "labels": {
+    "it": "Categoria:Dio",
+    "en": "Categoria:Dio",
+    "la": "Categoria:Dio",
+    "es": "Categoria:Dio",
+    "fr": "Categoria:Dio",
+    "de": "Categoria:Dio",
+    "pt": "Categoria:Dio"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q1"
+   ]
+  },
+  {
+   "id": "Q279",
+   "article": "Categoria:Trinità",
+   "cat": "Categoria:Trinità",
+   "labels": {
+    "it": "Categoria:Trinità",
+    "en": "Categoria:Trinità",
+    "la": "Categoria:Trinità",
+    "es": "Categoria:Trinità",
+    "fr": "Categoria:Trinità",
+    "de": "Categoria:Trinità",
+    "pt": "Categoria:Trinità"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q88"
+   ]
+  },
+  {
+   "id": "Q280",
+   "article": "Categoria:Spirito Santo",
+   "cat": "Categoria:Spirito Santo",
+   "labels": {
+    "it": "Categoria:Spirito Santo",
+    "en": "Categoria:Spirito Santo",
+    "la": "Categoria:Spirito Santo",
+    "es": "Categoria:Spirito Santo",
+    "fr": "Categoria:Spirito Santo",
+    "de": "Categoria:Spirito Santo",
+    "pt": "Categoria:Spirito Santo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q4"
+   ]
+  },
+  {
+   "id": "Q281",
+   "article": "Categoria:Gesù Cristo",
+   "cat": "Categoria:Gesù Cristo",
+   "labels": {
+    "it": "Categoria:Gesù Cristo",
+    "en": "Categoria:Gesù Cristo",
+    "la": "Categoria:Gesù Cristo",
+    "es": "Categoria:Gesù Cristo",
+    "fr": "Categoria:Gesù Cristo",
+    "de": "Categoria:Gesù Cristo",
+    "pt": "Categoria:Gesù Cristo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q109"
+   ]
+  },
+  {
+   "id": "Q282",
+   "article": "Categoria:Agnello di Dio",
+   "cat": "Categoria:Agnello di Dio",
+   "labels": {
+    "it": "Categoria:Agnello di Dio",
+    "en": "Categoria:Agnello di Dio",
+    "la": "Categoria:Agnello di Dio",
+    "es": "Categoria:Agnello di Dio",
+    "fr": "Categoria:Agnello di Dio",
+    "de": "Categoria:Agnello di Dio",
+    "pt": "Categoria:Agnello di Dio"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q209"
+   ]
+  },
+  {
+   "id": "Q283",
+   "article": "Categoria:Passione di Gesù",
+   "cat": "Categoria:Passione di Gesù",
+   "labels": {
+    "it": "Categoria:Passione di Gesù",
+    "en": "Categoria:Passione di Gesù",
+    "la": "Categoria:Passione di Gesù",
+    "es": "Categoria:Passione di Gesù",
+    "fr": "Categoria:Passione di Gesù",
+    "de": "Categoria:Passione di Gesù",
+    "pt": "Categoria:Passione di Gesù"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q38"
+   ]
+  },
+  {
+   "id": "Q284",
+   "article": "Categoria:Maria Vergine",
+   "cat": "Categoria:Maria Vergine",
+   "labels": {
+    "it": "Categoria:Maria Vergine",
+    "en": "Categoria:Maria Vergine",
+    "la": "Categoria:Maria Vergine",
+    "es": "Categoria:Maria Vergine",
+    "fr": "Categoria:Maria Vergine",
+    "de": "Categoria:Maria Vergine",
+    "pt": "Categoria:Maria Vergine"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q5"
+   ]
+  },
+  {
+   "id": "Q285",
+   "article": "Categoria:Bibbia",
+   "cat": "Categoria:Bibbia",
+   "labels": {
+    "it": "Categoria:Bibbia",
+    "en": "Categoria:Bibbia",
+    "la": "Categoria:Bibbia",
+    "es": "Categoria:Bibbia",
+    "fr": "Categoria:Bibbia",
+    "de": "Categoria:Bibbia",
+    "pt": "Categoria:Bibbia"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q18"
+   ]
+  },
+  {
+   "id": "Q286",
+   "article": "Categoria:Catechismo della Chiesa Cattolica",
+   "cat": "Categoria:Catechismo della Chiesa Cattolica",
+   "labels": {
+    "it": "Categoria:Catechismo della Chiesa Cattolica",
+    "en": "Categoria:Catechismo della Chiesa Cattolica",
+    "la": "Categoria:Catechismo della Chiesa Cattolica",
+    "es": "Categoria:Catechismo della Chiesa Cattolica",
+    "fr": "Categoria:Catechismo della Chiesa Cattolica",
+    "de": "Categoria:Catechismo della Chiesa Cattolica",
+    "pt": "Categoria:Catechismo della Chiesa Cattolica"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q19"
+   ]
+  },
+  {
+   "id": "Q287",
+   "article": "Categoria:Rivelazione",
+   "cat": "Categoria:Rivelazione",
+   "labels": {
+    "it": "Categoria:Rivelazione",
+    "en": "Categoria:Rivelazione",
+    "la": "Categoria:Rivelazione",
+    "es": "Categoria:Rivelazione",
+    "fr": "Categoria:Rivelazione",
+    "de": "Categoria:Rivelazione",
+    "pt": "Categoria:Rivelazione"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q122"
+   ]
+  },
+  {
+   "id": "Q288",
+   "article": "Categoria:Mistero",
+   "cat": "Categoria:Mistero",
+   "labels": {
+    "it": "Categoria:Mistero",
+    "en": "Categoria:Mistero",
+    "la": "Categoria:Mistero",
+    "es": "Categoria:Mistero",
+    "fr": "Categoria:Mistero",
+    "de": "Categoria:Mistero",
+    "pt": "Categoria:Mistero"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q220"
+   ]
+  },
+  {
+   "id": "Q289",
+   "article": "Categoria:Chiesa",
+   "cat": "Categoria:Chiesa",
+   "labels": {
+    "it": "Categoria:Chiesa",
+    "en": "Categoria:Chiesa",
+    "la": "Categoria:Chiesa",
+    "es": "Categoria:Chiesa",
+    "fr": "Categoria:Chiesa",
+    "de": "Categoria:Chiesa",
+    "pt": "Categoria:Chiesa"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q48"
+   ]
+  },
+  {
+   "id": "Q290",
+   "article": "Categoria:Fede",
+   "cat": "Categoria:Fede",
+   "labels": {
+    "it": "Categoria:Fede",
+    "en": "Categoria:Fede",
+    "la": "Categoria:Fede",
+    "es": "Categoria:Fede",
+    "fr": "Categoria:Fede",
+    "de": "Categoria:Fede",
+    "pt": "Categoria:Fede"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q113"
+   ]
+  },
+  {
+   "id": "Q291",
+   "article": "Categoria:Grazia",
+   "cat": "Categoria:Grazia",
+   "labels": {
+    "it": "Categoria:Grazia",
+    "en": "Categoria:Grazia",
+    "la": "Categoria:Grazia",
+    "es": "Categoria:Grazia",
+    "fr": "Categoria:Grazia",
+    "de": "Categoria:Grazia",
+    "pt": "Categoria:Grazia"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q95"
+   ]
+  },
+  {
+   "id": "Q292",
+   "article": "Categoria:Peccato",
+   "cat": "Categoria:Peccato",
+   "labels": {
+    "it": "Categoria:Peccato",
+    "en": "Categoria:Peccato",
+    "la": "Categoria:Peccato",
+    "es": "Categoria:Peccato",
+    "fr": "Categoria:Peccato",
+    "de": "Categoria:Peccato",
+    "pt": "Categoria:Peccato"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q117"
+   ]
+  },
+  {
+   "id": "Q293",
+   "article": "Categoria:Doni dello Spirito Santo",
+   "cat": "Categoria:Doni dello Spirito Santo",
+   "labels": {
+    "it": "Categoria:Doni dello Spirito Santo",
+    "en": "Categoria:Doni dello Spirito Santo",
+    "la": "Categoria:Doni dello Spirito Santo",
+    "es": "Categoria:Doni dello Spirito Santo",
+    "fr": "Categoria:Doni dello Spirito Santo",
+    "de": "Categoria:Doni dello Spirito Santo",
+    "pt": "Categoria:Doni dello Spirito Santo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q116"
+   ]
+  },
+  {
+   "id": "Q294",
+   "article": "Categoria:Dieci comandamenti",
+   "cat": "Categoria:Dieci comandamenti",
+   "labels": {
+    "it": "Categoria:Dieci comandamenti",
+    "en": "Categoria:Dieci comandamenti",
+    "la": "Categoria:Dieci comandamenti",
+    "es": "Categoria:Dieci comandamenti",
+    "fr": "Categoria:Dieci comandamenti",
+    "de": "Categoria:Dieci comandamenti",
+    "pt": "Categoria:Dieci comandamenti"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q136"
+   ]
+  },
+  {
+   "id": "Q295",
+   "article": "Categoria:Quinto comandamento",
+   "cat": "Categoria:Quinto comandamento",
+   "labels": {
+    "it": "Categoria:Quinto comandamento",
+    "en": "Categoria:Quinto comandamento",
+    "la": "Categoria:Quinto comandamento",
+    "es": "Categoria:Quinto comandamento",
+    "fr": "Categoria:Quinto comandamento",
+    "de": "Categoria:Quinto comandamento",
+    "pt": "Categoria:Quinto comandamento"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q142"
+   ]
+  },
+  {
+   "id": "Q296",
+   "article": "Categoria:Battesimo",
+   "cat": "Categoria:Battesimo",
+   "labels": {
+    "it": "Categoria:Battesimo",
+    "en": "Categoria:Battesimo",
+    "la": "Categoria:Battesimo",
+    "es": "Categoria:Battesimo",
+    "fr": "Categoria:Battesimo",
+    "de": "Categoria:Battesimo",
+    "pt": "Categoria:Battesimo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q54"
+   ]
+  },
+  {
+   "id": "Q297",
+   "article": "Categoria:Eucaristia",
+   "cat": "Categoria:Eucaristia",
+   "labels": {
+    "it": "Categoria:Eucaristia",
+    "en": "Categoria:Eucaristia",
+    "la": "Categoria:Eucaristia",
+    "es": "Categoria:Eucaristia",
+    "fr": "Categoria:Eucaristia",
+    "de": "Categoria:Eucaristia",
+    "pt": "Categoria:Eucaristia"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q90"
+   ]
+  },
+  {
+   "id": "Q298",
+   "article": "Categoria:Ordine Sacro",
+   "cat": "Categoria:Ordine Sacro",
+   "labels": {
+    "it": "Categoria:Ordine Sacro",
+    "en": "Categoria:Ordine Sacro",
+    "la": "Categoria:Ordine Sacro",
+    "es": "Categoria:Ordine Sacro",
+    "fr": "Categoria:Ordine Sacro",
+    "de": "Categoria:Ordine Sacro",
+    "pt": "Categoria:Ordine Sacro"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q93"
+   ]
+  },
+  {
+   "id": "Q299",
+   "article": "Categoria:Matrimonio",
+   "cat": "Categoria:Matrimonio",
+   "labels": {
+    "it": "Categoria:Matrimonio",
+    "en": "Categoria:Matrimonio",
+    "la": "Categoria:Matrimonio",
+    "es": "Categoria:Matrimonio",
+    "fr": "Categoria:Matrimonio",
+    "de": "Categoria:Matrimonio",
+    "pt": "Categoria:Matrimonio"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q162"
+   ]
+  },
+  {
+   "id": "Q300",
+   "article": "Categoria:Gerusalemme",
+   "cat": "Categoria:Gerusalemme",
+   "labels": {
+    "it": "Categoria:Gerusalemme",
+    "en": "Categoria:Gerusalemme",
+    "la": "Categoria:Gerusalemme",
+    "es": "Categoria:Gerusalemme",
+    "fr": "Categoria:Gerusalemme",
+    "de": "Categoria:Gerusalemme",
+    "pt": "Categoria:Gerusalemme"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q61"
+   ]
+  },
+  {
+   "id": "Q301",
+   "article": "Categoria:Ponzio Pilato",
+   "cat": "Categoria:Ponzio Pilato",
+   "labels": {
+    "it": "Categoria:Ponzio Pilato",
+    "en": "Categoria:Ponzio Pilato",
+    "la": "Categoria:Ponzio Pilato",
+    "es": "Categoria:Ponzio Pilato",
+    "fr": "Categoria:Ponzio Pilato",
+    "de": "Categoria:Ponzio Pilato",
+    "pt": "Categoria:Ponzio Pilato"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q37"
+   ]
+  },
+  {
+   "id": "Q302",
+   "article": "Categoria:San Pietro apostolo",
+   "cat": "Categoria:San Pietro apostolo",
+   "labels": {
+    "it": "Categoria:San Pietro apostolo",
+    "en": "Categoria:San Pietro apostolo",
+    "la": "Categoria:San Pietro apostolo",
+    "es": "Categoria:San Pietro apostolo",
+    "fr": "Categoria:San Pietro apostolo",
+    "de": "Categoria:San Pietro apostolo",
+    "pt": "Categoria:San Pietro apostolo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q170"
+   ]
+  },
+  {
+   "id": "Q303",
+   "article": "Categoria:Sant'Andrea apostolo",
+   "cat": "Categoria:Sant'Andrea apostolo",
+   "labels": {
+    "it": "Categoria:Sant'Andrea apostolo",
+    "en": "Categoria:Sant'Andrea apostolo",
+    "la": "Categoria:Sant'Andrea apostolo",
+    "es": "Categoria:Sant'Andrea apostolo",
+    "fr": "Categoria:Sant'Andrea apostolo",
+    "de": "Categoria:Sant'Andrea apostolo",
+    "pt": "Categoria:Sant'Andrea apostolo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q171"
+   ]
+  },
+  {
+   "id": "Q304",
+   "article": "Categoria:San Giacomo il maggiore",
+   "cat": "Categoria:San Giacomo il maggiore",
+   "labels": {
+    "it": "Categoria:San Giacomo il maggiore",
+    "en": "Categoria:San Giacomo il maggiore",
+    "la": "Categoria:San Giacomo il maggiore",
+    "es": "Categoria:San Giacomo il maggiore",
+    "fr": "Categoria:San Giacomo il maggiore",
+    "de": "Categoria:San Giacomo il maggiore",
+    "pt": "Categoria:San Giacomo il maggiore"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q172"
+   ]
+  },
+  {
+   "id": "Q305",
+   "article": "Categoria:San Giovanni evangelista",
+   "cat": "Categoria:San Giovanni evangelista",
+   "labels": {
+    "it": "Categoria:San Giovanni evangelista",
+    "en": "Categoria:San Giovanni evangelista",
+    "la": "Categoria:San Giovanni evangelista",
+    "es": "Categoria:San Giovanni evangelista",
+    "fr": "Categoria:San Giovanni evangelista",
+    "de": "Categoria:San Giovanni evangelista",
+    "pt": "Categoria:San Giovanni evangelista"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q173"
+   ]
+  },
+  {
+   "id": "Q306",
+   "article": "Categoria:San Filippo apostolo",
+   "cat": "Categoria:San Filippo apostolo",
+   "labels": {
+    "it": "Categoria:San Filippo apostolo",
+    "en": "Categoria:San Filippo apostolo",
+    "la": "Categoria:San Filippo apostolo",
+    "es": "Categoria:San Filippo apostolo",
+    "fr": "Categoria:San Filippo apostolo",
+    "de": "Categoria:San Filippo apostolo",
+    "pt": "Categoria:San Filippo apostolo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q174"
+   ]
+  },
+  {
+   "id": "Q307",
+   "article": "Categoria:San Bartolomeo apostolo",
+   "cat": "Categoria:San Bartolomeo apostolo",
+   "labels": {
+    "it": "Categoria:San Bartolomeo apostolo",
+    "en": "Categoria:San Bartolomeo apostolo",
+    "la": "Categoria:San Bartolomeo apostolo",
+    "es": "Categoria:San Bartolomeo apostolo",
+    "fr": "Categoria:San Bartolomeo apostolo",
+    "de": "Categoria:San Bartolomeo apostolo",
+    "pt": "Categoria:San Bartolomeo apostolo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q175"
+   ]
+  },
+  {
+   "id": "Q308",
+   "article": "Categoria:San Tommaso apostolo",
+   "cat": "Categoria:San Tommaso apostolo",
+   "labels": {
+    "it": "Categoria:San Tommaso apostolo",
+    "en": "Categoria:San Tommaso apostolo",
+    "la": "Categoria:San Tommaso apostolo",
+    "es": "Categoria:San Tommaso apostolo",
+    "fr": "Categoria:San Tommaso apostolo",
+    "de": "Categoria:San Tommaso apostolo",
+    "pt": "Categoria:San Tommaso apostolo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q176"
+   ]
+  },
+  {
+   "id": "Q309",
+   "article": "Categoria:San Matteo",
+   "cat": "Categoria:San Matteo",
+   "labels": {
+    "it": "Categoria:San Matteo",
+    "en": "Categoria:San Matteo",
+    "la": "Categoria:San Matteo",
+    "es": "Categoria:San Matteo",
+    "fr": "Categoria:San Matteo",
+    "de": "Categoria:San Matteo",
+    "pt": "Categoria:San Matteo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q177"
+   ]
+  },
+  {
+   "id": "Q310",
+   "article": "Categoria:San Giacomo il Minore",
+   "cat": "Categoria:San Giacomo il Minore",
+   "labels": {
+    "it": "Categoria:San Giacomo il Minore",
+    "en": "Categoria:San Giacomo il Minore",
+    "la": "Categoria:San Giacomo il Minore",
+    "es": "Categoria:San Giacomo il Minore",
+    "fr": "Categoria:San Giacomo il Minore",
+    "de": "Categoria:San Giacomo il Minore",
+    "pt": "Categoria:San Giacomo il Minore"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q178"
+   ]
+  },
+  {
+   "id": "Q311",
+   "article": "Categoria:San Giuda Taddeo",
+   "cat": "Categoria:San Giuda Taddeo",
+   "labels": {
+    "it": "Categoria:San Giuda Taddeo",
+    "en": "Categoria:San Giuda Taddeo",
+    "la": "Categoria:San Giuda Taddeo",
+    "es": "Categoria:San Giuda Taddeo",
+    "fr": "Categoria:San Giuda Taddeo",
+    "de": "Categoria:San Giuda Taddeo",
+    "pt": "Categoria:San Giuda Taddeo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q179"
+   ]
+  },
+  {
+   "id": "Q312",
+   "article": "Categoria:San Simone apostolo",
+   "cat": "Categoria:San Simone apostolo",
+   "labels": {
+    "it": "Categoria:San Simone apostolo",
+    "en": "Categoria:San Simone apostolo",
+    "la": "Categoria:San Simone apostolo",
+    "es": "Categoria:San Simone apostolo",
+    "fr": "Categoria:San Simone apostolo",
+    "de": "Categoria:San Simone apostolo",
+    "pt": "Categoria:San Simone apostolo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q180"
+   ]
+  },
+  {
+   "id": "Q313",
+   "article": "Categoria:Giuda Iscariota",
+   "cat": "Categoria:Giuda Iscariota",
+   "labels": {
+    "it": "Categoria:Giuda Iscariota",
+    "en": "Categoria:Giuda Iscariota",
+    "la": "Categoria:Giuda Iscariota",
+    "es": "Categoria:Giuda Iscariota",
+    "fr": "Categoria:Giuda Iscariota",
+    "de": "Categoria:Giuda Iscariota",
+    "pt": "Categoria:Giuda Iscariota"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q182"
+   ]
+  },
+  {
+   "id": "Q314",
+   "article": "Categoria:San Paolo apostolo",
+   "cat": "Categoria:San Paolo apostolo",
+   "labels": {
+    "it": "Categoria:San Paolo apostolo",
+    "en": "Categoria:San Paolo apostolo",
+    "la": "Categoria:San Paolo apostolo",
+    "es": "Categoria:San Paolo apostolo",
+    "fr": "Categoria:San Paolo apostolo",
+    "de": "Categoria:San Paolo apostolo",
+    "pt": "Categoria:San Paolo apostolo"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q183"
+   ]
+  },
+  {
+   "id": "Q315",
+   "article": "Categoria:San Barnaba",
+   "cat": "Categoria:San Barnaba",
+   "labels": {
+    "it": "Categoria:San Barnaba",
+    "en": "Categoria:San Barnaba",
+    "la": "Categoria:San Barnaba",
+    "es": "Categoria:San Barnaba",
+    "fr": "Categoria:San Barnaba",
+    "de": "Categoria:San Barnaba",
+    "pt": "Categoria:San Barnaba"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q184"
+   ]
+  },
+  {
+   "id": "Q316",
+   "article": "Categoria:San Marco evangelista",
+   "cat": "Categoria:San Marco evangelista",
+   "labels": {
+    "it": "Categoria:San Marco evangelista",
+    "en": "Categoria:San Marco evangelista",
+    "la": "Categoria:San Marco evangelista",
+    "es": "Categoria:San Marco evangelista",
+    "fr": "Categoria:San Marco evangelista",
+    "de": "Categoria:San Marco evangelista",
+    "pt": "Categoria:San Marco evangelista"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q185"
+   ]
+  },
+  {
+   "id": "Q317",
+   "article": "Categoria:San Luca evangelista",
+   "cat": "Categoria:San Luca evangelista",
+   "labels": {
+    "it": "Categoria:San Luca evangelista",
+    "en": "Categoria:San Luca evangelista",
+    "la": "Categoria:San Luca evangelista",
+    "es": "Categoria:San Luca evangelista",
+    "fr": "Categoria:San Luca evangelista",
+    "de": "Categoria:San Luca evangelista",
+    "pt": "Categoria:San Luca evangelista"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    "Q186"
+   ]
+  },
+  {
+   "id": "Q318",
+   "article": "Categoria:Virtù",
+   "cat": "Categoria:Virtù",
+   "labels": {
+    "it": "Categoria:Virtù",
+    "en": "Categoria:Virtù",
+    "la": "Categoria:Virtù",
+    "es": "Categoria:Virtù",
+    "fr": "Categoria:Virtù",
+    "de": "Categoria:Virtù",
+    "pt": "Categoria:Virtù"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P54",
+    "Q110"
+   ]
+  },
+  {
+   "id": "Q319",
+   "article": "Categoria:Virtù teologali",
+   "cat": "Categoria:Virtù teologali",
+   "labels": {
+    "it": "Categoria:Virtù teologali",
+    "en": "Categoria:Virtù teologali",
+    "la": "Categoria:Virtù teologali",
+    "es": "Categoria:Virtù teologali",
+    "fr": "Categoria:Virtù teologali",
+    "de": "Categoria:Virtù teologali",
+    "pt": "Categoria:Virtù teologali"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P54",
+    "Q111"
+   ]
+  },
+  {
+   "id": "Q320",
+   "article": "Categoria:Virtù cardinali",
+   "cat": "Categoria:Virtù cardinali",
+   "labels": {
+    "it": "Categoria:Virtù cardinali",
+    "en": "Categoria:Virtù cardinali",
+    "la": "Categoria:Virtù cardinali",
+    "es": "Categoria:Virtù cardinali",
+    "fr": "Categoria:Virtù cardinali",
+    "de": "Categoria:Virtù cardinali",
+    "pt": "Categoria:Virtù cardinali"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P54",
+    "Q112"
+   ]
+  },
+  {
+   "id": "Q321",
+   "article": "Categoria:Sacramenti",
+   "cat": "Categoria:Sacramenti",
+   "labels": {
+    "it": "Categoria:Sacramenti",
+    "en": "Categoria:Sacramenti",
+    "la": "Categoria:Sacramenti",
+    "es": "Categoria:Sacramenti",
+    "fr": "Categoria:Sacramenti",
+    "de": "Categoria:Sacramenti",
+    "pt": "Categoria:Sacramenti"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P54",
+    "Q81"
+   ]
+  },
+  {
+   "id": "Q322",
+   "article": "Categoria:Apostoli",
+   "cat": "Categoria:Apostoli",
+   "labels": {
+    "it": "Categoria:Apostoli",
+    "en": "Categoria:Apostoli",
+    "la": "Categoria:Apostoli",
+    "es": "Categoria:Apostoli",
+    "fr": "Categoria:Apostoli",
+    "de": "Categoria:Apostoli",
+    "pt": "Categoria:Apostoli"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P54",
+    "Q166"
+   ]
+  },
+  {
+   "id": "Q323",
+   "article": "Categoria:Evangelisti",
+   "cat": "Categoria:Evangelisti",
+   "labels": {
+    "it": "Categoria:Evangelisti",
+    "en": "Categoria:Evangelisti",
+    "la": "Categoria:Evangelisti",
+    "es": "Categoria:Evangelisti",
+    "fr": "Categoria:Evangelisti",
+    "de": "Categoria:Evangelisti",
+    "pt": "Categoria:Evangelisti"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P54",
+    "Q168"
+   ]
+  },
+  {
+   "id": "Q324",
+   "article": "Categoria:Concili ecumenici",
+   "cat": "Categoria:Concili ecumenici",
+   "labels": {
+    "it": "Categoria:Concili ecumenici",
+    "en": "Categoria:Concili ecumenici",
+    "la": "Categoria:Concili ecumenici",
+    "es": "Categoria:Concili ecumenici",
+    "fr": "Categoria:Concili ecumenici",
+    "de": "Categoria:Concili ecumenici",
+    "pt": "Categoria:Concili ecumenici"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P54",
+    "Q84"
+   ]
+  }
+ ]
+}

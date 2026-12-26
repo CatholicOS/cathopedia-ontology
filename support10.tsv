@@ -1,0 +1,18 @@
+Q194	P2	Q193				
+Q195	P2	Q194				
+Q190	P1	Q195				
+Q197	P1	Q195				
+Q198	P1	Q195				
+Q196	P1	Q193				
+Q197	P47	Q201	derived	Q190|Praefatio		
+Q190	P47	Q202	stated	Q202		
+Q198	P47	Q203	stated	Q203		
+Q197	P48	1918-05-19	stated	Q190|Praefatio		
+Q190	P48	1983-11-27	derived	Q202		
+Q198	P48	1991-10-01	stated	Q203		
+Q197	P49	1983-11-27	derived	Q190|can. 6 §1 ; Q202		
+Q197	P50	Q190	stated	Q190|can. 6 §1		
+Q197	P46	Q190	derived	Q190|can. 6 §1 ; Q202		
+Q197	P51	Q199	stated	Q197|can. 1		
+Q190	P51	Q199	stated	Q190|can. 1		
+Q198	P51	Q200	stated	Q198|can. 1		

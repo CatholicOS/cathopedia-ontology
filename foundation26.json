@@ -1,0 +1,86 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P55",
+   "article": null,
+   "head": "property · CCC 697",
+   "labels": {
+    "it": "simbolo di",
+    "en": "symbol of",
+    "la": "symbolum",
+    "es": "símbolo de",
+    "fr": "symbole de",
+    "de": "Symbol für",
+    "pt": "símbolo de"
+   },
+   "descriptions": {
+    "it": "la realtà che il soggetto significa come immagine o figura, nella Scrittura, nella Tradizione o nella liturgia",
+    "en": "the reality that the subject signifies as an image or figure, in Scripture, Tradition or the liturgy",
+    "la": "res quam subiectum per imaginem vel figuram significat, in Scriptura, Traditione vel liturgia",
+    "es": "la realidad que el sujeto significa como imagen o figura, en la Escritura, la Tradición o la liturgia",
+    "fr": "la réalité que le sujet signifie comme image ou figure, dans l’Écriture, la Tradition ou la liturgie",
+    "de": "die Wirklichkeit, die das Subjekt als Bild oder Gestalt bezeichnet, in der Schrift, der Überlieferung oder der Liturgie",
+    "pt": "a realidade que o sujeito significa como imagem ou figura, na Escritura, na Tradição ou na liturgia"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P56",
+   "article": null,
+   "head": "property · CCC 1772, 1831",
+   "labels": {
+    "it": "distinto da",
+    "en": "distinct from",
+    "la": "distinctum a",
+    "es": "distinto de",
+    "fr": "distinct de",
+    "de": "zu unterscheiden von",
+    "pt": "distinto de"
+   },
+   "descriptions": {
+    "it": "realtà con cui il soggetto viene facilmente confuso, ma da cui differisce; non implica opposizione",
+    "en": "a reality the subject is easily confused with but differs from; implies no opposition",
+    "la": "res cum qua subiectum facile confunditur, a qua tamen differt; oppositionem non importat",
+    "es": "realidad con la que el sujeto se confunde fácilmente, pero de la que difiere; no implica oposición",
+    "fr": "réalité avec laquelle le sujet est facilement confondu, mais dont il diffère ; cela n’implique pas d’opposition",
+    "de": "eine Wirklichkeit, mit der das Subjekt leicht verwechselt wird, von der es sich aber unterscheidet; ohne Gegensatz",
+    "pt": "realidade com a qual o sujeito é facilmente confundido, mas da qual difere; não implica oposição"
+   },
+   "datatype": "wikibase-item"
+  }
+ ],
+ "items": [
+  {
+   "id": "Q427",
+   "article": null,
+   "head": "source item",
+   "labels": {
+    "it": "Veritatis splendor",
+    "en": "Veritatis splendor",
+    "la": "Veritatis splendor",
+    "es": "Veritatis splendor",
+    "fr": "Veritatis splendor",
+    "de": "Veritatis splendor",
+    "pt": "Veritatis splendor"
+   },
+   "descriptions": {
+    "it": "lettera enciclica di papa Giovanni Paolo II circa alcune questioni fondamentali dell'insegnamento morale della Chiesa, 1993",
+    "en": "encyclical letter of Pope John Paul II regarding certain fundamental questions of the Church's moral teaching, 1993",
+    "la": "litterae encyclicae Ioannis Pauli II de quibusdam quaestionibus fundamentalibus doctrinae moralis Ecclesiae, 1993",
+    "es": "carta encíclica del papa Juan Pablo II sobre algunas cuestiones fundamentales de la enseñanza moral de la Iglesia, 1993",
+    "fr": "lettre encyclique du pape Jean-Paul II sur quelques questions fondamentales de l’enseignement moral de l’Église, 1993",
+    "de": "Enzyklika von Papst Johannes Paul II. über einige grundlegende Fragen der kirchlichen Morallehre, 1993",
+    "pt": "carta encíclica do papa João Paulo II sobre algumas questões fundamentais do ensino moral da Igreja, 1993"
+   }
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q227",
+   "article": "Teologia",
+   "head": "*Teologia* · Summa I, q. 1, a. 7",
+   "labels": {
+    "it": "teologia",
+    "en": "theology",
+    "la": "theologia",
+    "es": "teología",
+    "fr": "théologie",
+    "de": "Theologie",
+    "pt": "teologia"
+   },
+   "descriptions": {
+    "it": "scienza della fede che, alla luce della Rivelazione, tratta tutte le cose sotto la ragione di Dio: Dio stesso, o in quanto ordinate a lui come principio e fine",
+    "en": "science of faith which, in the light of Revelation, treats all things under the aspect of God: God himself, or things as ordered to him as their beginning and end",
+    "la": "scientia fidei quae, in lumine revelationis, omnia sub ratione Dei pertractat: vel ipsum Deum, vel quae ad Deum ordinem habent ut ad principium et finem",
+    "es": "ciencia de la fe que, a la luz de la Revelación, trata todas las cosas bajo la razón de Dios: Dios mismo, o en cuanto ordenadas a él como principio y fin",
+    "fr": "science de la foi qui, à la lumière de la Révélation, traite toutes choses sous la raison de Dieu : Dieu lui-même, ou ce qui est ordonné à lui comme principe et fin",
+    "de": "Wissenschaft des Glaubens, die im Licht der Offenbarung alles unter dem Gesichtspunkt Gottes behandelt: Gott selbst oder das auf ihn als Ursprung und Ziel Hingeordnete",
+    "pt": "ciência da fé que, à luz da Revelação, trata todas as coisas sob a razão de Deus: o próprio Deus, ou enquanto ordenadas a ele como princípio e fim"
+   }
+  },
+  {
+   "id": "Q228",
+   "article": "Teologia dogmatica",
+   "head": "*Teologia dogmatica* · Optatam totius 16; Veritatis gaudium, Norme applicative, art. 55",
+   "labels": {
+    "it": "teologia dogmatica",
+    "en": "dogmatic theology",
+    "la": "theologia dogmatica",
+    "es": "teología dogmática",
+    "fr": "théologie dogmatique",
+    "de": "Dogmatik",
+    "pt": "teologia dogmática"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che espone in modo sistematico le verità rivelate, dai temi biblici ai Padri, alla storia del dogma e alla riflessione speculativa",
+    "en": "theological discipline that sets out the revealed truths systematically, from the biblical themes through the Fathers and the history of dogma to speculative reflection",
+    "la": "disciplina theologica quae veritates revelatas ordinate exponit, a thematibus biblicis per Patres et historiam dogmatis ad speculativam considerationem",
+    "es": "disciplina teológica que expone sistemáticamente las verdades reveladas, desde los temas bíblicos, a través de los Padres y la historia del dogma, hasta la reflexión especulativa",
+    "fr": "discipline théologique qui expose de façon systématique les vérités révélées, des thèmes bibliques aux Pères, à l’histoire du dogme et à la réflexion spéculative",
+    "de": "theologische Disziplin, die die geoffenbarten Wahrheiten systematisch darlegt, von den biblischen Themen über die Väter und die Dogmengeschichte bis zur spekulativen Durchdringung",
+    "pt": "disciplina teológica que expõe de modo sistemático as verdades reveladas, dos temas bíblicos aos Padres, à história do dogma e à reflexão especulativa"
+   }
+  },
+  {
+   "id": "Q229",
+   "article": "Teologia fondamentale",
+   "head": "*Teologia fondamentale* · Veritatis gaudium, Norme applicative, art. 55",
+   "labels": {
+    "it": "teologia fondamentale",
+    "en": "fundamental theology",
+    "la": "theologia fundamentalis",
+    "es": "teología fundamental",
+    "fr": "théologie fondamentale",
+    "de": "Fundamentaltheologie",
+    "pt": "teologia fundamental"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che studia la Rivelazione, la sua credibilità e la sua trasmissione, e i fondamenti del sapere teologico",
+    "en": "theological discipline that studies Revelation, its credibility and its transmission, and the foundations of theological knowledge",
+    "la": "disciplina theologica quae revelationem, eius credibilitatem et traditionem, necnon fundamenta scientiae theologicae investigat",
+    "es": "disciplina teológica que estudia la Revelación, su credibilidad y su transmisión, y los fundamentos del saber teológico",
+    "fr": "discipline théologique qui étudie la Révélation, sa crédibilité et sa transmission, et les fondements du savoir théologique",
+    "de": "theologische Disziplin, die die Offenbarung, ihre Glaubwürdigkeit und Weitergabe sowie die Grundlagen der theologischen Erkenntnis untersucht",
+    "pt": "disciplina teológica que estuda a Revelação, a sua credibilidade e transmissão, e os fundamentos do saber teológico"
+   }
+  },
+  {
+   "id": "Q230",
+   "article": "Teologia Spirituale",
+   "head": "*Teologia Spirituale* · Veritatis gaudium, Norme applicative, art. 55",
+   "labels": {
+    "it": "teologia spirituale",
+    "en": "spiritual theology",
+    "la": "theologia spiritualis",
+    "es": "teología espiritual",
+    "fr": "théologie spirituelle",
+    "de": "Theologie der Spiritualität",
+    "pt": "teologia espiritual"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che, dalle verità rivelate e dall’esperienza dei santi, studia il cammino della vita cristiana verso la perfezione della carità e l’unione con Dio",
+    "en": "theological discipline that, from revealed truth and the experience of the saints, studies the path of Christian life towards the perfection of charity and union with God",
+    "la": "disciplina theologica quae, ex veritatibus revelatis et sanctorum experientia, iter vitae christianae ad perfectionem caritatis et unionem cum Deo investigat",
+    "es": "disciplina teológica que, a partir de las verdades reveladas y de la experiencia de los santos, estudia el camino de la vida cristiana hacia la perfección de la caridad y la unión con Dios",
+    "fr": "discipline théologique qui, à partir des vérités révélées et de l’expérience des saints, étudie le chemin de la vie chrétienne vers la perfection de la charité et l’union à Dieu",
+    "de": "theologische Disziplin, die aus der Offenbarung und der Erfahrung der Heiligen den Weg des christlichen Lebens zur Vollkommenheit der Liebe und zur Vereinigung mit Gott untersucht",
+    "pt": "disciplina teológica que, a partir das verdades reveladas e da experiência dos santos, estuda o caminho da vida cristã rumo à perfeição da caridade e à união com Deus"
+   }
+  },
+  {
+   "id": "Q231",
+   "article": "Teologia pratica",
+   "head": "*Teologia pratica* · the article",
+   "labels": {
+    "it": "teologia pratica",
+    "en": "practical theology",
+    "la": "theologia practica",
+    "es": "teología práctica",
+    "fr": "théologie pratique",
+    "de": "praktische Theologie",
+    "pt": "teologia prática"
+   },
+   "descriptions": {
+    "it": "insieme delle discipline teologiche che riguardano l’agire cristiano, personale e comunitario: teologia morale, spirituale e pastorale",
+    "en": "the theological disciplines concerned with Christian action, personal and communal: moral, spiritual and pastoral theology",
+    "la": "complexus disciplinarum theologicarum quae ad actionem christianam, personalem et communem, spectant: theologia moralis, spiritualis et pastoralis",
+    "es": "conjunto de las disciplinas teológicas que se refieren al obrar cristiano, personal y comunitario: teología moral, espiritual y pastoral",
+    "fr": "ensemble des disciplines théologiques qui portent sur l’agir chrétien, personnel et communautaire : théologie morale, spirituelle et pastorale",
+    "de": "Gesamtheit der theologischen Disziplinen, die das christliche Handeln des Einzelnen und der Gemeinschaft betreffen: Moral-, Spiritualitäts- und Pastoraltheologie",
+    "pt": "conjunto das disciplinas teológicas que se referem ao agir cristão, pessoal e comunitário: teologia moral, espiritual e pastoral"
+   }
+  },
+  {
+   "id": "Q232",
+   "article": "Antropologia teologica",
+   "head": "*Antropologia teologica* · the article",
+   "labels": {
+    "it": "antropologia teologica",
+    "en": "theological anthropology",
+    "la": "anthropologia theologica",
+    "es": "antropología teológica",
+    "fr": "anthropologie théologique",
+    "de": "theologische Anthropologie",
+    "pt": "antropologia teológica"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che studia l’uomo alla luce della fede: creato a immagine di Dio, ferito dal peccato e chiamato alla grazia",
+    "en": "theological discipline that studies man in the light of faith: created in God’s image, wounded by sin and called to grace",
+    "la": "disciplina theologica quae hominem in lumine fidei considerat: ad imaginem Dei creatum, peccato vulneratum et ad gratiam vocatum",
+    "es": "disciplina teológica que estudia al hombre a la luz de la fe: creado a imagen de Dios, herido por el pecado y llamado a la gracia",
+    "fr": "discipline théologique qui étudie l’homme à la lumière de la foi : créé à l’image de Dieu, blessé par le péché et appelé à la grâce",
+    "de": "theologische Disziplin, die den Menschen im Licht des Glaubens betrachtet: nach Gottes Bild geschaffen, von der Sünde verwundet und zur Gnade berufen",
+    "pt": "disciplina teológica que estuda o homem à luz da fé: criado à imagem de Deus, ferido pelo pecado e chamado à graça"
+   }
+  },
+  {
+   "id": "Q233",
+   "article": "Apologetica",
+   "head": "*Apologetica* · the article",
+   "labels": {
+    "it": "apologetica",
+    "en": "apologetics",
+    "la": "apologetica",
+    "es": "apologética",
+    "fr": "apologétique",
+    "de": "Apologetik",
+    "pt": "apologética"
+   },
+   "descriptions": {
+    "it": "parte della teologia che mostra e difende con la ragione la credibilità della fede e l’origine divina della Rivelazione",
+    "en": "part of theology that shows and defends by reason the credibility of faith and the divine origin of Revelation",
+    "la": "pars theologiae quae credibilitatem fidei et divinam originem revelationis ratione ostendit ac defendit",
+    "es": "parte de la teología que muestra y defiende con la razón la credibilidad de la fe y el origen divino de la Revelación",
+    "fr": "partie de la théologie qui montre et défend par la raison la crédibilité de la foi et l’origine divine de la Révélation",
+    "de": "Teil der Theologie, der die Glaubwürdigkeit des Glaubens und den göttlichen Ursprung der Offenbarung mit der Vernunft aufzeigt und verteidigt",
+    "pt": "parte da teologia que mostra e defende com a razão a credibilidade da fé e a origem divina da Revelação"
+   }
+  },
+  {
+   "id": "Q234",
+   "article": "Soteriologia",
+   "head": "*Soteriologia* · the article",
+   "labels": {
+    "it": "soteriologia",
+    "en": "soteriology",
+    "la": "soteriologia",
+    "es": "soteriología",
+    "fr": "sotériologie",
+    "de": "Soteriologie",
+    "pt": "soteriologia"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che studia la salvezza operata da Dio in Gesù Cristo, culminata nella sua morte e risurrezione",
+    "en": "theological discipline that studies the salvation God has worked in Jesus Christ, culminating in his death and resurrection",
+    "la": "disciplina theologica quae salutem a Deo in Iesu Christo operatam, in eius morte et resurrectione consummatam, investigat",
+    "es": "disciplina teológica que estudia la salvación obrada por Dios en Jesucristo, culminada en su muerte y resurrección",
+    "fr": "discipline théologique qui étudie le salut opéré par Dieu en Jésus-Christ, culminant dans sa mort et sa résurrection",
+    "de": "theologische Disziplin, die das Heil untersucht, das Gott in Jesus Christus gewirkt hat und das in seinem Tod und seiner Auferstehung gipfelt",
+    "pt": "disciplina teológica que estuda a salvação operada por Deus em Jesus Cristo, culminada na sua morte e ressurreição"
+   }
+  },
+  {
+   "id": "Q235",
+   "article": "Cristologia",
+   "head": "*Cristologia* · the article; aspect of Q3 agreed 24 November 2026",
+   "labels": {
+    "it": "cristologia",
+    "en": "Christology",
+    "la": "christologia",
+    "es": "cristología",
+    "fr": "christologie",
+    "de": "Christologie",
+    "pt": "cristologia"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che studia la persona di Gesù Cristo, vero Dio e vero uomo, a partire dalla Scrittura, dai Padri e dai concili",
+    "en": "theological discipline that studies the person of Jesus Christ, true God and true man, from Scripture, the Fathers and the councils",
+    "la": "disciplina theologica quae personam Iesu Christi, verum Deum et verum hominem, ex Scriptura, Patribus et conciliis considerat",
+    "es": "disciplina teológica que estudia la persona de Jesucristo, verdadero Dios y verdadero hombre, a partir de la Escritura, los Padres y los concilios",
+    "fr": "discipline théologique qui étudie la personne de Jésus-Christ, vrai Dieu et vrai homme, à partir de l’Écriture, des Pères et des conciles",
+    "de": "theologische Disziplin, die die Person Jesu Christi, wahrer Gott und wahrer Mensch, aus der Schrift, den Vätern und den Konzilien betrachtet",
+    "pt": "disciplina teológica que estuda a pessoa de Jesus Cristo, verdadeiro Deus e verdadeiro homem, a partir da Escritura, dos Padres e dos concílios"
+   }
+  },
+  {
+   "id": "Q236",
+   "article": "Pneumatologia",
+   "head": "*Pneumatologia* · the article",
+   "labels": {
+    "it": "pneumatologia",
+    "en": "pneumatology",
+    "la": "pneumatologia",
+    "es": "pneumatología",
+    "fr": "pneumatologie",
+    "de": "Pneumatologie",
+    "pt": "pneumatologia"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che studia lo Spirito Santo, la sua processione nella Trinità e la sua missione nella storia della salvezza",
+    "en": "theological discipline that studies the Holy Spirit, his procession within the Trinity and his mission in the history of salvation",
+    "la": "disciplina theologica quae Spiritum Sanctum, eius processionem in Trinitate et missionem in historia salutis investigat",
+    "es": "disciplina teológica que estudia al Espíritu Santo, su procesión en la Trinidad y su misión en la historia de la salvación",
+    "fr": "discipline théologique qui étudie l’Esprit Saint, sa procession dans la Trinité et sa mission dans l’histoire du salut",
+    "de": "theologische Disziplin, die den Heiligen Geist, seinen Hervorgang in der Dreifaltigkeit und seine Sendung in der Heilsgeschichte untersucht",
+    "pt": "disciplina teológica que estuda o Espírito Santo, a sua processão na Trindade e a sua missão na história da salvação"
+   }
+  },
+  {
+   "id": "Q237",
+   "article": "Escatologia",
+   "head": "*Escatologia* · the article",
+   "labels": {
+    "it": "escatologia",
+    "en": "eschatology",
+    "la": "eschatologia",
+    "es": "escatología",
+    "fr": "eschatologie",
+    "de": "Eschatologie",
+    "pt": "escatologia"
+   },
+   "descriptions": {
+    "it": "disciplina teologica sulle realtà ultime: morte, giudizio, inferno, purgatorio e paradiso, risurrezione dei morti e ritorno di Cristo",
+    "en": "theological discipline on the last things: death, judgment, hell, purgatory and heaven, the resurrection of the dead and the return of Christ",
+    "la": "disciplina theologica de novissimis: morte, iudicio, inferno, purgatorio et paradiso, resurrectione mortuorum et reditu Christi",
+    "es": "disciplina teológica sobre las realidades últimas: muerte, juicio, infierno, purgatorio y paraíso, resurrección de los muertos y retorno de Cristo",
+    "fr": "discipline théologique sur les fins dernières : mort, jugement, enfer, purgatoire et paradis, résurrection des morts et retour du Christ",
+    "de": "theologische Disziplin über die letzten Dinge: Tod, Gericht, Hölle, Fegefeuer und Himmel, Auferstehung der Toten und Wiederkunft Christi",
+    "pt": "disciplina teológica sobre as realidades últimas: morte, juízo, inferno, purgatório e paraíso, ressurreição dos mortos e retorno de Cristo"
+   }
+  },
+  {
+   "id": "Q238",
+   "article": "Mariologia",
+   "head": "*Mariologia* · the article (category Dogmatica)",
+   "labels": {
+    "it": "mariologia",
+    "en": "Mariology",
+    "la": "mariologia",
+    "es": "mariología",
+    "fr": "mariologie",
+    "de": "Mariologie",
+    "pt": "mariologia"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che studia la Beata Vergine Maria, Madre di Dio, nel mistero di Cristo e della Chiesa",
+    "en": "theological discipline that studies the Blessed Virgin Mary, Mother of God, in the mystery of Christ and of the Church",
+    "la": "disciplina theologica quae Beatam Mariam Virginem, Deiparam, in mysterio Christi et Ecclesiae considerat",
+    "es": "disciplina teológica que estudia a la Bienaventurada Virgen María, Madre de Dios, en el misterio de Cristo y de la Iglesia",
+    "fr": "discipline théologique qui étudie la bienheureuse Vierge Marie, Mère de Dieu, dans le mystère du Christ et de l’Église",
+    "de": "theologische Disziplin, die die selige Jungfrau Maria, die Gottesmutter, im Geheimnis Christi und der Kirche betrachtet",
+    "pt": "disciplina teológica que estuda a Bem-aventurada Virgem Maria, Mãe de Deus, no mistério de Cristo e da Igreja"
+   }
+  },
+  {
+   "id": "Q239",
+   "article": "Patrologia",
+   "head": "*Patrologia* · Veritatis gaudium, Norme applicative, art. 55",
+   "labels": {
+    "it": "patrologia",
+    "en": "patrology",
+    "la": "patrologia",
+    "es": "patrología",
+    "fr": "patrologie",
+    "de": "Patrologie",
+    "pt": "patrologia"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che studia la vita, le opere e la dottrina dei Padri della Chiesa",
+    "en": "theological discipline that studies the life, writings and teaching of the Fathers of the Church",
+    "la": "disciplina theologica quae vitam, opera et doctrinam Patrum Ecclesiae investigat",
+    "es": "disciplina teológica que estudia la vida, las obras y la doctrina de los Padres de la Iglesia",
+    "fr": "discipline théologique qui étudie la vie, les œuvres et la doctrine des Pères de l’Église",
+    "de": "theologische Disziplin, die Leben, Werke und Lehre der Kirchenväter untersucht",
+    "pt": "disciplina teológica que estuda a vida, as obras e a doutrina dos Padres da Igreja"
+   }
+  },
+  {
+   "id": "Q240",
+   "article": "Veritatis Gaudium",
+   "head": "*Veritatis Gaudium* · source item for the disciplines",
+   "labels": {
+    "it": "Veritatis gaudium",
+    "en": "Veritatis gaudium",
+    "la": "Veritatis gaudium",
+    "es": "Veritatis gaudium",
+    "fr": "Veritatis gaudium",
+    "de": "Veritatis gaudium",
+    "pt": "Veritatis gaudium"
+   },
+   "descriptions": {
+    "it": "costituzione apostolica di papa Francesco sulle università e facoltà ecclesiastiche (8 dicembre 2017)",
+    "en": "apostolic constitution of Pope Francis on ecclesiastical universities and faculties (8 December 2017)",
+    "la": "constitutio apostolica Francisci papae de universitatibus et facultatibus ecclesiasticis (8 decembris 2017)",
+    "es": "constitución apostólica del papa Francisco sobre las universidades y facultades eclesiásticas (8 de diciembre de 2017)",
+    "fr": "constitution apostolique du pape François sur les universités et facultés ecclésiastiques (8 décembre 2017)",
+    "de": "Apostolische Konstitution von Papst Franziskus über die kirchlichen Universitäten und Fakultäten (8. Dezember 2017)",
+    "pt": "constituição apostólica do papa Francisco sobre as universidades e faculdades eclesiásticas (8 de dezembro de 2017)"
+   }
+  },
+  {
+   "id": "Q241",
+   "article": "Fedeltà",
+   "head": "*Fedeltà* · CCC 214",
+   "labels": {
+    "it": "fedeltà di Dio",
+    "en": "faithfulness of God",
+    "la": "fidelitas Dei",
+    "es": "fidelidad de Dios",
+    "fr": "fidélité de Dieu",
+    "de": "Treue Gottes",
+    "pt": "fidelidade de Deus"
+   },
+   "descriptions": {
+    "it": "attributo divino per cui Dio è affidabile e costante nelle sue promesse e nella sua alleanza, nonostante l’infedeltà degli uomini",
+    "en": "divine attribute by which God is trustworthy and constant in his promises and his covenant, despite human infidelity",
+    "la": "attributum divinum quo Deus in promissis suis et in foedere fidus et constans est, quamvis homines infideles sint",
+    "es": "atributo divino por el que Dios es fiable y constante en sus promesas y en su alianza, a pesar de la infidelidad de los hombres",
+    "fr": "attribut divin par lequel Dieu est digne de confiance et constant dans ses promesses et son alliance, malgré l’infidélité des hommes",
+    "de": "göttliches Attribut, durch das Gott in seinen Verheißungen und seinem Bund verlässlich und beständig ist, trotz der Untreue der Menschen",
+    "pt": "atributo divino pelo qual Deus é fiável e constante nas suas promessas e na sua aliança, apesar da infidelidade dos homens"
+   }
+  },
+  {
+   "id": "Q242",
+   "article": null,
+   "head": "no article · holiness of God · CCC 2809",
+   "labels": {
+    "it": "santità di Dio",
+    "en": "holiness of God",
+    "la": "sanctitas Dei",
+    "es": "santidad de Dios",
+    "fr": "sainteté de Dieu",
+    "de": "Heiligkeit Gottes",
+    "pt": "santidade de Deus"
+   },
+   "descriptions": {
+    "it": "attributo divino: il centro inaccessibile del mistero eterno di Dio, la cui manifestazione nella creazione e nella storia la Scrittura chiama gloria",
+    "en": "divine attribute: the inaccessible centre of God’s eternal mystery, whose manifestation in creation and history Scripture calls glory",
+    "la": "attributum divinum: centrum inaccessibile aeterni mysterii Dei, cuius manifestationem in creatione et historia Scriptura gloriam appellat",
+    "es": "atributo divino: el centro inaccesible del misterio eterno de Dios, cuya manifestación en la creación y en la historia la Escritura llama gloria",
+    "fr": "attribut divin : le centre inaccessible du mystère éternel de Dieu, dont la manifestation dans la création et l’histoire est appelée gloire par l’Écriture",
+    "de": "göttliches Attribut: die unzugängliche Mitte des ewigen Geheimnisses Gottes, deren Offenbarwerden in Schöpfung und Geschichte die Schrift Herrlichkeit nennt",
+    "pt": "atributo divino: o centro inacessível do mistério eterno de Deus, cuja manifestação na criação e na história a Escritura chama glória"
+   }
+  },
+  {
+   "id": "Q243",
+   "article": "Santità (Bibbia)",
+   "head": "*Santità (Bibbia)* · the article",
+   "labels": {
+    "it": "santità (Bibbia)",
+    "en": "holiness in the Bible",
+    "la": "sanctitas in Biblia",
+    "es": "santidad en la Biblia",
+    "fr": "sainteté dans la Bible",
+    "de": "Heiligkeit in der Bibel",
+    "pt": "santidade na Bíblia"
+   },
+   "descriptions": {
+    "it": "la santità nella Sacra Scrittura: ciò che è separato e consacrato, opposto al profano; attribuita anzitutto a Dio, il Santo d’Israele",
+    "en": "holiness in Sacred Scripture: what is set apart and consecrated, opposed to the profane; said first of all of God, the Holy One of Israel",
+    "la": "sanctitas in Sacra Scriptura: quod separatum et consecratum est, profano oppositum; praesertim de Deo dicta, Sancto Israel",
+    "es": "la santidad en la Sagrada Escritura: lo separado y consagrado, opuesto a lo profano; atribuida ante todo a Dios, el Santo de Israel",
+    "fr": "la sainteté dans l’Écriture sainte : ce qui est séparé et consacré, opposé au profane ; dite avant tout de Dieu, le Saint d’Israël",
+    "de": "Heiligkeit in der Heiligen Schrift: das Abgesonderte und Geweihte im Gegensatz zum Profanen; vor allem von Gott, dem Heiligen Israels, ausgesagt",
+    "pt": "a santidade na Sagrada Escritura: o que é separado e consagrado, oposto ao profano; atribuída antes de tudo a Deus, o Santo de Israel"
+   }
+  },
+  {
+   "id": "Q244",
+   "article": "Trascendenza",
+   "head": "*Trascendenza* · Vatican I, Dei Filius, ch. 1 (DB 1782); CCC 212",
+   "labels": {
+    "it": "trascendenza di Dio",
+    "en": "transcendence of God",
+    "la": "transcendentia Dei",
+    "es": "trascendencia de Dios",
+    "fr": "transcendance de Dieu",
+    "de": "Transzendenz Gottes",
+    "pt": "transcendência de Deus"
+   },
+   "descriptions": {
+    "it": "attributo divino per cui Dio, realmente distinto dal mondo, è ineffabilmente eccelso al di sopra di tutto ciò che è fuori di lui e si può concepire",
+    "en": "divine attribute by which God, really distinct from the world, is ineffably exalted above all things that exist or can be conceived besides him",
+    "la": "attributum divinum quo Deus, re et essentia a mundo distinctus, super omnia quae praeter ipsum sunt et concipi possunt ineffabiliter excelsus est",
+    "es": "atributo divino por el que Dios, realmente distinto del mundo, está inefablemente por encima de todo lo que existe fuera de él y puede concebirse",
+    "fr": "attribut divin par lequel Dieu, réellement distinct du monde, est ineffablement élevé au-dessus de tout ce qui existe hors de lui et peut être conçu",
+    "de": "göttliches Attribut, durch das Gott, wirklich von der Welt verschieden, über alles, was außer ihm ist und gedacht werden kann, unaussprechlich erhaben ist",
+    "pt": "atributo divino pelo qual Deus, realmente distinto do mundo, está inefavelmente acima de tudo o que existe fora dele e se pode conceber"
+   }
+  },
+  {
+   "id": "Q245",
+   "article": "Volontà di Dio",
+   "head": "*Volontà di Dio* · Summa I, q. 19, a. 1 and a. 11",
+   "labels": {
+    "it": "volontà di Dio",
+    "en": "will of God",
+    "la": "voluntas Dei",
+    "es": "voluntad de Dios",
+    "fr": "volonté de Dieu",
+    "de": "Wille Gottes",
+    "pt": "vontade de Deus"
+   },
+   "descriptions": {
+    "it": "la volontà che è propriamente in Dio, identica al suo essere; per metafora si chiamano volontà di Dio anche i suoi comandi",
+    "en": "the will that is properly in God, identical with his being; by metaphor his commands are also called the will of God",
+    "la": "voluntas quae proprie in Deo est, eius esse idem; metaphorice etiam praecepta eius voluntas Dei dicuntur",
+    "es": "la voluntad que está propiamente en Dios, idéntica a su ser; por metáfora se llaman también voluntad de Dios sus mandatos",
+    "fr": "la volonté qui est proprement en Dieu, identique à son être ; par métaphore, ses commandements sont aussi appelés volonté de Dieu",
+    "de": "der Wille, der im eigentlichen Sinn in Gott ist, identisch mit seinem Sein; im übertragenen Sinn heißen auch seine Gebote Wille Gottes",
+    "pt": "a vontade que está propriamente em Deus, idêntica ao seu ser; por metáfora chamam-se também vontade de Deus os seus mandamentos"
+   }
+  },
+  {
+   "id": "Q246",
+   "article": "Ira di Dio",
+   "head": "*Ira di Dio* · Summa I, q. 19, a. 11; I, q. 3, a. 2, ad 2",
+   "labels": {
+    "it": "ira di Dio",
+    "en": "wrath of God",
+    "la": "ira Dei",
+    "es": "ira de Dios",
+    "fr": "colère de Dieu",
+    "de": "Zorn Gottes",
+    "pt": "ira de Deus"
+   },
+   "descriptions": {
+    "it": "espressione biblica che attribuisce a Dio l’ira solo per metafora: indica la pena con cui la sua giustizia colpisce il peccato, non una passione in lui",
+    "en": "biblical expression that ascribes wrath to God only by metaphor: it signifies the punishment with which his justice strikes sin, not a passion in him",
+    "la": "locutio biblica quae iram Deo nonnisi metaphorice attribuit: significat poenam qua iustitia eius peccatum punit, non passionem in eo",
+    "es": "expresión bíblica que atribuye la ira a Dios solo por metáfora: indica la pena con que su justicia castiga el pecado, no una pasión en él",
+    "fr": "expression biblique qui n’attribue la colère à Dieu que par métaphore : elle désigne la peine dont sa justice frappe le péché, non une passion en lui",
+    "de": "biblischer Ausdruck, der Gott Zorn nur im übertragenen Sinn zuschreibt: er bezeichnet die Strafe, mit der seine Gerechtigkeit die Sünde trifft, keine Leidenschaft in ihm",
+    "pt": "expressão bíblica que atribui a ira a Deus só por metáfora: indica a pena com que a sua justiça atinge o pecado, não uma paixão nele"
+   }
+  },
+  {
+   "id": "Q247",
+   "article": "Elezione (Bibbia)",
+   "head": "*Elezione (Bibbia)* · the article; Eph 1,4",
+   "labels": {
+    "it": "elezione (Bibbia)",
+    "en": "election in the Bible",
+    "la": "electio in Biblia",
+    "es": "elección en la Biblia",
+    "fr": "élection dans la Bible",
+    "de": "Erwählung in der Bibel",
+    "pt": "eleição na Bíblia"
+   },
+   "descriptions": {
+    "it": "nella Bibbia, l’iniziativa gratuita con cui Dio sceglie Israele, e poi in Cristo i credenti, come destinatari del suo amore e per una missione",
+    "en": "in the Bible, the free initiative by which God chooses Israel, and then believers in Christ, as the recipients of his love and for a mission",
+    "la": "in Biblia, gratuitum Dei inceptum quo Israel, deinde in Christo credentes, ut amoris sui destinatarios et ad missionem eligit",
+    "es": "en la Biblia, la iniciativa gratuita con la que Dios elige a Israel, y luego en Cristo a los creyentes, como destinatarios de su amor y para una misión",
+    "fr": "dans la Bible, l’initiative gratuite par laquelle Dieu choisit Israël, puis dans le Christ les croyants, comme destinataires de son amour et pour une mission",
+    "de": "in der Bibel die freie Initiative, mit der Gott Israel und dann in Christus die Glaubenden als Empfänger seiner Liebe und für eine Sendung erwählt",
+    "pt": "na Bíblia, a iniciativa gratuita com que Deus escolhe Israel, e depois em Cristo os crentes, como destinatários do seu amor e para uma missão"
+   }
+  },
+  {
+   "id": "Q248",
+   "article": "Maledizione (Bibbia)",
+   "head": "*Maledizione (Bibbia)* · the article; Gal 3,13",
+   "labels": {
+    "it": "maledizione (Bibbia)",
+    "en": "curse in the Bible",
+    "la": "maledictio in Biblia",
+    "es": "maldición en la Biblia",
+    "fr": "malédiction dans la Bible",
+    "de": "Fluch in der Bibel",
+    "pt": "maldição na Bíblia"
+   },
+   "descriptions": {
+    "it": "nella Bibbia, parola che invoca o annuncia la sventura come frutto del peccato; Cristo, diventato maledizione per noi, ci ha riscattati dalla maledizione della Legge",
+    "en": "in the Bible, a word that calls down or announces misfortune as the fruit of sin; Christ, becoming a curse for us, has redeemed us from the curse of the Law",
+    "la": "in Biblia, verbum quod calamitatem tamquam peccati fructum invocat vel nuntiat; Christus, factus pro nobis maledictum, nos de maledicto legis redemit",
+    "es": "en la Biblia, palabra que invoca o anuncia la desgracia como fruto del pecado; Cristo, hecho maldición por nosotros, nos ha rescatado de la maldición de la Ley",
+    "fr": "dans la Bible, parole qui appelle ou annonce le malheur comme fruit du péché ; le Christ, devenu malédiction pour nous, nous a rachetés de la malédiction de la Loi",
+    "de": "in der Bibel ein Wort, das Unheil als Frucht der Sünde herbeiruft oder ankündigt; Christus, für uns zum Fluch geworden, hat uns vom Fluch des Gesetzes losgekauft",
+    "pt": "na Bíblia, palavra que invoca ou anuncia a desgraça como fruto do pecado; Cristo, feito maldição por nós, resgatou-nos da maldição da Lei"
+   }
+  }
+ ]
+}

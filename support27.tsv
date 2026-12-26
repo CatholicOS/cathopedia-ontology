@@ -1,0 +1,397 @@
+Q567	P1	Q85				
+Q569	P1	Q86	stated	Q19|528		
+Q571	P39	Q462	derived	Q511|n. 31		
+Q572	P39	Q529	stated	Q511|n. 24		
+Q546	P58	Q568	derived	Q534|domenica fra l’ottava del Natale		
+Q544	P58	Q569	stated	Q19|528		
+Q548	P39	Q571	stated	Q511|n. 30		
+Q552	P39	Q572	derived	Q511|n. 24		
+Q573	P1	Q514				
+Q573	P39	Q525	stated	Q511|n. 41		
+Q573	P39	Q531				
+Q573	P59	s:Advent1				
+Q573	P60	s:2	stated	Q511|n. 59		
+Q573	P61	Q539	stated	Q533|n. 346 d		
+Q574	P1	Q514				
+Q574	P39	Q525	stated	Q511|n. 41		
+Q574	P39	Q531				
+Q574	P59	s:Advent2				
+Q574	P60	s:2	stated	Q511|n. 59		
+Q574	P61	Q539	stated	Q533|n. 346 d		
+Q575	P1	Q514				
+Q575	P39	Q525	stated	Q511|n. 41		
+Q575	P39	Q531				
+Q575	P59	s:Advent3				
+Q575	P60	s:2	stated	Q511|n. 59		
+Q575	P61	Q539	stated	Q533|n. 346 d		
+Q575	P61	Q540	stated	Q533|n. 346 f		
+Q576	P1	Q514				
+Q576	P39	Q525	stated	Q511|n. 41		
+Q576	P39	Q531				
+Q576	P59	s:Advent4				
+Q576	P60	s:2	stated	Q511|n. 59		
+Q576	P61	Q539	stated	Q533|n. 346 d		
+Q577	P1	Q514				
+Q577	P39	Q526	derived	Q511|n. 33 ; Q511|n. 36		
+Q577	P39	Q531				
+Q577	P59	s:Christmas2				
+Q577	P60	s:6	stated	Q511|n. 59		
+Q577	P61	Q536	stated	Q533|n. 346 a		
+Q578	P1	Q514				
+Q578	P39	Q527	stated	Q511|n. 30		
+Q578	P39	Q531				
+Q578	P59	s:Lent1				
+Q578	P60	s:2	stated	Q511|n. 59		
+Q578	P61	Q539	stated	Q533|n. 346 d		
+Q579	P1	Q514				
+Q579	P39	Q527	stated	Q511|n. 30		
+Q579	P39	Q531				
+Q579	P59	s:Lent2				
+Q579	P60	s:2	stated	Q511|n. 59		
+Q579	P61	Q539	stated	Q533|n. 346 d		
+Q580	P1	Q514				
+Q580	P39	Q527	stated	Q511|n. 30		
+Q580	P39	Q531				
+Q580	P59	s:Lent3				
+Q580	P60	s:2	stated	Q511|n. 59		
+Q580	P61	Q539	stated	Q533|n. 346 d		
+Q581	P1	Q514				
+Q581	P39	Q527	stated	Q511|n. 30		
+Q581	P39	Q531				
+Q581	P59	s:Lent4				
+Q581	P60	s:2	stated	Q511|n. 59		
+Q581	P61	Q539	stated	Q533|n. 346 d		
+Q581	P61	Q540	stated	Q533|n. 346 f		
+Q582	P1	Q514				
+Q582	P39	Q527	stated	Q511|n. 30		
+Q582	P39	Q531				
+Q582	P59	s:Lent5				
+Q582	P60	s:2	stated	Q511|n. 59		
+Q582	P61	Q539	stated	Q533|n. 346 d		
+Q583	P1	Q514				
+Q583	P57	Q522	stated	Q511|n. 16 a		
+Q583	P39	Q527	derived	Q511|n. 28		
+Q583	P39	Q571	derived	Q511|n. 31		
+Q583	P39	Q531				
+Q583	P59	s:MonHolyWeek				
+Q583	P60	s:2	stated	Q511|n. 59		
+Q583	P61	Q539	stated	Q533|n. 346 d		
+Q584	P1	Q514				
+Q584	P57	Q522	stated	Q511|n. 16 a		
+Q584	P39	Q527	derived	Q511|n. 28		
+Q584	P39	Q571	derived	Q511|n. 31		
+Q584	P39	Q531				
+Q584	P59	s:TueHolyWeek				
+Q584	P60	s:2	stated	Q511|n. 59		
+Q584	P61	Q539	stated	Q533|n. 346 d		
+Q585	P1	Q514				
+Q585	P57	Q522	stated	Q511|n. 16 a		
+Q585	P39	Q527	derived	Q511|n. 28		
+Q585	P39	Q571	derived	Q511|n. 31		
+Q585	P39	Q531				
+Q585	P59	s:WedHolyWeek				
+Q585	P60	s:2	stated	Q511|n. 59		
+Q585	P61	Q539	stated	Q533|n. 346 d		
+Q586	P39	Q549	stated	Q511|n. 31		
+Q586	P39	Q531				
+Q586	P58	Q164	stated	Q511|n. 31		
+Q586	P59	s:HolyThursChrism				
+Q587	P1	Q514				
+Q587	P57	Q516	derived	Q511|n. 24		
+Q587	P39	Q529	stated	Q511|n. 24		
+Q587	P39	Q572	stated	Q511|n. 24		
+Q587	P39	Q531				
+Q587	P59	s:MonOctaveEaster				
+Q587	P60	s:2	stated	Q511|n. 59		
+Q587	P61	Q536	stated	Q533|n. 346 a		
+Q588	P1	Q514				
+Q588	P57	Q516	derived	Q511|n. 24		
+Q588	P39	Q529	stated	Q511|n. 24		
+Q588	P39	Q572	stated	Q511|n. 24		
+Q588	P39	Q531				
+Q588	P59	s:TueOctaveEaster				
+Q588	P60	s:2	stated	Q511|n. 59		
+Q588	P61	Q536	stated	Q533|n. 346 a		
+Q589	P1	Q514				
+Q589	P57	Q516	derived	Q511|n. 24		
+Q589	P39	Q529	stated	Q511|n. 24		
+Q589	P39	Q572	stated	Q511|n. 24		
+Q589	P39	Q531				
+Q589	P59	s:WedOctaveEaster				
+Q589	P60	s:2	stated	Q511|n. 59		
+Q589	P61	Q536	stated	Q533|n. 346 a		
+Q590	P1	Q514				
+Q590	P57	Q516	derived	Q511|n. 24		
+Q590	P39	Q529	stated	Q511|n. 24		
+Q590	P39	Q572	stated	Q511|n. 24		
+Q590	P39	Q531				
+Q590	P59	s:ThuOctaveEaster				
+Q590	P60	s:2	stated	Q511|n. 59		
+Q590	P61	Q536	stated	Q533|n. 346 a		
+Q591	P1	Q514				
+Q591	P57	Q516	derived	Q511|n. 24		
+Q591	P39	Q529	stated	Q511|n. 24		
+Q591	P39	Q572	stated	Q511|n. 24		
+Q591	P39	Q531				
+Q591	P59	s:FriOctaveEaster				
+Q591	P60	s:2	stated	Q511|n. 59		
+Q591	P61	Q536	stated	Q533|n. 346 a		
+Q592	P1	Q514				
+Q592	P57	Q516	derived	Q511|n. 24		
+Q592	P39	Q529	stated	Q511|n. 24		
+Q592	P39	Q572	stated	Q511|n. 24		
+Q592	P39	Q531				
+Q592	P59	s:SatOctaveEaster				
+Q592	P60	s:2	stated	Q511|n. 59		
+Q592	P61	Q536	stated	Q533|n. 346 a		
+Q593	P1	Q514				
+Q593	P39	Q529	stated	Q511|n. 23		
+Q593	P39	Q572	derived	Q511|n. 24		
+Q593	P39	Q531				
+Q593	P59	s:Easter2				
+Q593	P60	s:2	stated	Q511|n. 59		
+Q593	P61	Q536	stated	Q533|n. 346 a		
+Q594	P1	Q514				
+Q594	P39	Q529	stated	Q511|n. 23		
+Q594	P39	Q531				
+Q594	P59	s:Easter3				
+Q594	P60	s:2	stated	Q511|n. 59		
+Q594	P61	Q536	stated	Q533|n. 346 a		
+Q595	P1	Q514				
+Q595	P39	Q529	stated	Q511|n. 23		
+Q595	P39	Q531				
+Q595	P59	s:Easter4				
+Q595	P60	s:2	stated	Q511|n. 59		
+Q595	P61	Q536	stated	Q533|n. 346 a		
+Q596	P1	Q514				
+Q596	P39	Q529	stated	Q511|n. 23		
+Q596	P39	Q531				
+Q596	P59	s:Easter5				
+Q596	P60	s:2	stated	Q511|n. 59		
+Q596	P61	Q536	stated	Q533|n. 346 a		
+Q597	P1	Q514				
+Q597	P39	Q529	stated	Q511|n. 23		
+Q597	P39	Q531				
+Q597	P59	s:Easter6				
+Q597	P60	s:2	stated	Q511|n. 59		
+Q597	P61	Q536	stated	Q533|n. 346 a		
+Q598	P1	Q514				
+Q598	P39	Q529	stated	Q511|n. 23		
+Q598	P39	Q531				
+Q598	P59	s:Easter7				
+Q598	P60	s:2	stated	Q511|n. 59		
+Q598	P61	Q536	stated	Q533|n. 346 a		
+Q599	P1	Q514				
+Q599	P39	Q530	stated	Q511|n. 43		
+Q599	P39	Q531				
+Q599	P59	s:OrdSunday2				
+Q599	P60	s:6	stated	Q511|n. 59		
+Q599	P61	Q538	stated	Q533|n. 346 c		
+Q600	P1	Q514				
+Q600	P39	Q530	stated	Q511|n. 43		
+Q600	P39	Q531				
+Q600	P59	s:OrdSunday3				
+Q600	P60	s:6	stated	Q511|n. 59		
+Q600	P61	Q538	stated	Q533|n. 346 c		
+Q601	P1	Q514				
+Q601	P39	Q530	stated	Q511|n. 43		
+Q601	P39	Q531				
+Q601	P59	s:OrdSunday4				
+Q601	P60	s:6	stated	Q511|n. 59		
+Q601	P61	Q538	stated	Q533|n. 346 c		
+Q602	P1	Q514				
+Q602	P39	Q530	stated	Q511|n. 43		
+Q602	P39	Q531				
+Q602	P59	s:OrdSunday5				
+Q602	P60	s:6	stated	Q511|n. 59		
+Q602	P61	Q538	stated	Q533|n. 346 c		
+Q603	P1	Q514				
+Q603	P39	Q530	stated	Q511|n. 43		
+Q603	P39	Q531				
+Q603	P59	s:OrdSunday6				
+Q603	P60	s:6	stated	Q511|n. 59		
+Q603	P61	Q538	stated	Q533|n. 346 c		
+Q604	P1	Q514				
+Q604	P39	Q530	stated	Q511|n. 43		
+Q604	P39	Q531				
+Q604	P59	s:OrdSunday7				
+Q604	P60	s:6	stated	Q511|n. 59		
+Q604	P61	Q538	stated	Q533|n. 346 c		
+Q605	P1	Q514				
+Q605	P39	Q530	stated	Q511|n. 43		
+Q605	P39	Q531				
+Q605	P59	s:OrdSunday8				
+Q605	P60	s:6	stated	Q511|n. 59		
+Q605	P61	Q538	stated	Q533|n. 346 c		
+Q606	P1	Q514				
+Q606	P39	Q530	stated	Q511|n. 43		
+Q606	P39	Q531				
+Q606	P59	s:OrdSunday9				
+Q606	P60	s:6	stated	Q511|n. 59		
+Q606	P61	Q538	stated	Q533|n. 346 c		
+Q607	P1	Q514				
+Q607	P39	Q530	stated	Q511|n. 43		
+Q607	P39	Q531				
+Q607	P59	s:OrdSunday10				
+Q607	P60	s:6	stated	Q511|n. 59		
+Q607	P61	Q538	stated	Q533|n. 346 c		
+Q608	P1	Q514				
+Q608	P39	Q530	stated	Q511|n. 43		
+Q608	P39	Q531				
+Q608	P59	s:OrdSunday11				
+Q608	P60	s:6	stated	Q511|n. 59		
+Q608	P61	Q538	stated	Q533|n. 346 c		
+Q609	P1	Q514				
+Q609	P39	Q530	stated	Q511|n. 43		
+Q609	P39	Q531				
+Q609	P59	s:OrdSunday12				
+Q609	P60	s:6	stated	Q511|n. 59		
+Q609	P61	Q538	stated	Q533|n. 346 c		
+Q610	P1	Q514				
+Q610	P39	Q530	stated	Q511|n. 43		
+Q610	P39	Q531				
+Q610	P59	s:OrdSunday13				
+Q610	P60	s:6	stated	Q511|n. 59		
+Q610	P61	Q538	stated	Q533|n. 346 c		
+Q611	P1	Q514				
+Q611	P39	Q530	stated	Q511|n. 43		
+Q611	P39	Q531				
+Q611	P59	s:OrdSunday14				
+Q611	P60	s:6	stated	Q511|n. 59		
+Q611	P61	Q538	stated	Q533|n. 346 c		
+Q612	P1	Q514				
+Q612	P39	Q530	stated	Q511|n. 43		
+Q612	P39	Q531				
+Q612	P59	s:OrdSunday15				
+Q612	P60	s:6	stated	Q511|n. 59		
+Q612	P61	Q538	stated	Q533|n. 346 c		
+Q613	P1	Q514				
+Q613	P39	Q530	stated	Q511|n. 43		
+Q613	P39	Q531				
+Q613	P59	s:OrdSunday16				
+Q613	P60	s:6	stated	Q511|n. 59		
+Q613	P61	Q538	stated	Q533|n. 346 c		
+Q614	P1	Q514				
+Q614	P39	Q530	stated	Q511|n. 43		
+Q614	P39	Q531				
+Q614	P59	s:OrdSunday17				
+Q614	P60	s:6	stated	Q511|n. 59		
+Q614	P61	Q538	stated	Q533|n. 346 c		
+Q615	P1	Q514				
+Q615	P39	Q530	stated	Q511|n. 43		
+Q615	P39	Q531				
+Q615	P59	s:OrdSunday18				
+Q615	P60	s:6	stated	Q511|n. 59		
+Q615	P61	Q538	stated	Q533|n. 346 c		
+Q616	P1	Q514				
+Q616	P39	Q530	stated	Q511|n. 43		
+Q616	P39	Q531				
+Q616	P59	s:OrdSunday19				
+Q616	P60	s:6	stated	Q511|n. 59		
+Q616	P61	Q538	stated	Q533|n. 346 c		
+Q617	P1	Q514				
+Q617	P39	Q530	stated	Q511|n. 43		
+Q617	P39	Q531				
+Q617	P59	s:OrdSunday20				
+Q617	P60	s:6	stated	Q511|n. 59		
+Q617	P61	Q538	stated	Q533|n. 346 c		
+Q618	P1	Q514				
+Q618	P39	Q530	stated	Q511|n. 43		
+Q618	P39	Q531				
+Q618	P59	s:OrdSunday21				
+Q618	P60	s:6	stated	Q511|n. 59		
+Q618	P61	Q538	stated	Q533|n. 346 c		
+Q619	P1	Q514				
+Q619	P39	Q530	stated	Q511|n. 43		
+Q619	P39	Q531				
+Q619	P59	s:OrdSunday22				
+Q619	P60	s:6	stated	Q511|n. 59		
+Q619	P61	Q538	stated	Q533|n. 346 c		
+Q620	P1	Q514				
+Q620	P39	Q530	stated	Q511|n. 43		
+Q620	P39	Q531				
+Q620	P59	s:OrdSunday23				
+Q620	P60	s:6	stated	Q511|n. 59		
+Q620	P61	Q538	stated	Q533|n. 346 c		
+Q621	P1	Q514				
+Q621	P39	Q530	stated	Q511|n. 43		
+Q621	P39	Q531				
+Q621	P59	s:OrdSunday24				
+Q621	P60	s:6	stated	Q511|n. 59		
+Q621	P61	Q538	stated	Q533|n. 346 c		
+Q622	P1	Q514				
+Q622	P39	Q530	stated	Q511|n. 43		
+Q622	P39	Q531				
+Q622	P59	s:OrdSunday25				
+Q622	P60	s:6	stated	Q511|n. 59		
+Q622	P61	Q538	stated	Q533|n. 346 c		
+Q623	P1	Q514				
+Q623	P39	Q530	stated	Q511|n. 43		
+Q623	P39	Q531				
+Q623	P59	s:OrdSunday26				
+Q623	P60	s:6	stated	Q511|n. 59		
+Q623	P61	Q538	stated	Q533|n. 346 c		
+Q624	P1	Q514				
+Q624	P39	Q530	stated	Q511|n. 43		
+Q624	P39	Q531				
+Q624	P59	s:OrdSunday27				
+Q624	P60	s:6	stated	Q511|n. 59		
+Q624	P61	Q538	stated	Q533|n. 346 c		
+Q625	P1	Q514				
+Q625	P39	Q530	stated	Q511|n. 43		
+Q625	P39	Q531				
+Q625	P59	s:OrdSunday28				
+Q625	P60	s:6	stated	Q511|n. 59		
+Q625	P61	Q538	stated	Q533|n. 346 c		
+Q626	P1	Q514				
+Q626	P39	Q530	stated	Q511|n. 43		
+Q626	P39	Q531				
+Q626	P59	s:OrdSunday29				
+Q626	P60	s:6	stated	Q511|n. 59		
+Q626	P61	Q538	stated	Q533|n. 346 c		
+Q627	P1	Q514				
+Q627	P39	Q530	stated	Q511|n. 43		
+Q627	P39	Q531				
+Q627	P59	s:OrdSunday30				
+Q627	P60	s:6	stated	Q511|n. 59		
+Q627	P61	Q538	stated	Q533|n. 346 c		
+Q628	P1	Q514				
+Q628	P39	Q530	stated	Q511|n. 43		
+Q628	P39	Q531				
+Q628	P59	s:OrdSunday31				
+Q628	P60	s:6	stated	Q511|n. 59		
+Q628	P61	Q538	stated	Q533|n. 346 c		
+Q629	P1	Q514				
+Q629	P39	Q530	stated	Q511|n. 43		
+Q629	P39	Q531				
+Q629	P59	s:OrdSunday32				
+Q629	P60	s:6	stated	Q511|n. 59		
+Q629	P61	Q538	stated	Q533|n. 346 c		
+Q630	P1	Q514				
+Q630	P39	Q530	stated	Q511|n. 43		
+Q630	P39	Q531				
+Q630	P59	s:OrdSunday33				
+Q630	P60	s:6	stated	Q511|n. 59		
+Q630	P61	Q538	stated	Q533|n. 346 c		
+Q631	P1	Q514				
+Q631	P57	Q516	stated	Q534|venerdì dopo la II domenica dopo Pentecoste		
+Q631	P39	Q530	derived	Q511|n. 44		
+Q631	P39	Q531				
+Q631	P58	Q570	derived	Q534|venerdì dopo la II domenica dopo Pentecoste		
+Q631	P59	s:SacredHeart				
+Q631	P60	s:3	derived	Q511|n. 59 ; Q534|venerdì dopo la II domenica dopo Pentecoste		
+Q631	P61	Q536	stated	Q533|n. 346 a		
+Q632	P1	Q514				
+Q632	P57	Q520	stated	Q534|sabato dopo la II domenica dopo Pentecoste		
+Q632	P39	Q530	derived	Q511|n. 44		
+Q632	P58	Q5	derived	Q534|sabato dopo la II domenica dopo Pentecoste		
+Q632	P59	s:ImmaculateHeart				
+Q632	P60	s:10	derived	Q511|n. 59 ; Q534|sabato dopo la II domenica dopo Pentecoste		
+Q632	P61	Q536	stated	Q533|n. 346 a		
+Q633	P1	Q514				
+Q633	P57	Q520	derived	Q567		
+Q633	P39	Q530	derived	Q511|n. 44		
+Q633	P58	Q5	stated	Q567		
+Q633	P59	s:MaryMotherChurch				
+Q633	P60	s:10	derived	Q511|n. 59 ; Q567		
+Q633	P61	Q536	stated	Q533|n. 346 a		

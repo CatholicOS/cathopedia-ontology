@@ -1,0 +1,32 @@
+Q228	P1	Q87	stated	Q240|Norme applicative, art. 55		
+Q229	P1	Q87	stated	Q240|Norme applicative, art. 55		
+Q230	P1	Q87	stated	Q240|Norme applicative, art. 55		
+Q239	P1	Q87	stated	Q240|Norme applicative, art. 55		
+Q231	P1	Q87				
+Q232	P1	Q87				
+Q233	P1	Q87				
+Q234	P1	Q87				
+Q235	P1	Q87				
+Q236	P1	Q87				
+Q237	P1	Q87				
+Q238	P1	Q87				
+Q228	P39	Q227				
+Q229	P39	Q227				
+Q230	P39	Q227				
+Q231	P39	Q227				
+Q233	P39	Q227				
+Q239	P39	Q227				
+Q232	P39	Q228				
+Q234	P39	Q228				
+Q235	P39	Q228				
+Q236	P39	Q228				
+Q237	P39	Q228				
+Q238	P39	Q228				
+Q235	P24	Q3				
+Q240	P1	Q85				
+Q241	P24	Q9	derived	Q19|214		
+Q242	P24	Q9	derived	Q19|2809		
+Q243	P24	Q242				
+Q244	P24	Q9	stated	Q158|DB 1782 (Q21) ; Q19|212		
+Q245	P24	Q9	derived	Q20|I, q. 19, a. 1 ; Q158|DB 1782 (Q21)		
+Q246	P24	Q223	derived	Q20|I, q. 19, a. 11 ; Q20|I, q. 3, a. 2, ad 2		

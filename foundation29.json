@@ -1,0 +1,589 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q486",
+   "article": "Bene comune",
+   "head": "CCC 1905-1912",
+   "labels": {
+    "it": "bene comune",
+    "en": "common good",
+    "la": "bonum commune",
+    "es": "bien común",
+    "fr": "bien commun",
+    "de": "Gemeinwohl",
+    "pt": "bem comum"
+   },
+   "descriptions": {
+    "it": "insieme delle condizioni sociali che permettono ai gruppi e ai singoli di raggiungere la propria perfezione più pienamente e più speditamente",
+    "en": "the sum total of social conditions which allow people, as groups or as individuals, to reach their fulfilment more fully and more easily",
+    "la": "summa condicionum vitae socialis quibus coetus et singuli perfectionem suam plenius atque expeditius consequi possunt",
+    "es": "conjunto de condiciones de la vida social que permiten a los grupos y a cada uno de sus miembros conseguir más plena y fácilmente su propia perfección",
+    "fr": "ensemble des conditions sociales qui permettent aux groupes comme aux personnes d’atteindre leur perfection plus pleinement et plus facilement",
+    "de": "Gesamtheit der gesellschaftlichen Bedingungen, die den Gruppen wie den Einzelnen ermöglichen, die eigene Vollendung voller und leichter zu erreichen",
+    "pt": "conjunto das condições da vida social que permitem aos grupos e a cada um alcançar mais plena e facilmente a própria perfeição"
+   }
+  },
+  {
+   "id": "Q487",
+   "article": "Adorazione",
+   "head": "CCC 2096-2097",
+   "labels": {
+    "it": "adorazione",
+    "en": "adoration",
+    "la": "adoratio",
+    "es": "adoración",
+    "fr": "adoration",
+    "de": "Anbetung",
+    "pt": "adoração"
+   },
+   "descriptions": {
+    "it": "primo atto della virtù di religione: riconoscere Dio come Dio, Creatore e Salvatore, Signore di tutto ciò che esiste, Amore infinito e misericordioso",
+    "en": "the first act of the virtue of religion: acknowledging God as God, as Creator and Saviour, Lord of all that exists, infinite and merciful Love",
+    "la": "primus actus virtutis religionis: Deum ut Deum agnoscere, Creatorem et Salvatorem, Dominum omnium quae sunt, Amorem infinitum et misericordem",
+    "es": "primer acto de la virtud de la religión: reconocer a Dios como Dios, Creador y Salvador, Señor de todo lo que existe, Amor infinito y misericordioso",
+    "fr": "premier acte de la vertu de religion : reconnaître Dieu comme Dieu, Créateur et Sauveur, Seigneur de tout ce qui existe, Amour infini et miséricordieux",
+    "de": "erster Akt der Tugend der Gottesverehrung: Gott als Gott anerkennen, als Schöpfer und Erlöser, Herrn alles Seienden, unendliche und barmherzige Liebe",
+    "pt": "primeiro ato da virtude da religião: reconhecer Deus como Deus, Criador e Salvador, Senhor de tudo o que existe, Amor infinito e misericordioso"
+   }
+  },
+  {
+   "id": "Q488",
+   "article": "Voto",
+   "head": "CCC 2102-2103",
+   "labels": {
+    "it": "voto",
+    "en": "vow",
+    "la": "votum",
+    "es": "voto",
+    "fr": "vœu",
+    "de": "Gelübde",
+    "pt": "voto"
+   },
+   "descriptions": {
+    "it": "promessa deliberata e libera fatta a Dio di un bene possibile e migliore, da adempiere per la virtù di religione",
+    "en": "a deliberate and free promise made to God concerning a possible and better good, to be fulfilled by reason of the virtue of religion",
+    "la": "promissio deliberata et libera Deo facta de bono possibili et meliore, ex virtute religionis implenda",
+    "es": "promesa deliberada y libre hecha a Dios de un bien posible y mejor, que debe cumplirse por la virtud de la religión",
+    "fr": "promesse délibérée et libre faite à Dieu d’un bien possible et meilleur, à accomplir au titre de la vertu de religion",
+    "de": "überlegtes und freies Versprechen an Gott über ein mögliches und besseres Gut, das kraft der Tugend der Gottesverehrung zu erfüllen ist",
+    "pt": "promessa deliberada e livre feita a Deus de um bem possível e melhor, que deve ser cumprida por virtude da religião"
+   }
+  },
+  {
+   "id": "Q489",
+   "article": "Libertà religiosa",
+   "head": "CCC 2104-2109",
+   "labels": {
+    "it": "libertà religiosa",
+    "en": "religious freedom",
+    "la": "libertas religiosa",
+    "es": "libertad religiosa",
+    "fr": "liberté religieuse",
+    "de": "Religionsfreiheit",
+    "pt": "liberdade religiosa"
+   },
+   "descriptions": {
+    "it": "diritto, fondato sulla dignità della persona, a non essere costretti ad agire contro coscienza né impediti di agire secondo coscienza in materia religiosa, entro giusti limiti",
+    "en": "the right, founded on the dignity of the person, not to be forced to act against conscience nor restrained from acting according to conscience in religious matters, within due limits",
+    "la": "ius, in dignitate personae fundatum, ne quis in re religiosa cogatur ad agendum contra conscientiam neve impediatur quominus iuxta eam agat, intra debitos limites",
+    "es": "derecho, fundado en la dignidad de la persona, a no ser obligado a obrar contra la conciencia ni impedido de obrar según ella en materia religiosa, dentro de los justos límites",
+    "fr": "droit, fondé sur la dignité de la personne, de n’être ni forcé d’agir contre sa conscience ni empêché d’agir selon elle en matière religieuse, dans de justes limites",
+    "de": "auf die Würde der Person gegründetes Recht, in religiösen Dingen weder gegen das Gewissen zu handeln gezwungen noch am Handeln nach dem Gewissen gehindert zu werden, in gebührenden Grenzen",
+    "pt": "direito, fundado na dignidade da pessoa, de não ser forçado a agir contra a consciência nem impedido de agir segundo ela em matéria religiosa, dentro dos justos limites"
+   }
+  },
+  {
+   "id": "Q490",
+   "article": "Simonia",
+   "head": "CCC 2121-2122",
+   "labels": {
+    "it": "simonia",
+    "en": "simony",
+    "la": "simonia",
+    "es": "simonía",
+    "fr": "simonie",
+    "de": "Simonie",
+    "pt": "simonia"
+   },
+   "descriptions": {
+    "it": "compravendita delle realtà spirituali; il nome viene da Simon Mago, che voleva comprare dagli apostoli il potere dello Spirito",
+    "en": "the buying or selling of spiritual things; the name comes from Simon the magician, who wanted to buy the Spirit’s power from the apostles",
+    "la": "emptio vel venditio rerum spiritualium; nomen a Simone mago ducitur, qui potestatem Spiritus ab Apostolis emere voluit",
+    "es": "compraventa de las realidades espirituales; el nombre viene de Simón el Mago, que quería comprar a los apóstoles el poder del Espíritu",
+    "fr": "achat ou vente des réalités spirituelles ; le nom vient de Simon le magicien, qui voulait acheter aux apôtres le pouvoir de l’Esprit",
+    "de": "Kauf oder Verkauf geistlicher Dinge; der Name kommt von Simon dem Magier, der den Aposteln die Macht des Geistes abkaufen wollte",
+    "pt": "compra ou venda das realidades espirituais; o nome vem de Simão Mago, que quis comprar aos apóstolos o poder do Espírito"
+   }
+  },
+  {
+   "id": "Q491",
+   "article": "Bestemmia",
+   "head": "CCC 2148",
+   "labels": {
+    "it": "bestemmia",
+    "en": "blasphemy",
+    "la": "blasphemia",
+    "es": "blasfemia",
+    "fr": "blasphème",
+    "de": "Gotteslästerung",
+    "pt": "blasfémia"
+   },
+   "descriptions": {
+    "it": "parole di odio, rimprovero o sfida contro Dio, o mancanza di rispetto verso di lui nel parlare; si oppone direttamente al secondo comandamento",
+    "en": "words of hatred, reproach or defiance against God, or failing in respect toward him in speech; directly opposed to the second commandment",
+    "la": "verba odii, exprobrationis vel provocationis contra Deum, vel defectus reverentiae erga eum in loquendo; secundo praecepto directe opponitur",
+    "es": "palabras de odio, reproche o desafío contra Dios, o falta de respeto hacia él al hablar; se opone directamente al segundo mandamiento",
+    "fr": "paroles de haine, de reproche ou de défi contre Dieu, ou manque de respect envers lui dans le langage ; directement opposé au deuxième commandement",
+    "de": "Worte des Hasses, des Vorwurfs oder der Herausforderung gegen Gott oder Mangel an Ehrfurcht in der Rede; steht dem zweiten Gebot unmittelbar entgegen",
+    "pt": "palavras de ódio, censura ou desafio contra Deus, ou falta de respeito para com ele ao falar; opõe-se diretamente ao segundo mandamento"
+   }
+  },
+  {
+   "id": "Q492",
+   "article": "Sabato",
+   "head": "CCC 2168-2173",
+   "labels": {
+    "it": "sabato",
+    "en": "sabbath",
+    "la": "sabbatum",
+    "es": "sábado",
+    "fr": "sabbat",
+    "de": "Sabbat",
+    "pt": "sábado"
+   },
+   "descriptions": {
+    "it": "settimo giorno, santo al Signore, di riposo solenne: memoria della creazione e della liberazione d’Israele; in Cristo è compiuto nella domenica",
+    "en": "the seventh day, holy to the Lord, a day of solemn rest: memorial of creation and of Israel’s liberation; in Christ it is fulfilled in Sunday",
+    "la": "dies septimus, Domino sanctus, requiei sollemnis: memoria creationis et liberationis Israel; in Christo in dominica impletur",
+    "es": "séptimo día, santo para el Señor, de descanso solemne: memoria de la creación y de la liberación de Israel; en Cristo se cumple en el domingo",
+    "fr": "septième jour, saint pour le Seigneur, de repos solennel : mémorial de la création et de la libération d’Israël ; dans le Christ il s’accomplit dans le dimanche",
+    "de": "der siebte Tag, dem Herrn heilig, ein Tag feierlicher Ruhe: Gedächtnis der Schöpfung und der Befreiung Israels; in Christus erfüllt sich in ihm der Sonntag",
+    "pt": "sétimo dia, santo para o Senhor, de repouso solene: memorial da criação e da libertação de Israel; em Cristo cumpre-se no domingo"
+   }
+  },
+  {
+   "id": "Q493",
+   "article": "Famiglia",
+   "head": "CCC 2201-2233",
+   "labels": {
+    "it": "famiglia",
+    "en": "family",
+    "la": "familia",
+    "es": "familia",
+    "fr": "famille",
+    "de": "Familie",
+    "pt": "família"
+   },
+   "descriptions": {
+    "it": "comunità fondata sul consenso degli sposi, ordinata al bene dei coniugi e alla procreazione ed educazione dei figli; cellula originaria della vita sociale",
+    "en": "the community established on the consent of the spouses, ordered to their good and to the procreation and education of children; the original cell of social life",
+    "la": "communitas consensu coniugum constituta, ad bonum coniugum et ad prolis procreationem et educationem ordinata; prima cellula vitae socialis",
+    "es": "comunidad fundada en el consentimiento de los esposos, ordenada al bien de los cónyuges y a la procreación y educación de los hijos; célula original de la vida social",
+    "fr": "communauté fondée sur le consentement des époux, ordonnée au bien des conjoints et à la procréation et l’éducation des enfants ; cellule originelle de la vie sociale",
+    "de": "auf dem Konsens der Ehegatten gegründete Gemeinschaft, hingeordnet auf ihr Wohl und auf Zeugung und Erziehung der Kinder; Urzelle des gesellschaftlichen Lebens",
+    "pt": "comunidade fundada no consentimento dos esposos, ordenada ao bem dos cônjuges e à procriação e educação dos filhos; célula original da vida social"
+   }
+  },
+  {
+   "id": "Q494",
+   "article": "Aborto procurato",
+   "head": "CCC 2270-2275",
+   "labels": {
+    "it": "aborto procurato",
+    "en": "procured abortion",
+    "la": "abortus procuratus",
+    "es": "aborto provocado",
+    "fr": "avortement provoqué",
+    "de": "Abtreibung",
+    "pt": "aborto provocado"
+   },
+   "descriptions": {
+    "it": "uccisione deliberata di un essere umano nella fase iniziale della sua vita, voluta come fine o come mezzo; gravemente contraria alla legge morale",
+    "en": "the deliberate killing of a human being in the initial phase of life, willed as an end or a means; gravely contrary to the moral law",
+    "la": "deliberata occisio hominis in initiali vitae stadio, ut finis vel medium volita; legi morali graviter contraria",
+    "es": "eliminación deliberada de un ser humano en la fase inicial de su vida, querida como fin o como medio; gravemente contraria a la ley moral",
+    "fr": "mise à mort délibérée d’un être humain dans la phase initiale de sa vie, voulue comme fin ou comme moyen ; gravement contraire à la loi morale",
+    "de": "absichtliche Tötung eines Menschen in der Anfangsphase seines Lebens, als Ziel oder als Mittel gewollt; schwer gegen das Sittengesetz",
+    "pt": "eliminação deliberada de um ser humano na fase inicial da sua vida, querida como fim ou como meio; gravemente contrária à lei moral"
+   }
+  },
+  {
+   "id": "Q495",
+   "article": "Eutanasia",
+   "head": "CCC 2276-2279",
+   "labels": {
+    "it": "eutanasia",
+    "en": "euthanasia",
+    "la": "euthanasia",
+    "es": "eutanasia",
+    "fr": "euthanasie",
+    "de": "Euthanasie",
+    "pt": "eutanásia"
+   },
+   "descriptions": {
+    "it": "azione o omissione che, per eliminare il dolore, pone fine alla vita di persone handicappate, ammalate o morenti; moralmente inaccettabile",
+    "en": "an act or omission which, in order to eliminate suffering, puts an end to the lives of handicapped, sick or dying persons; morally unacceptable",
+    "la": "actio vel omissio quae, ad dolorem tollendum, vitae personarum debilium, aegrotantium vel morientium finem imponit; moraliter inacceptabilis",
+    "es": "acción u omisión que, para suprimir el dolor, pone fin a la vida de personas disminuidas, enfermas o moribundas; moralmente inaceptable",
+    "fr": "action ou omission qui, pour supprimer la douleur, met fin à la vie de personnes handicapées, malades ou mourantes ; moralement irrecevable",
+    "de": "Handlung oder Unterlassung, die, um Leiden zu beseitigen, dem Leben behinderter, kranker oder sterbender Menschen ein Ende setzt; sittlich unannehmbar",
+    "pt": "ação ou omissão que, para eliminar a dor, põe fim à vida de pessoas deficientes, doentes ou moribundas; moralmente inaceitável"
+   }
+  },
+  {
+   "id": "Q496",
+   "article": "Suicidio",
+   "head": "CCC 2280-2283",
+   "labels": {
+    "it": "suicidio",
+    "en": "suicide",
+    "la": "suicidium",
+    "es": "suicidio",
+    "fr": "suicide",
+    "de": "Selbsttötung",
+    "pt": "suicídio"
+   },
+   "descriptions": {
+    "it": "uccisione di sé stessi: contraddice l’inclinazione naturale a conservare la vita, è gravemente contraria al giusto amore di sé, del prossimo e di Dio",
+    "en": "the killing of oneself: it contradicts the natural inclination to preserve life and is gravely contrary to just love of self, of neighbour and of the living God",
+    "la": "occisio sui ipsius: inclinationi naturali ad vitam conservandam repugnat et iusto amori sui, proximi et Dei viventis graviter contrariatur",
+    "es": "darse muerte a sí mismo: contradice la inclinación natural a conservar la vida y es gravemente contrario al justo amor de sí, del prójimo y del Dios vivo",
+    "fr": "fait de se donner la mort : il contredit l’inclination naturelle à conserver la vie et est gravement contraire au juste amour de soi, du prochain et du Dieu vivant",
+    "de": "Tötung seiner selbst: widerspricht der natürlichen Neigung, das Leben zu erhalten, und verstößt schwer gegen die rechte Selbstliebe, die Nächstenliebe und die Liebe zum lebendigen Gott",
+    "pt": "dar a morte a si mesmo: contradiz a inclinação natural a conservar a vida e é gravemente contrário ao justo amor de si, do próximo e do Deus vivo"
+   }
+  },
+  {
+   "id": "Q497",
+   "article": "Prostituzione",
+   "head": "CCC 2355",
+   "labels": {
+    "it": "prostituzione",
+    "en": "prostitution",
+    "la": "prostitutio",
+    "es": "prostitución",
+    "fr": "prostitution",
+    "de": "Prostitution",
+    "pt": "prostituição"
+   },
+   "descriptions": {
+    "it": "offesa alla dignità della persona che si prostituisce, ridotta a strumento di piacere sessuale; piaga sociale; chi paga pecca gravemente contro sé stesso",
+    "en": "an offence against the dignity of the person who engages in it, reduced to an instrument of sexual pleasure; a social scourge; the one who pays sins gravely against himself",
+    "la": "laesio dignitatis personae quae se prostituit, ad instrumentum voluptatis sexualis redactae; plaga socialis; qui solvit graviter contra se ipsum peccat",
+    "es": "ofensa a la dignidad de la persona que se prostituye, reducida a instrumento de placer sexual; plaga social; quien paga peca gravemente contra sí mismo",
+    "fr": "atteinte à la dignité de la personne qui s’y livre, réduite à un instrument de plaisir sexuel ; fléau social ; celui qui paie pèche gravement contre lui-même",
+    "de": "Verletzung der Würde der Person, die sich prostituiert und zum Werkzeug sexueller Lust herabgesetzt wird; eine soziale Plage; wer bezahlt, sündigt schwer gegen sich selbst",
+    "pt": "ofensa à dignidade da pessoa que se prostitui, reduzida a instrumento de prazer sexual; flagelo social; quem paga peca gravemente contra si mesmo"
+   }
+  },
+  {
+   "id": "Q498",
+   "article": "Adulterio",
+   "head": "CCC 2380-2381",
+   "labels": {
+    "it": "adulterio",
+    "en": "adultery",
+    "la": "adulterium",
+    "es": "adulterio",
+    "fr": "adultère",
+    "de": "Ehebruch",
+    "pt": "adultério"
+   },
+   "descriptions": {
+    "it": "infedeltà coniugale: rapporto sessuale tra due persone di cui almeno una è sposata con un’altra; il sesto comandamento e il Nuovo Testamento lo proibiscono in modo assoluto",
+    "en": "marital infidelity: sexual relations between two partners of whom at least one is married to another party; the sixth commandment and the New Testament forbid it absolutely",
+    "la": "infidelitas coniugalis: commercium sexuale inter duos quorum saltem unus alii matrimonio iunctus est; sextum praeceptum et Novum Testamentum id omnino prohibent",
+    "es": "infidelidad conyugal: relación sexual entre dos personas de las que al menos una está casada con otra; el sexto mandamiento y el Nuevo Testamento lo prohíben absolutamente",
+    "fr": "infidélité conjugale : relations sexuelles entre deux partenaires dont au moins l’un est marié à une autre personne ; le sixième commandement et le Nouveau Testament l’interdisent absolument",
+    "de": "eheliche Untreue: Geschlechtsverkehr zweier Partner, von denen wenigstens einer mit einer anderen Person verheiratet ist; das sechste Gebot und das Neue Testament verbieten ihn unbedingt",
+    "pt": "infidelidade conjugal: relação sexual entre duas pessoas das quais pelo menos uma é casada com outra; o sexto mandamento e o Novo Testamento proíbem-no absolutamente"
+   }
+  },
+  {
+   "id": "Q499",
+   "article": "Dottrina sociale della Chiesa",
+   "head": "CCC 2419-2425",
+   "labels": {
+    "it": "dottrina sociale della Chiesa",
+    "en": "social doctrine of the Church",
+    "la": "doctrina socialis Ecclesiae",
+    "es": "doctrina social de la Iglesia",
+    "fr": "doctrine sociale de l’Église",
+    "de": "Soziallehre der Kirche",
+    "pt": "doutrina social da Igreja"
+   },
+   "descriptions": {
+    "it": "insegnamento della Chiesa sulle esigenze della giustizia e della pace nella vita sociale, elaborato interpretando gli eventi della storia alla luce della Rivelazione",
+    "en": "the Church’s teaching on the demands of justice and peace in social life, developed by interpreting the events of history in the light of Revelation",
+    "la": "doctrina Ecclesiae de postulatis iustitiae et pacis in vita sociali, quae eventus historiae sub luce Revelationis interpretando enucleatur",
+    "es": "enseñanza de la Iglesia sobre las exigencias de la justicia y de la paz en la vida social, elaborada interpretando los acontecimientos de la historia a la luz de la Revelación",
+    "fr": "enseignement de l’Église sur les exigences de la justice et de la paix dans la vie sociale, élaboré en interprétant les événements de l’histoire à la lumière de la Révélation",
+    "de": "Lehre der Kirche über die Forderungen der Gerechtigkeit und des Friedens im gesellschaftlichen Leben, entwickelt durch die Deutung der geschichtlichen Ereignisse im Licht der Offenbarung",
+    "pt": "ensinamento da Igreja sobre as exigências da justiça e da paz na vida social, elaborado interpretando os acontecimentos da história à luz da Revelação"
+   }
+  },
+  {
+   "id": "Q500",
+   "article": "Martire",
+   "head": "CCC 2473-2474",
+   "labels": {
+    "it": "martirio",
+    "en": "martyrdom",
+    "la": "martyrium",
+    "es": "martirio",
+    "fr": "martyre",
+    "de": "Martyrium",
+    "pt": "martírio"
+   },
+   "descriptions": {
+    "it": "supremo testimonio reso alla verità della fede fino alla morte, sopportata con fortezza, in unione per carità con Cristo morto e risorto",
+    "en": "the supreme witness given to the truth of the faith, even unto death, endured through fortitude, in union by charity with Christ who died and rose",
+    "la": "supremum testimonium veritati fidei usque ad mortem redditum, per fortitudinem toleratam, in unione per caritatem cum Christo mortuo et resuscitato",
+    "es": "supremo testimonio de la verdad de la fe hasta la muerte, soportada con fortaleza, en unión por la caridad con Cristo muerto y resucitado",
+    "fr": "suprême témoignage rendu à la vérité de la foi jusqu’à la mort, endurée par la force, en union par la charité avec le Christ mort et ressuscité",
+    "de": "höchstes Zeugnis für die Wahrheit des Glaubens bis zum Tod, in Starkmut ertragen, in Liebe vereint mit dem gestorbenen und auferstandenen Christus",
+    "pt": "supremo testemunho dado à verdade da fé até à morte, suportada com fortaleza, em união pela caridade com Cristo morto e ressuscitado"
+   }
+  },
+  {
+   "id": "Q501",
+   "article": "Elemosina",
+   "head": "CCC 1434, 2447, 2462",
+   "labels": {
+    "it": "elemosina",
+    "en": "almsgiving",
+    "la": "eleemosyna",
+    "es": "limosna",
+    "fr": "aumône",
+    "de": "Almosen",
+    "pt": "esmola"
+   },
+   "descriptions": {
+    "it": "dono ai poveri, uno dei principali segni della carità fraterna e opera di giustizia gradita a Dio; con la preghiera e il digiuno esprime la conversione",
+    "en": "giving to the poor, one of the chief witnesses to fraternal charity and a work of justice pleasing to God; with prayer and fasting it expresses conversion",
+    "la": "donum pauperibus datum, praecipuum testimonium caritatis fraternae et opus iustitiae Deo acceptum; cum oratione et ieiunio conversionem exprimit",
+    "es": "don a los pobres, uno de los principales testimonios de la caridad fraterna y obra de justicia agradable a Dios; con la oración y el ayuno expresa la conversión",
+    "fr": "don fait aux pauvres, l’un des principaux témoignages de la charité fraternelle et œuvre de justice qui plaît à Dieu ; avec la prière et le jeûne il exprime la conversion",
+    "de": "Gabe an die Armen, eines der Hauptzeugnisse der Bruderliebe und ein Gott wohlgefälliges Werk der Gerechtigkeit; mit Gebet und Fasten Ausdruck der Umkehr",
+    "pt": "dom aos pobres, um dos principais testemunhos da caridade fraterna e obra de justiça agradável a Deus; com a oração e o jejum exprime a conversão"
+   }
+  },
+  {
+   "id": "Q502",
+   "article": "Preghiera",
+   "head": "CCC 2558-2565",
+   "labels": {
+    "it": "preghiera",
+    "en": "prayer",
+    "la": "oratio",
+    "es": "oración",
+    "fr": "prière",
+    "de": "Gebet",
+    "pt": "oração"
+   },
+   "descriptions": {
+    "it": "elevazione dell’anima a Dio o domanda a Dio di beni convenienti; relazione viva e personale dei figli di Dio con il loro Padre, per Cristo, nello Spirito Santo",
+    "en": "the raising of one’s mind and heart to God or the requesting of good things from God; the living and personal relationship of God’s children with their Father, through Christ, in the Spirit",
+    "la": "ascensus mentis in Deum vel petitio decentium a Deo; viva et personalis relatio filiorum Dei cum Patre suo, per Christum, in Spiritu Sancto",
+    "es": "elevación del alma a Dios o petición a Dios de bienes convenientes; relación viva y personal de los hijos de Dios con su Padre, por Cristo, en el Espíritu Santo",
+    "fr": "élévation de l’âme vers Dieu ou demande à Dieu des biens convenables ; relation vivante et personnelle des enfants de Dieu avec leur Père, par le Christ, dans l’Esprit Saint",
+    "de": "Erhebung der Seele zu Gott oder Bitte an Gott um rechte Güter; lebendige und persönliche Beziehung der Kinder Gottes zu ihrem Vater, durch Christus, im Heiligen Geist",
+    "pt": "elevação da alma a Deus ou pedido a Deus de bens convenientes; relação viva e pessoal dos filhos de Deus com o seu Pai, por Cristo, no Espírito Santo"
+   }
+  },
+  {
+   "id": "Q503",
+   "article": "Padre Nostro",
+   "head": "CCC 2759-2865",
+   "labels": {
+    "it": "Padre nostro",
+    "en": "Lord’s Prayer",
+    "la": "Pater noster",
+    "es": "Padre nuestro",
+    "fr": "Notre Père",
+    "de": "Vaterunser",
+    "pt": "Pai-nosso"
+   },
+   "descriptions": {
+    "it": "preghiera fondamentale cristiana, insegnata da Gesù ai discepoli: sette domande in Matteo, cinque in Luca; sintesi di tutto il Vangelo",
+    "en": "the fundamental Christian prayer, taught by Jesus to his disciples: seven petitions in Matthew, five in Luke; the summary of the whole Gospel",
+    "la": "oratio christiana fundamentalis, a Iesu discipulis tradita: septem petitiones apud Matthaeum, quinque apud Lucam; breviarium totius Evangelii",
+    "es": "oración cristiana fundamental, enseñada por Jesús a sus discípulos: siete peticiones en Mateo, cinco en Lucas; resumen de todo el Evangelio",
+    "fr": "prière chrétienne fondamentale, enseignée par Jésus à ses disciples : sept demandes chez Matthieu, cinq chez Luc ; résumé de tout l’Évangile",
+    "de": "das grundlegende christliche Gebet, von Jesus den Jüngern gelehrt: sieben Bitten bei Matthäus, fünf bei Lukas; Zusammenfassung des ganzen Evangeliums",
+    "pt": "oração cristã fundamental, ensinada por Jesus aos discípulos: sete pedidos em Mateus, cinco em Lucas; resumo de todo o Evangelho"
+   }
+  },
+  {
+   "id": "Q504",
+   "article": "Ave Maria",
+   "head": "CCC 2676-2677",
+   "labels": {
+    "it": "Ave Maria",
+    "en": "Hail Mary",
+    "la": "Ave Maria",
+    "es": "Avemaría",
+    "fr": "Je vous salue Marie",
+    "de": "Ave Maria",
+    "pt": "Ave-Maria"
+   },
+   "descriptions": {
+    "it": "preghiera alla Vergine che unisce il saluto dell’angelo e di Elisabetta alla supplica alla Madre di Dio «adesso e nell’ora della nostra morte»",
+    "en": "the prayer to the Virgin that joins the greetings of the angel and of Elizabeth to the petition to the Mother of God “now and at the hour of our death”",
+    "la": "oratio ad Virginem quae salutationes angeli et Elisabeth cum supplicatione ad Dei Genetricem «nunc et in hora mortis nostrae» coniungit",
+    "es": "oración a la Virgen que une el saludo del ángel y de Isabel a la súplica a la Madre de Dios «ahora y en la hora de nuestra muerte»",
+    "fr": "prière à la Vierge qui unit la salutation de l’ange et d’Élisabeth à la supplication à la Mère de Dieu « maintenant et à l’heure de notre mort »",
+    "de": "Gebet zur Jungfrau, das den Gruß des Engels und Elisabets mit der Bitte an die Mutter Gottes verbindet, „jetzt und in der Stunde unseres Todes“",
+    "pt": "oração à Virgem que une a saudação do anjo e de Isabel à súplica à Mãe de Deus «agora e na hora da nossa morte»"
+   }
+  },
+  {
+   "id": "Q505",
+   "article": "Direzione spirituale",
+   "head": "CCC 2690",
+   "labels": {
+    "it": "direzione spirituale",
+    "en": "spiritual direction",
+    "la": "directio spiritualis",
+    "es": "dirección espiritual",
+    "fr": "direction spirituelle",
+    "de": "geistliche Begleitung",
+    "pt": "direção espiritual"
+   },
+   "descriptions": {
+    "it": "accompagnamento nella preghiera e nella vita cristiana da parte di fedeli a cui lo Spirito Santo dona sapienza, fede e discernimento",
+    "en": "accompaniment in prayer and in the Christian life by members of the faithful to whom the Holy Spirit gives wisdom, faith and discernment",
+    "la": "comitatus in oratione et vita christiana a fidelibus quibus Spiritus Sanctus sapientiam, fidem et discretionem donat",
+    "es": "acompañamiento en la oración y en la vida cristiana por parte de fieles a quienes el Espíritu Santo da sabiduría, fe y discernimiento",
+    "fr": "accompagnement dans la prière et la vie chrétienne par des fidèles à qui l’Esprit Saint donne sagesse, foi et discernement",
+    "de": "Begleitung im Gebet und im christlichen Leben durch Gläubige, denen der Heilige Geist Weisheit, Glauben und Unterscheidungsgabe schenkt",
+    "pt": "acompanhamento na oração e na vida cristã por fiéis a quem o Espírito Santo dá sabedoria, fé e discernimento"
+   }
+  },
+  {
+   "id": "Q506",
+   "article": "Pellegrinaggio",
+   "head": "CCC 1674, 2691",
+   "labels": {
+    "it": "pellegrinaggio",
+    "en": "pilgrimage",
+    "la": "peregrinatio",
+    "es": "peregrinación",
+    "fr": "pèlerinage",
+    "de": "Wallfahrt",
+    "pt": "peregrinação"
+   },
+   "descriptions": {
+    "it": "viaggio di preghiera verso un santuario, che evoca il cammino terreno verso il cielo; forma tradizionale della pietà popolare",
+    "en": "a journey of prayer to a shrine, evoking our earthly journey toward heaven; a traditional form of popular piety",
+    "la": "iter orationis ad sanctuarium, quod viam nostram terrestrem ad caelum evocat; forma traditionalis pietatis popularis",
+    "es": "viaje de oración a un santuario, que evoca el camino terreno hacia el cielo; forma tradicional de la piedad popular",
+    "fr": "voyage de prière vers un sanctuaire, qui évoque notre marche sur la terre vers le ciel ; forme traditionnelle de la piété populaire",
+    "de": "Gebetsreise zu einem Heiligtum, die an unseren irdischen Weg zum Himmel erinnert; überlieferte Form der Volksfrömmigkeit",
+    "pt": "viagem de oração a um santuário, que evoca o caminho terreno para o céu; forma tradicional da piedade popular"
+   }
+  },
+  {
+   "id": "Q507",
+   "article": "Tentazione",
+   "head": "CCC 2846-2849",
+   "labels": {
+    "it": "tentazione",
+    "en": "temptation",
+    "la": "tentatio",
+    "es": "tentación",
+    "fr": "tentation",
+    "de": "Versuchung",
+    "pt": "tentação"
+   },
+   "descriptions": {
+    "it": "sollecitazione al peccato, il cui oggetto appare buono ma il cui frutto è la morte; da distinguere dalla prova e dal consenso alla tentazione",
+    "en": "an enticement to sin, whose object appears good but whose fruit is death; to be distinguished from trial and from consent to temptation",
+    "la": "sollicitatio ad peccatum, cuius obiectum bonum videtur, fructus vero mors est; a probatione et a consensu in tentationem distinguenda",
+    "es": "incitación al pecado, cuyo objeto parece bueno pero cuyo fruto es la muerte; hay que distinguirla de la prueba y del consentimiento a la tentación",
+    "fr": "incitation au péché, dont l’objet paraît bon mais dont le fruit est la mort ; à distinguer de l’épreuve et du consentement à la tentation",
+    "de": "Verlockung zur Sünde, deren Gegenstand gut erscheint, deren Frucht aber der Tod ist; zu unterscheiden von der Prüfung und von der Einwilligung in die Versuchung",
+    "pt": "incitação ao pecado, cujo objeto parece bom mas cujo fruto é a morte; a distinguir da provação e do consentimento à tentação"
+   }
+  },
+  {
+   "id": "Q508",
+   "article": "Dossologia",
+   "head": "CCC 2639-2643, 2855",
+   "labels": {
+    "it": "dossologia",
+    "en": "doxology",
+    "la": "doxologia",
+    "es": "doxología",
+    "fr": "doxologie",
+    "de": "Doxologie",
+    "pt": "doxologia"
+   },
+   "descriptions": {
+    "it": "formula di lode che rende gloria a Dio, come «Gloria al Padre» o la dossologia finale del Padre nostro e della preghiera eucaristica",
+    "en": "a formula of praise giving glory to God, such as the “Glory be” or the final doxology of the Lord’s Prayer and of the Eucharistic prayer",
+    "la": "formula laudis qua Deo gloria tribuitur, ut «Gloria Patri» vel doxologia finalis orationis dominicae et precis eucharisticae",
+    "es": "fórmula de alabanza que da gloria a Dios, como el «Gloria al Padre» o la doxología final del Padre nuestro y de la plegaria eucarística",
+    "fr": "formule de louange qui rend gloire à Dieu, comme le « Gloire au Père » ou la doxologie finale du Notre Père et de la prière eucharistique",
+    "de": "Lobformel, die Gott die Ehre gibt, wie das „Ehre sei dem Vater“ oder die Schlussdoxologie des Vaterunsers und des Hochgebets",
+    "pt": "fórmula de louvor que dá glória a Deus, como o «Glória ao Pai» ou a doxologia final do Pai-nosso e da oração eucarística"
+   }
+  },
+  {
+   "id": "Q509",
+   "article": "Rosario",
+   "head": "CCC 971, 1674, 2678, 2708",
+   "labels": {
+    "it": "Rosario",
+    "en": "Rosary",
+    "la": "Rosarium",
+    "es": "Rosario",
+    "fr": "Rosaire",
+    "de": "Rosenkranz",
+    "pt": "Rosário"
+   },
+   "descriptions": {
+    "it": "preghiera mariana che medita i misteri di Cristo ripetendo l’Ave Maria; nata nella pietà medievale d’Occidente, è compendio di tutto il Vangelo",
+    "en": "a Marian prayer meditating on the mysteries of Christ through the repetition of the Hail Mary; born of medieval Western piety, an epitome of the whole Gospel",
+    "la": "oratio mariana qua mysteria Christi per iterationem Salutationis angelicae meditantur; ex pietate medii aevi in Occidente orta, totius Evangelii compendium",
+    "es": "oración mariana que medita los misterios de Cristo repitiendo el Avemaría; nacida en la piedad medieval de Occidente, es compendio de todo el Evangelio",
+    "fr": "prière mariale qui médite les mystères du Christ en répétant le Je vous salue Marie ; née de la piété médiévale d’Occident, abrégé de tout l’Évangile",
+    "de": "marianisches Gebet, das im Wiederholen des Ave Maria die Geheimnisse Christi betrachtet; aus der mittelalterlichen Frömmigkeit des Westens entstanden, Inbegriff des ganzen Evangeliums",
+    "pt": "oração mariana que medita os mistérios de Cristo repetindo a Ave-Maria; nascida da piedade medieval do Ocidente, compêndio de todo o Evangelho"
+   }
+  },
+  {
+   "id": "Q510",
+   "article": "Lectio Divina",
+   "head": "CCC 1177, 2708",
+   "labels": {
+    "it": "lectio divina",
+    "en": "lectio divina",
+    "la": "lectio divina",
+    "es": "lectio divina",
+    "fr": "lectio divina",
+    "de": "Lectio divina",
+    "pt": "lectio divina"
+   },
+   "descriptions": {
+    "it": "lettura orante della Parola di Dio, in cui la Scrittura letta e meditata diventa preghiera; forma di meditazione dei misteri di Cristo",
+    "en": "the prayerful reading of the Word of God, in which Scripture read and meditated becomes prayer; a form of meditation on the mysteries of Christ",
+    "la": "lectio orans Verbi Dei, qua Scriptura lecta et meditata in orationem vertitur; forma meditationis mysteriorum Christi",
+    "es": "lectura orante de la Palabra de Dios, en la que la Escritura leída y meditada se convierte en oración; forma de meditación de los misterios de Cristo",
+    "fr": "lecture priante de la Parole de Dieu, où l’Écriture lue et méditée devient prière ; forme de méditation des mystères du Christ",
+    "de": "betende Lesung des Wortes Gottes, in der die gelesene und betrachtete Schrift zum Gebet wird; eine Form der Betrachtung der Geheimnisse Christi",
+    "pt": "leitura orante da Palavra de Deus, em que a Escritura lida e meditada se torna oração; forma de meditação dos mistérios de Cristo"
+   }
+  }
+ ]
+}

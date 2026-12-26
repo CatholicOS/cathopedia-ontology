@@ -1,0 +1,1406 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q824",
+   "article": null,
+   "labels": {
+    "it": "decreto su sant’Ireneo di Lione dottore della Chiesa",
+    "en": "decree declaring Saint Irenaeus of Lyon a Doctor of the Church",
+    "la": "decretum de sancto Irenaeo Lugdunensi Ecclesiae doctore",
+    "es": "decreto sobre san Ireneo de Lyon doctor de la Iglesia",
+    "fr": "décret sur saint Irénée de Lyon docteur de l’Église",
+    "de": "Dekret über den heiligen Irenäus von Lyon als Kirchenlehrer",
+    "pt": "decreto sobre santo Ireneu de Lião doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "decreto con cui papa Francesco dichiara sant’Ireneo di Lione dottore della Chiesa con il titolo di Doctor unitatis, 21 gennaio 2022",
+    "en": "decree by which Pope Francis declares Saint Irenaeus of Lyon a Doctor of the Church with the title Doctor unitatis, 21 January 2022",
+    "la": "decretum quo Franciscus papa sanctum Irenaeum Lugdunensem Ecclesiae doctorem titulo Doctoris unitatis declarat, die 21 ianuarii 2022",
+    "es": "decreto por el que el papa Francisco declara a san Ireneo de Lyon doctor de la Iglesia con el título de Doctor unitatis, 21 de enero de 2022",
+    "fr": "décret par lequel le pape François déclare saint Irénée de Lyon docteur de l’Église sous le titre de Doctor unitatis, 21 janvier 2022",
+    "de": "Dekret, mit dem Papst Franziskus den heiligen Irenäus von Lyon mit dem Titel Doctor unitatis zum Kirchenlehrer erklärt, 21. Januar 2022",
+    "pt": "decreto pelo qual o papa Francisco declara santo Ireneu de Lião doutor da Igreja com o título de Doctor unitatis, 21 de janeiro de 2022"
+   }
+  },
+  {
+   "id": "Q825",
+   "article": null,
+   "labels": {
+    "it": "Cristoforo Magallanes e compagni",
+    "en": "Christopher Magallanes and companions",
+    "la": "Christophorus Magallanes et socii",
+    "es": "Cristóbal Magallanes y compañeros",
+    "fr": "Christophe Magallanes et ses compagnons",
+    "de": "Christophorus Magallanes und Gefährten",
+    "pt": "Cristóvão Magalhães e companheiros"
+   },
+   "descriptions": {
+    "it": "i venticinque martiri messicani, preti e laici, uccisi tra il 1915 e il 1937 nella persecuzione dello Stato contro la Chiesa, con il parroco Cristoforo Magallanes",
+    "en": "the twenty-five Mexican martyrs, priests and lay people, killed between 1915 and 1937 in the State’s persecution of the Church, with the parish priest Christopher Magallanes",
+    "la": "viginti quinque martyres Mexicani, sacerdotes et laici, inter annos 1915 et 1937 in persecutione Ecclesiae a Republica mota occisi, cum Christophoro Magallanes parocho",
+    "es": "los veinticinco mártires mexicanos, sacerdotes y laicos, asesinados entre 1915 y 1937 en la persecución del Estado contra la Iglesia, con el párroco Cristóbal Magallanes",
+    "fr": "les vingt-cinq martyrs mexicains, prêtres et laïcs, tués entre 1915 et 1937 lors de la persécution de l’Église par l’État, avec le curé Christophe Magallanes",
+    "de": "die fünfundzwanzig mexikanischen Märtyrer, Priester und Laien, die zwischen 1915 und 1937 in der staatlichen Kirchenverfolgung getötet wurden, mit dem Pfarrer Christophorus Magallanes",
+    "pt": "os vinte e cinco mártires mexicanos, padres e leigos, mortos entre 1915 e 1937 na perseguição do Estado contra a Igreja, com o pároco Cristóvão Magalhães"
+   }
+  },
+  {
+   "id": "Q826",
+   "article": null,
+   "labels": {
+    "it": "Carlo Lwanga e compagni",
+    "en": "Charles Lwanga and companions",
+    "la": "Carolus Lwanga et socii",
+    "es": "Carlos Lwanga y compañeros",
+    "fr": "Charles Lwanga et ses compagnons",
+    "de": "Karl Lwanga und Gefährten",
+    "pt": "Carlos Lwanga e companheiros"
+   },
+   "descriptions": {
+    "it": "i ventidue martiri cattolici dell’Uganda, per lo più giovani paggi della corte del Buganda, messi a morte per la fede tra il 1885 e il 1887",
+    "en": "the twenty-two Catholic martyrs of Uganda, most of them young pages at the court of Buganda, put to death for the faith between 1885 and 1887",
+    "la": "viginti duo martyres catholici Ugandae, plerique iuvenes aulae Bugandae famuli, ob fidem inter annos 1885 et 1887 necati",
+    "es": "los veintidós mártires católicos de Uganda, en su mayoría jóvenes pajes de la corte de Buganda, ejecutados por la fe entre 1885 y 1887",
+    "fr": "les vingt-deux martyrs catholiques de l’Ouganda, pour la plupart jeunes pages de la cour du Buganda, mis à mort pour la foi entre 1885 et 1887",
+    "de": "die zweiundzwanzig katholischen Märtyrer Ugandas, meist junge Pagen am Hof von Buganda, die zwischen 1885 und 1887 um des Glaubens willen getötet wurden",
+    "pt": "os vinte e dois mártires católicos do Uganda, na maioria jovens pajens da corte do Buganda, mortos pela fé entre 1885 e 1887"
+   }
+  },
+  {
+   "id": "Q827",
+   "article": null,
+   "labels": {
+    "it": "Primi martiri della Chiesa di Roma",
+    "en": "First Martyrs of the Church of Rome",
+    "la": "Protomartyres sanctae Romanae Ecclesiae",
+    "es": "Protomártires de la Iglesia de Roma",
+    "fr": "Premiers martyrs de l’Église de Rome",
+    "de": "Erste Märtyrer der Kirche von Rom",
+    "pt": "Protomártires da Igreja de Roma"
+   },
+   "descriptions": {
+    "it": "la «grande folla» di cristiani messi a morte a Roma dall’imperatore Nerone dopo l’incendio dell’Urbe del luglio 64, come attesta Tacito negli Annali",
+    "en": "the “great multitude” of Christians put to death in Rome by the Emperor Nero after the fire of the city in July 64, as Tacitus attests in his Annals",
+    "la": "«ingens multitudo» christianorum Romae a Nerone imperatore post Urbis incendium mense iulio anni 64 necatorum, ut Tacitus in Annalibus testatur",
+    "es": "la «gran muchedumbre» de cristianos ejecutados en Roma por el emperador Nerón tras el incendio de la ciudad en julio del 64, como atestigua Tácito en los Anales",
+    "fr": "la « grande foule » de chrétiens mis à mort à Rome par l’empereur Néron après l’incendie de la ville en juillet 64, comme l’atteste Tacite dans ses Annales",
+    "de": "die „große Menge“ von Christen, die Kaiser Nero nach dem Brand Roms im Juli 64 hinrichten ließ, wie Tacitus in seinen Annalen bezeugt",
+    "pt": "a «grande multidão» de cristãos mortos em Roma pelo imperador Nero depois do incêndio da cidade em julho de 64, como atesta Tácito nos Anais"
+   }
+  },
+  {
+   "id": "Q828",
+   "article": "Sant'Atanasio il Grande",
+   "labels": {
+    "it": "Atanasio di Alessandria",
+    "en": "Athanasius of Alexandria",
+    "la": "Athanasius Alexandrinus",
+    "es": "Atanasio de Alejandría",
+    "fr": "Athanase d’Alexandrie",
+    "de": "Athanasius von Alexandria",
+    "pt": "Atanásio de Alexandria"
+   },
+   "descriptions": {
+    "it": "vescovo di Alessandria d’Egitto († 373), tenace difensore della piena divinità del Figlio proclamata a Nicea, per questo più volte esiliato; con la Vita di Antonio diffuse l’ideale monastico",
+    "en": "bishop of Alexandria in Egypt († 373), a tenacious defender of the full divinity of the Son proclaimed at Nicaea, exiled several times for it; his Life of Anthony spread the monastic ideal",
+    "la": "episcopus Alexandrinus in Aegypto († 373), plenae Filii divinitatis Nicaenae tenax defensor, ideo saepius in exsilium pulsus; Vita Antonii ab eo scripta monasticum propositum diffudit",
+    "es": "obispo de Alejandría de Egipto († 373), tenaz defensor de la plena divinidad del Hijo proclamada en Nicea, por ello desterrado varias veces; con la Vida de Antonio difundió el ideal monástico",
+    "fr": "évêque d’Alexandrie en Égypte († 373), défenseur tenace de la pleine divinité du Fils proclamée à Nicée, exilé plusieurs fois pour cela ; sa Vie d’Antoine répandit l’idéal monastique",
+    "de": "Bischof von Alexandria in Ägypten († 373), zäher Verteidiger der in Nizäa bekannten vollen Gottheit des Sohnes und deshalb mehrmals verbannt; seine Vita Antonii verbreitete das monastische Ideal",
+    "pt": "bispo de Alexandria do Egito († 373), tenaz defensor da plena divindade do Filho proclamada em Niceia, por isso várias vezes exilado; com a Vida de Antão difundiu o ideal monástico"
+   }
+  },
+  {
+   "id": "Q829",
+   "article": "San Giovanni d'Avila",
+   "labels": {
+    "it": "Giovanni d’Avila",
+    "en": "John of Ávila",
+    "la": "Ioannes de Avila",
+    "es": "Juan de Ávila",
+    "fr": "Jean d’Avila",
+    "de": "Johannes von Ávila",
+    "pt": "João de Ávila"
+   },
+   "descriptions": {
+    "it": "presbitero spagnolo († 1569), predicatore e maestro di vita spirituale in Andalusia, guida di molti santi; Benedetto XVI lo proclamò dottore della Chiesa nel 2012",
+    "en": "Spanish priest († 1569), preacher and teacher of the spiritual life in Andalusia, guide of many saints; Benedict XVI proclaimed him a Doctor of the Church in 2012",
+    "la": "presbyter Hispanus († 1569), praedicator et vitae spiritualis magister in Baetica, multorum sanctorum dux; Benedictus XVI eum anno 2012 Ecclesiae doctorem declaravit",
+    "es": "presbítero español († 1569), predicador y maestro de vida espiritual en Andalucía, guía de muchos santos; Benedicto XVI lo proclamó doctor de la Iglesia en 2012",
+    "fr": "prêtre espagnol († 1569), prédicateur et maître de vie spirituelle en Andalousie, guide de nombreux saints ; Benoît XVI le proclama docteur de l’Église en 2012",
+    "de": "spanischer Priester († 1569), Prediger und Lehrer des geistlichen Lebens in Andalusien, Führer vieler Heiliger; Benedikt XVI. erhob ihn 2012 zum Kirchenlehrer",
+    "pt": "presbítero espanhol († 1569), pregador e mestre de vida espiritual na Andaluzia, guia de muitos santos; Bento XVI proclamou-o doutor da Igreja em 2012"
+   }
+  },
+  {
+   "id": "Q830",
+   "article": null,
+   "labels": {
+    "it": "Nereo martire",
+    "en": "Nereus the Martyr",
+    "la": "Nereus martyr",
+    "es": "Nereo mártir",
+    "fr": "Nérée martyr",
+    "de": "Nereus, Märtyrer",
+    "pt": "Nereu mártir"
+   },
+   "descriptions": {
+    "it": "soldato romano convertito dall’esempio dei martiri, decapitato con Achilleo sulla via Ardeatina, probabilmente sotto Diocleziano, e sepolto nel cimitero di Domitilla",
+    "en": "Roman soldier converted by the example of the martyrs, beheaded with Achilleus on the Via Ardeatina, probably under Diocletian, and buried in the cemetery of Domitilla",
+    "la": "miles Romanus exemplo martyrum conversus, cum Achilleo in via Ardeatina, probabiliter sub Diocletiano, decollatus et in coemeterio Domitillae sepultus",
+    "es": "soldado romano convertido por el ejemplo de los mártires, decapitado con Aquileo en la vía Ardeatina, probablemente bajo Diocleciano, y sepultado en el cementerio de Domitila",
+    "fr": "soldat romain converti par l’exemple des martyrs, décapité avec Achillée sur la via Ardeatina, sans doute sous Dioclétien, et enseveli au cimetière de Domitille",
+    "de": "römischer Soldat, durch das Beispiel der Märtyrer bekehrt, mit Achilleus an der Via Ardeatina wohl unter Diokletian enthauptet und in der Domitilla-Katakombe bestattet",
+    "pt": "soldado romano convertido pelo exemplo dos mártires, decapitado com Aquileu na via Ardeatina, provavelmente sob Diocleciano, e sepultado no cemitério de Domitila"
+   }
+  },
+  {
+   "id": "Q831",
+   "article": null,
+   "labels": {
+    "it": "Achilleo martire",
+    "en": "Achilleus the Martyr",
+    "la": "Achilleus martyr",
+    "es": "Aquileo mártir",
+    "fr": "Achillée martyr",
+    "de": "Achilleus, Märtyrer",
+    "pt": "Aquileu mártir"
+   },
+   "descriptions": {
+    "it": "soldato romano convertito dall’esempio dei martiri, decapitato con Nereo sulla via Ardeatina, probabilmente sotto Diocleziano; papa Damaso ne scrisse l’epigrafe",
+    "en": "Roman soldier converted by the example of the martyrs, beheaded with Nereus on the Via Ardeatina, probably under Diocletian; Pope Damasus wrote his epitaph",
+    "la": "miles Romanus exemplo martyrum conversus, cum Nereo in via Ardeatina, probabiliter sub Diocletiano, decollatus; Damasus papa epigramma eius composuit",
+    "es": "soldado romano convertido por el ejemplo de los mártires, decapitado con Nereo en la vía Ardeatina, probablemente bajo Diocleciano; el papa Dámaso escribió su epígrafe",
+    "fr": "soldat romain converti par l’exemple des martyrs, décapité avec Nérée sur la via Ardeatina, sans doute sous Dioclétien ; le pape Damase composa son épitaphe",
+    "de": "römischer Soldat, durch das Beispiel der Märtyrer bekehrt, mit Nereus an der Via Ardeatina wohl unter Diokletian enthauptet; Papst Damasus verfasste seine Grabinschrift",
+    "pt": "soldado romano convertido pelo exemplo dos mártires, decapitado com Nereu na via Ardeatina, provavelmente sob Diocleciano; o papa Dâmaso escreveu o seu epitáfio"
+   }
+  },
+  {
+   "id": "Q832",
+   "article": "San Pancrazio",
+   "labels": {
+    "it": "Pancrazio martire",
+    "en": "Pancras the Martyr",
+    "la": "Pancratius martyr",
+    "es": "Pancracio mártir",
+    "fr": "Pancrace martyr",
+    "de": "Pankratius, Märtyrer",
+    "pt": "Pancrácio mártir"
+   },
+   "descriptions": {
+    "it": "martire romano, appena quattordicenne secondo il più antico racconto (secoli III-IV), sepolto sulla via Aurelia, dove papa Simmaco eresse una basilica in suo onore",
+    "en": "Roman martyr, only fourteen according to the oldest account (3rd–4th century), buried on the Via Aurelia, where Pope Symmachus built a basilica in his honour",
+    "la": "martyr Romanus, secundum antiquissimam narrationem vix quattuordecim annorum (saeculis III-IV), in via Aurelia sepultus, ubi Symmachus papa basilicam in eius honorem exstruxit",
+    "es": "mártir romano, de apenas catorce años según el relato más antiguo (siglos III-IV), sepultado en la vía Aurelia, donde el papa Símaco erigió una basílica en su honor",
+    "fr": "martyr romain, âgé de quatorze ans à peine selon le plus ancien récit (IIIe-IVe siècle), enseveli sur la via Aurelia, où le pape Symmaque éleva une basilique en son honneur",
+    "de": "römischer Märtyrer, nach dem ältesten Bericht erst vierzehn Jahre alt (3.–4. Jahrhundert), an der Via Aurelia bestattet, wo Papst Symmachus ihm eine Basilika erbaute",
+    "pt": "mártir romano, com apenas catorze anos segundo o relato mais antigo (séculos III-IV), sepultado na via Aurélia, onde o papa Símaco ergueu uma basílica em sua honra"
+   }
+  },
+  {
+   "id": "Q833",
+   "article": "Papa Giovanni I",
+   "labels": {
+    "it": "Giovanni I papa",
+    "en": "Pope John I",
+    "la": "Ioannes I papa",
+    "es": "Juan I papa",
+    "fr": "Jean Ier pape",
+    "de": "Papst Johannes I.",
+    "pt": "João I papa"
+   },
+   "descriptions": {
+    "it": "vescovo di Roma dal 523, inviato a forza dal re goto Teodorico come ambasciatore presso l’imperatore d’Oriente in favore degli ariani; non lo assecondò e morì nel carcere di Ravenna (526)",
+    "en": "bishop of Rome from 523, forced by the Gothic king Theodoric to go as envoy to the Eastern emperor in favour of the Arians; he did not comply and died in prison at Ravenna (526)",
+    "la": "episcopus Romanus ab anno 523, a Theoderico Gothorum rege legatus pro Arianis ad imperatorem Orientis missus; ei non obsecutus, Ravennae in carcere obiit (526)",
+    "es": "obispo de Roma desde 523, enviado por la fuerza por el rey godo Teodorico como embajador ante el emperador de Oriente en favor de los arrianos; no lo secundó y murió en la cárcel de Rávena (526)",
+    "fr": "évêque de Rome à partir de 523, envoyé de force par le roi goth Théodoric en ambassade auprès de l’empereur d’Orient en faveur des ariens ; il ne le suivit pas et mourut en prison à Ravenne (526)",
+    "de": "Bischof von Rom ab 523, vom Gotenkönig Theoderich gezwungen, beim oströmischen Kaiser für die Arianer zu werben; er tat es nicht und starb im Kerker in Ravenna (526)",
+    "pt": "bispo de Roma desde 523, enviado à força pelo rei godo Teodorico como embaixador junto do imperador do Oriente a favor dos arianos; não o secundou e morreu no cárcere de Ravena (526)"
+   }
+  },
+  {
+   "id": "Q834",
+   "article": "San Bernardino da Siena",
+   "labels": {
+    "it": "Bernardino da Siena",
+    "en": "Bernardine of Siena",
+    "la": "Bernardinus Senensis",
+    "es": "Bernardino de Siena",
+    "fr": "Bernardin de Sienne",
+    "de": "Bernhardin von Siena",
+    "pt": "Bernardino de Siena"
+   },
+   "descriptions": {
+    "it": "frate minore dell’Osservanza († 1444), predicatore popolare che rinnovò la vita cristiana nell’Italia centro-settentrionale e diffuse la devozione al nome di Gesù",
+    "en": "Friar Minor of the Observance († 1444), a popular preacher who renewed Christian life in central and northern Italy and spread devotion to the Name of Jesus",
+    "la": "frater minor de Observantia († 1444), praedicator popularis qui vitam christianam in Italia media et septentrionali renovavit et devotionem erga nomen Iesu diffudit",
+    "es": "fraile menor de la Observancia († 1444), predicador popular que renovó la vida cristiana en Italia central y septentrional y difundió la devoción al nombre de Jesús",
+    "fr": "frère mineur de l’Observance († 1444), prédicateur populaire qui renouvela la vie chrétienne en Italie centrale et du Nord et répandit la dévotion au nom de Jésus",
+    "de": "Franziskaner-Observant († 1444), Volksprediger, der das christliche Leben in Mittel- und Norditalien erneuerte und die Verehrung des Namens Jesu verbreitete",
+    "pt": "frade menor da Observância († 1444), pregador popular que renovou a vida cristã na Itália central e setentrional e difundiu a devoção ao nome de Jesus"
+   }
+  },
+  {
+   "id": "Q835",
+   "article": "San Cristoforo Magallanes",
+   "labels": {
+    "it": "Cristoforo Magallanes",
+    "en": "Christopher Magallanes",
+    "la": "Christophorus Magallanes",
+    "es": "Cristóbal Magallanes",
+    "fr": "Christophe Magallanes",
+    "de": "Christophorus Magallanes",
+    "pt": "Cristóvão Magalhães"
+   },
+   "descriptions": {
+    "it": "parroco e missionario tra gli indigeni del Messico, ucciso nel 1927 durante la persecuzione dello Stato contro la Chiesa, testimone del primato del regno di Dio",
+    "en": "parish priest and missionary among the native peoples of Mexico, killed in 1927 during the State’s persecution of the Church, a witness to the primacy of the Kingdom of God",
+    "la": "parochus et missionarius inter indigenas Mexici, anno 1927 in persecutione Ecclesiae a Republica mota occisus, primatus regni Dei testis",
+    "es": "párroco y misionero entre los indígenas de México, asesinado en 1927 durante la persecución del Estado contra la Iglesia, testigo del primado del reino de Dios",
+    "fr": "curé et missionnaire parmi les indigènes du Mexique, tué en 1927 lors de la persécution de l’Église par l’État, témoin du primat du règne de Dieu",
+    "de": "Pfarrer und Missionar unter den Einheimischen Mexikos, 1927 in der staatlichen Kirchenverfolgung getötet, Zeuge für den Vorrang des Reiches Gottes",
+    "pt": "pároco e missionário entre os indígenas do México, morto em 1927 durante a perseguição do Estado contra a Igreja, testemunha do primado do reino de Deus"
+   }
+  },
+  {
+   "id": "Q836",
+   "article": "Santa Rita da Cascia",
+   "labels": {
+    "it": "Rita da Cascia",
+    "en": "Rita of Cascia",
+    "la": "Rita de Cascia",
+    "es": "Rita de Casia",
+    "fr": "Rite de Cascia",
+    "de": "Rita von Cascia",
+    "pt": "Rita de Cássia"
+   },
+   "descriptions": {
+    "it": "costretta a sposare un uomo violento, ne ottenne con la pazienza la conversione; rimasta vedova e persi i figli, entrò tra le agostiniane di Cascia (XV secolo)",
+    "en": "forced to marry a violent man, she won his conversion through patience; widowed and having lost her sons, she entered the Augustinian nuns of Cascia (15th century)",
+    "la": "viro violento nubere coacta, patientia eius conversionem obtinuit; vidua facta et filiis orbata, inter moniales Augustinianas Casciae ingressa est (saeculo XV)",
+    "es": "obligada a casarse con un hombre violento, obtuvo con la paciencia su conversión; viuda y tras perder a sus hijos, entró en las agustinas de Casia (siglo XV)",
+    "fr": "contrainte d’épouser un homme violent, elle obtint par la patience sa conversion ; veuve et ayant perdu ses fils, elle entra chez les augustines de Cascia (XVe siècle)",
+    "de": "zur Heirat mit einem gewalttätigen Mann gezwungen, erwirkte sie durch Geduld seine Bekehrung; verwitwet und ihrer Söhne beraubt, trat sie bei den Augustinerinnen in Cascia ein (15. Jahrhundert)",
+    "pt": "obrigada a casar com um homem violento, obteve com a paciência a sua conversão; viúva e tendo perdido os filhos, entrou nas agostinianas de Cássia (século XV)"
+   }
+  },
+  {
+   "id": "Q837",
+   "article": "San Beda il Venerabile",
+   "labels": {
+    "it": "Beda il Venerabile",
+    "en": "Bede the Venerable",
+    "la": "Beda Venerabilis",
+    "es": "Beda el Venerable",
+    "fr": "Bède le Vénérable",
+    "de": "Beda Venerabilis",
+    "pt": "Beda, o Venerável"
+   },
+   "descriptions": {
+    "it": "dotto monaco della Northumbria († 735) che unì lo studio alla contemplazione; nella Storia ecclesiastica dei popoli angli narrò la loro conversione al cristianesimo",
+    "en": "learned monk of Northumbria († 735) who joined study to contemplation; in his Ecclesiastical History of the English People he told of their conversion to Christianity",
+    "la": "doctus monachus Northumbriae († 735) qui studium cum contemplatione coniunxit; in Historia ecclesiastica gentis Anglorum eorum ad christianam fidem conversionem narravit",
+    "es": "docto monje de Northumbria († 735) que unió el estudio a la contemplación; en la Historia eclesiástica del pueblo inglés narró su conversión al cristianismo",
+    "fr": "moine savant de Northumbrie († 735) qui unit l’étude à la contemplation ; dans l’Histoire ecclésiastique du peuple anglais il raconta sa conversion au christianisme",
+    "de": "gelehrter Mönch aus Northumbrien († 735), der Studium und Kontemplation verband; in seiner Kirchengeschichte des englischen Volkes erzählte er dessen Bekehrung zum Christentum",
+    "pt": "douto monge da Nortúmbria († 735) que uniu o estudo à contemplação; na História eclesiástica do povo inglês narrou a sua conversão ao cristianismo"
+   }
+  },
+  {
+   "id": "Q838",
+   "article": "Papa Gregorio VII",
+   "labels": {
+    "it": "Gregorio VII papa",
+    "en": "Pope Gregory VII",
+    "la": "Gregorius VII papa",
+    "es": "Gregorio VII papa",
+    "fr": "Grégoire VII pape",
+    "de": "Papst Gregor VII.",
+    "pt": "Gregório VII papa"
+   },
+   "descriptions": {
+    "it": "il monaco Ildebrando, collaboratore della riforma della Chiesa, papa dal 1073: rivendicò la libertà del potere spirituale da quello temporale e morì in esilio a Salerno (1085)",
+    "en": "the monk Hildebrand, a co-worker in the reform of the Church, pope from 1073: he claimed the freedom of spiritual power from temporal power and died in exile at Salerno (1085)",
+    "la": "Hildebrandus monachus, reformationis Ecclesiae adiutor, papa ab anno 1073: libertatem potestatis spiritualis a temporali vindicavit et Salerni in exsilio obiit (1085)",
+    "es": "el monje Hildebrando, colaborador de la reforma de la Iglesia, papa desde 1073: reivindicó la libertad del poder espiritual frente al temporal y murió en el destierro en Salerno (1085)",
+    "fr": "le moine Hildebrand, artisan de la réforme de l’Église, pape à partir de 1073 : il revendiqua la liberté du pouvoir spirituel face au pouvoir temporel et mourut en exil à Salerne (1085)",
+    "de": "der Mönch Hildebrand, Mitarbeiter an der Kirchenreform, Papst ab 1073: er verfocht die Freiheit der geistlichen Gewalt von der weltlichen und starb im Exil in Salerno (1085)",
+    "pt": "o monge Hildebrando, colaborador da reforma da Igreja, papa desde 1073: reivindicou a liberdade do poder espiritual perante o temporal e morreu no exílio em Salerno (1085)"
+   }
+  },
+  {
+   "id": "Q839",
+   "article": "Santa Maria Maddalena de' Pazzi",
+   "labels": {
+    "it": "Maria Maddalena de’ Pazzi",
+    "en": "Mary Magdalene de’ Pazzi",
+    "la": "Maria Magdalena de’ Pazzi",
+    "es": "María Magdalena de Pazzi",
+    "fr": "Marie-Madeleine de Pazzi",
+    "de": "Maria Magdalena von Pazzi",
+    "pt": "Maria Madalena de Pazzi"
+   },
+   "descriptions": {
+    "it": "monaca carmelitana fiorentina († 1607), mistica di intensa preghiera e penitenza, che con libertà evangelica sollecitò per lettera il rinnovamento della Chiesa, papa compreso",
+    "en": "Florentine Carmelite nun († 1607), a mystic of intense prayer and penance who with evangelical freedom urged the renewal of the Church by letter, the pope included",
+    "la": "monialis Carmelitana Florentina († 1607), mystica orationis et paenitentiae intensae, quae evangelica libertate per litteras renovationem Ecclesiae, ipso papa non excepto, sollicitavit",
+    "es": "monja carmelita florentina († 1607), mística de intensa oración y penitencia, que con libertad evangélica solicitó por carta la renovación de la Iglesia, también al papa",
+    "fr": "carmélite florentine († 1607), mystique d’une prière et d’une pénitence intenses, qui avec une liberté évangélique pressa par lettre le renouveau de l’Église, jusqu’au pape",
+    "de": "Florentiner Karmelitin († 1607), Mystikerin intensiven Gebets und der Buße, die mit evangelischem Freimut brieflich, auch beim Papst, auf die Erneuerung der Kirche drängte",
+    "pt": "monja carmelita florentina († 1607), mística de intensa oração e penitência, que com liberdade evangélica solicitou por carta a renovação da Igreja, incluindo ao papa"
+   }
+  },
+  {
+   "id": "Q840",
+   "article": "San Filippo Neri",
+   "labels": {
+    "it": "Filippo Neri",
+    "en": "Philip Neri",
+    "la": "Philippus Neri",
+    "es": "Felipe Neri",
+    "fr": "Philippe Néri",
+    "de": "Philipp Neri",
+    "pt": "Filipe Néri"
+   },
+   "descriptions": {
+    "it": "fiorentino giunto a Roma, servì malati e pellegrini poveri; presbitero assiduo al confessionale, dagli incontri gioiosi con i suoi penitenti nacque l’Oratorio († 1595)",
+    "en": "a Florentine who came to Rome and served the sick and poor pilgrims; a priest devoted to the confessional, from his joyful gatherings with his penitents the Oratory was born († 1595)",
+    "la": "Florentinus Romam profectus, aegrotis et pauperibus peregrinis servivit; presbyter confessionali assiduus, ex laetis cum paenitentibus suis congressibus Oratorium ortum est († 1595)",
+    "es": "florentino llegado a Roma, sirvió a enfermos y peregrinos pobres; presbítero asiduo al confesionario, de sus encuentros alegres con sus penitentes nació el Oratorio († 1595)",
+    "fr": "Florentin venu à Rome, il servit les malades et les pèlerins pauvres ; prêtre assidu au confessionnal, de ses rencontres joyeuses avec ses pénitents naquit l’Oratoire († 1595)",
+    "de": "Florentiner, der nach Rom kam und Kranken und armen Pilgern diente; als Priester unermüdlich im Beichtstuhl; aus seinen fröhlichen Treffen mit seinen Beichtkindern entstand das Oratorium († 1595)",
+    "pt": "florentino chegado a Roma, serviu doentes e peregrinos pobres; presbítero assíduo ao confessionário, dos seus encontros alegres com os penitentes nasceu o Oratório († 1595)"
+   }
+  },
+  {
+   "id": "Q841",
+   "article": "Sant'Agostino di Canterbury",
+   "labels": {
+    "it": "Agostino di Canterbury",
+    "en": "Augustine of Canterbury",
+    "la": "Augustinus Cantuariensis",
+    "es": "Agustín de Canterbury",
+    "fr": "Augustin de Cantorbéry",
+    "de": "Augustinus von Canterbury",
+    "pt": "Agostinho de Cantuária"
+   },
+   "descriptions": {
+    "it": "abate romano inviato da Gregorio Magno a evangelizzare gli Anglosassoni (596); convertì il re del Kent e il suo popolo e fu il primo arcivescovo di Canterbury († 604 ca.)",
+    "en": "Roman abbot sent by Gregory the Great to evangelise the Anglo-Saxons (596); he converted the king of Kent and his people and was the first archbishop of Canterbury († c. 604)",
+    "la": "abbas Romanus a Gregorio Magno ad Anglosaxones evangelizandos missus (596); regem Cantiae eiusque populum convertit et primus archiepiscopus Cantuariensis fuit († c. 604)",
+    "es": "abad romano enviado por Gregorio Magno a evangelizar a los anglosajones (596); convirtió al rey de Kent y a su pueblo y fue el primer arzobispo de Canterbury († ca. 604)",
+    "fr": "abbé romain envoyé par Grégoire le Grand évangéliser les Anglo-Saxons (596) ; il convertit le roi du Kent et son peuple et fut le premier archevêque de Cantorbéry († v. 604)",
+    "de": "römischer Abt, von Gregor dem Großen zur Mission der Angelsachsen gesandt (596); er bekehrte den König von Kent und sein Volk und war der erste Erzbischof von Canterbury († um 604)",
+    "pt": "abade romano enviado por Gregório Magno a evangelizar os anglo-saxões (596); converteu o rei de Kent e o seu povo e foi o primeiro arcebispo de Cantuária († c. 604)"
+   }
+  },
+  {
+   "id": "Q842",
+   "article": "Papa Paolo VI",
+   "labels": {
+    "it": "Paolo VI papa",
+    "en": "Pope Paul VI",
+    "la": "Paulus VI papa",
+    "es": "Pablo VI papa",
+    "fr": "Paul VI pape",
+    "de": "Papst Paul VI.",
+    "pt": "Paulo VI papa"
+   },
+   "descriptions": {
+    "it": "Giovanni Battista Montini, arcivescovo di Milano, papa dal 1963 al 1978: condusse a termine il Concilio Vaticano II e promosse la riforma liturgica, il dialogo ecumenico e l’annuncio del Vangelo",
+    "en": "Giovanni Battista Montini, archbishop of Milan, pope from 1963 to 1978: he brought the Second Vatican Council to completion and promoted liturgical reform, ecumenical dialogue and the proclamation of the Gospel",
+    "la": "Ioannes Baptista Montini, archiepiscopus Mediolanensis, papa ab anno 1963 ad 1978: Concilium Vaticanum II ad finem perduxit et reformationem liturgicam, dialogum oecumenicum et Evangelii nuntiationem promovit",
+    "es": "Giovanni Battista Montini, arzobispo de Milán, papa de 1963 a 1978: llevó a término el Concilio Vaticano II y promovió la reforma litúrgica, el diálogo ecuménico y el anuncio del Evangelio",
+    "fr": "Giovanni Battista Montini, archevêque de Milan, pape de 1963 à 1978 : il mena à terme le concile Vatican II et promut la réforme liturgique, le dialogue œcuménique et l’annonce de l’Évangile",
+    "de": "Giovanni Battista Montini, Erzbischof von Mailand, Papst von 1963 bis 1978: er führte das Zweite Vatikanische Konzil zu Ende und förderte die Liturgiereform, die Ökumene und die Verkündigung des Evangeliums",
+    "pt": "Giovanni Battista Montini, arcebispo de Milão, papa de 1963 a 1978: levou a termo o Concílio Vaticano II e promoveu a reforma litúrgica, o diálogo ecuménico e o anúncio do Evangelho"
+   }
+  },
+  {
+   "id": "Q843",
+   "article": "San Giustino Martire",
+   "labels": {
+    "it": "Giustino martire",
+    "en": "Justin Martyr",
+    "la": "Iustinus martyr",
+    "es": "Justino mártir",
+    "fr": "Justin martyr",
+    "de": "Justin der Märtyrer",
+    "pt": "Justino mártir"
+   },
+   "descriptions": {
+    "it": "filosofo nato in Samaria che trovò in Cristo la vera sapienza; nelle Apologie lasciò la più antica descrizione della celebrazione eucaristica; martire a Roma (165)",
+    "en": "philosopher born in Samaria who found true wisdom in Christ; in his Apologies he left the oldest description of the Eucharistic celebration; martyred in Rome (165)",
+    "la": "philosophus in Samaria natus qui veram sapientiam in Christo invenit; in Apologiis antiquissimam celebrationis eucharisticae descriptionem reliquit; martyr Romae (165)",
+    "es": "filósofo nacido en Samaría que encontró en Cristo la verdadera sabiduría; en las Apologías dejó la más antigua descripción de la celebración eucarística; mártir en Roma (165)",
+    "fr": "philosophe né en Samarie qui trouva dans le Christ la vraie sagesse ; dans ses Apologies il laissa la plus ancienne description de la célébration eucharistique ; martyr à Rome (165)",
+    "de": "in Samarien geborener Philosoph, der in Christus die wahre Weisheit fand; in seinen Apologien hinterließ er die älteste Beschreibung der Eucharistiefeier; Märtyrer in Rom (165)",
+    "pt": "filósofo nascido na Samaria que encontrou em Cristo a verdadeira sabedoria; nas Apologias deixou a mais antiga descrição da celebração eucarística; mártir em Roma (165)"
+   }
+  },
+  {
+   "id": "Q844",
+   "article": null,
+   "labels": {
+    "it": "Marcellino martire",
+    "en": "Marcellinus the Martyr",
+    "la": "Marcellinus martyr",
+    "es": "Marcelino mártir",
+    "fr": "Marcellin martyr",
+    "de": "Marcellinus, Märtyrer",
+    "pt": "Marcelino mártir"
+   },
+   "descriptions": {
+    "it": "presbitero romano martirizzato con l’esorcista Pietro sulla via Casilina sotto Diocleziano; papa Damaso ne raccolse il racconto dal carnefice; citato nel Canone Romano",
+    "en": "Roman priest martyred with Peter the exorcist on the Via Casilina under Diocletian; Pope Damasus heard the account from the executioner; named in the Roman Canon",
+    "la": "presbyter Romanus cum Petro exorcista in via Labicana sub Diocletiano martyrio coronatus; Damasus papa narrationem ab ipso carnifice accepit; in Canone Romano nominatur",
+    "es": "presbítero romano martirizado con el exorcista Pedro en la vía Casilina bajo Diocleciano; el papa Dámaso recogió el relato del verdugo; citado en el Canon Romano",
+    "fr": "prêtre romain martyrisé avec l’exorciste Pierre sur la via Casilina sous Dioclétien ; le pape Damase en recueillit le récit du bourreau ; nommé au Canon romain",
+    "de": "römischer Priester, mit dem Exorzisten Petrus an der Via Casilina unter Diokletian gemartert; Papst Damasus erfuhr den Bericht vom Henker selbst; im Römischen Kanon genannt",
+    "pt": "presbítero romano martirizado com o exorcista Pedro na via Casilina sob Diocleciano; o papa Dâmaso recolheu o relato do carrasco; citado no Cânone Romano"
+   }
+  },
+  {
+   "id": "Q845",
+   "article": null,
+   "labels": {
+    "it": "Pietro esorcista",
+    "en": "Peter the Exorcist",
+    "la": "Petrus exorcista",
+    "es": "Pedro exorcista",
+    "fr": "Pierre l’exorciste",
+    "de": "Petrus der Exorzist",
+    "pt": "Pedro exorcista"
+   },
+   "descriptions": {
+    "it": "esorcista della Chiesa di Roma martirizzato con il presbitero Marcellino sulla via Casilina sotto Diocleziano; il suo nome è nel Canone Romano",
+    "en": "exorcist of the Church of Rome martyred with the priest Marcellinus on the Via Casilina under Diocletian; his name is in the Roman Canon",
+    "la": "exorcista Ecclesiae Romanae cum Marcellino presbytero in via Labicana sub Diocletiano martyrio coronatus; nomen eius in Canone Romano legitur",
+    "es": "exorcista de la Iglesia de Roma martirizado con el presbítero Marcelino en la vía Casilina bajo Diocleciano; su nombre está en el Canon Romano",
+    "fr": "exorciste de l’Église de Rome martyrisé avec le prêtre Marcellin sur la via Casilina sous Dioclétien ; son nom figure au Canon romain",
+    "de": "Exorzist der Kirche von Rom, mit dem Priester Marcellinus an der Via Casilina unter Diokletian gemartert; sein Name steht im Römischen Kanon",
+    "pt": "exorcista da Igreja de Roma martirizado com o presbítero Marcelino na via Casilina sob Diocleciano; o seu nome está no Cânone Romano"
+   }
+  },
+  {
+   "id": "Q846",
+   "article": "San Carlo Lwanga",
+   "labels": {
+    "it": "Carlo Lwanga",
+    "en": "Charles Lwanga",
+    "la": "Carolus Lwanga",
+    "es": "Carlos Lwanga",
+    "fr": "Charles Lwanga",
+    "de": "Karl Lwanga",
+    "pt": "Carlos Lwanga"
+   },
+   "descriptions": {
+    "it": "capo dei paggi del re del Buganda, arso vivo per la fede in Cristo il 3 giugno 1886 a Namugongo con altri compagni, per lo più giovanissimi",
+    "en": "head of the pages of the king of Buganda, burned alive for his faith in Christ on 3 June 1886 at Namugongo with other companions, most of them very young",
+    "la": "praefectus famulorum regis Bugandae, ob fidem in Christum die 3 iunii 1886 Namugongi cum aliis sociis, plerisque admodum iuvenibus, vivus combustus",
+    "es": "jefe de los pajes del rey de Buganda, quemado vivo por la fe en Cristo el 3 de junio de 1886 en Namugongo con otros compañeros, en su mayoría muy jóvenes",
+    "fr": "chef des pages du roi du Buganda, brûlé vif pour sa foi au Christ le 3 juin 1886 à Namugongo avec d’autres compagnons, pour la plupart très jeunes",
+    "de": "Anführer der Pagen des Königs von Buganda, am 3. Juni 1886 in Namugongo mit anderen, meist sehr jungen Gefährten um des Glaubens an Christus willen lebendig verbrannt",
+    "pt": "chefe dos pajens do rei do Buganda, queimado vivo pela fé em Cristo a 3 de junho de 1886 em Namugongo com outros companheiros, na maioria muito jovens"
+   }
+  },
+  {
+   "id": "Q847",
+   "article": "San Bonifacio vescovo",
+   "labels": {
+    "it": "Bonifacio di Magonza",
+    "en": "Boniface of Mainz",
+    "la": "Bonifatius Moguntinus",
+    "es": "Bonifacio de Maguncia",
+    "fr": "Boniface de Mayence",
+    "de": "Bonifatius von Mainz",
+    "pt": "Bonifácio de Mogúncia"
+   },
+   "descriptions": {
+    "it": "monaco anglosassone, inviato dal papa come missionario tra i popoli germanici; arcivescovo, fondò diocesi e monasteri; ucciso dai predoni in Frisia nel 754 e sepolto a Fulda",
+    "en": "Anglo-Saxon monk sent by the pope as a missionary to the Germanic peoples; as archbishop he founded dioceses and monasteries; killed by raiders in Frisia in 754 and buried at Fulda",
+    "la": "monachus Anglosaxo a papa ad gentes Germanicas missionarius missus; archiepiscopus dioeceses et monasteria condidit; a praedonibus in Frisia anno 754 occisus et Fuldae sepultus",
+    "es": "monje anglosajón enviado por el papa como misionero entre los pueblos germánicos; arzobispo, fundó diócesis y monasterios; asesinado por saqueadores en Frisia en 754 y sepultado en Fulda",
+    "fr": "moine anglo-saxon envoyé par le pape comme missionnaire chez les peuples germaniques ; archevêque, il fonda diocèses et monastères ; tué par des pillards en Frise en 754 et enseveli à Fulda",
+    "de": "angelsächsischer Mönch, vom Papst als Missionar zu den germanischen Völkern gesandt; als Erzbischof gründete er Bistümer und Klöster; 754 in Friesland von Räubern erschlagen, in Fulda bestattet",
+    "pt": "monge anglo-saxão enviado pelo papa como missionário entre os povos germânicos; arcebispo, fundou dioceses e mosteiros; morto por salteadores na Frísia em 754 e sepultado em Fulda"
+   }
+  },
+  {
+   "id": "Q848",
+   "article": "San Norberto di Magdeburgo",
+   "labels": {
+    "it": "Norberto di Xanten",
+    "en": "Norbert of Xanten",
+    "la": "Norbertus Xantensis",
+    "es": "Norberto de Xanten",
+    "fr": "Norbert de Xanten",
+    "de": "Norbert von Xanten",
+    "pt": "Norberto de Xanten"
+   },
+   "descriptions": {
+    "it": "dopo la conversione predicatore itinerante; a Prémontré raccolse i discepoli da cui nacquero i Canonici Regolari Premostratensi; arcivescovo di Magdeburgo, riformò il clero († 1134)",
+    "en": "after his conversion an itinerant preacher; at Prémontré he gathered the disciples from whom the Premonstratensian Canons Regular arose; archbishop of Magdeburg, he reformed the clergy († 1134)",
+    "la": "post conversionem praedicator itinerans; Praemonstrati discipulos collegit, ex quibus Canonici Regulares Praemonstratenses orti sunt; archiepiscopus Magdeburgensis clerum reformavit († 1134)",
+    "es": "tras su conversión predicador itinerante; en Prémontré reunió a los discípulos de los que nacieron los Canónigos Regulares Premonstratenses; arzobispo de Magdeburgo, reformó el clero († 1134)",
+    "fr": "après sa conversion prédicateur itinérant ; à Prémontré il rassembla les disciples d’où naquirent les chanoines réguliers prémontrés ; archevêque de Magdebourg, il réforma le clergé († 1134)",
+    "de": "nach seiner Bekehrung Wanderprediger; in Prémontré sammelte er die Jünger, aus denen die Prämonstratenser hervorgingen; als Erzbischof von Magdeburg reformierte er den Klerus († 1134)",
+    "pt": "depois da conversão pregador itinerante; em Prémontré reuniu os discípulos de quem nasceram os Cónegos Regulares Premonstratenses; arcebispo de Magdeburgo, reformou o clero († 1134)"
+   }
+  },
+  {
+   "id": "Q849",
+   "article": null,
+   "labels": {
+    "it": "Efrem il Siro",
+    "en": "Ephrem the Syrian",
+    "la": "Ephraem Syrus",
+    "es": "Efrén de Siria",
+    "fr": "Éphrem le Syrien",
+    "de": "Ephräm der Syrer",
+    "pt": "Efrém da Síria"
+   },
+   "descriptions": {
+    "it": "diacono di Nisibi e di Edessa († 373), maestro di una scuola teologica e autore di inni liturgici celebri in tutto l’Oriente cristiano, servì nell’insegnamento e nella carità",
+    "en": "deacon of Nisibis and Edessa († 373), teacher in a theological school and author of liturgical hymns famous throughout the Christian East; he served in teaching and in charity",
+    "la": "diaconus Nisibenus et Edessenus († 373), scholae theologicae magister et hymnorum liturgicorum toto Oriente christiano celebrium auctor, in docendo et in caritate ministravit",
+    "es": "diácono de Nísibis y de Edesa († 373), maestro de una escuela teológica y autor de himnos litúrgicos célebres en todo el Oriente cristiano, sirvió en la enseñanza y la caridad",
+    "fr": "diacre de Nisibe et d’Édesse († 373), maître d’une école théologique et auteur d’hymnes liturgiques célèbres dans tout l’Orient chrétien, il servit dans l’enseignement et la charité",
+    "de": "Diakon in Nisibis und Edessa († 373), Lehrer an einer theologischen Schule und Dichter liturgischer Hymnen, berühmt im ganzen christlichen Osten; er diente in Lehre und Nächstenliebe",
+    "pt": "diácono de Nísibis e de Edessa († 373), mestre de uma escola teológica e autor de hinos litúrgicos célebres em todo o Oriente cristão, serviu no ensino e na caridade"
+   }
+  },
+  {
+   "id": "Q850",
+   "article": "Sant'Antonio di Padova",
+   "labels": {
+    "it": "Antonio di Padova",
+    "en": "Anthony of Padua",
+    "la": "Antonius Patavinus",
+    "es": "Antonio de Padua",
+    "fr": "Antoine de Padoue",
+    "de": "Antonius von Padua",
+    "pt": "António de Pádua"
+   },
+   "descriptions": {
+    "it": "portoghese, canonico regolare e poi frate minore, primo francescano a insegnare teologia; predicatore del Vangelo in Italia e in Francia, morì a Padova (1231)",
+    "en": "Portuguese, a canon regular and then a Friar Minor, the first Franciscan to teach theology; a preacher of the Gospel in Italy and France, he died at Padua (1231)",
+    "la": "Lusitanus, canonicus regularis deinde frater minor, primus Franciscalis qui theologiam docuit; Evangelii praedicator in Italia et Gallia, Patavii obiit (1231)",
+    "es": "portugués, canónigo regular y luego fraile menor, primer franciscano en enseñar teología; predicador del Evangelio en Italia y Francia, murió en Padua (1231)",
+    "fr": "Portugais, chanoine régulier puis frère mineur, premier franciscain à enseigner la théologie ; prédicateur de l’Évangile en Italie et en France, il mourut à Padoue (1231)",
+    "de": "Portugiese, Regularkanoniker und dann Franziskaner, erster Franziskaner, der Theologie lehrte; Prediger des Evangeliums in Italien und Frankreich, starb in Padua (1231)",
+    "pt": "português, cónego regular e depois frade menor, primeiro franciscano a ensinar teologia; pregador do Evangelho em Itália e França, morreu em Pádua (1231)"
+   }
+  },
+  {
+   "id": "Q851",
+   "article": "San Romualdo",
+   "labels": {
+    "it": "Romualdo",
+    "en": "Romuald",
+    "la": "Romualdus",
+    "es": "Romualdo",
+    "fr": "Romuald",
+    "de": "Romuald",
+    "pt": "Romualdo"
+   },
+   "descriptions": {
+    "it": "monaco ravennate († 1027) che scelse una rigorosa vita eremitica, promosse la riforma del monachesimo e fondò alcune comunità, tra cui Camaldoli",
+    "en": "monk of Ravenna († 1027) who chose a strict hermit life, promoted the reform of monasticism and founded several communities, among them Camaldoli",
+    "la": "monachus Ravennas († 1027) qui vitam eremiticam rigidam elegit, reformationem monasticam promovit et nonnullas communitates condidit, inter quas Camaldulum",
+    "es": "monje de Rávena († 1027) que eligió una rigurosa vida eremítica, promovió la reforma del monacato y fundó algunas comunidades, entre ellas Camáldoli",
+    "fr": "moine de Ravenne († 1027) qui choisit une vie érémitique rigoureuse, promut la réforme du monachisme et fonda plusieurs communautés, dont Camaldoli",
+    "de": "Mönch aus Ravenna († 1027), der ein strenges Einsiedlerleben wählte, die Reform des Mönchtums förderte und mehrere Gemeinschaften gründete, darunter Camaldoli",
+    "pt": "monge de Ravena († 1027) que escolheu uma rigorosa vida eremítica, promoveu a reforma do monaquismo e fundou algumas comunidades, entre elas Camáldoli"
+   }
+  },
+  {
+   "id": "Q852",
+   "article": "San Luigi Gonzaga",
+   "labels": {
+    "it": "Luigi Gonzaga",
+    "en": "Aloysius Gonzaga",
+    "la": "Aloisius Gonzaga",
+    "es": "Luis Gonzaga",
+    "fr": "Louis de Gonzague",
+    "de": "Aloisius Gonzaga",
+    "pt": "Luís Gonzaga"
+   },
+   "descriptions": {
+    "it": "erede dei Gonzaga di Castiglione, rinunciò alla corte ed entrò nella Compagnia di Gesù; morì giovane a Roma (1591) per essersi speso nella cura degli ammalati",
+    "en": "heir of the Gonzagas of Castiglione, he renounced court life and entered the Society of Jesus; he died young in Rome (1591) after spending himself in caring for the sick",
+    "la": "heres Gonzagarum Castilionensium, aulae renuntiavit et Societatem Iesu ingressus est; iuvenis Romae obiit (1591), cum se in aegrotorum cura impendisset",
+    "es": "heredero de los Gonzaga de Castiglione, renunció a la corte y entró en la Compañía de Jesús; murió joven en Roma (1591) por haberse entregado al cuidado de los enfermos",
+    "fr": "héritier des Gonzague de Castiglione, il renonça à la cour et entra dans la Compagnie de Jésus ; il mourut jeune à Rome (1591) après s’être dépensé au soin des malades",
+    "de": "Erbe der Gonzaga von Castiglione, verzichtete auf den Hof und trat in die Gesellschaft Jesu ein; er starb jung in Rom (1591), nachdem er sich in der Krankenpflege verzehrt hatte",
+    "pt": "herdeiro dos Gonzaga de Castiglione, renunciou à corte e entrou na Companhia de Jesus; morreu jovem em Roma (1591) por se ter dedicado ao cuidado dos doentes"
+   }
+  },
+  {
+   "id": "Q853",
+   "article": "San Paolino di Nola",
+   "labels": {
+    "it": "Paolino di Nola",
+    "en": "Paulinus of Nola",
+    "la": "Paulinus Nolanus",
+    "es": "Paulino de Nola",
+    "fr": "Paulin de Nole",
+    "de": "Paulinus von Nola",
+    "pt": "Paulino de Nola"
+   },
+   "descriptions": {
+    "it": "governatore della Campania che con la moglie Terasia si diede a vita ascetica a Nola; vescovo della città per ventidue anni († 431), poeta, amico di Ambrogio, Martino e Agostino",
+    "en": "governor of Campania who with his wife Therasia took up the ascetic life at Nola; bishop of the city for twenty-two years († 431), poet, friend of Ambrose, Martin and Augustine",
+    "la": "Campaniae rector qui cum Therasia uxore Nolae vitam asceticam amplexus est; episcopus eius urbis per viginti duos annos († 431), poeta, Ambrosii, Martini et Augustini amicus",
+    "es": "gobernador de Campania que con su esposa Terasia se dio a la vida ascética en Nola; obispo de la ciudad durante veintidós años († 431), poeta, amigo de Ambrosio, Martín y Agustín",
+    "fr": "gouverneur de Campanie qui, avec son épouse Therasia, embrassa la vie ascétique à Nole ; évêque de la ville pendant vingt-deux ans († 431), poète, ami d’Ambroise, de Martin et d’Augustin",
+    "de": "Statthalter Kampaniens, der sich mit seiner Frau Therasia in Nola dem asketischen Leben widmete; zweiundzwanzig Jahre Bischof der Stadt († 431), Dichter, Freund von Ambrosius, Martin und Augustinus",
+    "pt": "governador da Campânia que com a esposa Terásia se dedicou à vida ascética em Nola; bispo da cidade durante vinte e dois anos († 431), poeta, amigo de Ambrósio, Martinho e Agostinho"
+   }
+  },
+  {
+   "id": "Q854",
+   "article": "San Giovanni Fisher",
+   "labels": {
+    "it": "Giovanni Fisher",
+    "en": "John Fisher",
+    "la": "Ioannes Fisher",
+    "es": "Juan Fisher",
+    "fr": "Jean Fisher",
+    "de": "John Fisher",
+    "pt": "João Fisher"
+   },
+   "descriptions": {
+    "it": "vescovo di Rochester e cancelliere dell’Università di Cambridge, si oppose alla pretesa di Enrico VIII di porsi a capo della Chiesa d’Inghilterra; decapitato a Londra nel 1535",
+    "en": "bishop of Rochester and chancellor of the University of Cambridge, he opposed Henry VIII’s claim to make himself head of the Church of England; beheaded in London in 1535",
+    "la": "episcopus Roffensis et cancellarius Universitatis Cantabrigiensis, Henrici VIII praetensioni se caput Ecclesiae Angliae constituendi restitit; Londinii anno 1535 decollatus",
+    "es": "obispo de Rochester y canciller de la Universidad de Cambridge, se opuso a la pretensión de Enrique VIII de ponerse a la cabeza de la Iglesia de Inglaterra; decapitado en Londres en 1535",
+    "fr": "évêque de Rochester et chancelier de l’université de Cambridge, il s’opposa à la prétention d’Henri VIII de se mettre à la tête de l’Église d’Angleterre ; décapité à Londres en 1535",
+    "de": "Bischof von Rochester und Kanzler der Universität Cambridge, widersetzte sich dem Anspruch Heinrichs VIII., Oberhaupt der Kirche von England zu sein; 1535 in London enthauptet",
+    "pt": "bispo de Rochester e chanceler da Universidade de Cambridge, opôs-se à pretensão de Henrique VIII de se pôr à cabeça da Igreja de Inglaterra; decapitado em Londres em 1535"
+   }
+  },
+  {
+   "id": "Q855",
+   "article": "San Tommaso Moro",
+   "labels": {
+    "it": "Tommaso Moro",
+    "en": "Thomas More",
+    "la": "Thomas Morus",
+    "es": "Tomás Moro",
+    "fr": "Thomas More",
+    "de": "Thomas Morus",
+    "pt": "Tomás Morus"
+   },
+   "descriptions": {
+    "it": "laico di grande cultura, cancelliere del regno d’Inghilterra, si oppose alla pretesa di Enrico VIII di porsi a capo della Chiesa d’Inghilterra; decapitato a Londra nel 1535",
+    "en": "a layman of great learning, lord chancellor of England, he opposed Henry VIII’s claim to make himself head of the Church of England; beheaded in London in 1535",
+    "la": "laicus magnae doctrinae, regni Angliae cancellarius, Henrici VIII praetensioni se caput Ecclesiae Angliae constituendi restitit; Londinii anno 1535 decollatus",
+    "es": "laico de gran cultura, canciller del reino de Inglaterra, se opuso a la pretensión de Enrique VIII de ponerse a la cabeza de la Iglesia de Inglaterra; decapitado en Londres en 1535",
+    "fr": "laïc d’une grande culture, chancelier du royaume d’Angleterre, il s’opposa à la prétention d’Henri VIII de se mettre à la tête de l’Église d’Angleterre ; décapité à Londres en 1535",
+    "de": "hochgebildeter Laie, Lordkanzler von England, widersetzte sich dem Anspruch Heinrichs VIII., Oberhaupt der Kirche von England zu sein; 1535 in London enthauptet",
+    "pt": "leigo de grande cultura, chanceler do reino de Inglaterra, opôs-se à pretensão de Henrique VIII de se pôr à cabeça da Igreja de Inglaterra; decapitado em Londres em 1535"
+   }
+  },
+  {
+   "id": "Q856",
+   "article": "San Cirillo di Alessandria",
+   "labels": {
+    "it": "Cirillo di Alessandria",
+    "en": "Cyril of Alexandria",
+    "la": "Cyrillus Alexandrinus",
+    "es": "Cirilo de Alejandría",
+    "fr": "Cyrille d’Alexandrie",
+    "de": "Kyrill von Alexandria",
+    "pt": "Cirilo de Alexandria"
+   },
+   "descriptions": {
+    "it": "vescovo di Alessandria d’Egitto dal 412 al 444, difese la purezza della fede in Cristo e, soprattutto al Concilio di Efeso (431), il titolo di Maria Madre di Dio",
+    "en": "bishop of Alexandria in Egypt from 412 to 444, he defended the purity of faith in Christ and, above all at the Council of Ephesus (431), Mary’s title of Mother of God",
+    "la": "episcopus Alexandrinus in Aegypto ab anno 412 ad 444, integritatem fidei in Christum et, praesertim in Concilio Ephesino (431), titulum Mariae Dei Genetricis defendit",
+    "es": "obispo de Alejandría de Egipto de 412 a 444, defendió la pureza de la fe en Cristo y, sobre todo en el Concilio de Éfeso (431), el título de María Madre de Dios",
+    "fr": "évêque d’Alexandrie en Égypte de 412 à 444, il défendit la pureté de la foi au Christ et, surtout au concile d’Éphèse (431), le titre de Marie Mère de Dieu",
+    "de": "Bischof von Alexandria in Ägypten von 412 bis 444, verteidigte die Reinheit des Glaubens an Christus und, vor allem auf dem Konzil von Ephesus (431), den Titel Marias als Gottesmutter",
+    "pt": "bispo de Alexandria do Egito de 412 a 444, defendeu a pureza da fé em Cristo e, sobretudo no Concílio de Éfeso (431), o título de Maria Mãe de Deus"
+   }
+  },
+  {
+   "id": "Q857",
+   "article": "Sant'Ireneo di Lione",
+   "labels": {
+    "it": "Ireneo di Lione",
+    "en": "Irenaeus of Lyon",
+    "la": "Irenaeus Lugdunensis",
+    "es": "Ireneo de Lyon",
+    "fr": "Irénée de Lyon",
+    "de": "Irenäus von Lyon",
+    "pt": "Ireneu de Lião"
+   },
+   "descriptions": {
+    "it": "discepolo di Policarpo, vescovo di Lione († 200 ca.); uomo di pace, oppose agli gnostici, nel Contro le eresie, l’integrità della Tradizione apostolica; Doctor unitatis",
+    "en": "disciple of Polycarp, bishop of Lyon († c. 200); a man of peace, in Against Heresies he set the integrity of the apostolic Tradition against the Gnostics; Doctor unitatis",
+    "la": "discipulus Polycarpi, episcopus Lugdunensis († c. 200); vir pacis, in opere Adversus haereses integritatem Traditionis apostolicae gnosticis opposuit; Doctor unitatis",
+    "es": "discípulo de Policarpo, obispo de Lyon († ca. 200); hombre de paz, opuso a los gnósticos, en Contra las herejías, la integridad de la Tradición apostólica; Doctor unitatis",
+    "fr": "disciple de Polycarpe, évêque de Lyon († v. 200) ; homme de paix, il opposa aux gnostiques, dans Contre les hérésies, l’intégrité de la Tradition apostolique ; Doctor unitatis",
+    "de": "Schüler Polykarps, Bischof von Lyon († um 200); ein Mann des Friedens, stellte er in Gegen die Häresien den Gnostikern die unversehrte apostolische Überlieferung entgegen; Doctor unitatis",
+    "pt": "discípulo de Policarpo, bispo de Lião († c. 200); homem de paz, opôs aos gnósticos, no Contra as heresias, a integridade da Tradição apostólica; Doctor unitatis"
+   }
+  },
+  {
+   "id": "Q858",
+   "article": null,
+   "labels": {
+    "it": "Sant’Atanasio, vescovo e dottore della Chiesa",
+    "en": "Saint Athanasius, Bishop and Doctor of the Church",
+    "la": "Sancti Athanasii, episcopi et Ecclesiae doctoris",
+    "es": "San Atanasio, obispo y doctor de la Iglesia",
+    "fr": "Saint Athanase, évêque et docteur de l’Église",
+    "de": "Hl. Athanasius, Bischof und Kirchenlehrer",
+    "pt": "Santo Atanásio, bispo e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria del 2 maggio che celebra Atanasio, difensore della divinità del Figlio",
+    "en": "memorial of 2 May that celebrates Athanasius, defender of the divinity of the Son",
+    "la": "memoria diei 2 maii qua Athanasius, divinitatis Filii defensor, celebratur",
+    "es": "memoria del 2 de mayo que celebra a Atanasio, defensor de la divinidad del Hijo",
+    "fr": "mémoire du 2 mai qui célèbre Athanase, défenseur de la divinité du Fils",
+    "de": "gebotener Gedenktag am 2. Mai, der Athanasius feiert, den Verteidiger der Gottheit des Sohnes",
+    "pt": "memória de 2 de maio que celebra Atanásio, defensor da divindade do Filho"
+   },
+   "key": "StAthanasius"
+  },
+  {
+   "id": "Q859",
+   "article": null,
+   "labels": {
+    "it": "San Giovanni d’Avila, presbitero e dottore della Chiesa",
+    "en": "Saint John of Ávila, Priest and Doctor of the Church",
+    "la": "Sancti Ioannis de Avila, presbyteri et Ecclesiae doctoris",
+    "es": "San Juan de Ávila, presbítero y doctor de la Iglesia",
+    "fr": "Saint Jean d’Avila, prêtre et docteur de l’Église",
+    "de": "Hl. Johannes von Ávila, Priester und Kirchenlehrer",
+    "pt": "São João de Ávila, presbítero e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 10 maggio che celebra Giovanni d’Avila, maestro di vita spirituale",
+    "en": "optional memorial of 10 May that celebrates John of Ávila, teacher of the spiritual life",
+    "la": "memoria ad libitum diei 10 maii qua Ioannes de Avila, vitae spiritualis magister, celebratur",
+    "es": "memoria libre del 10 de mayo que celebra a Juan de Ávila, maestro de vida espiritual",
+    "fr": "mémoire facultative du 10 mai qui célèbre Jean d’Avila, maître de vie spirituelle",
+    "de": "nicht gebotener Gedenktag am 10. Mai, der Johannes von Ávila feiert, den Lehrer des geistlichen Lebens",
+    "pt": "memória facultativa de 10 de maio que celebra João de Ávila, mestre de vida espiritual"
+   },
+   "key": "StJohnAvila"
+  },
+  {
+   "id": "Q860",
+   "article": null,
+   "labels": {
+    "it": "Santi Nereo e Achilleo, martiri",
+    "en": "Saints Nereus and Achilleus, Martyrs",
+    "la": "Sanctorum Nerei et Achillei, martyrum",
+    "es": "Santos Nereo y Aquileo, mártires",
+    "fr": "Saints Nérée et Achillée, martyrs",
+    "de": "Hl. Nereus und hl. Achilleus, Märtyrer",
+    "pt": "Santos Nereu e Aquileu, mártires"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 12 maggio che celebra Nereo e Achilleo, soldati e martiri di Roma",
+    "en": "optional memorial of 12 May that celebrates Nereus and Achilleus, soldiers and martyrs of Rome",
+    "la": "memoria ad libitum diei 12 maii qua Nereus et Achilleus, milites et martyres Romani, celebrantur",
+    "es": "memoria libre del 12 de mayo que celebra a Nereo y Aquileo, soldados y mártires de Roma",
+    "fr": "mémoire facultative du 12 mai qui célèbre Nérée et Achillée, soldats et martyrs de Rome",
+    "de": "nicht gebotener Gedenktag am 12. Mai, der Nereus und Achilleus feiert, Soldaten und Märtyrer in Rom",
+    "pt": "memória facultativa de 12 de maio que celebra Nereu e Aquileu, soldados e mártires de Roma"
+   },
+   "key": "StsNereusAchilleus"
+  },
+  {
+   "id": "Q861",
+   "article": null,
+   "labels": {
+    "it": "San Pancrazio, martire",
+    "en": "Saint Pancras, Martyr",
+    "la": "Sancti Pancratii, martyris",
+    "es": "San Pancracio, mártir",
+    "fr": "Saint Pancrace, martyr",
+    "de": "Hl. Pankratius, Märtyrer",
+    "pt": "São Pancrácio, mártir"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 12 maggio che celebra Pancrazio, giovane martire di Roma",
+    "en": "optional memorial of 12 May that celebrates Pancras, young martyr of Rome",
+    "la": "memoria ad libitum diei 12 maii qua Pancratius, iuvenis martyr Romanus, celebratur",
+    "es": "memoria libre del 12 de mayo que celebra a Pancracio, joven mártir de Roma",
+    "fr": "mémoire facultative du 12 mai qui célèbre Pancrace, jeune martyr de Rome",
+    "de": "nicht gebotener Gedenktag am 12. Mai, der Pankratius feiert, den jungen Märtyrer in Rom",
+    "pt": "memória facultativa de 12 de maio que celebra Pancrácio, jovem mártir de Roma"
+   },
+   "key": "StPancras"
+  },
+  {
+   "id": "Q862",
+   "article": null,
+   "labels": {
+    "it": "San Giovanni I, papa e martire",
+    "en": "Saint John I, Pope and Martyr",
+    "la": "Sancti Ioannis I, papae et martyris",
+    "es": "San Juan I, papa y mártir",
+    "fr": "Saint Jean Ier, pape et martyr",
+    "de": "Hl. Johannes I., Papst und Märtyrer",
+    "pt": "São João I, papa e mártir"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 18 maggio che celebra Giovanni I, vescovo di Roma morto in carcere",
+    "en": "optional memorial of 18 May that celebrates John I, bishop of Rome who died in prison",
+    "la": "memoria ad libitum diei 18 maii qua Ioannes I, episcopus Romanus in carcere mortuus, celebratur",
+    "es": "memoria libre del 18 de mayo que celebra a Juan I, obispo de Roma muerto en la cárcel",
+    "fr": "mémoire facultative du 18 mai qui célèbre Jean Ier, évêque de Rome mort en prison",
+    "de": "nicht gebotener Gedenktag am 18. Mai, der Johannes I. feiert, den im Kerker gestorbenen Bischof von Rom",
+    "pt": "memória facultativa de 18 de maio que celebra João I, bispo de Roma morto no cárcere"
+   },
+   "key": "StJohnIPope"
+  },
+  {
+   "id": "Q863",
+   "article": null,
+   "labels": {
+    "it": "San Bernardino da Siena, presbitero",
+    "en": "Saint Bernardine of Siena, Priest",
+    "la": "Sancti Bernardini Senensis, presbyteri",
+    "es": "San Bernardino de Siena, presbítero",
+    "fr": "Saint Bernardin de Sienne, prêtre",
+    "de": "Hl. Bernhardin von Siena, Ordenspriester",
+    "pt": "São Bernardino de Siena, presbítero"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 20 maggio che celebra Bernardino da Siena, predicatore del nome di Gesù",
+    "en": "optional memorial of 20 May that celebrates Bernardine of Siena, preacher of the Name of Jesus",
+    "la": "memoria ad libitum diei 20 maii qua Bernardinus Senensis, nominis Iesu praedicator, celebratur",
+    "es": "memoria libre del 20 de mayo que celebra a Bernardino de Siena, predicador del nombre de Jesús",
+    "fr": "mémoire facultative du 20 mai qui célèbre Bernardin de Sienne, prédicateur du nom de Jésus",
+    "de": "nicht gebotener Gedenktag am 20. Mai, der Bernhardin von Siena feiert, den Prediger des Namens Jesu",
+    "pt": "memória facultativa de 20 de maio que celebra Bernardino de Siena, pregador do nome de Jesus"
+   },
+   "key": "StBernardineSiena"
+  },
+  {
+   "id": "Q864",
+   "article": null,
+   "labels": {
+    "it": "Santi Cristoforo Magallanes, presbitero, e compagni, martiri",
+    "en": "Saints Christopher Magallanes, Priest, and Companions, Martyrs",
+    "la": "Sanctorum Christophori Magallanes, presbyteri, et sociorum, martyrum",
+    "es": "Santos Cristóbal Magallanes, presbítero, y compañeros, mártires",
+    "fr": "Saints Christophe Magallanes, prêtre, et ses compagnons, martyrs",
+    "de": "Hl. Christophorus Magallanes, Priester, und Gefährten, Märtyrer",
+    "pt": "Santos Cristóvão Magalhães, presbítero, e companheiros, mártires"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 21 maggio che celebra Cristoforo Magallanes e i suoi compagni, martiri del Messico",
+    "en": "optional memorial of 21 May that celebrates Christopher Magallanes and his companions, martyrs of Mexico",
+    "la": "memoria ad libitum diei 21 maii qua Christophorus Magallanes eiusque socii, martyres Mexicani, celebrantur",
+    "es": "memoria libre del 21 de mayo que celebra a Cristóbal Magallanes y sus compañeros, mártires de México",
+    "fr": "mémoire facultative du 21 mai qui célèbre Christophe Magallanes et ses compagnons, martyrs du Mexique",
+    "de": "nicht gebotener Gedenktag am 21. Mai, der Christophorus Magallanes und seine Gefährten feiert, Märtyrer in Mexiko",
+    "pt": "memória facultativa de 21 de maio que celebra Cristóvão Magalhães e os seus companheiros, mártires do México"
+   },
+   "key": "StChristopherMagallanes"
+  },
+  {
+   "id": "Q865",
+   "article": null,
+   "labels": {
+    "it": "Santa Rita da Cascia, religiosa",
+    "en": "Saint Rita of Cascia, Religious",
+    "la": "Sanctae Ritae de Cascia, religiosae",
+    "es": "Santa Rita de Casia, religiosa",
+    "fr": "Sainte Rita de Cascia, religieuse",
+    "de": "Hl. Rita von Cascia, Ordensfrau",
+    "pt": "Santa Rita de Cássia, religiosa"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 22 maggio che celebra Rita da Cascia, sposa paziente e monaca agostiniana",
+    "en": "optional memorial of 22 May that celebrates Rita of Cascia, patient wife and Augustinian nun",
+    "la": "memoria ad libitum diei 22 maii qua Rita de Cascia, uxor patiens et monialis Augustiniana, celebratur",
+    "es": "memoria libre del 22 de mayo que celebra a Rita de Casia, esposa paciente y monja agustina",
+    "fr": "mémoire facultative du 22 mai qui célèbre Rita de Cascia, épouse patiente et moniale augustine",
+    "de": "nicht gebotener Gedenktag am 22. Mai, der Rita von Cascia feiert, geduldige Ehefrau und Augustinerin",
+    "pt": "memória facultativa de 22 de maio que celebra Rita de Cássia, esposa paciente e monja agostiniana"
+   },
+   "key": "StRitaCascia"
+  },
+  {
+   "id": "Q866",
+   "article": null,
+   "labels": {
+    "it": "San Beda il Venerabile, presbitero e dottore della Chiesa",
+    "en": "Saint Bede the Venerable, Priest and Doctor of the Church",
+    "la": "Sancti Bedae Venerabilis, presbyteri et Ecclesiae doctoris",
+    "es": "San Beda el Venerable, presbítero y doctor de la Iglesia",
+    "fr": "Saint Bède le Vénérable, prêtre et docteur de l’Église",
+    "de": "Hl. Beda der Ehrwürdige, Ordenspriester und Kirchenlehrer",
+    "pt": "São Beda, o Venerável, presbítero e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 25 maggio che celebra Beda il Venerabile, monaco e storico della Chiesa",
+    "en": "optional memorial of 25 May that celebrates Bede the Venerable, monk and historian of the Church",
+    "la": "memoria ad libitum diei 25 maii qua Beda Venerabilis, monachus et historicus Ecclesiae, celebratur",
+    "es": "memoria libre del 25 de mayo que celebra a Beda el Venerable, monje e historiador de la Iglesia",
+    "fr": "mémoire facultative du 25 mai qui célèbre Bède le Vénérable, moine et historien de l’Église",
+    "de": "nicht gebotener Gedenktag am 25. Mai, der Beda den Ehrwürdigen feiert, Mönch und Kirchengeschichtsschreiber",
+    "pt": "memória facultativa de 25 de maio que celebra Beda, o Venerável, monge e historiador da Igreja"
+   },
+   "key": "StBedeVenerable"
+  },
+  {
+   "id": "Q867",
+   "article": null,
+   "labels": {
+    "it": "San Gregorio VII, papa",
+    "en": "Saint Gregory VII, Pope",
+    "la": "Sancti Gregorii VII, papae",
+    "es": "San Gregorio VII, papa",
+    "fr": "Saint Grégoire VII, pape",
+    "de": "Hl. Gregor VII., Papst",
+    "pt": "São Gregório VII, papa"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 25 maggio che celebra Gregorio VII, papa della libertà della Chiesa",
+    "en": "optional memorial of 25 May that celebrates Gregory VII, pope of the freedom of the Church",
+    "la": "memoria ad libitum diei 25 maii qua Gregorius VII, papa libertatis Ecclesiae, celebratur",
+    "es": "memoria libre del 25 de mayo que celebra a Gregorio VII, papa de la libertad de la Iglesia",
+    "fr": "mémoire facultative du 25 mai qui célèbre Grégoire VII, pape de la liberté de l’Église",
+    "de": "nicht gebotener Gedenktag am 25. Mai, der Gregor VII. feiert, den Papst der Freiheit der Kirche",
+    "pt": "memória facultativa de 25 de maio que celebra Gregório VII, papa da liberdade da Igreja"
+   },
+   "key": "StGregoryVII"
+  },
+  {
+   "id": "Q868",
+   "article": null,
+   "labels": {
+    "it": "Santa Maria Maddalena de’ Pazzi, vergine",
+    "en": "Saint Mary Magdalene de’ Pazzi, Virgin",
+    "la": "Sanctae Mariae Magdalenae de’ Pazzi, virginis",
+    "es": "Santa María Magdalena de Pazzi, virgen",
+    "fr": "Sainte Marie-Madeleine de Pazzi, vierge",
+    "de": "Hl. Maria Magdalena von Pazzi, Jungfrau",
+    "pt": "Santa Maria Madalena de Pazzi, virgem"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 25 maggio che celebra Maria Maddalena de’ Pazzi, carmelitana e mistica",
+    "en": "optional memorial of 25 May that celebrates Mary Magdalene de’ Pazzi, Carmelite and mystic",
+    "la": "memoria ad libitum diei 25 maii qua Maria Magdalena de’ Pazzi, Carmelitana et mystica, celebratur",
+    "es": "memoria libre del 25 de mayo que celebra a María Magdalena de Pazzi, carmelita y mística",
+    "fr": "mémoire facultative du 25 mai qui célèbre Marie-Madeleine de Pazzi, carmélite et mystique",
+    "de": "nicht gebotener Gedenktag am 25. Mai, der Maria Magdalena von Pazzi feiert, Karmelitin und Mystikerin",
+    "pt": "memória facultativa de 25 de maio que celebra Maria Madalena de Pazzi, carmelita e mística"
+   },
+   "key": "StMaryMagdalenePazzi"
+  },
+  {
+   "id": "Q869",
+   "article": null,
+   "labels": {
+    "it": "San Filippo Neri, presbitero",
+    "en": "Saint Philip Neri, Priest",
+    "la": "Sancti Philippi Neri, presbyteri",
+    "es": "San Felipe Neri, presbítero",
+    "fr": "Saint Philippe Néri, prêtre",
+    "de": "Hl. Philipp Neri, Priester",
+    "pt": "São Filipe Néri, presbítero"
+   },
+   "descriptions": {
+    "it": "memoria del 26 maggio che celebra Filippo Neri, padre dell’Oratorio",
+    "en": "memorial of 26 May that celebrates Philip Neri, father of the Oratory",
+    "la": "memoria diei 26 maii qua Philippus Neri, Oratorii pater, celebratur",
+    "es": "memoria del 26 de mayo que celebra a Felipe Neri, padre del Oratorio",
+    "fr": "mémoire du 26 mai qui célèbre Philippe Néri, père de l’Oratoire",
+    "de": "gebotener Gedenktag am 26. Mai, der Philipp Neri feiert, den Vater des Oratoriums",
+    "pt": "memória de 26 de maio que celebra Filipe Néri, pai do Oratório"
+   },
+   "key": "StPhilipNeri"
+  },
+  {
+   "id": "Q870",
+   "article": null,
+   "labels": {
+    "it": "Sant’Agostino di Canterbury, vescovo",
+    "en": "Saint Augustine of Canterbury, Bishop",
+    "la": "Sancti Augustini Cantuariensis, episcopi",
+    "es": "San Agustín de Canterbury, obispo",
+    "fr": "Saint Augustin de Cantorbéry, évêque",
+    "de": "Hl. Augustinus von Canterbury, Bischof",
+    "pt": "Santo Agostinho de Cantuária, bispo"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 27 maggio che celebra Agostino di Canterbury, evangelizzatore degli Inglesi",
+    "en": "optional memorial of 27 May that celebrates Augustine of Canterbury, evangeliser of the English",
+    "la": "memoria ad libitum diei 27 maii qua Augustinus Cantuariensis, Anglorum evangelizator, celebratur",
+    "es": "memoria libre del 27 de mayo que celebra a Agustín de Canterbury, evangelizador de los ingleses",
+    "fr": "mémoire facultative du 27 mai qui célèbre Augustin de Cantorbéry, évangélisateur des Anglais",
+    "de": "nicht gebotener Gedenktag am 27. Mai, der Augustinus von Canterbury feiert, den Glaubensboten der Engländer",
+    "pt": "memória facultativa de 27 de maio que celebra Agostinho de Cantuária, evangelizador dos ingleses"
+   },
+   "key": "StAugustineCanterbury"
+  },
+  {
+   "id": "Q871",
+   "article": null,
+   "labels": {
+    "it": "San Paolo VI, papa",
+    "en": "Saint Paul VI, Pope",
+    "la": "Sancti Pauli VI, papae",
+    "es": "San Pablo VI, papa",
+    "fr": "Saint Paul VI, pape",
+    "de": "Hl. Paul VI., Papst",
+    "pt": "São Paulo VI, papa"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 29 maggio che celebra Paolo VI, papa del Concilio Vaticano II",
+    "en": "optional memorial of 29 May that celebrates Paul VI, pope of the Second Vatican Council",
+    "la": "memoria ad libitum diei 29 maii qua Paulus VI, papa Concilii Vaticani II, celebratur",
+    "es": "memoria libre del 29 de mayo que celebra a Pablo VI, papa del Concilio Vaticano II",
+    "fr": "mémoire facultative du 29 mai qui célèbre Paul VI, pape du concile Vatican II",
+    "de": "nicht gebotener Gedenktag am 29. Mai, der Paul VI. feiert, den Papst des Zweiten Vatikanischen Konzils",
+    "pt": "memória facultativa de 29 de maio que celebra Paulo VI, papa do Concílio Vaticano II"
+   },
+   "key": "StPaulVI"
+  },
+  {
+   "id": "Q872",
+   "article": null,
+   "labels": {
+    "it": "San Giustino, martire",
+    "en": "Saint Justin, Martyr",
+    "la": "Sancti Iustini, martyris",
+    "es": "San Justino, mártir",
+    "fr": "Saint Justin, martyr",
+    "de": "Hl. Justin, Märtyrer",
+    "pt": "São Justino, mártir"
+   },
+   "descriptions": {
+    "it": "memoria del 1º giugno che celebra Giustino, filosofo e martire",
+    "en": "memorial of 1 June that celebrates Justin, philosopher and martyr",
+    "la": "memoria diei 1 iunii qua Iustinus, philosophus et martyr, celebratur",
+    "es": "memoria del 1 de junio que celebra a Justino, filósofo y mártir",
+    "fr": "mémoire du 1 juin qui célèbre Justin, philosophe et martyr",
+    "de": "gebotener Gedenktag am 1. Juni, der Justin feiert, Philosoph und Märtyrer",
+    "pt": "memória de 1 de junho que celebra Justino, filósofo e mártir"
+   },
+   "key": "StJustinMartyr"
+  },
+  {
+   "id": "Q873",
+   "article": "Santi Marcellino e Pietro",
+   "labels": {
+    "it": "Santi Marcellino e Pietro, martiri",
+    "en": "Saints Marcellinus and Peter, Martyrs",
+    "la": "Sanctorum Marcellini et Petri, martyrum",
+    "es": "Santos Marcelino y Pedro, mártires",
+    "fr": "Saints Marcellin et Pierre, martyrs",
+    "de": "Hl. Marcellinus und hl. Petrus, Märtyrer",
+    "pt": "Santos Marcelino e Pedro, mártires"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 2 giugno che celebra Marcellino e Pietro, martiri di Roma citati nel Canone Romano",
+    "en": "optional memorial of 2 June that celebrates Marcellinus and Peter, martyrs of Rome named in the Roman Canon",
+    "la": "memoria ad libitum diei 2 iunii qua Marcellinus et Petrus, martyres Romani in Canone Romano nominati, celebrantur",
+    "es": "memoria libre del 2 de junio que celebra a Marcelino y Pedro, mártires de Roma citados en el Canon Romano",
+    "fr": "mémoire facultative du 2 juin qui célèbre Marcellin et Pierre, martyrs de Rome nommés au Canon romain",
+    "de": "nicht gebotener Gedenktag am 2. Juni, der Marcellinus und Petrus feiert, Märtyrer in Rom, die im Römischen Kanon genannt werden",
+    "pt": "memória facultativa de 2 de junho que celebra Marcelino e Pedro, mártires de Roma citados no Cânone Romano"
+   },
+   "key": "StsMarcellinusPeter"
+  },
+  {
+   "id": "Q874",
+   "article": null,
+   "labels": {
+    "it": "Santi Carlo Lwanga e compagni, martiri",
+    "en": "Saints Charles Lwanga and Companions, Martyrs",
+    "la": "Sanctorum Caroli Lwanga et sociorum, martyrum",
+    "es": "Santos Carlos Lwanga y compañeros, mártires",
+    "fr": "Saints Charles Lwanga et ses compagnons, martyrs",
+    "de": "Hl. Karl Lwanga und Gefährten, Märtyrer",
+    "pt": "Santos Carlos Lwanga e companheiros, mártires"
+   },
+   "descriptions": {
+    "it": "memoria del 3 giugno che celebra Carlo Lwanga e i suoi compagni, martiri dell’Uganda",
+    "en": "memorial of 3 June that celebrates Charles Lwanga and his companions, martyrs of Uganda",
+    "la": "memoria diei 3 iunii qua Carolus Lwanga eiusque socii, martyres Ugandenses, celebrantur",
+    "es": "memoria del 3 de junio que celebra a Carlos Lwanga y sus compañeros, mártires de Uganda",
+    "fr": "mémoire du 3 juin qui célèbre Charles Lwanga et ses compagnons, martyrs de l’Ouganda",
+    "de": "gebotener Gedenktag am 3. Juni, der Karl Lwanga und seine Gefährten feiert, Märtyrer in Uganda",
+    "pt": "memória de 3 de junho que celebra Carlos Lwanga e os seus companheiros, mártires do Uganda"
+   },
+   "key": "StsCharlesLwanga"
+  },
+  {
+   "id": "Q875",
+   "article": null,
+   "labels": {
+    "it": "San Bonifacio, vescovo e martire",
+    "en": "Saint Boniface, Bishop and Martyr",
+    "la": "Sancti Bonifatii, episcopi et martyris",
+    "es": "San Bonifacio, obispo y mártir",
+    "fr": "Saint Boniface, évêque et martyr",
+    "de": "Hl. Bonifatius, Bischof und Märtyrer",
+    "pt": "São Bonifácio, bispo e mártir"
+   },
+   "descriptions": {
+    "it": "memoria del 5 giugno che celebra Bonifacio, apostolo dei Germani e martire",
+    "en": "memorial of 5 June that celebrates Boniface, apostle of the Germans and martyr",
+    "la": "memoria diei 5 iunii qua Bonifatius, Germanorum apostolus et martyr, celebratur",
+    "es": "memoria del 5 de junio que celebra a Bonifacio, apóstol de los germanos y mártir",
+    "fr": "mémoire du 5 juin qui célèbre Boniface, apôtre des Germains et martyr",
+    "de": "gebotener Gedenktag am 5. Juni, der Bonifatius feiert, den Apostel der Deutschen und Märtyrer",
+    "pt": "memória de 5 de junho que celebra Bonifácio, apóstolo dos germanos e mártir"
+   },
+   "key": "StBoniface"
+  },
+  {
+   "id": "Q876",
+   "article": null,
+   "labels": {
+    "it": "San Norberto, vescovo",
+    "en": "Saint Norbert, Bishop",
+    "la": "Sancti Norberti, episcopi",
+    "es": "San Norberto, obispo",
+    "fr": "Saint Norbert, évêque",
+    "de": "Hl. Norbert, Bischof",
+    "pt": "São Norberto, bispo"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 6 giugno che celebra Norberto, fondatore dei Premostratensi",
+    "en": "optional memorial of 6 June that celebrates Norbert, founder of the Premonstratensians",
+    "la": "memoria ad libitum diei 6 iunii qua Norbertus, Praemonstratensium conditor, celebratur",
+    "es": "memoria libre del 6 de junio que celebra a Norberto, fundador de los premonstratenses",
+    "fr": "mémoire facultative du 6 juin qui célèbre Norbert, fondateur des Prémontrés",
+    "de": "nicht gebotener Gedenktag am 6. Juni, der Norbert feiert, den Gründer der Prämonstratenser",
+    "pt": "memória facultativa de 6 de junho que celebra Norberto, fundador dos premonstratenses"
+   },
+   "key": "StNorbert"
+  },
+  {
+   "id": "Q877",
+   "article": null,
+   "labels": {
+    "it": "Sant’Efrem, diacono e dottore della Chiesa",
+    "en": "Saint Ephrem, Deacon and Doctor of the Church",
+    "la": "Sancti Ephraem, diaconi et Ecclesiae doctoris",
+    "es": "San Efrén, diácono y doctor de la Iglesia",
+    "fr": "Saint Éphrem, diacre et docteur de l’Église",
+    "de": "Hl. Ephräm der Syrer, Diakon und Kirchenlehrer",
+    "pt": "Santo Efrém, diácono e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 9 giugno che celebra Efrem, diacono e cantore della fede",
+    "en": "optional memorial of 9 June that celebrates Ephrem, deacon and singer of the faith",
+    "la": "memoria ad libitum diei 9 iunii qua Ephraem, diaconus et fidei cantor, celebratur",
+    "es": "memoria libre del 9 de junio que celebra a Efrén, diácono y cantor de la fe",
+    "fr": "mémoire facultative du 9 juin qui célèbre Éphrem, diacre et chantre de la foi",
+    "de": "nicht gebotener Gedenktag am 9. Juni, der Ephräm feiert, Diakon und Sänger des Glaubens",
+    "pt": "memória facultativa de 9 de junho que celebra Efrém, diácono e cantor da fé"
+   },
+   "key": "StEphrem"
+  },
+  {
+   "id": "Q878",
+   "article": null,
+   "labels": {
+    "it": "Sant’Antonio di Padova, presbitero e dottore della Chiesa",
+    "en": "Saint Anthony of Padua, Priest and Doctor of the Church",
+    "la": "Sancti Antonii de Padova, presbyteri et Ecclesiae doctoris",
+    "es": "San Antonio de Padua, presbítero y doctor de la Iglesia",
+    "fr": "Saint Antoine de Padoue, prêtre et docteur de l’Église",
+    "de": "Hl. Antonius von Padua, Ordenspriester und Kirchenlehrer",
+    "pt": "Santo António de Pádua, presbítero e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria del 13 giugno che celebra Antonio di Padova, predicatore del Vangelo",
+    "en": "memorial of 13 June that celebrates Anthony of Padua, preacher of the Gospel",
+    "la": "memoria diei 13 iunii qua Antonius Patavinus, Evangelii praedicator, celebratur",
+    "es": "memoria del 13 de junio que celebra a Antonio de Padua, predicador del Evangelio",
+    "fr": "mémoire du 13 juin qui célèbre Antoine de Padoue, prédicateur de l’Évangile",
+    "de": "gebotener Gedenktag am 13. Juni, der Antonius von Padua feiert, den Prediger des Evangeliums",
+    "pt": "memória de 13 de junho que celebra António de Pádua, pregador do Evangelho"
+   },
+   "key": "StAnthonyPadua"
+  },
+  {
+   "id": "Q879",
+   "article": null,
+   "labels": {
+    "it": "San Romualdo, abate",
+    "en": "Saint Romuald, Abbot",
+    "la": "Sancti Romualdi, abbatis",
+    "es": "San Romualdo, abad",
+    "fr": "Saint Romuald, abbé",
+    "de": "Hl. Romuald, Abt",
+    "pt": "São Romualdo, abade"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 19 giugno che celebra Romualdo, padre dei Camaldolesi",
+    "en": "optional memorial of 19 June that celebrates Romuald, father of the Camaldolese",
+    "la": "memoria ad libitum diei 19 iunii qua Romualdus, Camaldulensium pater, celebratur",
+    "es": "memoria libre del 19 de junio que celebra a Romualdo, padre de los camaldulenses",
+    "fr": "mémoire facultative du 19 juin qui célèbre Romuald, père des Camaldules",
+    "de": "nicht gebotener Gedenktag am 19. Juni, der Romuald feiert, den Vater der Kamaldulenser",
+    "pt": "memória facultativa de 19 de junho que celebra Romualdo, pai dos camaldulenses"
+   },
+   "key": "StRomuald"
+  },
+  {
+   "id": "Q880",
+   "article": null,
+   "labels": {
+    "it": "San Luigi Gonzaga, religioso",
+    "en": "Saint Aloysius Gonzaga, Religious",
+    "la": "Sancti Aloisii Gonzaga, religiosi",
+    "es": "San Luis Gonzaga, religioso",
+    "fr": "Saint Louis de Gonzague, religieux",
+    "de": "Hl. Aloisius Gonzaga, Ordensmann",
+    "pt": "São Luís Gonzaga, religioso"
+   },
+   "descriptions": {
+    "it": "memoria del 21 giugno che celebra Luigi Gonzaga, giovane gesuita al servizio dei malati",
+    "en": "memorial of 21 June that celebrates Aloysius Gonzaga, young Jesuit in the service of the sick",
+    "la": "memoria diei 21 iunii qua Aloisius Gonzaga, iuvenis Iesuita aegrotis serviens, celebratur",
+    "es": "memoria del 21 de junio que celebra a Luis Gonzaga, joven jesuita al servicio de los enfermos",
+    "fr": "mémoire du 21 juin qui célèbre Louis de Gonzague, jeune jésuite au service des malades",
+    "de": "gebotener Gedenktag am 21. Juni, der Aloisius Gonzaga feiert, den jungen Jesuiten im Dienst der Kranken",
+    "pt": "memória de 21 de junho que celebra Luís Gonzaga, jovem jesuíta ao serviço dos doentes"
+   },
+   "key": "StAloysiusGonzaga"
+  },
+  {
+   "id": "Q881",
+   "article": null,
+   "labels": {
+    "it": "San Paolino di Nola, vescovo",
+    "en": "Saint Paulinus of Nola, Bishop",
+    "la": "Sancti Paulini Nolani, episcopi",
+    "es": "San Paulino de Nola, obispo",
+    "fr": "Saint Paulin de Nole, évêque",
+    "de": "Hl. Paulinus von Nola, Bischof",
+    "pt": "São Paulino de Nola, bispo"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 22 giugno che celebra Paolino, vescovo e poeta di Nola",
+    "en": "optional memorial of 22 June that celebrates Paulinus, bishop and poet of Nola",
+    "la": "memoria ad libitum diei 22 iunii qua Paulinus, episcopus et poeta Nolanus, celebratur",
+    "es": "memoria libre del 22 de junio que celebra a Paulino, obispo y poeta de Nola",
+    "fr": "mémoire facultative du 22 juin qui célèbre Paulin, évêque et poète de Nole",
+    "de": "nicht gebotener Gedenktag am 22. Juni, der Paulinus feiert, Bischof und Dichter in Nola",
+    "pt": "memória facultativa de 22 de junho que celebra Paulino, bispo e poeta de Nola"
+   },
+   "key": "StPaulinusNola"
+  },
+  {
+   "id": "Q882",
+   "article": null,
+   "labels": {
+    "it": "Santi Giovanni Fisher, vescovo, e Tommaso Moro, martiri",
+    "en": "Saints John Fisher, Bishop, and Thomas More, Martyrs",
+    "la": "Sanctorum Ioannis Fisher, episcopi, et Thomae More, martyrum",
+    "es": "Santos Juan Fisher, obispo, y Tomás Moro, mártires",
+    "fr": "Saints Jean Fisher, évêque, et Thomas More, martyrs",
+    "de": "Hl. John Fisher, Bischof, und hl. Thomas Morus, Märtyrer",
+    "pt": "Santos João Fisher, bispo, e Tomás Morus, mártires"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 22 giugno che celebra Giovanni Fisher e Tommaso Moro, martiri della comunione con Roma",
+    "en": "optional memorial of 22 June that celebrates John Fisher and Thomas More, martyrs for communion with Rome",
+    "la": "memoria ad libitum diei 22 iunii qua Ioannes Fisher et Thomas More, martyres communionis cum Roma, celebrantur",
+    "es": "memoria libre del 22 de junio que celebra a Juan Fisher y Tomás Moro, mártires de la comunión con Roma",
+    "fr": "mémoire facultative du 22 juin qui célèbre Jean Fisher et Thomas More, martyrs de la communion avec Rome",
+    "de": "nicht gebotener Gedenktag am 22. Juni, der John Fisher und Thomas Morus feiert, Märtyrer der Gemeinschaft mit Rom",
+    "pt": "memória facultativa de 22 de junho que celebra João Fisher e Tomás Morus, mártires da comunhão com Roma"
+   },
+   "key": "StsJohnFisherThomasMore"
+  },
+  {
+   "id": "Q883",
+   "article": null,
+   "labels": {
+    "it": "San Cirillo di Alessandria, vescovo e dottore della Chiesa",
+    "en": "Saint Cyril of Alexandria, Bishop and Doctor of the Church",
+    "la": "Sancti Cyrilli Alexandrini, episcopi et Ecclesiae doctoris",
+    "es": "San Cirilo de Alejandría, obispo y doctor de la Iglesia",
+    "fr": "Saint Cyrille d’Alexandrie, évêque et docteur de l’Église",
+    "de": "Hl. Kyrill von Alexandria, Bischof und Kirchenlehrer",
+    "pt": "São Cirilo de Alexandria, bispo e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 27 giugno che celebra Cirillo di Alessandria, difensore di Maria Madre di Dio",
+    "en": "optional memorial of 27 June that celebrates Cyril of Alexandria, defender of Mary Mother of God",
+    "la": "memoria ad libitum diei 27 iunii qua Cyrillus Alexandrinus, Mariae Dei Genetricis defensor, celebratur",
+    "es": "memoria libre del 27 de junio que celebra a Cirilo de Alejandría, defensor de María Madre de Dios",
+    "fr": "mémoire facultative du 27 juin qui célèbre Cyrille d’Alexandrie, défenseur de Marie Mère de Dieu",
+    "de": "nicht gebotener Gedenktag am 27. Juni, der Kyrill von Alexandria feiert, den Verteidiger Marias als Gottesmutter",
+    "pt": "memória facultativa de 27 de junho que celebra Cirilo de Alexandria, defensor de Maria Mãe de Deus"
+   },
+   "key": "StCyrilAlexandria"
+  },
+  {
+   "id": "Q884",
+   "article": null,
+   "labels": {
+    "it": "Sant’Ireneo, vescovo, martire e dottore della Chiesa",
+    "en": "Saint Irenaeus, Bishop, Martyr and Doctor of the Church",
+    "la": "Sancti Irenaei, episcopi et martyris et Ecclesiae doctoris",
+    "es": "San Ireneo, obispo, mártir y doctor de la Iglesia",
+    "fr": "Saint Irénée, évêque, martyr et docteur de l’Église",
+    "de": "Hl. Irenäus, Bischof, Märtyrer und Kirchenlehrer",
+    "pt": "Santo Ireneu, bispo, mártir e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria del 28 giugno che celebra Ireneo di Lione, maestro dell’unità della Chiesa",
+    "en": "memorial of 28 June that celebrates Irenaeus of Lyon, teacher of the unity of the Church",
+    "la": "memoria diei 28 iunii qua Irenaeus Lugdunensis, unitatis Ecclesiae magister, celebratur",
+    "es": "memoria del 28 de junio que celebra a Ireneo de Lyon, maestro de la unidad de la Iglesia",
+    "fr": "mémoire du 28 juin qui célèbre Irénée de Lyon, maître de l’unité de l’Église",
+    "de": "gebotener Gedenktag am 28. Juni, der Irenäus von Lyon feiert, den Lehrer der Einheit der Kirche",
+    "pt": "memória de 28 de junho que celebra Ireneu de Lião, mestre da unidade da Igreja"
+   },
+   "key": "StIrenaeus"
+  },
+  {
+   "id": "Q885",
+   "article": "Santi Primi martiri della santa Chiesa di Roma",
+   "labels": {
+    "it": "Santi Primi Martiri della Chiesa romana",
+    "en": "First Martyrs of the Holy Roman Church",
+    "la": "Sanctorum Protomartyrum sanctae Romanae Ecclesiae",
+    "es": "Santos Protomártires de la Santa Iglesia Romana",
+    "fr": "Saints premiers martyrs de l’Église de Rome",
+    "de": "Hl. Erste Märtyrer der Stadt Rom",
+    "pt": "Santos Protomártires da Santa Igreja Romana"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 30 giugno che celebra i cristiani uccisi a Roma sotto Nerone",
+    "en": "optional memorial of 30 June that celebrates the Christians killed in Rome under Nero",
+    "la": "memoria ad libitum diei 30 iunii qua christiani Romae sub Nerone necati celebrantur",
+    "es": "memoria libre del 30 de junio que celebra a los cristianos asesinados en Roma bajo Nerón",
+    "fr": "mémoire facultative du 30 juin qui célèbre les chrétiens tués à Rome sous Néron",
+    "de": "nicht gebotener Gedenktag am 30. Juni, der die unter Nero in Rom getöteten Christen feiert",
+    "pt": "memória facultativa de 30 de junho que celebra os cristãos mortos em Roma sob Nero"
+   },
+   "key": "FirstMartyrsRome"
+  }
+ ]
+}

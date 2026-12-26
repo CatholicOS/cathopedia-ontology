@@ -1,0 +1,4 @@
+<script>{const s=document.getElementById('cerca'),o=document.getElementById('esito'),N=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/’/g,"'"),ds=[...document.querySelectorAll('#lista details')].map(d=>({d,r:[...d.querySelectorAll('li')].map(l=>({l,t:N(l.textContent)}))}));
+s.addEventListener('input',()=>{const q=N(s.value.trim());let k=0;for(const{d,r}of ds){let h=0;for(const x of r){const y=!q||x.t.includes(q);x.l.hidden=!y;h+=y}d.hidden=!!q&&!h;d.open=!!q&&h>0;k+=h}o.textContent=q?(k===1?'1 elemento trovato':k+' elementi trovati'):''});
+const go=()=>{const d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};addEventListener('hashchange',go);go();
+document.querySelectorAll('.bars a[href^="#c-"]').forEach(a=>a.addEventListener('click',()=>setTimeout(go)))}</script>

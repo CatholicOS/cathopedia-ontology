@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cathopedia in dati</title>
+<meta name="description" content="Relazione su data.cathopedia.org, il repository Wikibase di Cathopedia: quali elementi contiene, che cosa rappresentano, con quale metodo e quali fonti, come si collegano alle voci di Cathopedia.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+{{STYLE}}
+</head><body>
+<header class="band red"><div class="hero"><div>
+<h1>Cathopedia in dati: che cosa c’è finora</h1>
+
+<p><a href="https://data.cathopedia.org/wiki/Pagina_principale">data.cathopedia.org</a> è il repository Wikibase di <a href="https://it.cathopedia.org/">Cathopedia</a>, l’enciclopedia cattolica. Dal novembre 2026 contiene le realtà fondamentali della fede cattolica, l’intero Calendario romano generale, tutte le persone del Martirologio Romano e tutti i Romani Pontefici.</p>
+
+<p>Per ogni santo e beato del Martirologio è registrato lo stato di canonizzazione, con l’atto che lo ha conferito. Ogni persona è collegata al proprio elogio e, quando ha cambiato nome, porta sia il nome religioso sia quello secolare.</p>
+
+<p>Relazione a cura di don John D’Orazio. Dati letti dal repository il {{DATE}}.</p>
+</div>
+<figure><svg viewBox="0 0 520 470" role="img" aria-label="Scudo della Trinità: Padre, Figlio e Spirito Santo sono ciascuno Dio e sono realmente distinti tra loro">
+<g fill="none" stroke="#fff" stroke-width="40" stroke-linejoin="round"><path d="M85 82H435L260 385Z"/><path d="M85 82L260 187L435 82M260 187V385"/></g>
+<g fill="#fff" stroke="#9c1426" stroke-width="3"><circle cx="85" cy="82" r="66"/><circle cx="435" cy="82" r="66"/><circle cx="260" cy="388" r="66"/></g><circle cx="260" cy="190" r="50" fill="#f3c63f" stroke="#9c1426" stroke-width="3"/>
+<g text-anchor="middle" font-family="Alegreya,Georgia,serif" font-weight="700" font-size="24" fill="#1d1516"><text x="85" y="84">Padre</text><text x="435" y="84">Figlio</text><text x="260" y="382">Spirito</text><text x="260" y="406">Santo</text><text x="260" y="192">Dio</text></g>
+<g text-anchor="middle" font-family="'Alegreya Sans',Calibri,sans-serif" font-size="16" fill="#1d1516"><text x="85" y="106">Q2</text><text x="435" y="106">Q3</text><text x="260" y="428">Q4</text><text x="260" y="212">Q1</text>
+<text x="260" y="87">realmente distinto da</text><text transform="translate(167 235) rotate(60)" y="-1">realmente distinto da</text><text transform="translate(353 235) rotate(-60)" y="-1">realmente distinto da</text>
+<text transform="translate(181 140) rotate(31)" y="5">è Dio</text><text transform="translate(339 140) rotate(-31)" y="5">è Dio</text><text transform="translate(260 281) rotate(90)" y="5">è Dio</text></g></svg>
+<figcaption>I primi quattro elementi creati, con le proprietà che li uniscono davvero nel repository (CCC 253-254). Nessuna delle tre Persone è detta «parte di» Dio.</figcaption></figure></div>
+<div class="k"><div><b>{{NITEMS}}</b><span>elementi</span></div><div><b>{{NPROPS}}</b><span>proprietà, definite in sette lingue</span></div><div><b>{{NREF}}</b><span>affermazioni con la fonte citata</span></div><div><b>{{NLINK}}</b><span>pagine di Cathopedia collegate, di cui {{NCATL}} categorie</span></div></div></header>
+<nav aria-label="Sezioni"><a href="#cosa">Che cosa rappresentano</a><a href="#santi">Santi e beati</a><a href="#persone">Le persone del Martirologio</a><a href="#metodo">Metodo</a><a href="#fonti">Fonti</a><a href="#voci">Voci di Cathopedia</a><a href="#coord">Da fare insieme</a><a href="#limiti">Limiti</a><a href="#catalogo">Catalogo</a></nav>
+
+<section class="band" id="cosa"><h2>Un elemento è una realtà, non una pagina</h2>
+
+<div class="two"><p>Una voce di Cathopedia spiega un argomento a chi legge. Un elemento identifica una sola realtà (una persona, una festa, un sacramento, un documento) e la lega ad altre con affermazioni che anche un programma può leggere. Per questo molti elementi non hanno una voce propria, e non sempre devono averla.</p>
+
+<p>Le barre mostrano quanta parte di ogni gruppo ha già una voce collegata. La suddivisione in gruppi è fatta per questa relazione; nel repository contano le classi e le proprietà.</p>
+</div>
+<ul class="bars">{{BARS}}</ul></section>
+
+<section class="band tint"><h2>Un esempio: sant’Agostino è due elementi e una voce</h2>
+<div class="three"><div><h3>[[Q924|Agostino d’Ippona]]</h3><p>La persona.</p><ul><li>istanza di: persona umana (Messale Romano 2020, p. 625)</li><li>istanza di: vescovo, dottore della Chiesa (Calendario romano generale, 28 agosto)</li><li>identificativo Wikidata: Q8018</li></ul></div>
+<div><h3>[[Q960|Sant’Agostino, vescovo e dottore della Chiesa]]</h3><p>La celebrazione.</p><ul><li>celebra: Agostino d’Ippona</li><li>grado: memoria obbligatoria (Calendario, 28 agosto)</li><li>precedenza: 10 (Norme generali, n. 59)</li><li>colore: bianco (Ordinamento generale, n. 346 a)</li><li>titolo nel Messale: latino p. 818, italiano p. 625, inglese p. 938</li></ul></div>
+<div><h3>La voce di Cathopedia</h3><p>È collegata alla persona, perché di lei tratta. La celebrazione resta senza voce. Quando invece Cathopedia ha una pagina propria per la festa, come [[w:Presentazione del Signore]], è la celebrazione a riceverla.</p><p>La data dell’anno non è scritta nell’elemento: una chiave rimanda alla <a href="https://litcal.johnromanodorazio.com/">Liturgical Calendar API</a>, che la calcola.</p></div></div></section>
+
+<section class="band" id="santi"><h2>Santi e beati: a che punto è ogni causa</h2>
+
+<div class="two">
+<div><h3>Lo stato del 2004 e gli atti successivi</h3>
+<p>Il Martirologio del 2004 dice di ciascuno se è santo o beato. È una fotografia di quell’anno: molti beati sono stati canonizzati dopo. Per questo lo [[P72|stato di canonizzazione]] è una serie di tappe, ciascuna con la data, il papa che l’ha [[P73|conferita]] e la fonte.</p>
+<p>Per {{NP72P}} santi e beati sono registrate {{NP72}} tappe. Oggi {{NSANTI}} sono santi (di cui {{NCANON}} con una canonizzazione formale registrata) e {{NBEATI}} beati. Per {{NHIST}} persone c’è più di una tappa; {{NRAISED}} erano beati nel 2004 e sono stati canonizzati in seguito.</p>
+</div>
+<div><h3>Un esempio: [[{{EXQ}}|Damiano de Veuster]]</h3>
+<ul><li>beato, beatificato nel {{EXB1}} (Acta Apostolicae Sedis 88, 1996, p. 233)</li>
+<li>beato secondo il Martirologio del {{EXB2}}</li>
+<li>santo canonizzato nel {{EXC}} da {{EXCP}} (Acta Apostolicae Sedis 104, 2012, p. 623): è lo stato attuale, segnato come preferito</li></ul>
+<p>La tappa del 2004 resta: è ciò che il libro dice, e serve a capire il suo testo.</p>
+</div>
+<div><h3>Le fonti degli atti</h3>
+<p>Beatificazioni e canonizzazioni vengono dagli [[Q7789|Acta Apostolicae Sedis]] e, prima del 1909, dagli [[Q7790|Acta Sanctae Sedis]]. Per le canonizzazioni più recenti, il cui volume degli Acta non è ancora uscito, si cita l’omelia del papa o il [[Q7941|Bollettino della Sala Stampa]]: saranno sostituiti dal decreto quando sarà pubblicato.</p>
+<p>Gli stati possibili sono sei: [[Q7533|servo di Dio]], [[Q7534|venerabile]], [[Q7535|beato]], [[Q7536|santo]], e due specie di santo: [[Q7537|canonizzato]] e [[Q7538|pre-congregazione]], cioè venerato da prima del 1588.</p>
+</div>
+<div><h3>Tutti i Romani Pontefici</h3>
+<p>Il repository contiene ora tutti i papi dell’[[Q7540|elenco della Santa Sede]], fino a Leone XIV: {{NPAPI}} persone per 267 pontificati, perché Benedetto IX fu papa tre volte. Di questi, {{NPAPINEW}} sono stati aggiunti perché non erano già tra le persone del Martirologio. Così ogni beatificazione e canonizzazione può dire quale papa l’ha celebrata.</p>
+</div>
+</div></section>
+
+
+<section class="band tint" id="persone"><h2>Le persone del Martirologio: dall’elogio alla persona</h2>
+
+<div class="three">
+<div><h3>Ogni persona porta al suo elogio</h3>
+<p>Un identificativo dell’elogio ([[P71|commemorato nell’elogio]], {{NP71}} valori) e uno della persona ([[P76|ID della persona]], {{NP76}} valori per {{NP76P}} persone) aprono il testo su <a href="https://romanmartyrology.com/">romanmartyrology.com</a>, con il nome della persona evidenziato.</p>
+<p>Un qualificatore dice se il nome si trova nel [[Q7942|testo dell’elogio]] ({{NTEXT}}) o nella [[Q7943|nota]] che elenca i compagni ({{NNOTE}}).</p>
+</div>
+<div><h3>Nome religioso e nome secolare</h3>
+<p>Molti santi e beati sono noti con il nome preso entrando in religione. Il Martirologio stampa l’altro tra parentesi. Per {{NNAMEP}} persone il repository registra entrambi, in latino e in italiano ({{NNAMEV}} valori): per esempio [[{{CER}}|Paola Elisabetta Cerioli]] ha il [[P78|nome religioso]] «Paola Elisabetta» e il [[P79|nome secolare]] «Costanza Cerioli».</p>
+<p>Altri nomi tra parentesi, come la forma nella lingua del paese o un soprannome, sono registrati come [[P80|altro nome]] ({{NP80}} valori per {{NP80P}} persone).</p>
+</div>
+<div><h3>Cariche: i tre martiri di Quần Cống</h3>
+<p>Il Martirologio chiama [[Q1288|Domenico Phạm Trọng (Án) Khảm]], [[Q1287|Giuseppe Phạm Trọng (Cai) Tả]] e [[Q1289|Luca (Cai) Thìn]], martirizzati a Nam Định nel 1859. «Án» e «Cai» sono titoli di cariche dell’amministrazione Nguyễn.</p>
+<p>Secondo le [[Q7947|vite dei martiri]] della Conferenza episcopale del Vietnam, Khảm fu [[Q7945|án sát]] (commissario giudiziario della provincia); Tả e Thìn furono [[Q7946|cai tổng]] (capi di cantone), Tả in passato. La proprietà [[P81|carica]] lo registra con la fonte.</p>
+</div>
+</div></section>
+
+
+<section class="band" id="metodo"><h2>Il metodo: prima la dottrina, poi il dato</h2>
+<div class="two">
+<div><h3>Ogni gruppo è stato approvato prima di entrare</h3><p>Per ciascun gruppo sono stati preparati testi e affermazioni con le loro fonti; don John li ha esaminati e approvati; solo allora il bot [[w:Utente:CRMEDRBot]] li ha scritti e riletti. Bozze e programmi sono stati preparati con l’assistenza di un modello di intelligenza artificiale (Claude). Per le persone del Martirologio è stato approvato il formato comune, non ogni singola scheda; i casi dubbi sono stati esaminati uno per uno.</p></div>
+<div><h3>Ogni affermazione citata dice dove e come</h3><p>Il riferimento indica la fonte e il punto preciso: numero, articolo, versetto o pagina. Un qualificatore distingue ciò che la fonte [[Q35|afferma]] ({{NAFF}} casi) da ciò che ne è [[Q36|derivato]] ({{NDER}} casi). Per esempio, che Maria sia una creatura è affermato; che sia «persona umana» è derivato da Lumen gentium 53 e 56 e dalla Summa.</p></div>
+<div><h3>Le proprietà rispettano il linguaggio della fede</h3><p>Dove il vocabolario comune di Wikidata sarebbe ambiguo, abbiamo definito proprietà proprie. Gesù Cristo «[[P41|è la stessa Persona di]]» Dio Figlio: gli eventi della sua vita sono attribuiti alla Persona. Il Figlio «[[P10|generato da]]» il Padre; lo Spirito Santo «[[P11|procede da]]» il Padre e il Figlio. Le Persone divine non sono persone umane di altro genere: «persona» si dice di esse [[P23|per analogia]].</p></div>
+<div><h3>Regole automatiche impediscono gli errori gravi</h3><p>Prima di ogni scrittura un controllo rifiuta ciò che contraddice il modello. I sacramenti sono sette e le Persone divine tre. Generare e procedere non si dicono mai dell’essenza divina (Lateranense IV). L’ira non si dice di Dio in senso proprio (Summa I, q. 19, a. 11). Il {{DATE}} l’intero repository rispetta tutte le regole. Le regole e il programma che le verifica sono pubblici, nel <a href="https://github.com/CatholicOS/cathopedia-ontology">repository del codice</a>.</p></div>
+<div><h3>Wikidata è un rimando, non un’autorità</h3><p>{{NWD}} elementi portano un identificativo Wikidata per riconoscere la stessa realtà altrove. La dottrina non si prende da lì. Per le persone del Martirologio, però, nomi e traduzioni vengono in gran parte da Wikidata e vanno riletti.</p></div>
+<div><h3>Cose simili restano distinte</h3><p>La [[Q223|giustizia di Dio]], la [[Q135|giustizia]] come virtù cardinale e la [[Q224|giustificazione]] sono tre elementi. Così l’[[Q17|evento]] della Risurrezione e la [[Q552|domenica]] che lo celebra, o il [[Q1094|Messale]] come libro e le sue singole edizioni.</p></div>
+</div></section>
+
+
+<section class="band tint" id="fonti"><h2>Le fonti: libri liturgici, Martirologio, Magistero, san Tommaso</h2>
+
+<p>Numero di affermazioni che citano ciascuna fonte. Una stessa affermazione può citarne più d’una. La prima barra è interrotta: in scala sarebbe circa {{RATIO}} volte più lunga.</p>
+
+<ul class="bars">{{SRC}}</ul>
+<p>Testi in linea: <a href="https://www.vatican.va/archive/catechism_it/index_it.htm">Catechismo</a>, <a href="https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_it.html">Lumen gentium</a>, <a href="https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_it.html">Dei Verbum</a>, <a href="https://www.vatican.va/archive/cod-iuris-canonici/cic_index_it.html">Codice di diritto canonico</a>, <a href="https://www.vatican.va/content/francesco/it/apost_constitutions/documents/papa-francesco_costituzione-ap_20171208_veritatis-gaudium.html">Veritatis gaudium</a>, <a href="https://www.corpusthomisticum.org/sth1001.html">Summa Theologiae</a>, <a href="https://www.vatican.va/archive/aas/index_sp.htm">Acta Apostolicae Sedis</a>, <a href="https://www.vatican.va/content/vatican/it/holy-father.html">I Romani Pontefici</a>.</p>
+</section>
+
+
+<section class="band" id="voci"><h2>Le voci di Cathopedia: {{NLINK}} collegate, dieci scritte per l’occasione</h2>
+<div class="two"><div><h3>Voci nuove</h3><p>Creando gli elementi abbiamo trovato realtà importanti senza una voce propria. Don John ha creato: {{NEW}}.</p><p>Altri redattori le hanno già riviste in parte.</p></div>
+<div><h3>Reindirizzamenti diventati voci</h3><p>{{RED}}. La prima rimandava a «Giustizia (Bibbia)», la seconda a «Dogmi mariani».</p></div>
+<div><h3>Correzioni fatte lungo la strada</h3><ul><li>[[w:San Paolo Miki]]: religioso, non presbitero (non fu mai ordinato).</li><li>[[w:Santa Monica]]: morta nel 387, non nel 397.</li><li>[[w:Martirologio Romano]]: approvato nel 1584, non nel 1586.</li><li>[[w:Concilio di Perpignano]]: non ecumenico.</li><li>[[w:Teodicea]]: disciplina filosofica, parte della teologia naturale.</li><li>[[w:Santa Felicita]]: quella di Cartagine fu martire, non vergine.</li></ul></div>
+<div><h3>Come scegliamo la voce giusta</h3><p>Un elemento si collega solo alla voce che tratta esattamente la stessa realtà. Così la voce [[w:Vescovo]] è legata alla persona del vescovo, non al grado dell’episcopato, che per ora resta senza voce.</p></div></div></section>
+
+
+<section class="band tint" id="coord"><h2>Che cosa si potrebbe fare insieme</h2>
+
+<p>Sono proposte per chi scrive su Cathopedia o ne cura i dati, non decisioni prese. Le prime tre riguardano i contenuti, le altre la parte tecnica.</p>
+
+<ol class="ask">
+<li><h3>Collegare {{NCAND}} voci di santi e beati che esistono già</h3>
+<p>Confrontando i titoli, altrettante persone del Martirologio corrispondono a una sola voce di Cathopedia non ancora collegata. È una coincidenza di nome: gli omonimi vanno verificati prima di collegare.</p>
+<details><summary>Elenco delle corrispondenze da verificare <span>{{NCAND}}</span></summary><ul class="cat">{{CAND}}</ul></details></li>
+
+<li><h3>Decidere quali realtà meritano una voce</h3>
+<p>Dei {{NCON}} elementi su dottrina, liturgia, discipline e fonti, {{NNA}} non hanno una voce. Alcuni sono solo strumenti del modello o decreti usati come fonte; altri, come [[Q14|unione ipostatica]], [[Q53|comunione dei santi]] o [[Q57|vita eterna]], potrebbero averla o corrispondere a una voce con altro titolo.</p>
+<details><summary>Elementi senza voce <span>{{NNA}}</span></summary><ul class="cat">{{NOART}}</ul></details></li>
+
+<li><h3>Scegliere che cosa viene dopo</h3>
+<p>Sono presenti 9 dei 21 concili ecumenici; mancano, tra gli altri, Trento, il Vaticano I e il Vaticano II. Per le persone del Martirologio si possono registrare il giorno e il luogo della morte, gli ordini religiosi, altre cariche. Da discutere anche diocesi e luoghi.</p>
+</li>
+
+<li><h3>Il bot su it.cathopedia</h3>
+<p>Il bot [[w:Utente:CRMEDRBot]] è nel gruppo dei bot su data.cathopedia.org ma non su it.cathopedia.org. Lì un captcha lo ferma quando crea pagine o aggiunge collegamenti esterni. Aggiungerlo al gruppo gli permetterebbe di collegare le voci.</p>
+</li>
+
+<li><h3>Le modifiche ai dati nelle ultime modifiche di Cathopedia</h3>
+<p>I collegamenti funzionano: tutte le {{NLINK}} pagine riconoscono il proprio elemento. Le modifiche fatte nel repository, però, non risultano tra le ultime modifiche di it.cathopedia. Resta da capire se le notifiche arrivano.</p>
+</li>
+
+<li><h3>Regole anche per le modifiche fatte a mano</h3>
+<p>Oggi le regole di coerenza proteggono solo ciò che scrivono i nostri programmi. Una piccola estensione MediaWiki, <a href="https://github.com/CatholicOS/cathopedia-ontology/tree/main/OntologyRules">OntologyRules</a>, le applicherebbe a chiunque salvi. Non è installata e va ancora provata su un wiki.</p>
+</li>
+</ol></section>
+
+
+<section class="band" id="limiti"><h2>Che cosa è ancora incompleto</h2>
+
+<div class="two"><ul><li>Le {{NMART}} persone aggiunte dal Martirologio hanno nome in latino e in italiano, elogio, stato di canonizzazione e l’identificativo Wikidata. Mancano ancora date, luoghi e ordini religiosi. Le traduzioni nelle altre lingue vengono in gran parte da Wikidata e vanno rilette.</li>
+<li>Delle {{NST}} affermazioni totali, {{NEXT}} sono identificativi, che non richiedono una fonte. Altre {{NNOREF}} non indicano ancora una fonte: sono soprattutto di struttura, come «è una persona umana» o «è un giorno liturgico».</li>
+<li>Per le canonizzazioni più recenti la fonte è provvisoria (omelia o Bollettino) finché il decreto non è pubblicato negli Acta Apostolicae Sedis.</li>
+</ul>
+<ul><li>{{NNOCL}} elementi hanno nome e definizione, ma nessuna affermazione.</li>
+<li>Nei {{NPRE}} elementi curati uno per uno, nomi e definizioni esistono in italiano, inglese, latino, spagnolo, francese, tedesco e portoghese. Una revisione da parte di madrelingua sarebbe utile.</li>
+<li>Correzioni e obiezioni sono benvenute, anche sul modello teologico: si possono lasciare nelle pagine di discussione del repository o come segnalazione nel <a href="https://github.com/CatholicOS/cathopedia-ontology/issues">repository del codice</a>.</li>
+</ul></div></section>
+
+
+<section class="band tint" id="catalogo"><h2>Catalogo</h2>
+
+<p>Ogni nome porta all’elemento nel repository. Sono elencati uno per uno i {{NPRE}} elementi curati, i papi, i gruppi di santi e le persone del Martirologio già collegate a una voce: {{NLISTED}} in tutto.</p>
+
+<label for="cerca">Cerca nel catalogo</label><input id="cerca" type="search" placeholder="Per esempio: grazia, Q924, Quaresima" autocomplete="off"><p id="esito" class="n" role="status"></p>
+
+<div id="lista">{{CAT}}</div></section>
+
+<section class="band"><h2>Le {{NPROPS}} proprietà</h2>
+<p>Sono i verbi del repository: dicono in che modo due realtà sono legate.</p>
+<div>{{PROPS}}</div></section>
+
+{{SCRIPT}}
+</body></html>

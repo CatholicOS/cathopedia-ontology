@@ -1,0 +1,4395 @@
+{
+ "$comment": "Groups of saints (proposed 2026-12-21): crmedr eulogy_items of kind group, missing on Cathopedia; P1 Q7596, P3 the Wikidata group; P71 follows by enter_p71.py.",
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "class": {
+  "id": "Q7596",
+  "p3": "Q125143602",
+  "labels": {
+   "it": "gruppo di santi",
+   "en": "group of saints",
+   "la": "coetus sanctorum",
+   "es": "grupo de santos",
+   "fr": "groupe de saints",
+   "de": "Heiligengruppe",
+   "pt": "grupo de santos"
+  },
+  "descriptions": {
+   "it": "santi o beati commemorati e celebrati insieme, come i martiri di una stessa persecuzione",
+   "en": "saints or blesseds commemorated and celebrated together, such as the martyrs of one persecution",
+   "la": "sancti vel beati qui una commemorantur et celebrantur, ut martyres eiusdem persecutionis",
+   "es": "santos o beatos conmemorados y celebrados juntos, como los mártires de una misma persecución",
+   "fr": "saints ou bienheureux commémorés et célébrés ensemble, comme les martyrs d’une même persécution",
+   "de": "Heilige oder Selige, die gemeinsam kommemoriert und gefeiert werden, etwa die Märtyrer einer Verfolgung",
+   "pt": "santos ou beatos comemorados e celebrados juntos, como os mártires de uma mesma perseguição"
+  }
+ },
+ "items": [
+  {
+   "id": "Q7597",
+   "p3": "Q6965657",
+   "eulogies": [
+    "mr:0102-argeus-et-socii"
+   ],
+   "labels": {
+    "en": "Narcissus, Argeus, and Marcellinus",
+    "es": "Argeo, Narciso y Marcelino",
+    "pt": "Narciso, Ageu e Marcelino",
+    "it": "Argeo e compagni",
+    "la": "Argeus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 2 gennaio",
+    "en": "Roman Martyrology, 2 January",
+    "la": "Martyrologium Romanum, die 2 ianuarii",
+    "es": "Martirologio romano, 2 de enero",
+    "fr": "Martyrologe romain, 2 janvier",
+    "de": "Römisches Martyrologium, 2. Januar",
+    "pt": "Martirológio Romano, 2 de janeiro"
+   }
+  },
+  {
+   "id": "Q7598",
+   "p3": "Q97253965",
+   "eulogies": [
+    "mr:0104-hermes-et-caius"
+   ],
+   "labels": {
+    "it": "Ermete e Caio",
+    "en": "Hermes and Gaius",
+    "es": "Hermes y Cayo",
+    "fr": "Hermès et Caius",
+    "de": "Hermes und Gaius",
+    "la": "Hermes et Caius"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 4 gennaio",
+    "en": "Roman Martyrology, 4 January",
+    "la": "Martyrologium Romanum, die 4 ianuarii",
+    "es": "Martirologio romano, 4 de enero",
+    "fr": "Martyrologe romain, 4 janvier",
+    "de": "Römisches Martyrologium, 4. Januar",
+    "pt": "Martirológio Romano, 4 de janeiro"
+   }
+  },
+  {
+   "id": "Q7599",
+   "p3": "Q520982",
+   "eulogies": [
+    "mr:0106-iulianus-et-basilissa"
+   ],
+   "labels": {
+    "it": "Giuliano e Basilissa",
+    "en": "Julian and Basilissa",
+    "es": "Julián y Basilisa",
+    "fr": "Julien et Basilisse",
+    "de": "Julian und Basilissa",
+    "pt": "Julião e Basilissa",
+    "la": "Iulianus et Basilissa"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 6 gennaio",
+    "en": "Roman Martyrology, 6 January",
+    "la": "Martyrologium Romanum, die 6 ianuarii",
+    "es": "Martirologio romano, 6 de enero",
+    "fr": "Martyrologe romain, 6 janvier",
+    "de": "Römisches Martyrologium, 6. Januar",
+    "pt": "Martirológio Romano, 6 de janeiro"
+   }
+  },
+  {
+   "id": "Q7600",
+   "p3": "Q79503390",
+   "eulogies": [
+    "mr:0108-lucianus-et-socii"
+   ],
+   "labels": {
+    "it": "Luciano, Massimiano e Giuliano di Beauvais",
+    "en": "Lucianus, Maximianus and Julianus",
+    "la": "Lucianus episcopus et socii",
+    "es": "Luciano, Maximiano y Juliano",
+    "fr": "Lucien, Maximien et Julien",
+    "de": "Lucianus, Maximianus und Iulianus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 8 gennaio",
+    "en": "Roman Martyrology, 8 January",
+    "la": "Martyrologium Romanum, die 8 ianuarii",
+    "es": "Martirologio romano, 8 de enero",
+    "fr": "Martyrologe romain, 8 janvier",
+    "de": "Römisches Martyrologium, 8. Januar",
+    "pt": "Martirológio Romano, 8 de janeiro"
+   }
+  },
+  {
+   "id": "Q7601",
+   "p3": "Q28003161",
+   "eulogies": [
+    "mr:0108-theophilus-et-helladius"
+   ],
+   "labels": {
+    "it": "Elladio e Teofilo",
+    "en": "Helladius and Theophilus",
+    "es": "Heladio y Teófilo",
+    "la": "Theophilus et Helladius"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 8 gennaio",
+    "en": "Roman Martyrology, 8 January",
+    "la": "Martyrologium Romanum, die 8 ianuarii",
+    "es": "Martirologio romano, 8 de enero",
+    "fr": "Martyrologe romain, 8 janvier",
+    "de": "Römisches Martyrologium, 8. Januar",
+    "pt": "Martirológio Romano, 8 de janeiro"
+   }
+  },
+  {
+   "id": "Q7602",
+   "p3": "Q31094180",
+   "eulogies": [
+    "mr:0112-tigrius-et-eutropius"
+   ],
+   "labels": {
+    "it": "Tigrio e Eutropio",
+    "en": "Tigrius and Eutropius",
+    "es": "Tigrio y Eutropio",
+    "fr": "Tigre et Eutrope",
+    "de": "Tigrius und Eutropius",
+    "la": "Tigrius et Eutropius"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 12 gennaio",
+    "en": "Roman Martyrology, 12 January",
+    "la": "Martyrologium Romanum, die 12 ianuarii",
+    "es": "Martirologio romano, 12 de enero",
+    "fr": "Martyrologe romain, 12 janvier",
+    "de": "Römisches Martyrologium, 12. Januar",
+    "pt": "Martirológio Romano, 12 de janeiro"
+   }
+  },
+  {
+   "id": "Q7603",
+   "p3": "Q11924990",
+   "eulogies": [
+    "mr:0113-gumesindus-et-servusdei"
+   ],
+   "labels": {
+    "en": "Gumesind i Servodeu de Còrdova",
+    "la": "Gumesindus et Servus Dei",
+    "de": "Gumesindus und Servus Dei",
+    "it": "Gumesindo e Servidio"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 13 gennaio",
+    "en": "Roman Martyrology, 13 January",
+    "la": "Martyrologium Romanum, die 13 ianuarii",
+    "es": "Martirologio romano, 13 de enero",
+    "fr": "Martyrologe romain, 13 janvier",
+    "de": "Römisches Martyrologium, 13. Januar",
+    "pt": "Martirológio Romano, 13 de janeiro"
+   }
+  },
+  {
+   "id": "Q7604",
+   "p3": "Q2061048",
+   "eulogies": [
+    "mr:0114-monachi-raithi"
+   ],
+   "labels": {
+    "en": "Holy fathers slain at Sinai and Raithu",
+    "es": "Holy fathers slain at Sinai and Raithu",
+    "it": "monaci di Raithu",
+    "la": "Monachi Raithi"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 14 gennaio",
+    "en": "Roman Martyrology, 14 January",
+    "la": "Martyrologium Romanum, die 14 ianuarii",
+    "es": "Martirologio romano, 14 de enero",
+    "fr": "Martyrologe romain, 14 janvier",
+    "de": "Römisches Martyrologium, 14. Januar",
+    "pt": "Martirológio Romano, 14 de janeiro"
+   }
+  },
+  {
+   "id": "Q7605",
+   "p3": "Q12816974",
+   "eulogies": [
+    "mr:0116-berardus-et-socii"
+   ],
+   "labels": {
+    "it": "Berardo, Ottone, Pietro, Accursio e Adiuto",
+    "en": "Franciscan protomartyrs",
+    "la": "Protomartyres Minores",
+    "es": "Mártires de Marrakech",
+    "fr": "Franciscains martyrs du Maroc",
+    "pt": "Mártires de Marrocos"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 16 gennaio",
+    "en": "Roman Martyrology, 16 January",
+    "la": "Martyrologium Romanum, die 16 ianuarii",
+    "es": "Martirologio romano, 16 de enero",
+    "fr": "Martyrologe romain, 16 janvier",
+    "de": "Römisches Martyrologium, 16. Januar",
+    "pt": "Martirológio Romano, 16 de janeiro"
+   }
+  },
+  {
+   "id": "Q7606",
+   "p3": "Q1505432",
+   "eulogies": [
+    "mr:0117-speusippus-et-socii"
+   ],
+   "labels": {
+    "it": "Speusippo, Elasippo, Melasippo e Leonilla",
+    "en": "Speusippus, Eleusippus and Melapsippus",
+    "es": "Espeusipo, Elausipo y Melasipo",
+    "de": "Speusippus, Eleusippus und Meleusippus",
+    "la": "Speusippus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 17 gennaio",
+    "en": "Roman Martyrology, 17 January",
+    "la": "Martyrologium Romanum, die 17 ianuarii",
+    "es": "Martirologio romano, 17 de enero",
+    "fr": "Martyrologe romain, 17 janvier",
+    "de": "Römisches Martyrologium, 17. Januar",
+    "pt": "Martirológio Romano, 17 de janeiro"
+   }
+  },
+  {
+   "id": "Q7607",
+   "p3": "Q2796017",
+   "eulogies": [
+    "mr:0119-liberata-et-faustina"
+   ],
+   "labels": {
+    "it": "sante Faustina e Liberata",
+    "en": "Faustina and Saint Liberata of Como",
+    "es": "Faustina y Liberata de Como",
+    "fr": "Faustine et Liberata de Côme",
+    "la": "Liberata et Faustina"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 19 gennaio",
+    "en": "Roman Martyrology, 19 January",
+    "la": "Martyrologium Romanum, die 19 ianuarii",
+    "es": "Martirologio romano, 19 de enero",
+    "fr": "Martyrologe romain, 19 janvier",
+    "de": "Römisches Martyrologium, 19. Januar",
+    "pt": "Martirológio Romano, 19 de janeiro"
+   }
+  },
+  {
+   "id": "Q7608",
+   "p3": "Q1595063",
+   "eulogies": [
+    "mr:0119-marius-et-socii"
+   ],
+   "labels": {
+    "it": "Mario, Marta, Audiface e Abaco",
+    "en": "Marius, Martha, Abachum and Audifax",
+    "es": "Mario, Marta, Audifax y Ábaco",
+    "fr": "Maris, Marthe, Audifax et Abacum",
+    "de": "Drei Ärzte",
+    "la": "Marius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 19 gennaio",
+    "en": "Roman Martyrology, 19 January",
+    "la": "Martyrologium Romanum, die 19 ianuarii",
+    "es": "Martirologio romano, 19 de enero",
+    "fr": "Martyrologe romain, 19 janvier",
+    "de": "Römisches Martyrologium, 19. Januar",
+    "pt": "Martirológio Romano, 19 de janeiro"
+   }
+  },
+  {
+   "id": "Q7609",
+   "p3": "Q101193675",
+   "eulogies": [
+    "mr:0121-fructuosus-et-socii"
+   ],
+   "labels": {
+    "it": "Fruttuoso, Augurio ed Eulogio di Tarragona",
+    "en": "Fructuosus, Augurus and Eulogus of Tarragona",
+    "es": "Fructuoso, Augurio y Eulogio de Tarragona",
+    "fr": "Fructueux, Augure et Euloge de Tarragone",
+    "la": "Fructuosus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 21 gennaio",
+    "en": "Roman Martyrology, 21 January",
+    "la": "Martyrologium Romanum, die 21 ianuarii",
+    "es": "Martirologio romano, 21 de enero",
+    "fr": "Martyrologe romain, 21 janvier",
+    "de": "Römisches Martyrologium, 21. Januar",
+    "pt": "Martirológio Romano, 21 de janeiro"
+   }
+  },
+  {
+   "id": "Q7610",
+   "p3": "Q2807895",
+   "eulogies": [
+    "mr:0121-ioannes-baptista-turpin-du-cormier-et-socii"
+   ],
+   "labels": {
+    "it": "Martiri di Laval",
+    "en": "Fourteen Martyrs of Laval",
+    "es": "14 Mártires de Laval",
+    "fr": "14 martyrs de Laval",
+    "de": "14 Märtyrer von Laval",
+    "la": "Ioannes Baptista Turpin Du Cormier et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 21 gennaio",
+    "en": "Roman Martyrology, 21 January",
+    "la": "Martyrologium Romanum, die 21 ianuarii",
+    "es": "Martirologio romano, 21 de enero",
+    "fr": "Martyrologe romain, 21 janvier",
+    "de": "Römisches Martyrologium, 21. Januar",
+    "pt": "Martirológio Romano, 21 de janeiro"
+   }
+  },
+  {
+   "id": "Q7611",
+   "p3": "Q12151181",
+   "eulogies": [
+    "mr:0123-clemens-et-agathangelus"
+   ],
+   "labels": {
+    "it": "Clemente ed Agatangelo",
+    "en": "Clement and Agathangelus",
+    "es": "Clemente y Agatángelo",
+    "fr": "Clément et Agathange",
+    "de": "Clemens und Agathangelus",
+    "la": "Clemens et Agathangelus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 23 gennaio",
+    "en": "Roman Martyrology, 23 January",
+    "la": "Martyrologium Romanum, die 23 ianuarii",
+    "es": "Martirologio romano, 23 de enero",
+    "fr": "Martyrologe romain, 23 janvier",
+    "de": "Römisches Martyrologium, 23. Januar",
+    "pt": "Martirológio Romano, 23 de janeiro"
+   }
+  },
+  {
+   "id": "Q7612",
+   "p3": "Q85974778",
+   "eulogies": [
+    "mr:0123-severianus-et-aquila"
+   ],
+   "labels": {
+    "it": "Severiano e Aquila",
+    "en": "Severianus and Aquila",
+    "la": "Severianus et Aquila",
+    "fr": "Sévérien et Aquila",
+    "de": "Severianus und Aquila"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 23 gennaio",
+    "en": "Roman Martyrology, 23 January",
+    "la": "Martyrologium Romanum, die 23 ianuarii",
+    "es": "Martirologio romano, 23 de enero",
+    "fr": "Martyrologe romain, 23 janvier",
+    "de": "Römisches Martyrologium, 23. Januar",
+    "pt": "Martirológio Romano, 23 de janeiro"
+   }
+  },
+  {
+   "id": "Q7613",
+   "p3": "Q115872",
+   "eulogies": [
+    "mr:0124-vincentius-lewoniuk-et-socii"
+   ],
+   "labels": {
+    "en": "Pratulin Martyrs",
+    "es": "Mártires de Pratulin",
+    "fr": "Martyrs de Pratulin",
+    "de": "Märtyrer von Pratulin",
+    "it": "Vincenzo Lewoniuk e compagni",
+    "la": "Vincentius Lewoniuk et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 24 gennaio",
+    "en": "Roman Martyrology, 24 January",
+    "la": "Martyrologium Romanum, die 24 ianuarii",
+    "es": "Martirologio romano, 24 de enero",
+    "fr": "Martyrologe romain, 24 janvier",
+    "de": "Römisches Martyrologium, 24. Januar",
+    "pt": "Martirológio Romano, 24 de janeiro"
+   }
+  },
+  {
+   "id": "Q7614",
+   "p3": "Q6318993",
+   "eulogies": [
+    "mr:0129-iuventinus-et-maximinus"
+   ],
+   "labels": {
+    "it": "Giuventino e Massimino",
+    "en": "Juventinus and Maximinus",
+    "la": "Iuventinus et Maximinus",
+    "es": "Juventino y Máximo",
+    "fr": "Juventinus et Maximinus",
+    "de": "Juventinus und Maximinus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 29 gennaio",
+    "en": "Roman Martyrology, 29 January",
+    "la": "Martyrologium Romanum, die 29 ianuarii",
+    "es": "Martirologio romano, 29 de enero",
+    "fr": "Martyrologe romain, 29 janvier",
+    "de": "Römisches Martyrologium, 29. Januar",
+    "pt": "Martirológio Romano, 29 de janeiro"
+   }
+  },
+  {
+   "id": "Q7615",
+   "p3": "Q17638307",
+   "eulogies": [
+    "mr:0129-papias-et-maurus"
+   ],
+   "labels": {
+    "it": "Papia e Mauro",
+    "en": "Papias and Maurus of Rome",
+    "la": "Papias et Maurus",
+    "fr": "Papias et Maurus",
+    "de": "Papias und Maurus von Rom"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 29 gennaio",
+    "en": "Roman Martyrology, 29 January",
+    "la": "Martyrologium Romanum, die 29 ianuarii",
+    "es": "Martirologio romano, 29 de enero",
+    "fr": "Martyrologe romain, 29 janvier",
+    "de": "Römisches Martyrologium, 29. Januar",
+    "pt": "Martirológio Romano, 29 de janeiro"
+   }
+  },
+  {
+   "id": "Q7616",
+   "p3": "Q1422681",
+   "eulogies": [
+    "mr:0129-sarbelius-et-bebaia"
+   ],
+   "labels": {
+    "en": "Sarbel and Barbe",
+    "es": "Sarbelio y Barbe",
+    "fr": "Sarbel et Barbée",
+    "de": "Sarbelius und Barbea",
+    "it": "Charbel e Bebaia",
+    "la": "Sarbelius et Bebaia"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 29 gennaio",
+    "en": "Roman Martyrology, 29 January",
+    "la": "Martyrologium Romanum, die 29 ianuarii",
+    "es": "Martirologio romano, 29 de enero",
+    "fr": "Martyrologe romain, 29 janvier",
+    "de": "Römisches Martyrologium, 29. Januar",
+    "pt": "Martirológio Romano, 29 de janeiro"
+   }
+  },
+  {
+   "id": "Q7617",
+   "p3": "Q378732",
+   "eulogies": [
+    "mr:0131-cyrus-et-ioannes"
+   ],
+   "labels": {
+    "it": "Ciro e Giovanni",
+    "en": "Cyrus and John",
+    "es": "Ciro y Juan",
+    "fr": "Cyr et Saint Jean d'Alexandrie",
+    "de": "Cyrus und Johannes",
+    "pt": "Ciro e João",
+    "la": "Cyrus et Ioannes"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 31 gennaio",
+    "en": "Roman Martyrology, 31 January",
+    "la": "Martyrologium Romanum, die 31 ianuarii",
+    "es": "Martirologio romano, 31 de enero",
+    "fr": "Martyrologe romain, 31 janvier",
+    "de": "Römisches Martyrologium, 31. Januar",
+    "pt": "Martirológio Romano, 31 de janeiro"
+   }
+  },
+  {
+   "id": "Q7618",
+   "p3": "Q133445535",
+   "eulogies": [
+    "mr:0131-victorinus-et-socii"
+   ],
+   "labels": {
+    "it": "Vittorino, Vittore, Niceforo, Claudio, Diodoro, Serapione e Papia",
+    "la": "Victorinus et socii",
+    "en": "Victorinus and companions"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 31 gennaio",
+    "en": "Roman Martyrology, 31 January",
+    "la": "Martyrologium Romanum, die 31 ianuarii",
+    "es": "Martirologio romano, 31 de enero",
+    "fr": "Martyrologe romain, 31 janvier",
+    "de": "Römisches Martyrologium, 31. Januar",
+    "pt": "Martirológio Romano, 31 de janeiro"
+   }
+  },
+  {
+   "id": "Q7619",
+   "p3": "Q64840854",
+   "eulogies": [
+    "mr:0203-teridius-et-remedius"
+   ],
+   "labels": {
+    "it": "Teridio e Remedio",
+    "en": "Teridius and Remedius",
+    "es": "Teridio y Remedio",
+    "de": "Teridius und Remedius",
+    "la": "Teridius et Remedius"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 3 febbraio",
+    "en": "Roman Martyrology, 3 February",
+    "la": "Martyrologium Romanum, die 3 februarii",
+    "es": "Martirologio romano, 3 de febrero",
+    "fr": "Martyrologe romain, 3 février",
+    "de": "Römisches Martyrologium, 3. Februar",
+    "pt": "Martirológio Romano, 3 de fevereiro"
+   }
+  },
+  {
+   "id": "Q7620",
+   "p3": "Q108253242",
+   "eulogies": [
+    "mr:0204-phileas-et-philoromus"
+   ],
+   "labels": {
+    "it": "Filea e Filoromo",
+    "en": "Phileas and Philoromus",
+    "la": "Phileas et Philoromus",
+    "es": "Phileas and Philoromus",
+    "fr": "Philéas et Philorome",
+    "de": "Phileas und Philoromus",
+    "pt": "Phileas and Philoromus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 4 febbraio",
+    "en": "Roman Martyrology, 4 February",
+    "la": "Martyrologium Romanum, die 4 februarii",
+    "es": "Martirologio romano, 4 de febrero",
+    "fr": "Martyrologe romain, 4 février",
+    "de": "Römisches Martyrologium, 4. Februar",
+    "pt": "Martirológio Romano, 4 de fevereiro"
+   }
+  },
+  {
+   "id": "Q7621",
+   "p3": "Q136620408",
+   "eulogies": [
+    "mr:0206-dorothea-et-theophilus"
+   ],
+   "labels": {
+    "it": "Dorotea e Teofilo",
+    "en": "Dorothea and Theophilus",
+    "la": "Dorothea et Theophilus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 6 febbraio",
+    "en": "Roman Martyrology, 6 February",
+    "la": "Martyrologium Romanum, die 6 februarii",
+    "es": "Martirologio romano, 6 de febrero",
+    "fr": "Martyrologe romain, 6 février",
+    "de": "Römisches Martyrologium, 6. Februar",
+    "pt": "Martirológio Romano, 6 de fevereiro"
+   }
+  },
+  {
+   "id": "Q7622",
+   "p3": "Q3850286",
+   "eulogies": [
+    "mr:0207-iacobus-sales-et-gulielmus-saultemouche"
+   ],
+   "labels": {
+    "it": "Martiri di Aubenas",
+    "es": "Mártires de Aubenas",
+    "la": "Iacobus Sales et Gulielmus Saultemouche",
+    "en": "James Sales and William Saultemouche"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 7 febbraio",
+    "en": "Roman Martyrology, 7 February",
+    "la": "Martyrologium Romanum, die 7 februarii",
+    "es": "Martirologio romano, 7 de febrero",
+    "fr": "Martyrologe romain, 7 février",
+    "de": "Römisches Martyrologium, 7. Februar",
+    "pt": "Martirológio Romano, 7 de fevereiro"
+   }
+  },
+  {
+   "id": "Q7623",
+   "p3": "Q16591776",
+   "eulogies": [
+    "mr:0209-primus-et-donatus"
+   ],
+   "labels": {
+    "en": "Primus and Donatus",
+    "es": "Primo y Donato de Lemellefa",
+    "fr": "Prime et Donat",
+    "de": "Primus und Donatus",
+    "it": "Primo e Donato",
+    "la": "Primus et Donatus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 9 febbraio",
+    "en": "Roman Martyrology, 9 February",
+    "la": "Martyrologium Romanum, die 9 februarii",
+    "es": "Martirologio romano, 9 de febrero",
+    "fr": "Martyrologe romain, 9 février",
+    "de": "Römisches Martyrologium, 9. Februar",
+    "pt": "Martirológio Romano, 9 de fevereiro"
+   }
+  },
+  {
+   "id": "Q7624",
+   "p3": "Q2308132",
+   "eulogies": [
+    "mr:0212-martyres-abitinenses"
+   ],
+   "labels": {
+    "it": "Martiri di Abitina",
+    "en": "Martyrs of Abitina",
+    "es": "mártires de Abitinia",
+    "fr": "Martyrs d'Abitène",
+    "de": "Märtyrer der heiligen Bücher",
+    "pt": "Mártires de Abitinae",
+    "la": "Martyres Abitinenses"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 12 febbraio",
+    "en": "Roman Martyrology, 12 February",
+    "la": "Martyrologium Romanum, die 12 februarii",
+    "es": "Martirologio romano, 12 de febrero",
+    "fr": "Martyrologe romain, 12 février",
+    "de": "Römisches Martyrologium, 12. Februar",
+    "pt": "Martirológio Romano, 12 de fevereiro"
+   }
+  },
+  {
+   "id": "Q7625",
+   "p3": "Q133445533",
+   "eulogies": [
+    "mr:0214-bassianus-et-socii"
+   ],
+   "labels": {
+    "it": "Bassiano, Toniono, Proto, Lucio, Cirione, Agatone, Mosè, Dionigi e Ammonio",
+    "la": "Bassianus et socii",
+    "en": "Bassianus and companions"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 14 febbraio",
+    "en": "Roman Martyrology, 14 February",
+    "la": "Martyrologium Romanum, die 14 februarii",
+    "es": "Martirologio romano, 14 de febrero",
+    "fr": "Martyrologe romain, 14 février",
+    "de": "Römisches Martyrologium, 14. Februar",
+    "pt": "Martirológio Romano, 14 de fevereiro"
+   }
+  },
+  {
+   "id": "Q7626",
+   "p3": "Q1388274",
+   "eulogies": [
+    "mr:0215-faustinus-et-iovita"
+   ],
+   "labels": {
+    "it": "Faustino e Giovita",
+    "en": "Faustinus and Jovita",
+    "la": "Faustinus et Iovita",
+    "es": "Faustino y Jovita",
+    "fr": "Faustin et Jovite",
+    "de": "Faustinus und Jovita",
+    "pt": "Faustino e Jovita"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 15 febbraio",
+    "en": "Roman Martyrology, 15 February",
+    "la": "Martyrologium Romanum, die 15 februarii",
+    "es": "Martirologio romano, 15 de febrero",
+    "fr": "Martyrologe romain, 15 février",
+    "de": "Römisches Martyrologium, 15. Februar",
+    "pt": "Martirológio Romano, 15 de fevereiro"
+   }
+  },
+  {
+   "id": "Q7627",
+   "p3": "Q85975403",
+   "eulogies": [
+    "mr:0227-iulianus-et-eunus"
+   ],
+   "labels": {
+    "it": "Giuliano ed Euno",
+    "en": "Julian and Eunus",
+    "la": "Iulianus et Eunus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 27 febbraio",
+    "en": "Roman Martyrology, 27 February",
+    "la": "Martyrologium Romanum, die 27 februarii",
+    "es": "Martirologio romano, 27 de febrero",
+    "fr": "Martyrologe romain, 27 février",
+    "de": "Römisches Martyrologium, 27. Februar",
+    "pt": "Martirológio Romano, 27 de fevereiro"
+   }
+  },
+  {
+   "id": "Q7628",
+   "p3": "Q11767292",
+   "eulogies": [
+    "mr:0228-marana-et-cyra"
+   ],
+   "labels": {
+    "en": "Marana and Cyra",
+    "fr": "Marane et Cyre",
+    "it": "Marana e Cira",
+    "la": "Marana et Cyra"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 28 febbraio",
+    "en": "Roman Martyrology, 28 February",
+    "la": "Martyrologium Romanum, die 28 februarii",
+    "es": "Martirologio romano, 28 de febrero",
+    "fr": "Martyrologe romain, 28 février",
+    "de": "Römisches Martyrologium, 28. Februar",
+    "pt": "Martirológio Romano, 28 de fevereiro"
+   }
+  },
+  {
+   "id": "Q7629",
+   "p3": "Q2972035",
+   "eulogies": [
+    "mr:0303-emetherius-et-cheledonius"
+   ],
+   "labels": {
+    "it": "Emeterio e Celedonio",
+    "en": "Emeterius and Celedonius",
+    "fr": "Émétère et Chélidoine",
+    "de": "Emetherius und Chelidonius",
+    "la": "Emetherius et Cheledonius"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 3 marzo",
+    "en": "Roman Martyrology, 3 March",
+    "la": "Martyrologium Romanum, die 3 martii",
+    "es": "Martirologio romano, 3 de marzo",
+    "fr": "Martyrologe romain, 3 mars",
+    "de": "Römisches Martyrologium, 3. März",
+    "pt": "Martirológio Romano, 3 de março"
+   }
+  },
+  {
+   "id": "Q7630",
+   "p3": "Q56293083",
+   "eulogies": [
+    "mr:0303-marinus-et-asterius"
+   ],
+   "labels": {
+    "it": "Marino e Asterio",
+    "en": "Marinus and Asterius",
+    "la": "Marinus et Asterius",
+    "fr": "Marin et Astère",
+    "de": "Marinus und Asterius"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 3 marzo",
+    "en": "Roman Martyrology, 3 March",
+    "la": "Martyrologium Romanum, die 3 martii",
+    "es": "Martirologio romano, 3 de marzo",
+    "fr": "Martyrologe romain, 3 mars",
+    "de": "Römisches Martyrologium, 3. März",
+    "pt": "Martirológio Romano, 3 de março"
+   }
+  },
+  {
+   "id": "Q7631",
+   "p3": "Q3565151",
+   "eulogies": [
+    "mr:0306-quadraginta-duo-martyres-syriae"
+   ],
+   "labels": {
+    "it": "Quarantadue Martiri di Amorio",
+    "en": "42 Martyrs of Amorium",
+    "es": "42 Mártires de Amorio",
+    "de": "42 Märtyrer von Amorium",
+    "pt": "42 mártires de Amório",
+    "la": "Quadraginta Duo Martyres Syriae"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 6 marzo",
+    "en": "Roman Martyrology, 6 March",
+    "la": "Martyrologium Romanum, die 6 martii",
+    "es": "Martirologio romano, 6 de marzo",
+    "fr": "Martyrologe romain, 6 mars",
+    "de": "Römisches Martyrologium, 6. März",
+    "pt": "Martirológio Romano, 6 de março"
+   }
+  },
+  {
+   "id": "Q7632",
+   "p3": "Q20936683",
+   "eulogies": [
+    "mr:0307-basilius-et-socii"
+   ],
+   "labels": {
+    "en": "Martyrs of the Crimea",
+    "es": "mártires de Crimea",
+    "it": "Basilio e compagni",
+    "la": "Basilius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 7 marzo",
+    "en": "Roman Martyrology, 7 March",
+    "la": "Martyrologium Romanum, die 7 martii",
+    "es": "Martirologio romano, 7 de marzo",
+    "fr": "Martyrologe romain, 7 mars",
+    "de": "Römisches Martyrologium, 7. März",
+    "pt": "Martirológio Romano, 7 de março"
+   }
+  },
+  {
+   "id": "Q7633",
+   "p3": "Q110728452",
+   "eulogies": [
+    "mr:0307-eubulius-caesareae"
+   ],
+   "labels": {
+    "it": "Adriana e Eubulio",
+    "en": "Adrian and Eubulus",
+    "fr": "Adrien et Eubule",
+    "pt": "Adriano e Éubulo",
+    "la": "Eubulius Caesareae"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 7 marzo",
+    "en": "Roman Martyrology, 7 March",
+    "la": "Martyrologium Romanum, die 7 martii",
+    "es": "Martirologio romano, 7 de marzo",
+    "fr": "Martyrologe romain, 7 mars",
+    "de": "Römisches Martyrologium, 7. März",
+    "pt": "Martirológio Romano, 7 de março"
+   }
+  },
+  {
+   "id": "Q7634",
+   "p3": "Q771956",
+   "eulogies": [
+    "mr:0307-perpetua-et-felicitas"
+   ],
+   "labels": {
+    "it": "Perpetua e Felicita",
+    "en": "Perpetua and Felicity",
+    "la": "Perpetua et Felicitas",
+    "es": "Perpetua y Felicidad",
+    "fr": "Perpétue et Félicité",
+    "de": "Perpetua und Felicitas",
+    "pt": "Perpétua e Felicidade"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 7 marzo",
+    "en": "Roman Martyrology, 7 March",
+    "la": "Martyrologium Romanum, die 7 martii",
+    "es": "Martirologio romano, 7 de marzo",
+    "fr": "Martyrologe romain, 7 mars",
+    "de": "Römisches Martyrologium, 7. März",
+    "pt": "Martirológio Romano, 7 de março"
+   }
+  },
+  {
+   "id": "Q7635",
+   "p3": "Q931446",
+   "eulogies": [
+    "mr:0309-quadraginta-milites-sebastes"
+   ],
+   "labels": {
+    "it": "Quaranta martiri di Sebaste",
+    "en": "Forty Martyrs of Sebaste",
+    "la": "Quadraginta Sancti",
+    "es": "Cuarenta mártires de Sebaste",
+    "fr": "Quarante martyrs de Sébaste",
+    "de": "Vierzig Märtyrer von Sebaste",
+    "pt": "Quarenta Mártires de Sebaste"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 9 marzo",
+    "en": "Roman Martyrology, 9 March",
+    "la": "Martyrologium Romanum, die 9 martii",
+    "es": "Martirologio romano, 9 de marzo",
+    "fr": "Martyrologe romain, 9 mars",
+    "de": "Römisches Martyrologium, 9. März",
+    "pt": "Martirológio Romano, 9 de março"
+   }
+  },
+  {
+   "id": "Q7636",
+   "p3": "Q15700789",
+   "eulogies": [
+    "mr:0311-trophimus-et-thalus"
+   ],
+   "labels": {
+    "en": "Trophimus and Thalus",
+    "es": "Trófimo y Talo",
+    "fr": "Trophime et Thale",
+    "it": "Trofimo e Talo",
+    "la": "Trophimus et Thalus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 11 marzo",
+    "en": "Roman Martyrology, 11 March",
+    "la": "Martyrologium Romanum, die 11 martii",
+    "es": "Martirologio romano, 11 de marzo",
+    "fr": "Martyrologe romain, 11 mars",
+    "de": "Römisches Martyrologium, 11. März",
+    "pt": "Martirológio Romano, 11 de março"
+   }
+  },
+  {
+   "id": "Q7637",
+   "p3": "Q24952997",
+   "eulogies": [
+    "mr:0312-petrus-nicomediae"
+   ],
+   "labels": {
+    "it": "Pietro, Doroteo e Gorgonio",
+    "en": "Peter, Dorothy and Gorgonius",
+    "fr": "Pierre, Dorothée et Gorgon",
+    "la": "Petrus Nicomediae"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 12 marzo",
+    "en": "Roman Martyrology, 12 March",
+    "la": "Martyrologium Romanum, die 12 martii",
+    "es": "Martirologio romano, 12 de marzo",
+    "fr": "Martyrologe romain, 12 mars",
+    "de": "Römisches Martyrologium, 12. März",
+    "pt": "Martirológio Romano, 12 de março"
+   }
+  },
+  {
+   "id": "Q7638",
+   "p3": "Q106559144",
+   "eulogies": [
+    "mr:0316-hilarius-et-tatianus"
+   ],
+   "labels": {
+    "it": "Ilario e Taziano",
+    "en": "Hilarius and Tatian",
+    "la": "Hilarius et Tatianus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 16 marzo",
+    "en": "Roman Martyrology, 16 March",
+    "la": "Martyrologium Romanum, die 16 martii",
+    "es": "Martirologio romano, 16 de marzo",
+    "fr": "Martyrologe romain, 16 mars",
+    "de": "Römisches Martyrologium, 16. März",
+    "pt": "Martirológio Romano, 16 de março"
+   }
+  },
+  {
+   "id": "Q7639",
+   "p3": "Q23583396",
+   "eulogies": [
+    "mr:0322-callinicus-et-basilissa"
+   ],
+   "labels": {
+    "en": "Callinica and Basilissa",
+    "es": "Callinica and Basilissa",
+    "it": "Callinico e Basilissa",
+    "la": "Callinicus et Basilissa"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 22 marzo",
+    "en": "Roman Martyrology, 22 March",
+    "la": "Martyrologium Romanum, die 22 martii",
+    "es": "Martirologio romano, 22 de marzo",
+    "fr": "Martyrologe romain, 22 mars",
+    "de": "Römisches Martyrologium, 22. März",
+    "pt": "Martirológio Romano, 22 de março"
+   }
+  },
+  {
+   "id": "Q7640",
+   "p3": "Q4111032",
+   "eulogies": [
+    "mr:0323-victorianus-et-socii"
+   ],
+   "labels": {
+    "it": "Vittoriano (proconsole di Cartagine)",
+    "en": "Victorian, Frumentius and Companions",
+    "es": "Victoriano, Frumencio y compañeros",
+    "la": "Victorianus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 23 marzo",
+    "en": "Roman Martyrology, 23 March",
+    "la": "Martyrologium Romanum, die 23 martii",
+    "es": "Martirologio romano, 23 de marzo",
+    "fr": "Martyrologe romain, 23 mars",
+    "de": "Römisches Martyrologium, 23. März",
+    "pt": "Martirológio Romano, 23 de março"
+   }
+  },
+  {
+   "id": "Q7641",
+   "p3": "Q16206058",
+   "eulogies": [
+    "mr:0324-timolaus-et-socii"
+   ],
+   "labels": {
+    "en": "Timolaus and Companions",
+    "es": "Timolao y compañeros mártires",
+    "fr": "Timolaos et ses compagnons",
+    "pt": "Timolau e seus companheiros",
+    "it": "Timolao e compagni",
+    "la": "Timolaus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 24 marzo",
+    "en": "Roman Martyrology, 24 March",
+    "la": "Martyrologium Romanum, die 24 martii",
+    "es": "Martirologio romano, 24 de marzo",
+    "fr": "Martyrologe romain, 24 mars",
+    "de": "Römisches Martyrologium, 24. März",
+    "pt": "Martirológio Romano, 24 de março"
+   }
+  },
+  {
+   "id": "Q7642",
+   "p3": "Q808712",
+   "eulogies": [
+    "mr:0326-barontius-et-desiderius"
+   ],
+   "labels": {
+    "it": "Baronzio e Desiderio",
+    "en": "Barontius and Desiderius",
+    "la": "Barontus et Desiderius",
+    "es": "Baroncio y Desiderio",
+    "fr": "Baronce et Dizier",
+    "de": "Barontus und Desiderius",
+    "pt": "Barôncio e Desidério"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 26 marzo",
+    "en": "Roman Martyrology, 26 March",
+    "la": "Martyrologium Romanum, die 26 martii",
+    "es": "Martirologio romano, 26 de marzo",
+    "fr": "Martyrologe romain, 26 mars",
+    "de": "Römisches Martyrologium, 26. März",
+    "pt": "Martirológio Romano, 26 de março"
+   }
+  },
+  {
+   "id": "Q7643",
+   "p3": "Q136613999",
+   "eulogies": [
+    "mr:0401-venantius-et-socii"
+   ],
+   "labels": {
+    "it": "Venanzio e compagni",
+    "la": "Venantius et socii",
+    "en": "Venantius and companions"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 1 aprile",
+    "en": "Roman Martyrology, 1 April",
+    "la": "Martyrologium Romanum, die 1 aprilis",
+    "es": "Martirologio romano, 1 de abril",
+    "fr": "Martyrologe romain, 1 avril",
+    "de": "Römisches Martyrologium, 1. April",
+    "pt": "Martirológio Romano, 1 de abril"
+   }
+  },
+  {
+   "id": "Q7644",
+   "p3": "Q81097215",
+   "eulogies": [
+    "mr:0404-agathopodus-et-theodulus"
+   ],
+   "labels": {
+    "it": "Agatopodo e Teodulo",
+    "la": "Agathopodus et Theodulus",
+    "en": "Agathopodus and Theodulus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 4 aprile",
+    "en": "Roman Martyrology, 4 April",
+    "la": "Martyrologium Romanum, die 4 aprilis",
+    "es": "Martirologio romano, 4 de abril",
+    "fr": "Martyrologe romain, 4 avril",
+    "de": "Römisches Martyrologium, 4. April",
+    "pt": "Martirológio Romano, 4 de abril"
+   }
+  },
+  {
+   "id": "Q7645",
+   "p3": "Q359116",
+   "eulogies": [
+    "mr:0405-irenes-thessalonicensis"
+   ],
+   "labels": {
+    "en": "Agape, Chionia, and Irene",
+    "es": "Ágape, Quionia e Irene",
+    "de": "Agape, Chione und Irene",
+    "pt": "Ágape, Quiônia e Irene",
+    "it": "Irene di Salonicco",
+    "la": "Irenes Thessalonicensis"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 5 aprile",
+    "en": "Roman Martyrology, 5 April",
+    "la": "Martyrologium Romanum, die 5 aprilis",
+    "es": "Martirologio romano, 5 de abril",
+    "fr": "Martyrologe romain, 5 avril",
+    "de": "Römisches Martyrologium, 5. April",
+    "pt": "Martirológio Romano, 5 de abril"
+   }
+  },
+  {
+   "id": "Q7646",
+   "p3": "Q1734353",
+   "eulogies": [
+    "mr:0413-carpus-et-socii"
+   ],
+   "labels": {
+    "en": "Carpus and Papylus",
+    "de": "Karpus, Papylus und Agathonike",
+    "it": "Carpo e compagni",
+    "la": "Carpus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 13 aprile",
+    "en": "Roman Martyrology, 13 April",
+    "la": "Martyrologium Romanum, die 13 aprilis",
+    "es": "Martirologio romano, 13 de abril",
+    "fr": "Martyrologe romain, 13 avril",
+    "de": "Römisches Martyrologium, 13. April",
+    "pt": "Martirológio Romano, 13 de abril"
+   }
+  },
+  {
+   "id": "Q7647",
+   "p3": "Q5291315",
+   "eulogies": [
+    "mr:0414-bernica-et-prosdoca"
+   ],
+   "labels": {
+    "en": "Domnina, Berenice, and Prosdoce",
+    "la": "Bernice et Prosdoca virgines cum matre Domnina",
+    "es": "Domnina, Berenice, y Prosdoce",
+    "it": "Bernica e Prosdoca"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 14 aprile",
+    "en": "Roman Martyrology, 14 April",
+    "la": "Martyrologium Romanum, die 14 aprilis",
+    "es": "Martirologio romano, 14 de abril",
+    "fr": "Martyrologe romain, 14 avril",
+    "de": "Römisches Martyrologium, 14. April",
+    "pt": "Martirológio Romano, 14 de abril"
+   }
+  },
+  {
+   "id": "Q7648",
+   "p3": "Q3850292",
+   "eulogies": [
+    "mr:0417-plurimi-martyres-persidis"
+   ],
+   "labels": {
+    "it": "Martiri persiani",
+    "en": "Martyrs of Persia under Shapur II",
+    "es": "Mártires persas",
+    "la": "Plurimi Martyres Persidis"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 17 aprile",
+    "en": "Roman Martyrology, 17 April",
+    "la": "Martyrologium Romanum, die 17 aprilis",
+    "es": "Martirologio romano, 17 de abril",
+    "fr": "Martyrologe romain, 17 avril",
+    "de": "Römisches Martyrologium, 17. April",
+    "pt": "Martirológio Romano, 17 de abril"
+   }
+  },
+  {
+   "id": "Q7649",
+   "p3": "Q132560343",
+   "eulogies": [
+    "mr:0420-sulpicius-et-servitianus"
+   ],
+   "labels": {
+    "it": "Sulpicio e Serviziano",
+    "en": "Sulpicius and Servilianus",
+    "la": "Sulpicius et Servitianus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 20 aprile",
+    "en": "Roman Martyrology, 20 April",
+    "la": "Martyrologium Romanum, die 20 aprilis",
+    "es": "Martirologio romano, 20 de abril",
+    "fr": "Martyrologe romain, 20 avril",
+    "de": "Römisches Martyrologium, 20. April",
+    "pt": "Martirológio Romano, 20 de abril"
+   }
+  },
+  {
+   "id": "Q7650",
+   "p3": "Q8561599",
+   "eulogies": [
+    "mr:0426-dominicus-et-gregorius"
+   ],
+   "labels": {
+    "es": "Domingo y Gregorio de Aragón",
+    "it": "Domenico e Gregorio",
+    "la": "Dominicus et Gregorius",
+    "en": "Dominic and Gregory"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 26 aprile",
+    "en": "Roman Martyrology, 26 April",
+    "la": "Martyrologium Romanum, die 26 aprilis",
+    "es": "Martirologio romano, 26 de abril",
+    "fr": "Martyrologe romain, 26 avril",
+    "de": "Römisches Martyrologium, 26. April",
+    "pt": "Martirológio Romano, 26 de abril"
+   }
+  },
+  {
+   "id": "Q7651",
+   "p3": "Q21235349",
+   "eulogies": [
+    "mr:0426-gulielmus-et-peregrinus"
+   ],
+   "labels": {
+    "it": "Guglielmo e Pellegrino",
+    "en": "Guillermo and Pelegrino",
+    "la": "Willelmus et Peregrinus",
+    "es": "Guillermo y Pelegrino"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 26 aprile",
+    "en": "Roman Martyrology, 26 April",
+    "la": "Martyrologium Romanum, die 26 aprilis",
+    "es": "Martirologio romano, 26 de abril",
+    "fr": "Martyrologe romain, 26 avril",
+    "de": "Römisches Martyrologium, 26. April",
+    "pt": "Martirológio Romano, 26 de abril"
+   }
+  },
+  {
+   "id": "Q7652",
+   "p3": "Q938363",
+   "eulogies": [
+    "mr:0501-torquatus-et-socii"
+   ],
+   "labels": {
+    "it": "Sette apostoli della Spagna",
+    "en": "Seven Apostolic Men",
+    "es": "Siete Varones Apostólicos",
+    "fr": "Apôtres de l'Espagne",
+    "pt": "Varões apostólicos",
+    "la": "Torquatus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 1 maggio",
+    "en": "Roman Martyrology, 1 May",
+    "la": "Martyrologium Romanum, die 1 maii",
+    "es": "Martirologio romano, 1 de mayo",
+    "fr": "Martyrologe romain, 1 mai",
+    "de": "Römisches Martyrologium, 1. Mai",
+    "pt": "Martirológio Romano, 1 de maio"
+   }
+  },
+  {
+   "id": "Q7653",
+   "p3": "Q18921069",
+   "eulogies": [
+    "mr:0502-hesperus-et-zoes"
+   ],
+   "labels": {
+    "it": "Espero, Zoe, Ciriaco e Teodulo",
+    "en": "Exuperius and Zoe",
+    "la": "Hesperus et Zoes"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 2 maggio",
+    "en": "Roman Martyrology, 2 May",
+    "la": "Martyrologium Romanum, die 2 maii",
+    "es": "Martirologio romano, 2 de mayo",
+    "fr": "Martyrologe romain, 2 mai",
+    "de": "Römisches Martyrologium, 2. Mai",
+    "pt": "Martirológio Romano, 2 de maio"
+   }
+  },
+  {
+   "id": "Q7654",
+   "p3": "Q15875070",
+   "eulogies": [
+    "mr:0503-eventius-et-socii"
+   ],
+   "labels": {
+    "it": "Evenzio, Alessandro e Teodulo",
+    "en": "Eventius and Theodulus",
+    "es": "Eventio y Theodulo",
+    "de": "Eventius und Theodulus",
+    "la": "Eventius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 3 maggio",
+    "en": "Roman Martyrology, 3 May",
+    "la": "Martyrologium Romanum, die 3 maii",
+    "es": "Martirologio romano, 3 de mayo",
+    "fr": "Martyrologe romain, 3 mai",
+    "de": "Römisches Martyrologium, 3. Mai",
+    "pt": "Martirológio Romano, 3 de maio"
+   }
+  },
+  {
+   "id": "Q7655",
+   "p3": "Q12151185",
+   "eulogies": [
+    "mr:0503-timotheus-et-maura"
+   ],
+   "labels": {
+    "it": "Timoteo e Maura",
+    "en": "Timotheus and Maura",
+    "la": "Timotheus et Maura",
+    "fr": "Timothée et Maura",
+    "de": "Timotheus und Maura"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 3 maggio",
+    "en": "Roman Martyrology, 3 May",
+    "la": "Martyrologium Romanum, die 3 maii",
+    "es": "Martirologio romano, 3 de mayo",
+    "fr": "Martyrologe romain, 3 mai",
+    "de": "Römisches Martyrologium, 3. Mai",
+    "pt": "Martirológio Romano, 3 de maio"
+   }
+  },
+  {
+   "id": "Q7656",
+   "p3": "Q20901818",
+   "eulogies": [
+    "mr:0504-agapius-et-secundinus"
+   ],
+   "labels": {
+    "en": "Martyrs of Cirta",
+    "es": "mártires de Cirtě",
+    "fr": "martyrs de Cirta",
+    "it": "Agapio e Secondino",
+    "la": "Agapius et Secundinus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 4 maggio",
+    "en": "Roman Martyrology, 4 May",
+    "la": "Martyrologium Romanum, die 4 maii",
+    "es": "Martirologio romano, 4 de mayo",
+    "fr": "Martyrologe romain, 4 mai",
+    "de": "Römisches Martyrologium, 4. Mai",
+    "pt": "Martirológio Romano, 4 de maio"
+   }
+  },
+  {
+   "id": "Q7657",
+   "p3": "Q63064377",
+   "eulogies": [
+    "mr:0504-ioannes-houghton-et-socii"
+   ],
+   "labels": {
+    "it": "Giovanni Houghton, Roberto Lawrence, Agostino Webster e Riccardo Reynolds",
+    "en": "John Houghton, Robert Lawrence, Augustine Webster and Richard Reynolds",
+    "es": "John Houghton, Robert Lawrence, Augustine Webster y Richard Reynolds",
+    "la": "Ioannes Houghton et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 4 maggio",
+    "en": "Roman Martyrology, 4 May",
+    "la": "Martyrologium Romanum, die 4 maii",
+    "es": "Martirologio romano, 4 de mayo",
+    "fr": "Martyrologe romain, 4 mai",
+    "de": "Römisches Martyrologium, 4. Mai",
+    "pt": "Martirológio Romano, 4 de maio"
+   }
+  },
+  {
+   "id": "Q7658",
+   "p3": "Q17562131",
+   "eulogies": [
+    "mr:0506-marianus-et-iacobus"
+   ],
+   "labels": {
+    "it": "Mariano e Giacomo",
+    "en": "Marian and James",
+    "fr": "Marien et Jacques",
+    "la": "Marianus et Iacobus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 6 maggio",
+    "en": "Roman Martyrology, 6 May",
+    "la": "Martyrologium Romanum, die 6 maii",
+    "es": "Martirologio romano, 6 de mayo",
+    "fr": "Martyrologe romain, 6 mai",
+    "de": "Römisches Martyrologium, 6. Mai",
+    "pt": "Martirológio Romano, 6 de maio"
+   }
+  },
+  {
+   "id": "Q7659",
+   "p3": "Q16556285",
+   "eulogies": [
+    "mr:0507-flavius-et-socii"
+   ],
+   "labels": {
+    "it": "Flavio e compagni",
+    "en": "Flavius and companions",
+    "es": "Flavio de Nicomedia",
+    "fr": "Flave et ses compagnons",
+    "de": "Flavius von Nikomedien",
+    "la": "Flavius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 7 maggio",
+    "en": "Roman Martyrology, 7 May",
+    "la": "Martyrologium Romanum, die 7 maii",
+    "es": "Martirologio romano, 7 de mayo",
+    "fr": "Martyrologe romain, 7 mai",
+    "de": "Römisches Martyrologium, 7. Mai",
+    "pt": "Martirológio Romano, 7 de maio"
+   }
+  },
+  {
+   "id": "Q7660",
+   "p3": "Q2248717",
+   "eulogies": [
+    "mr:0510-alphius-et-socii"
+   ],
+   "labels": {
+    "it": "Alfio, Filadelfo e Cirino",
+    "en": "Alphius, Philadelphus and Cyrinus",
+    "la": "Alphius, Philadelphus, Cyrinus et socii",
+    "es": "Alfio, Filadelfo y Cirino"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 10 maggio",
+    "en": "Roman Martyrology, 10 May",
+    "la": "Martyrologium Romanum, die 10 maii",
+    "es": "Martirologio romano, 10 de mayo",
+    "fr": "Martyrologe romain, 10 mai",
+    "de": "Römisches Martyrologium, 10. Mai",
+    "pt": "Martirológio Romano, 10 de maio"
+   }
+  },
+  {
+   "id": "Q7661",
+   "p3": "Q3742241",
+   "eulogies": [
+    "mr:0514-felix-et-fortunatus"
+   ],
+   "labels": {
+    "it": "Felice e Fortunato",
+    "en": "Felice e Fortunato",
+    "la": "Felix et Fortunatus",
+    "es": "Fèlix y Fortunato de Aquileia",
+    "fr": "Félix et Fortunat",
+    "de": "Felice e Fortunato"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 14 maggio",
+    "en": "Roman Martyrology, 14 May",
+    "la": "Martyrologium Romanum, die 14 maii",
+    "es": "Martirologio romano, 14 de mayo",
+    "fr": "Martyrologe romain, 14 mai",
+    "de": "Römisches Martyrologium, 14. Mai",
+    "pt": "Martirológio Romano, 14 de maio"
+   }
+  },
+  {
+   "id": "Q7662",
+   "p3": "Q457948",
+   "eulogies": [
+    "mr:0514-victor-et-corona"
+   ],
+   "labels": {
+    "it": "Vittore e Corona",
+    "en": "Victor and Corona",
+    "la": "Victor et Corona",
+    "es": "Víctor y Corona",
+    "fr": "Victor et Couronne",
+    "de": "Victor und Corona",
+    "pt": "Vítor e Corona"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 14 maggio",
+    "en": "Roman Martyrology, 14 May",
+    "la": "Martyrologium Romanum, die 14 maii",
+    "es": "Martirologio romano, 14 de mayo",
+    "fr": "Martyrologe romain, 14 mai",
+    "de": "Römisches Martyrologium, 14. Mai",
+    "pt": "Martirológio Romano, 14 de maio"
+   }
+  },
+  {
+   "id": "Q7663",
+   "p3": "Q4664616",
+   "eulogies": [
+    "mr:0516-abdas-et-ebediesus"
+   ],
+   "labels": {
+    "it": "Abda e Ebedieso",
+    "en": "Abda and Abdjesus",
+    "es": "Abda y Abdjesus",
+    "la": "Abdas et Ebediesus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 16 maggio",
+    "en": "Roman Martyrology, 16 May",
+    "la": "Martyrologium Romanum, die 16 maii",
+    "es": "Martirologio romano, 16 de mayo",
+    "fr": "Martyrologe romain, 16 mai",
+    "de": "Römisches Martyrologium, 16. Mai",
+    "pt": "Martirológio Romano, 16 de maio"
+   }
+  },
+  {
+   "id": "Q7664",
+   "p3": "Q97253807",
+   "eulogies": [
+    "mr:0516-florentius-et-diocletianus"
+   ],
+   "labels": {
+    "it": "Fiorenzio e Diocleziano",
+    "en": "Fiorentius and Diocletianus",
+    "fr": "Fiorence et Dioclétien",
+    "de": "Fiorentius und Diocletianus",
+    "la": "Florentius et Diocletianus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 16 maggio",
+    "en": "Roman Martyrology, 16 May",
+    "la": "Martyrologium Romanum, die 16 maii",
+    "es": "Martirologio romano, 16 de mayo",
+    "fr": "Martyrologe romain, 16 mai",
+    "de": "Römisches Martyrologium, 16. Mai",
+    "pt": "Martirológio Romano, 16 de maio"
+   }
+  },
+  {
+   "id": "Q7665",
+   "p3": "Q11951712",
+   "eulogies": [
+    "mr:0518-theodotus-et-thecusa"
+   ],
+   "labels": {
+    "en": "Theodotus, Thecusa and martyrs of Ancyra",
+    "fr": "Théodote et ses compagnons",
+    "it": "Teodoto e Tecusa",
+    "la": "Theodotus et Thecusa"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 18 maggio",
+    "en": "Roman Martyrology, 18 May",
+    "la": "Martyrologium Romanum, die 18 maii",
+    "es": "Martirologio romano, 18 de mayo",
+    "fr": "Martyrologe romain, 18 mai",
+    "de": "Römisches Martyrologium, 18. Mai",
+    "pt": "Martirológio Romano, 18 de maio"
+   }
+  },
+  {
+   "id": "Q7666",
+   "p3": "Q97256860",
+   "eulogies": [
+    "mr:0519-parthenius-et-calogerus"
+   ],
+   "labels": {
+    "it": "Partenio e Calogero",
+    "en": "Parthenius and Calogerus",
+    "la": "Calocerus et Parthenius",
+    "fr": "Parthène et Calogère",
+    "de": "Parthenius und Calogerus",
+    "pt": "Parténio e Calógero"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 19 maggio",
+    "en": "Roman Martyrology, 19 May",
+    "la": "Martyrologium Romanum, die 19 maii",
+    "es": "Martirologio romano, 19 de mayo",
+    "fr": "Martyrologe romain, 19 mai",
+    "de": "Römisches Martyrologium, 19. Mai",
+    "pt": "Martirológio Romano, 19 de maio"
+   }
+  },
+  {
+   "id": "Q7667",
+   "p3": "Q716664",
+   "eulogies": [
+    "mr:0522-castus-et-aemilius"
+   ],
+   "labels": {
+    "it": "Casto ed Emilio",
+    "en": "Castus and Emilius",
+    "la": "Castus et Aemilius",
+    "es": "Casto y Emilio",
+    "fr": "Caste et Émile"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 22 maggio",
+    "en": "Roman Martyrology, 22 May",
+    "la": "Martyrologium Romanum, die 22 maii",
+    "es": "Martirologio romano, 22 de mayo",
+    "fr": "Martyrologe romain, 22 mai",
+    "de": "Römisches Martyrologium, 22. Mai",
+    "pt": "Martirológio Romano, 22 de maio"
+   }
+  },
+  {
+   "id": "Q7668",
+   "p3": "Q85976593",
+   "eulogies": [
+    "mr:0523-lucius-et-socii"
+   ],
+   "labels": {
+    "it": "Lucio e Montano",
+    "en": "Martyrs of Carthage under Valerian",
+    "es": "Martyrs of Carthage under Valerian",
+    "fr": "martyrs de Carthage sous Valérien",
+    "de": "Martyrs of Carthage under Valerian",
+    "pt": "Martyrs of Carthage under Valerian",
+    "la": "Lucius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 23 maggio",
+    "en": "Roman Martyrology, 23 May",
+    "la": "Martyrologium Romanum, die 23 maii",
+    "es": "Martirologio romano, 23 de mayo",
+    "fr": "Martyrologe romain, 23 mai",
+    "de": "Römisches Martyrologium, 23. Mai",
+    "pt": "Martirológio Romano, 23 de maio"
+   }
+  },
+  {
+   "id": "Q7669",
+   "p3": "Q3036218",
+   "eulogies": [
+    "mr:0524-donatianus-et-rogatianus"
+   ],
+   "labels": {
+    "it": "Donaziano e Rogaziano",
+    "en": "Donatian and Rogatian",
+    "la": "Donatianus et Rogatianus",
+    "es": "Donaciano y Rogaciano",
+    "fr": "Donatien et Rogatien",
+    "de": "Donatian und Rogatian"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 24 maggio",
+    "en": "Roman Martyrology, 24 May",
+    "la": "Martyrologium Romanum, die 24 maii",
+    "es": "Martirologio romano, 24 de mayo",
+    "fr": "Martyrologe romain, 24 mai",
+    "de": "Römisches Martyrologium, 24. Mai",
+    "pt": "Martirológio Romano, 24 de maio"
+   }
+  },
+  {
+   "id": "Q7670",
+   "p3": "Q20002779",
+   "eulogies": [
+    "mr:0529-gulielmus-arnaud-et-socii"
+   ],
+   "labels": {
+    "it": "Martiri di Avignonet",
+    "en": "Guillem Arnaut i companys màrtirs d'Avinhonet",
+    "la": "Gulielmus Arnaud et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 29 maggio",
+    "en": "Roman Martyrology, 29 May",
+    "la": "Martyrologium Romanum, die 29 maii",
+    "es": "Martirologio romano, 29 de mayo",
+    "fr": "Martyrologe romain, 29 mai",
+    "de": "Römisches Martyrologium, 29. Mai",
+    "pt": "Martirológio Romano, 29 de maio"
+   }
+  },
+  {
+   "id": "Q7671",
+   "p3": "Q3962077",
+   "eulogies": [
+    "mr:0529-sisinnius-et-socii"
+   ],
+   "labels": {
+    "it": "Sisinnio, Martirio e Alessandro",
+    "en": "Sisinnius, Martyrius and Alexander",
+    "la": "Sisinnius, Martyrius et Alexander"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 29 maggio",
+    "en": "Roman Martyrology, 29 May",
+    "la": "Martyrologium Romanum, die 29 maii",
+    "es": "Martirologio romano, 29 de mayo",
+    "fr": "Martyrologe romain, 29 mai",
+    "de": "Römisches Martyrologium, 29. Mai",
+    "pt": "Martirológio Romano, 29 de maio"
+   }
+  },
+  {
+   "id": "Q7672",
+   "p3": "Q133930875",
+   "eulogies": [
+    "mr:0530-basilius-et-emmelia"
+   ],
+   "labels": {
+    "de": "Basilius der Ältere und Emmelia",
+    "it": "Basilio e Emmelia",
+    "la": "Basilius et Emmelia",
+    "en": "Basil and Emmelia"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 30 maggio",
+    "en": "Roman Martyrology, 30 May",
+    "la": "Martyrologium Romanum, die 30 maii",
+    "es": "Martirologio romano, 30 de mayo",
+    "fr": "Martyrologe romain, 30 mai",
+    "de": "Römisches Martyrologium, 30. Mai",
+    "pt": "Martirológio Romano, 30 de maio"
+   }
+  },
+  {
+   "id": "Q7673",
+   "p3": "Q1991316",
+   "eulogies": [
+    "mr:0531-cantius-et-socii"
+   ],
+   "labels": {
+    "it": "Canzio, Canziano e Canzianilla",
+    "en": "Cantius, Cantianius, and Cantianella",
+    "la": "Cantius, Cantianus et Cantianilla",
+    "es": "Cancio, Canciano y Cancianila",
+    "fr": "Can, Cantien et Cantienne",
+    "de": "Cantius, Cantianus und Cantianilla"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 31 maggio",
+    "en": "Roman Martyrology, 31 May",
+    "la": "Martyrologium Romanum, die 31 maii",
+    "es": "Martirologio romano, 31 de mayo",
+    "fr": "Martyrologe romain, 31 mai",
+    "de": "Römisches Martyrologium, 31. Mai",
+    "pt": "Martirológio Romano, 31 de maio"
+   }
+  },
+  {
+   "id": "Q7674",
+   "p3": "Q3576500",
+   "eulogies": [
+    "mr:0601-ammon-et-socii"
+   ],
+   "labels": {
+    "it": "Ammone, Zenone, Tolomeo, Ingene e Teofilo",
+    "en": "Ammon, Zenon, Ptolemy, Ingenuus, and Theophilus",
+    "fr": "Ammon, Zénon, Ptolémée, Ingénès et Théophile",
+    "de": "Ammon, Zenon, Ptolemaios, Ingenes und Theophilos",
+    "la": "Ammon et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 1 giugno",
+    "en": "Roman Martyrology, 1 June",
+    "la": "Martyrologium Romanum, die 1 iunii",
+    "es": "Martirologio romano, 1 de junio",
+    "fr": "Martyrologe romain, 1 juin",
+    "de": "Römisches Martyrologium, 1. Juni",
+    "pt": "Martirológio Romano, 1 de junho"
+   }
+  },
+  {
+   "id": "Q7675",
+   "p3": "Q449701",
+   "eulogies": [
+    "mr:0602-marcellinus-et-petrus"
+   ],
+   "labels": {
+    "it": "Marcellino e Pietro",
+    "en": "Marcellinus and Peter",
+    "la": "Marcellinus presbyter, Petrus diaconus et socii",
+    "es": "Marcelino y Pedro",
+    "fr": "Marcellin et Pierre",
+    "de": "Petrus und Marcellinus",
+    "pt": "Marcelino e Pedro"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 2 giugno",
+    "en": "Roman Martyrology, 2 June",
+    "la": "Martyrologium Romanum, die 2 iunii",
+    "es": "Martirologio romano, 2 de junio",
+    "fr": "Martyrologe romain, 2 juin",
+    "de": "Römisches Martyrologium, 2. Juni",
+    "pt": "Martirológio Romano, 2 de junho"
+   }
+  },
+  {
+   "id": "Q7676",
+   "p3": "Q1856117",
+   "eulogies": [
+    "mr:0602-sadochus-et-socii"
+   ],
+   "labels": {
+    "it": "Sadok",
+    "en": "Sadok and 48 Dominican martyrs from Sandomierz",
+    "es": "Sadok y los mártires de Sandomierz",
+    "fr": "Sadok",
+    "de": "Sadok und 48 Dominikanermönche",
+    "pt": "Sadok e Mártires de Sandomierz",
+    "la": "Sadochus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 2 giugno",
+    "en": "Roman Martyrology, 2 June",
+    "la": "Martyrologium Romanum, die 2 iunii",
+    "es": "Martirologio romano, 2 de junio",
+    "fr": "Martyrologe romain, 2 juin",
+    "de": "Römisches Martyrologium, 2. Juni",
+    "pt": "Martirológio Romano, 2 de junho"
+   }
+  },
+  {
+   "id": "Q7677",
+   "p3": "Q11940894",
+   "eulogies": [
+    "mr:0607-petrus-et-socii"
+   ],
+   "labels": {
+    "en": "Pere, Valabons, Sabinià, Vistremund, Abenci i Jeremies de Còrdova",
+    "it": "Pietro e compagni",
+    "la": "Petrus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 7 giugno",
+    "en": "Roman Martyrology, 7 June",
+    "la": "Martyrologium Romanum, die 7 iunii",
+    "es": "Martirologio romano, 7 de junio",
+    "fr": "Martyrologe romain, 7 juin",
+    "de": "Römisches Martyrologium, 7. Juni",
+    "pt": "Martirológio Romano, 7 de junho"
+   }
+  },
+  {
+   "id": "Q7678",
+   "p3": "Q2535100",
+   "eulogies": [
+    "mr:0609-primus-et-felicianus"
+   ],
+   "labels": {
+    "it": "Primo e Feliciano",
+    "en": "Primus and Felician",
+    "es": "Primo y Feliciano",
+    "fr": "Prime et Félicien",
+    "de": "Primus und Felician",
+    "pt": "Primo e Feliciano",
+    "la": "Primus et Felicianus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 9 giugno",
+    "en": "Roman Martyrology, 9 June",
+    "la": "Martyrologium Romanum, die 9 iunii",
+    "es": "Martirologio romano, 9 de junio",
+    "fr": "Martyrologe romain, 9 juin",
+    "de": "Römisches Martyrologium, 9. Juni",
+    "pt": "Martirológio Romano, 9 de junho"
+   }
+  },
+  {
+   "id": "Q7679",
+   "p3": "Q6158992",
+   "eulogies": [
+    "mr:0614-valerius-et-rufinus"
+   ],
+   "labels": {
+    "it": "Valerio e Rufino",
+    "en": "Valerius and Rufinus",
+    "es": "Valerio y Rufino",
+    "fr": "Rufin et Valère",
+    "la": "Valerius et Rufinus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 14 giugno",
+    "en": "Roman Martyrology, 14 June",
+    "la": "Martyrologium Romanum, die 14 iunii",
+    "es": "Martirologio romano, 14 de junio",
+    "fr": "Martyrologe romain, 14 juin",
+    "de": "Römisches Martyrologium, 14. Juni",
+    "pt": "Martirológio Romano, 14 de junho"
+   }
+  },
+  {
+   "id": "Q7680",
+   "p3": "Q18921045",
+   "eulogies": [
+    "mr:0616-ferreolus-et-ferrutius"
+   ],
+   "labels": {
+    "it": "Ferreolo e Ferruccio",
+    "en": "Ferreolus and Ferrutio",
+    "la": "Ferreolus et Ferrucio",
+    "es": "Ferriol y Ferrutio de Besanzón",
+    "fr": "Ferréol et saint Ferjeux de Besançon",
+    "de": "Ferreolus und Ferrutius"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 16 giugno",
+    "en": "Roman Martyrology, 16 June",
+    "la": "Martyrologium Romanum, die 16 iunii",
+    "es": "Martirologio romano, 16 de junio",
+    "fr": "Martyrologe romain, 16 juin",
+    "de": "Römisches Martyrologium, 16. Juni",
+    "pt": "Martirológio Romano, 16 de junho"
+   }
+  },
+  {
+   "id": "Q7681",
+   "p3": "Q514765",
+   "eulogies": [
+    "mr:0616-quiricus-et-iulitta"
+   ],
+   "labels": {
+    "it": "Quirico e Giulitta",
+    "en": "Cyricus and Julitta",
+    "es": "Julita y Quirico",
+    "fr": "Cyr et Julitte de Tarse",
+    "de": "Quiricus und Julitta",
+    "pt": "Julita e São Ciro",
+    "la": "Quiricus et Iulitta"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 16 giugno",
+    "en": "Roman Martyrology, 16 June",
+    "la": "Martyrologium Romanum, die 16 iunii",
+    "es": "Martirologio romano, 16 de junio",
+    "fr": "Martyrologe romain, 16 juin",
+    "de": "Römisches Martyrologium, 16. Juni",
+    "pt": "Martirológio Romano, 16 de junho"
+   }
+  },
+  {
+   "id": "Q7682",
+   "p3": "Q97253450",
+   "eulogies": [
+    "mr:0617-blastus-et-diogenes"
+   ],
+   "labels": {
+    "it": "Blasto e Diogene",
+    "en": "Blastus and Diogenes",
+    "fr": "Blaste et Diogène",
+    "de": "Blastus und Diogenes",
+    "la": "Blastus et Diogenes"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 17 giugno",
+    "en": "Roman Martyrology, 17 June",
+    "la": "Martyrologium Romanum, die 17 iunii",
+    "es": "Martirologio romano, 17 de junio",
+    "fr": "Martyrologe romain, 17 juin",
+    "de": "Römisches Martyrologium, 17. Juni",
+    "pt": "Martirológio Romano, 17 de junho"
+   }
+  },
+  {
+   "id": "Q7683",
+   "p3": "Q3008948",
+   "eulogies": [
+    "mr:0618-cyriacus-et-paula"
+   ],
+   "labels": {
+    "it": "Ciriaco e Paola",
+    "en": "Ciriaco and Paula",
+    "la": "Cyriacus et Paula",
+    "es": "Ciriaco y Paula",
+    "fr": "Cyriaque et Paule d'Urusi"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 18 giugno",
+    "en": "Roman Martyrology, 18 June",
+    "la": "Martyrologium Romanum, die 18 iunii",
+    "es": "Martirologio romano, 18 de junio",
+    "fr": "Martyrologe romain, 18 juin",
+    "de": "Römisches Martyrologium, 18. Juni",
+    "pt": "Martirológio Romano, 18 de junho"
+   }
+  },
+  {
+   "id": "Q7684",
+   "p3": "Q670905",
+   "eulogies": [
+    "mr:0618-marcus-et-marcellianus"
+   ],
+   "labels": {
+    "it": "Marco e Marcelliano",
+    "en": "Mark and Marcellian",
+    "es": "Marcos y Marcelino",
+    "fr": "Marc et Marcellianus",
+    "pt": "Marcos e Marceliano",
+    "la": "Marcus et Marcellianus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 18 giugno",
+    "en": "Roman Martyrology, 18 June",
+    "la": "Martyrologium Romanum, die 18 iunii",
+    "es": "Martirologio romano, 18 de junio",
+    "fr": "Martyrologe romain, 18 juin",
+    "de": "Römisches Martyrologium, 18. Juni",
+    "pt": "Martirológio Romano, 18 de junho"
+   }
+  },
+  {
+   "id": "Q7685",
+   "p3": "Q1515920",
+   "eulogies": [
+    "mr:0619-gervasius-et-protasius"
+   ],
+   "labels": {
+    "it": "Gervasio e Protasio",
+    "en": "Gervasius and Protasius",
+    "la": "Gervasius et Protasius",
+    "es": "Gervasio y Protasio",
+    "fr": "Gervais et Protais",
+    "de": "Gervasius und Protasius",
+    "pt": "Gervásio e Protásio"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 19 giugno",
+    "en": "Roman Martyrology, 19 June",
+    "la": "Martyrologium Romanum, die 19 iunii",
+    "es": "Martirologio romano, 19 de junio",
+    "fr": "Martyrologe romain, 19 juin",
+    "de": "Römisches Martyrologium, 19. Juni",
+    "pt": "Martirológio Romano, 19 de junho"
+   }
+  },
+  {
+   "id": "Q7686",
+   "p3": "Q302972",
+   "eulogies": [
+    "mr:0622-iulius-et-aaron"
+   ],
+   "labels": {
+    "en": "Julius and Aaron",
+    "la": "Aaron et Iulius",
+    "es": "Julio y Aarón",
+    "pt": "Arão e São Júlio",
+    "it": "Giulio e Aronne"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 22 giugno",
+    "en": "Roman Martyrology, 22 June",
+    "la": "Martyrologium Romanum, die 22 iunii",
+    "es": "Martirologio romano, 22 de junio",
+    "fr": "Martyrologe romain, 22 juin",
+    "de": "Römisches Martyrologium, 22. Juni",
+    "pt": "Martirológio Romano, 22 de junho"
+   }
+  },
+  {
+   "id": "Q7687",
+   "p3": "Q2379953",
+   "eulogies": [
+    "mr:0624-agoardus-et-agilbertus"
+   ],
+   "labels": {
+    "en": "Agoard et Agilbert de Créteil",
+    "fr": "Agoard et Agilbert de Créteil",
+    "it": "Agoardo e Agilberto",
+    "la": "Agoardus et Agilbertus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 24 giugno",
+    "en": "Roman Martyrology, 24 June",
+    "la": "Martyrologium Romanum, die 24 iunii",
+    "es": "Martirologio romano, 24 de junio",
+    "fr": "Martyrologe romain, 24 juin",
+    "de": "Römisches Martyrologium, 24. Juni",
+    "pt": "Martirológio Romano, 24 de junho"
+   }
+  },
+  {
+   "id": "Q7688",
+   "p3": "Q1698715",
+   "eulogies": [
+    "mr:0626-ioannes-et-paulus"
+   ],
+   "labels": {
+    "it": "Giovanni e Paolo",
+    "en": "John and Paul",
+    "es": "Juan y Pablo",
+    "fr": "saint Jean et saint Paul",
+    "de": "Johannes und Paulus",
+    "pt": "João e Paulo",
+    "la": "Ioannes et Paulus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 26 giugno",
+    "en": "Roman Martyrology, 26 June",
+    "la": "Martyrologium Romanum, die 26 iunii",
+    "es": "Martirologio romano, 26 de junio",
+    "fr": "Martyrologe romain, 26 juin",
+    "de": "Römisches Martyrologium, 26. Juni",
+    "pt": "Martirológio Romano, 26 de junho"
+   }
+  },
+  {
+   "id": "Q7689",
+   "p3": "Q108459412",
+   "eulogies": [
+    "mr:0628-plutarchus-et-socii"
+   ],
+   "labels": {
+    "en": "Plutarch and companions",
+    "fr": "Plutarque et ses compagnons",
+    "it": "Plutarco e compagni",
+    "la": "Plutarchus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 28 giugno",
+    "en": "Roman Martyrology, 28 June",
+    "la": "Martyrologium Romanum, die 28 iunii",
+    "es": "Martirologio romano, 28 de junio",
+    "fr": "Martyrologe romain, 28 juin",
+    "de": "Römisches Martyrologium, 28. Juni",
+    "pt": "Martirológio Romano, 28 de junho"
+   }
+  },
+  {
+   "id": "Q7690",
+   "p3": "Q532385",
+   "eulogies": [
+    "mr:0630-basilides-alexandriae"
+   ],
+   "labels": {
+    "it": "Basilide e Potamiena",
+    "en": "Basilides and Potamiana",
+    "es": "Basílides y Potamiana",
+    "fr": "Basilide et Potamiana",
+    "de": "Basilides und Potamiaina",
+    "la": "Basilides Alexandriae"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 30 giugno",
+    "en": "Roman Martyrology, 30 June",
+    "la": "Martyrologium Romanum, die 30 iunii",
+    "es": "Martirologio romano, 30 de junio",
+    "fr": "Martyrologe romain, 30 juin",
+    "de": "Römisches Martyrologium, 30. Juni",
+    "pt": "Martirológio Romano, 30 de junho"
+   }
+  },
+  {
+   "id": "Q7691",
+   "p3": "Q85977003",
+   "eulogies": [
+    "mr:0702-liberatus-et-socii"
+   ],
+   "labels": {
+    "it": "Liberato e compagni",
+    "en": "Liberatus and others",
+    "la": "Liberatus et alii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 2 luglio",
+    "en": "Roman Martyrology, 2 July",
+    "la": "Martyrologium Romanum, die 2 iulii",
+    "es": "Martirologio romano, 2 de julio",
+    "fr": "Martyrologe romain, 2 juillet",
+    "de": "Römisches Martyrologium, 2. Juli",
+    "pt": "Martirológio Romano, 2 de julho"
+   }
+  },
+  {
+   "id": "Q7692",
+   "p3": "Q1544096",
+   "eulogies": [
+    "mr:0702-processus-et-martinianus"
+   ],
+   "labels": {
+    "it": "Processo e Martiniano",
+    "en": "Martinian and Processus",
+    "es": "Proceso y Martiniano",
+    "fr": "Martinien de Rome",
+    "de": "Processus und Martinianus",
+    "la": "Processus et Martinianus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 2 luglio",
+    "en": "Roman Martyrology, 2 July",
+    "la": "Martyrologium Romanum, die 2 iulii",
+    "es": "Martirologio romano, 2 de julio",
+    "fr": "Martyrologe romain, 2 juillet",
+    "de": "Römisches Martyrologium, 2. Juli",
+    "pt": "Martirológio Romano, 2 de julho"
+   }
+  },
+  {
+   "id": "Q7693",
+   "p3": "Q7990254",
+   "eulogies": [
+    "mr:0705-matthaeus-lambert-et-socii"
+   ],
+   "labels": {
+    "en": "Wexford Martyrs",
+    "it": "Matteo Lambert e compagni",
+    "la": "Matthaeus Lambert et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 5 luglio",
+    "en": "Roman Martyrology, 5 July",
+    "la": "Martyrologium Romanum, die 5 iulii",
+    "es": "Martirologio romano, 5 de julio",
+    "fr": "Martyrologe romain, 5 juillet",
+    "de": "Römisches Martyrologium, 5. Juli",
+    "pt": "Martirológio Romano, 5 de julho"
+   }
+  },
+  {
+   "id": "Q7694",
+   "p3": "Q11085604",
+   "eulogies": [
+    "mr:0708-aquila-et-prisca"
+   ],
+   "labels": {
+    "it": "Aquila e Priscilla",
+    "en": "Priscilla and Aquila",
+    "la": "Aquila et Priscilla",
+    "es": "Priscila y Aquila",
+    "fr": "Aquila et Priscille",
+    "de": "Priszilla und Aquila",
+    "pt": "Priscila e Áquila"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 8 luglio",
+    "en": "Roman Martyrology, 8 July",
+    "la": "Martyrologium Romanum, die 8 iulii",
+    "es": "Martirologio romano, 8 de julio",
+    "fr": "Martyrologe romain, 8 juillet",
+    "de": "Römisches Martyrologium, 8. Juli",
+    "pt": "Martirológio Romano, 8 de julho"
+   }
+  },
+  {
+   "id": "Q7695",
+   "p3": "Q4669306",
+   "eulogies": [
+    "mr:0708-monachi-abrahamitae"
+   ],
+   "labels": {
+    "en": "Abrahamite monks",
+    "fr": "moines Abrahamites",
+    "de": "Abrahamite monks",
+    "it": "monaci Abramiti",
+    "la": "Monachi Abrahamitae"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 8 luglio",
+    "en": "Roman Martyrology, 8 July",
+    "la": "Martyrologium Romanum, die 8 iulii",
+    "es": "Martirologio romano, 8 de julio",
+    "fr": "Martyrologe romain, 8 juillet",
+    "de": "Römisches Martyrologium, 8. Juli",
+    "pt": "Martirológio Romano, 8 de julho"
+   }
+  },
+  {
+   "id": "Q7696",
+   "p3": "Q1909286",
+   "eulogies": [
+    "mr:0709-nicolaus-pieck-et-socii"
+   ],
+   "labels": {
+    "it": "Martiri di Gorcum",
+    "en": "Martyrs of Gorkum",
+    "es": "Mártires de Gorcum",
+    "fr": "Martyrs de Gorcum",
+    "de": "Märtyrer von Gorkum",
+    "pt": "Mártires de Gorcum",
+    "la": "Nicolaus Pieck et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 9 luglio",
+    "en": "Roman Martyrology, 9 July",
+    "la": "Martyrologium Romanum, die 9 iulii",
+    "es": "Martirologio romano, 9 de julio",
+    "fr": "Martyrologe romain, 9 juillet",
+    "de": "Römisches Martyrologium, 9. Juli",
+    "pt": "Martirológio Romano, 9 de julho"
+   }
+  },
+  {
+   "id": "Q7697",
+   "p3": "Q3850285",
+   "eulogies": [
+    "mr:0710-emmanuel-ruiz-et-socii"
+   ],
+   "labels": {
+    "it": "Martiri di Damasco",
+    "en": "Manuel Ruiz and his 10 companions",
+    "es": "Mártires de Damasco",
+    "fr": "Martyrs de Damas",
+    "de": "Martyrs de Damas",
+    "pt": "Mártires de Damasco",
+    "la": "Emmanuel Ruiz et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 10 luglio",
+    "en": "Roman Martyrology, 10 July",
+    "la": "Martyrologium Romanum, die 10 iulii",
+    "es": "Martirologio romano, 10 de julio",
+    "fr": "Martyrologe romain, 10 juillet",
+    "de": "Römisches Martyrologium, 10. Juli",
+    "pt": "Martirológio Romano, 10 de julho"
+   }
+  },
+  {
+   "id": "Q7698",
+   "p3": "Q133554573",
+   "eulogies": [
+    "mr:0710-felix-et-philippus"
+   ],
+   "labels": {
+    "en": "Seven Holy Brothers",
+    "it": "Felice e Filippo",
+    "la": "Felix et Philippus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 10 luglio",
+    "en": "Roman Martyrology, 10 July",
+    "la": "Martyrologium Romanum, die 10 iulii",
+    "es": "Martirologio romano, 10 de julio",
+    "fr": "Martyrologe romain, 10 juillet",
+    "de": "Römisches Martyrologium, 10. Juli",
+    "pt": "Martirológio Romano, 10 de julho"
+   }
+  },
+  {
+   "id": "Q7699",
+   "p3": "Q1518118",
+   "eulogies": [
+    "mr:0710-rufina-et-secunda"
+   ],
+   "labels": {
+    "it": "Rufina e Seconda",
+    "en": "Rufina and Secunda",
+    "es": "Rufina y Secunda",
+    "de": "Rufina und Secunda",
+    "la": "Rufina et Secunda"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 10 luglio",
+    "en": "Roman Martyrology, 10 July",
+    "la": "Martyrologium Romanum, die 10 iulii",
+    "es": "Martirologio romano, 10 de julio",
+    "fr": "Martyrologe romain, 10 juillet",
+    "de": "Römisches Martyrologium, 10. Juli",
+    "pt": "Martirológio Romano, 10 de julho"
+   }
+  },
+  {
+   "id": "Q7700",
+   "p3": "Q1421271",
+   "eulogies": [
+    "mr:0711-placidus-et-sigisbertus"
+   ],
+   "labels": {
+    "it": "Sigisberto e Placido",
+    "en": "Placidus and Sigisbert of Disentis",
+    "la": "sanctus Placidus et sanctus Sigisbertus",
+    "es": "Plácido y Sigisberto de Disentis",
+    "fr": "saints Placide et Sigisbert",
+    "de": "Placidus und Sigisbert von Disentis"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 11 luglio",
+    "en": "Roman Martyrology, 11 July",
+    "la": "Martyrologium Romanum, die 11 iulii",
+    "es": "Martirologio romano, 11 de julio",
+    "fr": "Martyrologe romain, 11 juillet",
+    "de": "Römisches Martyrologium, 11. Juli",
+    "pt": "Martirológio Romano, 11 de julho"
+   }
+  },
+  {
+   "id": "Q7701",
+   "p3": "Q22579789",
+   "eulogies": [
+    "mr:0712-fortunatus-et-hermagoras"
+   ],
+   "labels": {
+    "it": "Ermagora e Fortunato",
+    "en": "Hermagoras and Fortunatus",
+    "la": "Hermagoras et Alexander",
+    "es": "Hermagoras y Fortunato de Aquilea",
+    "fr": "Hermagore et Fortunat d'Aquilée",
+    "de": "Hermagoras und Fortunatus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 12 luglio",
+    "en": "Roman Martyrology, 12 July",
+    "la": "Martyrologium Romanum, die 12 iulii",
+    "es": "Martirologio romano, 12 de julio",
+    "fr": "Martyrologe romain, 12 juillet",
+    "de": "Römisches Martyrologium, 12. Juli",
+    "pt": "Martirológio Romano, 12 de julho"
+   }
+  },
+  {
+   "id": "Q7702",
+   "p3": "Q97256911",
+   "eulogies": [
+    "mr:0712-proclus-et-hilarion"
+   ],
+   "labels": {
+    "it": "Proclo e Ilarione",
+    "en": "Proclus and Hilarion",
+    "la": "Proclus et Hilarion",
+    "fr": "Proclus et Hilarion",
+    "de": "Proclus und Hilarion"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 12 luglio",
+    "en": "Roman Martyrology, 12 July",
+    "la": "Martyrologium Romanum, die 12 iulii",
+    "es": "Martirologio romano, 12 de julio",
+    "fr": "Martyrologe romain, 12 juillet",
+    "de": "Römisches Martyrologium, 12. Juli",
+    "pt": "Martirológio Romano, 12 de julho"
+   }
+  },
+  {
+   "id": "Q7703",
+   "p3": "Q97487684",
+   "eulogies": [
+    "mr:0715-eutropius-et-socii"
+   ],
+   "labels": {
+    "it": "Eutropio, Zosimo e Bonosa",
+    "en": "Eutropius, Zosimus and Bonosa",
+    "fr": "Eutrope, Zosime et Bonosa",
+    "de": "Eutropius, Zosimus und Bonosa",
+    "la": "Eutropius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 15 luglio",
+    "en": "Roman Martyrology, 15 July",
+    "la": "Martyrologium Romanum, die 15 iulii",
+    "es": "Martirologio romano, 15 de julio",
+    "fr": "Martyrologe romain, 15 juillet",
+    "de": "Römisches Martyrologium, 15. Juli",
+    "pt": "Martirológio Romano, 15 de julho"
+   }
+  },
+  {
+   "id": "Q7704",
+   "p3": "Q3134023",
+   "eulogies": [
+    "mr:0715-ignatius-de-azevedo-et-socii"
+   ],
+   "labels": {
+    "en": "Martyrs of Brazil",
+    "es": "Mártires de Tazacorte",
+    "fr": "Quarante martyrs du Brésil",
+    "de": "Vierzig Märtyrer von Brasilien",
+    "pt": "Quarenta Mártires do Brasil",
+    "it": "Ignazio de Azevedo e compagni",
+    "la": "Ignatius de Azevedo et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 15 luglio",
+    "en": "Roman Martyrology, 15 July",
+    "la": "Martyrologium Romanum, die 15 iulii",
+    "es": "Martirologio romano, 15 de julio",
+    "fr": "Martyrologe romain, 15 juillet",
+    "de": "Römisches Martyrologium, 15. Juli",
+    "pt": "Martirológio Romano, 15 de julho"
+   }
+  },
+  {
+   "id": "Q7705",
+   "p3": "Q2366673",
+   "eulogies": [
+    "mr:0717-iusta-et-rufina"
+   ],
+   "labels": {
+    "it": "Giusta e Rufina",
+    "en": "Justa and Rufina",
+    "la": "Iusta et Rufina",
+    "es": "Justa y Rufina",
+    "fr": "Juste et Rufine",
+    "de": "Justa und Rufina",
+    "pt": "Justa e Rufina"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 17 luglio",
+    "en": "Roman Martyrology, 17 July",
+    "la": "Martyrologium Romanum, die 17 iulii",
+    "es": "Martirologio romano, 17 de julio",
+    "fr": "Martyrologe romain, 17 juillet",
+    "de": "Römisches Martyrologium, 17. Juli",
+    "pt": "Martirológio Romano, 17 de julho"
+   }
+  },
+  {
+   "id": "Q7706",
+   "p3": "Q303617",
+   "eulogies": [
+    "mr:0717-maria-magdalena-claudina-lidoine-et-socii"
+   ],
+   "labels": {
+    "it": "Beate Carmelitane di Compiègne",
+    "en": "Martyrs of Compiègne",
+    "es": "Mártires de Compiègne",
+    "fr": "Carmélites de Compiègne",
+    "de": "Märtyrinnen von Compiègne",
+    "pt": "Carmelitas de Compiègne",
+    "la": "Beatae Maria Magdalena Claudina Lidoine et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 17 luglio",
+    "en": "Roman Martyrology, 17 July",
+    "la": "Martyrologium Romanum, die 17 iulii",
+    "es": "Martirologio romano, 17 de julio",
+    "fr": "Martyrologe romain, 17 juillet",
+    "de": "Römisches Martyrologium, 17. Juli",
+    "pt": "Martirológio Romano, 17 de julho"
+   }
+  },
+  {
+   "id": "Q7707",
+   "p3": "Q488248",
+   "eulogies": [
+    "mr:0717-martyres-scillitani"
+   ],
+   "labels": {
+    "it": "Martiri scillitani",
+    "en": "Scillitan Martyrs",
+    "la": "Passio Scillitanorum",
+    "es": "mártires de Sicilia",
+    "fr": "Martyrs scillitains",
+    "de": "Scilitanische Märtyrer",
+    "pt": "Mártires Scillitan"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 17 luglio",
+    "en": "Roman Martyrology, 17 July",
+    "la": "Martyrologium Romanum, die 17 iulii",
+    "es": "Martirologio romano, 17 de julio",
+    "fr": "Martyrologe romain, 17 juillet",
+    "de": "Römisches Martyrologium, 17. Juli",
+    "pt": "Martirológio Romano, 17 de julho"
+   }
+  },
+  {
+   "id": "Q7708",
+   "p3": "Q129634476",
+   "eulogies": [
+    "mr:0719-macedonius-et-socii"
+   ],
+   "labels": {
+    "it": "Macedonio, Teodulo e Taziano",
+    "en": "Macédonius, Théodule et Tacien",
+    "fr": "Macédonius, Théodule et Tacien",
+    "la": "Macedonius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 19 luglio",
+    "en": "Roman Martyrology, 19 July",
+    "la": "Martyrologium Romanum, die 19 iulii",
+    "es": "Martirologio romano, 19 de julio",
+    "fr": "Martyrologe romain, 19 juillet",
+    "de": "Römisches Martyrologium, 19. Juli",
+    "pt": "Martirológio Romano, 19 de julho"
+   }
+  },
+  {
+   "id": "Q7709",
+   "p3": "Q893813",
+   "eulogies": [
+    "mr:0724-boris-et-gleb"
+   ],
+   "labels": {
+    "it": "Boris e Gleb",
+    "en": "Boris and Gleb",
+    "la": "Borisus et Hlibus",
+    "es": "Borís y Gleb",
+    "fr": "Boris et Gleb",
+    "de": "Boris und Gleb",
+    "pt": "Boris e Gleb"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 24 luglio",
+    "en": "Roman Martyrology, 24 July",
+    "la": "Martyrologium Romanum, die 24 iulii",
+    "es": "Martirologio romano, 24 de julio",
+    "fr": "Martyrologe romain, 24 juillet",
+    "de": "Römisches Martyrologium, 24. Juli",
+    "pt": "Martirológio Romano, 24 de julho"
+   }
+  },
+  {
+   "id": "Q7710",
+   "p3": "Q2939663",
+   "eulogies": [
+    "mr:0724-iacoba-martinez-garcia-et-socii"
+   ],
+   "labels": {
+    "en": "Carmelite Martyrs of Guadalajara",
+    "fr": "Carmélites Martyres de Guadalajara",
+    "it": "Maria del Pilar di San Francesco Borgia Martínez García e compagne",
+    "la": "Beatae Iacoba Martinez Garcia et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 24 luglio",
+    "en": "Roman Martyrology, 24 July",
+    "la": "Martyrologium Romanum, die 24 iulii",
+    "es": "Martirologio romano, 24 de julio",
+    "fr": "Martyrologe romain, 24 juillet",
+    "de": "Römisches Martyrologium, 24. Juli",
+    "pt": "Martirológio Romano, 24 de julho"
+   }
+  },
+  {
+   "id": "Q7711",
+   "p3": "Q91442746",
+   "eulogies": [
+    "mr:0726-ioachim-et-anna"
+   ],
+   "labels": {
+    "en": "Joachim and Anne",
+    "it": "Gioacchino e Anna",
+    "la": "Ioachim et Anna"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 26 luglio",
+    "en": "Roman Martyrology, 26 July",
+    "la": "Martyrologium Romanum, die 26 iulii",
+    "es": "Martirologio romano, 26 de julio",
+    "fr": "Martyrologe romain, 26 juillet",
+    "de": "Römisches Martyrologium, 26. Juli",
+    "pt": "Martirológio Romano, 26 de julho"
+   }
+  },
+  {
+   "id": "Q7712",
+   "p3": "Q466973",
+   "eulogies": [
+    "mr:0727-septem-dormientes-ephesi"
+   ],
+   "labels": {
+    "it": "Sette dormienti di Efeso",
+    "en": "Seven Sleepers",
+    "la": "Septem dormientes",
+    "es": "Siete durmientes de Éfeso",
+    "fr": "Sept Dormants d'Éphèse",
+    "de": "Sieben Schläfer von Ephesos",
+    "pt": "Sete Adormecidos de Éfeso"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 27 luglio",
+    "en": "Roman Martyrology, 27 July",
+    "la": "Martyrologium Romanum, die 27 iulii",
+    "es": "Martirologio romano, 27 de julio",
+    "fr": "Martyrologe romain, 27 juillet",
+    "de": "Römisches Martyrologium, 27. Juli",
+    "pt": "Martirológio Romano, 27 de julho"
+   }
+  },
+  {
+   "id": "Q7713",
+   "p3": "Q17524141",
+   "eulogies": [
+    "mr:0728-nazarius-et-celsus"
+   ],
+   "labels": {
+    "it": "Nazario e Celso",
+    "en": "Nazarius and Celsus",
+    "la": "Nazarius et Celsius",
+    "es": "Nazario y Celso",
+    "fr": "Nazaire et Celse",
+    "de": "Nazarius und Celsus",
+    "pt": "Nazário e Celso"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 28 luglio",
+    "en": "Roman Martyrology, 28 July",
+    "la": "Martyrologium Romanum, die 28 iulii",
+    "es": "Martirologio romano, 28 de julio",
+    "fr": "Martyrologe romain, 28 juillet",
+    "de": "Römisches Martyrologium, 28. Juli",
+    "pt": "Martirológio Romano, 28 de julho"
+   }
+  },
+  {
+   "id": "Q7714",
+   "p3": "Q840917",
+   "eulogies": [
+    "mr:0729-simplicius-et-socii"
+   ],
+   "labels": {
+    "it": "Martiri portuensi",
+    "en": "Simplicius, Faustinus and Beatrix",
+    "es": "Simplicio, Faustino y Beatriz",
+    "fr": "Simplice, Faustin et Béatrice",
+    "de": "Simplicius, Faustinus und Beatrix",
+    "la": "Simplicius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 29 luglio",
+    "en": "Roman Martyrology, 29 July",
+    "la": "Martyrologium Romanum, die 29 iulii",
+    "es": "Martirologio romano, 29 de julio",
+    "fr": "Martyrologe romain, 29 juillet",
+    "de": "Römisches Martyrologium, 29. Juli",
+    "pt": "Martirológio Romano, 29 de julho"
+   }
+  },
+  {
+   "id": "Q7715",
+   "p3": "Q308330",
+   "eulogies": [
+    "mr:0730-abdon-et-sennen"
+   ],
+   "labels": {
+    "it": "Abdon e Sennen",
+    "en": "Abdon and Sennen",
+    "la": "Abdon et Sennen",
+    "es": "Abdón y Senén",
+    "fr": "Abdon et Sennen",
+    "de": "Abdon und Sennen"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 30 luglio",
+    "en": "Roman Martyrology, 30 July",
+    "la": "Martyrologium Romanum, die 30 iulii",
+    "es": "Martirologio romano, 30 de julio",
+    "fr": "Martyrologe romain, 30 juillet",
+    "de": "Römisches Martyrologium, 30. Juli",
+    "pt": "Martirológio Romano, 30 de julho"
+   }
+  },
+  {
+   "id": "Q7716",
+   "p3": "Q21208893",
+   "eulogies": [
+    "mr:0804-iustinus-et-crescention"
+   ],
+   "labels": {
+    "it": "Giustino e Crescenzione",
+    "en": "Crescentius och Justinus",
+    "la": "Crescentius, Iustinus et socii",
+    "es": "Justino y Crescencio"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 4 agosto",
+    "en": "Roman Martyrology, 4 August",
+    "la": "Martyrologium Romanum, die 4 augusti",
+    "es": "Martirologio romano, 4 de agosto",
+    "fr": "Martyrologe romain, 4 août",
+    "de": "Römisches Martyrologium, 4. August",
+    "pt": "Martirológio Romano, 4 de agosto"
+   }
+  },
+  {
+   "id": "Q7717",
+   "p3": "Q2671799",
+   "eulogies": [
+    "mr:0806-iustus-et-pastor"
+   ],
+   "labels": {
+    "it": "Giusto e Pastore",
+    "en": "Justus and Pastor",
+    "la": "Iustus et Pastor",
+    "es": "Justo y Pastor",
+    "fr": "Just et Pasteur",
+    "de": "Justus und Pastor"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 6 agosto",
+    "en": "Roman Martyrology, 6 August",
+    "la": "Martyrologium Romanum, die 6 augusti",
+    "es": "Martirologio romano, 6 de agosto",
+    "fr": "Martyrologe romain, 6 août",
+    "de": "Römisches Martyrologium, 6. August",
+    "pt": "Martirológio Romano, 6 de agosto"
+   }
+  },
+  {
+   "id": "Q7718",
+   "p3": "Q19265558",
+   "eulogies": [
+    "mr:0809-ruben-a-iesu-lopez-aguilar-et-socii"
+   ],
+   "labels": {
+    "en": "Colombian Martyrs of the Hospitaller Order of St John of God",
+    "es": "Mártires colombianos de la Orden Hospitalaria de San Juan de Dios",
+    "it": "Ruben di Gesù López Aguilar e compagni",
+    "la": "Ruben a Iesu Lopez Aguilar et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 9 agosto",
+    "en": "Roman Martyrology, 9 August",
+    "la": "Martyrologium Romanum, die 9 augusti",
+    "es": "Martirologio romano, 9 de agosto",
+    "fr": "Martyrologe romain, 9 août",
+    "de": "Römisches Martyrologium, 9. August",
+    "pt": "Martirológio Romano, 9 de agosto"
+   }
+  },
+  {
+   "id": "Q7719",
+   "p3": "Q1615843",
+   "eulogies": [
+    "mr:0814-octingenti-martyres-hydrunti"
+   ],
+   "labels": {
+    "it": "martiri di Otranto",
+    "en": "martyrs of Otranto",
+    "es": "mártires de Otranto",
+    "fr": "saints martyrs d'Otrante",
+    "de": "Märtyrer von Otranto",
+    "pt": "Mártires de Otranto",
+    "la": "Octingenti Martyres Hydrunti"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 14 agosto",
+    "en": "Roman Martyrology, 14 August",
+    "la": "Martyrologium Romanum, die 14 augusti",
+    "es": "Martirologio romano, 14 de agosto",
+    "fr": "Martyrologe romain, 14 août",
+    "de": "Römisches Martyrologium, 14. August",
+    "pt": "Martirológio Romano, 14 de agosto"
+   }
+  },
+  {
+   "id": "Q7720",
+   "p3": "Q6784101",
+   "eulogies": [
+    "mr:0818-martyres-massae-candidae"
+   ],
+   "labels": {
+    "en": "Massa Candida",
+    "de": "Massa Candida",
+    "it": "martiri della Massa Candida",
+    "la": "Martyres Massae Candidae"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 18 agosto",
+    "en": "Roman Martyrology, 18 August",
+    "la": "Martyrologium Romanum, die 18 augusti",
+    "es": "Martirologio romano, 18 de agosto",
+    "fr": "Martyrologe romain, 18 août",
+    "de": "Römisches Martyrologium, 18. August",
+    "pt": "Martirológio Romano, 18 de agosto"
+   }
+  },
+  {
+   "id": "Q7721",
+   "p3": "Q117379295",
+   "eulogies": [
+    "mr:0821-agathonicus-et-zoticus"
+   ],
+   "labels": {
+    "en": "Agathonicus and companions",
+    "fr": "Agathonicos et ses companions",
+    "it": "Agatonico e Zotico",
+    "la": "Agathonicus et Zoticus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 21 agosto",
+    "en": "Roman Martyrology, 21 August",
+    "la": "Martyrologium Romanum, die 21 augusti",
+    "es": "Martirologio romano, 21 de agosto",
+    "fr": "Martyrologe romain, 21 août",
+    "de": "Römisches Martyrologium, 21. August",
+    "pt": "Martirológio Romano, 21 de agosto"
+   }
+  },
+  {
+   "id": "Q7722",
+   "p3": "Q8246899",
+   "eulogies": [
+    "mr:0821-bernardus-et-socii"
+   ],
+   "labels": {
+    "en": "Bernard, Grace and Mary of Alzira",
+    "es": "Bernardo, María y Gracia de Alcira",
+    "it": "Bernardo e compagni",
+    "la": "Bernardus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 21 agosto",
+    "en": "Roman Martyrology, 21 August",
+    "la": "Martyrologium Romanum, die 21 augusti",
+    "es": "Martirologio romano, 21 de agosto",
+    "fr": "Martyrologe romain, 21 août",
+    "de": "Römisches Martyrologium, 21. August",
+    "pt": "Martirológio Romano, 21 de agosto"
+   }
+  },
+  {
+   "id": "Q7723",
+   "p3": "Q4670633",
+   "eulogies": [
+    "mr:0823-abundius-et-irenaeus"
+   ],
+   "labels": {
+    "it": "Abundio e Ireneo",
+    "en": "Abundius and Irenaeus",
+    "la": "Irenaeus et Abundius",
+    "es": "Abundio y Ireneo",
+    "fr": "Abundius et Irénée",
+    "de": "Abundius und Irenaeus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 23 agosto",
+    "en": "Roman Martyrology, 23 August",
+    "la": "Martyrologium Romanum, die 23 augusti",
+    "es": "Martirologio romano, 23 de agosto",
+    "fr": "Martyrologe romain, 23 août",
+    "de": "Römisches Martyrologium, 23. August",
+    "pt": "Martirológio Romano, 23 de agosto"
+   }
+  },
+  {
+   "id": "Q7724",
+   "p3": "Q4810684",
+   "eulogies": [
+    "mr:0823-claudius-et-socii"
+   ],
+   "labels": {
+    "it": "Asterio, Claudio e Neone",
+    "en": "Asterius, Claudius and Neon",
+    "es": "Asterio, Claudio y Neon de Nicomedia",
+    "fr": "Astérius, Claude et Néon",
+    "la": "Claudius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 23 agosto",
+    "en": "Roman Martyrology, 23 August",
+    "la": "Martyrologium Romanum, die 23 augusti",
+    "es": "Martirologio romano, 23 de agosto",
+    "fr": "Martyrologe romain, 23 août",
+    "de": "Römisches Martyrologium, 23. August",
+    "pt": "Martirológio Romano, 23 de agosto"
+   }
+  },
+  {
+   "id": "Q7725",
+   "p3": "Q1291005",
+   "eulogies": [
+    "mr:0830-felix-et-adauctus"
+   ],
+   "labels": {
+    "it": "Felice e Adautto",
+    "en": "Felix and Adauctus",
+    "la": "Felix et Adauctus",
+    "es": "Félix y Adauctus",
+    "fr": "Félix et Adauctus",
+    "de": "Felix und Adauctus",
+    "pt": "Félix e Adauto"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 30 agosto",
+    "en": "Roman Martyrology, 30 August",
+    "la": "Martyrologium Romanum, die 30 augusti",
+    "es": "Martirologio romano, 30 de agosto",
+    "fr": "Martyrologe romain, 30 août",
+    "de": "Römisches Martyrologium, 30. August",
+    "pt": "Martirológio Romano, 30 de agosto"
+   }
+  },
+  {
+   "id": "Q7726",
+   "p3": "Q136624320",
+   "eulogies": [
+    "mr:0907-festus-et-desiderius"
+   ],
+   "labels": {
+    "it": "Festo e Desiderio",
+    "en": "Festus and Desiderius",
+    "la": "Festus et Desiderius"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 7 settembre",
+    "en": "Roman Martyrology, 7 September",
+    "la": "Martyrologium Romanum, die 7 septembris",
+    "es": "Martirologio romano, 7 de septiembre",
+    "fr": "Martyrologe romain, 7 septembre",
+    "de": "Römisches Martyrologium, 7. September",
+    "pt": "Martirológio Romano, 7 de setembro"
+   }
+  },
+  {
+   "id": "Q7727",
+   "p3": "Q530681",
+   "eulogies": [
+    "mr:0907-marcus-crisini-et-socii"
+   ],
+   "labels": {
+    "en": "Martyrs of Košice",
+    "es": "Mártires de Košice",
+    "fr": "Martyrs de Košice",
+    "it": "Marco Crisino e compagni",
+    "la": "Marcus Crisini et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 7 settembre",
+    "en": "Roman Martyrology, 7 September",
+    "la": "Martyrologium Romanum, die 7 septembris",
+    "es": "Martirologio romano, 7 de septiembre",
+    "fr": "Martyrologe romain, 7 septembre",
+    "de": "Römisches Martyrologium, 7. September",
+    "pt": "Martirológio Romano, 7 de setembro"
+   }
+  },
+  {
+   "id": "Q7728",
+   "p3": "Q85977994",
+   "eulogies": [
+    "mr:0910-nemesianus-et-socii"
+   ],
+   "labels": {
+    "it": "Nemesiano e compagni",
+    "en": "Martyrs of Sigum",
+    "fr": "Martyrs de Sigum",
+    "la": "Nemesianus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 10 settembre",
+    "en": "Roman Martyrology, 10 September",
+    "la": "Martyrologium Romanum, die 10 septembris",
+    "es": "Martirologio romano, 10 de septiembre",
+    "fr": "Martyrologe romain, 10 septembre",
+    "de": "Römisches Martyrologium, 10. September",
+    "pt": "Martirológio Romano, 10 de setembro"
+   }
+  },
+  {
+   "id": "Q7729",
+   "p3": "Q3394205",
+   "eulogies": [
+    "mr:0911-protus-et-hyacinthus"
+   ],
+   "labels": {
+    "it": "Proto e Giacinto",
+    "en": "Protus and Hyacinth",
+    "es": "Proto y Jacinto",
+    "fr": "Prothe et Hyacinthe",
+    "la": "Protus et Hyacinthus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 11 settembre",
+    "en": "Roman Martyrology, 11 September",
+    "la": "Martyrologium Romanum, die 11 septembris",
+    "es": "Martirologio romano, 11 de septiembre",
+    "fr": "Martyrologe romain, 11 septembre",
+    "de": "Römisches Martyrologium, 11. September",
+    "pt": "Martirológio Romano, 11 de setembro"
+   }
+  },
+  {
+   "id": "Q7730",
+   "p3": "Q6035428",
+   "eulogies": [
+    "mr:0915-ioannes-baptista-et-hyacinthus-ab-angelis"
+   ],
+   "labels": {
+    "en": "Martyrs of Cajonos",
+    "es": "Mártires de Cajonos",
+    "it": "Giovanni Battista e Giacinto de los Angeles",
+    "la": "Ioannes Baptista et Hyacinthus Ab Angelis"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 15 settembre",
+    "en": "Roman Martyrology, 15 September",
+    "la": "Martyrologium Romanum, die 15 septembris",
+    "es": "Martirologio romano, 15 de septiembre",
+    "fr": "Martyrologe romain, 15 septembre",
+    "de": "Römisches Martyrologium, 15. September",
+    "pt": "Martirológio Romano, 15 de setembro"
+   }
+  },
+  {
+   "id": "Q7731",
+   "p3": "Q17979325",
+   "eulogies": [
+    "mr:0916-abundius-et-socii"
+   ],
+   "labels": {
+    "it": "Abundio e Abundanzio",
+    "en": "Abundius and Abundantius",
+    "la": "Abundius et Abundantius",
+    "es": "Abundio y Abundancio",
+    "fr": "Abundius et Abundantius",
+    "de": "Abundius und Abundantius",
+    "pt": "Abúndio e Abundâncio"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 16 settembre",
+    "en": "Roman Martyrology, 16 September",
+    "la": "Martyrologium Romanum, die 16 septembris",
+    "es": "Martirologio romano, 16 de septiembre",
+    "fr": "Martyrologe romain, 16 septembre",
+    "de": "Römisches Martyrologium, 16. September",
+    "pt": "Martirológio Romano, 16 de setembro"
+   }
+  },
+  {
+   "id": "Q7732",
+   "p3": "Q121710741",
+   "eulogies": [
+    "mr:0916-rogellus-et-servusdei"
+   ],
+   "labels": {
+    "la": "Rogellius et Servio-Dei",
+    "it": "Rogello e Servidio",
+    "en": "Rogellus and Servideus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 16 settembre",
+    "en": "Roman Martyrology, 16 September",
+    "la": "Martyrologium Romanum, die 16 septembris",
+    "es": "Martirologio romano, 16 de septiembre",
+    "fr": "Martyrologe romain, 16 septembre",
+    "de": "Römisches Martyrologium, 16. September",
+    "pt": "Martirológio Romano, 16 de setembro"
+   }
+  },
+  {
+   "id": "Q7733",
+   "p3": "Q17628568",
+   "eulogies": [
+    "mr:0918-david-okelo-et-gildus-irwa"
+   ],
+   "labels": {
+    "it": "Davide Okelo e Gildo Irwa",
+    "la": "David Okelo et Gildus Irwa",
+    "en": "David Okelo and Gildo Irwa"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 18 settembre",
+    "en": "Roman Martyrology, 18 September",
+    "la": "Martyrologium Romanum, die 18 septembris",
+    "es": "Martirologio romano, 18 de septiembre",
+    "fr": "Martyrologe romain, 18 septembre",
+    "de": "Römisches Martyrologium, 18. September",
+    "pt": "Martirológio Romano, 18 de setembro"
+   }
+  },
+  {
+   "id": "Q7734",
+   "p3": "Q108037267",
+   "eulogies": [
+    "mr:0921-eusebius-et-socii"
+   ],
+   "labels": {
+    "it": "Eusebio, Nestablo, Zenone e Nestore",
+    "en": "Eusebius, Nestablus, Zeno, and Nestor",
+    "fr": "Eusèbe, Nestable, Zénon et Nestor",
+    "de": "Eusebius, Nestablus, Zeno und Nestor",
+    "la": "Eusebius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 21 settembre",
+    "en": "Roman Martyrology, 21 September",
+    "la": "Martyrologium Romanum, die 21 septembris",
+    "es": "Martirologio romano, 21 de septiembre",
+    "fr": "Martyrologe romain, 21 septembre",
+    "de": "Römisches Martyrologium, 21. September",
+    "pt": "Martirológio Romano, 21 de setembro"
+   }
+  },
+  {
+   "id": "Q7735",
+   "p3": "Q664988",
+   "eulogies": [
+    "mr:0922-mauritius-et-socii"
+   ],
+   "labels": {
+    "it": "Legione tebea",
+    "en": "Theban Legion",
+    "la": "Legio Thebaica",
+    "es": "Legión tebana",
+    "fr": "Légion thébaine",
+    "de": "Thebaische Legion",
+    "pt": "Legião Tebana"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 22 settembre",
+    "en": "Roman Martyrology, 22 September",
+    "la": "Martyrologium Romanum, die 22 septembris",
+    "es": "Martirologio romano, 22 de septiembre",
+    "fr": "Martyrologe romain, 22 septembre",
+    "de": "Römisches Martyrologium, 22. September",
+    "pt": "Martirológio Romano, 22 de setembro"
+   }
+  },
+  {
+   "id": "Q7736",
+   "p3": "Q124744645",
+   "eulogies": [
+    "mr:0924-andochius-et-socii"
+   ],
+   "labels": {
+    "it": "Andochio e Tirsi",
+    "en": "Andochius and Thyrsus",
+    "la": "Andochius et Thyrsus",
+    "fr": "Andoche et Thyrse",
+    "de": "Andochius und Thyrsus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 24 settembre",
+    "en": "Roman Martyrology, 24 September",
+    "la": "Martyrologium Romanum, die 24 septembris",
+    "es": "Martirologio romano, 24 de septiembre",
+    "fr": "Martyrologe romain, 24 septembre",
+    "de": "Römisches Martyrologium, 24. September",
+    "pt": "Martirológio Romano, 24 de setembro"
+   }
+  },
+  {
+   "id": "Q7737",
+   "p3": "Q76486",
+   "eulogies": [
+    "mr:0926-cosmas-et-damianus"
+   ],
+   "labels": {
+    "it": "Cosma e Damiano",
+    "en": "Saints Cosmas and Damian",
+    "la": "Cosmas et Damianus",
+    "es": "Cosme y Damián",
+    "fr": "Côme et Damien",
+    "de": "Cosmas und Damian",
+    "pt": "Cosme e Damião"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 26 settembre",
+    "en": "Roman Martyrology, 26 September",
+    "la": "Martyrologium Romanum, die 26 septembris",
+    "es": "Martirologio romano, 26 de septiembre",
+    "fr": "Martyrologe romain, 26 septembre",
+    "de": "Römisches Martyrologium, 26. September",
+    "pt": "Martirológio Romano, 26 de setembro"
+   }
+  },
+  {
+   "id": "Q7738",
+   "p3": "Q669138",
+   "eulogies": [
+    "mr:0928-laurentius-ruiz-et-socii"
+   ],
+   "labels": {
+    "en": "Thomas Nishi and 15 martyrs",
+    "la": "Martyres Iaponici XVI",
+    "es": "16 mártires de Japón",
+    "fr": "Seize martyrs de Nagasaki",
+    "it": "Lorenzo da Manila Ruiz e compagni"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 28 settembre",
+    "en": "Roman Martyrology, 28 September",
+    "la": "Martyrologium Romanum, die 28 septembris",
+    "es": "Martirologio romano, 28 de septiembre",
+    "fr": "Martyrologe romain, 28 septembre",
+    "de": "Römisches Martyrologium, 28. September",
+    "pt": "Martirológio Romano, 28 de setembro"
+   }
+  },
+  {
+   "id": "Q7739",
+   "p3": "Q3509870",
+   "eulogies": [
+    "mr:1001-verissimus-et-socii"
+   ],
+   "labels": {
+    "en": "Holy Martyrs of Lisbon",
+    "la": "Verissimus, Maxima et Iulia",
+    "es": "mártires de Lisboa",
+    "fr": "Veríssimo, Santa Máxima et Santa Júlia",
+    "de": "Verissimus, Maxima und Julia",
+    "pt": "Santos Mártires de Lisboa",
+    "it": "Verissimo e compagni"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 1 ottobre",
+    "en": "Roman Martyrology, 1 October",
+    "la": "Martyrologium Romanum, die 1 octobris",
+    "es": "Martirologio romano, 1 de octubre",
+    "fr": "Martyrologe romain, 1 octobre",
+    "de": "Römisches Martyrologium, 1. Oktober",
+    "pt": "Martirológio Romano, 1 de outubro"
+   }
+  },
+  {
+   "id": "Q7740",
+   "p3": "Q10334580",
+   "eulogies": [
+    "mr:1003-ambrosius-franciscus-ferro-et-socii"
+   ],
+   "labels": {
+    "it": "Martiri di Natal",
+    "en": "Martyrs of Natal",
+    "es": "Mártires de Natal",
+    "fr": "30 Martyrs du Brésil",
+    "pt": "Mártires de Cunhaú e Uruaçu",
+    "la": "Ambrosius Franciscus Ferro et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 3 ottobre",
+    "en": "Roman Martyrology, 3 October",
+    "la": "Martyrologium Romanum, die 3 octobris",
+    "es": "Martirologio romano, 3 de octubre",
+    "fr": "Martyrologe romain, 3 octobre",
+    "de": "Römisches Martyrologium, 3. Oktober",
+    "pt": "Martirológio Romano, 3 de outubro"
+   }
+  },
+  {
+   "id": "Q7741",
+   "p3": "Q322929",
+   "eulogies": [
+    "mr:1003-duo-ewaldi"
+   ],
+   "labels": {
+    "it": "Evaldo il Bianco ed Evaldo il Nero",
+    "en": "Two Ewalds",
+    "es": "Two Ewalds",
+    "fr": "Les Deux Saints Ewald",
+    "de": "Brüder Ewaldi",
+    "la": "Duo Ewaldi"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 3 ottobre",
+    "en": "Roman Martyrology, 3 October",
+    "la": "Martyrologium Romanum, die 3 octobris",
+    "es": "Martirologio romano, 3 de octubre",
+    "fr": "Martyrologe romain, 3 octobre",
+    "de": "Römisches Martyrologium, 3. Oktober",
+    "pt": "Martirológio Romano, 3 de outubro"
+   }
+  },
+  {
+   "id": "Q7742",
+   "p3": "Q140013",
+   "eulogies": [
+    "mr:1007-sergius-et-bacchus"
+   ],
+   "labels": {
+    "it": "Sergio e Bacco",
+    "en": "Sergius and Bacchus",
+    "la": "Sergius et Bacchus",
+    "es": "Wachigua",
+    "fr": "Serge et Bacchus de Rasafa",
+    "de": "Sergios und Bakchos",
+    "pt": "Sérgio e Baco"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 7 ottobre",
+    "en": "Roman Martyrology, 7 October",
+    "la": "Martyrologium Romanum, die 7 octobris",
+    "es": "Martirologio romano, 7 de octubre",
+    "fr": "Martyrologe romain, 7 octobre",
+    "de": "Römisches Martyrologium, 7. Oktober",
+    "pt": "Martirológio Romano, 7 de outubro"
+   }
+  },
+  {
+   "id": "Q7743",
+   "p3": "Q549910",
+   "eulogies": [
+    "mr:1010-cassius-et-florentius"
+   ],
+   "labels": {
+    "it": "Santi Cassio e Fiorenzo",
+    "en": "Cassius and Florentinus",
+    "la": "Cassius et Florentius",
+    "es": "Casio y Florentino",
+    "fr": "Cassius et Florentin",
+    "de": "Cassius und Florentius"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 10 ottobre",
+    "en": "Roman Martyrology, 10 October",
+    "la": "Martyrologium Romanum, die 10 octobris",
+    "es": "Martirologio romano, 10 de octubre",
+    "fr": "Martyrologe romain, 10 octobre",
+    "de": "Römisches Martyrologium, 10. Oktober",
+    "pt": "Martirológio Romano, 10 de outubro"
+   }
+  },
+  {
+   "id": "Q7744",
+   "p3": "Q136614618",
+   "eulogies": [
+    "mr:1010-daniel-et-socii"
+   ],
+   "labels": {
+    "it": "Daniele e compagni",
+    "la": "Daniel et socii",
+    "en": "Daniel and companions"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 10 ottobre",
+    "en": "Roman Martyrology, 10 October",
+    "la": "Martyrologium Romanum, die 10 octobris",
+    "es": "Martirologio romano, 10 de octubre",
+    "fr": "Martyrologe romain, 10 octobre",
+    "de": "Römisches Martyrologium, 10. Oktober",
+    "pt": "Martirológio Romano, 10 de outubro"
+   }
+  },
+  {
+   "id": "Q7745",
+   "p3": "Q3734508",
+   "eulogies": [
+    "mr:1010-eulampius-et-eulampia"
+   ],
+   "labels": {
+    "it": "Eulampio ed Eulampia",
+    "en": "Eulampius and Eulampia",
+    "la": "Eulampius et Eulampia eius soror",
+    "es": "Eulampio y Eulampia",
+    "de": "Eulampios und Eulampia",
+    "pt": "Eulâmpio e Eulâmpia"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 10 ottobre",
+    "en": "Roman Martyrology, 10 October",
+    "la": "Martyrologium Romanum, die 10 octobris",
+    "es": "Martirologio romano, 10 de octubre",
+    "fr": "Martyrologe romain, 10 octobre",
+    "de": "Römisches Martyrologium, 10. Oktober",
+    "pt": "Martirológio Romano, 10 de outubro"
+   }
+  },
+  {
+   "id": "Q7746",
+   "p3": "Q7024538",
+   "eulogies": [
+    "mr:1011-nicasius-et-socii"
+   ],
+   "labels": {
+    "it": "Nicasio, Quirino, Scubiculo e Pienzia",
+    "en": "Nicasius, Quirinus, Scubiculus, and Pientia",
+    "es": "Nicasio, Quirino, Escubículo y Piencia",
+    "fr": "Nicase, Quirin, Egobille et Pientia",
+    "de": "Nicasius, Quirinus, Scubiculus und Pientia",
+    "la": "Nicasius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 11 ottobre",
+    "en": "Roman Martyrology, 11 October",
+    "la": "Martyrologium Romanum, die 11 octobris",
+    "es": "Martirologio romano, 11 de octubre",
+    "fr": "Martyrologe romain, 11 octobre",
+    "de": "Römisches Martyrologium, 11. Oktober",
+    "pt": "Martirológio Romano, 11 de outubro"
+   }
+  },
+  {
+   "id": "Q7747",
+   "p3": "Q4759490",
+   "eulogies": [
+    "mr:1011-tharacus-et-socii"
+   ],
+   "labels": {
+    "en": "Andronicus, Probus, and Tarachus",
+    "la": "Probus, Tarachus et Andronicus",
+    "fr": "Andronicus, Probus et Tarachus",
+    "de": "Andronicus, Probus, und Tarachus",
+    "it": "Taraco e compagni"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 11 ottobre",
+    "en": "Roman Martyrology, 11 October",
+    "la": "Martyrologium Romanum, die 11 octobris",
+    "es": "Martirologio romano, 11 de octubre",
+    "fr": "Martyrologe romain, 11 octobre",
+    "de": "Römisches Martyrologium, 11. Oktober",
+    "pt": "Martirológio Romano, 11 de outubro"
+   }
+  },
+  {
+   "id": "Q7748",
+   "p3": "Q16711449",
+   "eulogies": [
+    "mr:1012-martyres-et-confessores-africae"
+   ],
+   "labels": {
+    "it": "Felice, Cipriano e compagni martiri",
+    "en": "Felix, Cyprian, and companions",
+    "es": "4966 mártires de África",
+    "fr": "4966 martyrs d'Afrique",
+    "la": "Martyres et Confessores Africae"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 12 ottobre",
+    "en": "Roman Martyrology, 12 October",
+    "la": "Martyrologium Romanum, die 12 octobris",
+    "es": "Martirologio romano, 12 de octubre",
+    "fr": "Martyrologe romain, 12 octobre",
+    "de": "Römisches Martyrologium, 12. Oktober",
+    "pt": "Martirológio Romano, 12 de outubro"
+   }
+  },
+  {
+   "id": "Q7749",
+   "p3": "Q11921619",
+   "eulogies": [
+    "mr:1013-faustus-et-socii"
+   ],
+   "labels": {
+    "en": "Januarius, Faustus, and Martialis",
+    "la": "Faustus, Ianuarius et Martialis",
+    "it": "Fausto e compagni"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 13 ottobre",
+    "en": "Roman Martyrology, 13 October",
+    "la": "Martyrologium Romanum, die 13 octobris",
+    "es": "Martirologio romano, 13 de octubre",
+    "fr": "Martyrologe romain, 13 octobre",
+    "de": "Römisches Martyrologium, 13. Oktober",
+    "pt": "Martirológio Romano, 13 de outubro"
+   }
+  },
+  {
+   "id": "Q7750",
+   "p3": "Q7378121",
+   "eulogies": [
+    "mr:1017-rufus-et-zosimus"
+   ],
+   "labels": {
+    "it": "Rufo e Zosimo",
+    "en": "Rufus and Zosimus",
+    "es": "Rufo y Zósimo",
+    "fr": "Rufus et Zosimus",
+    "de": "Rufus und Zosimus",
+    "la": "Rufus et Zosimus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 17 ottobre",
+    "en": "Roman Martyrology, 17 October",
+    "la": "Martyrologium Romanum, die 17 octobris",
+    "es": "Martirologio romano, 17 de octubre",
+    "fr": "Martyrologe romain, 17 octobre",
+    "de": "Römisches Martyrologium, 17. Oktober",
+    "pt": "Martirológio Romano, 17 de outubro"
+   }
+  },
+  {
+   "id": "Q7751",
+   "p3": "Q138388825",
+   "eulogies": [
+    "mr:1018-proculus-et-socii"
+   ],
+   "labels": {
+    "it": "Procolo, Euticio e Acuzio",
+    "en": "Proculus, Eutychius and Acutius",
+    "fr": "Procule, Eutyque et Acuce",
+    "la": "Proculus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 18 ottobre",
+    "en": "Roman Martyrology, 18 October",
+    "la": "Martyrologium Romanum, die 18 octobris",
+    "es": "Martirologio romano, 18 de octubre",
+    "fr": "Martyrologe romain, 18 octobre",
+    "de": "Römisches Martyrologium, 18. Oktober",
+    "pt": "Martirológio Romano, 18 de outubro"
+   }
+  },
+  {
+   "id": "Q7752",
+   "p3": "Q18918005",
+   "eulogies": [
+    "mr:1019-ptolomaeus-et-lucius"
+   ],
+   "labels": {
+    "en": "Ptolemaeus and Lucius",
+    "es": "Ptolomeo y Lucio",
+    "fr": "Ptolémée et Lucius",
+    "de": "Ptolemaeus und Lucius",
+    "it": "Tolomeo e Lucio",
+    "la": "Ptolomaeus et Lucius"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 19 ottobre",
+    "en": "Roman Martyrology, 19 October",
+    "la": "Martyrologium Romanum, die 19 octobris",
+    "es": "Martirologio romano, 19 de octubre",
+    "fr": "Martyrologe romain, 19 octobre",
+    "de": "Römisches Martyrologium, 19. Oktober",
+    "pt": "Martirológio Romano, 19 de outubro"
+   }
+  },
+  {
+   "id": "Q7753",
+   "p3": "Q7428319",
+   "eulogies": [
+    "mr:1019-sabinianus-et-potentianus"
+   ],
+   "labels": {
+    "it": "Saviniano e Potenziano",
+    "en": "Savinian and Potentian",
+    "es": "Saviniano y Pudenciano",
+    "fr": "Savinien et Potentien",
+    "la": "Sabinianus et Potentianus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 19 ottobre",
+    "en": "Roman Martyrology, 19 October",
+    "la": "Martyrologium Romanum, die 19 octobris",
+    "es": "Martirologio romano, 19 de octubre",
+    "fr": "Martyrologe romain, 19 octobre",
+    "de": "Römisches Martyrologium, 19. Oktober",
+    "pt": "Martirológio Romano, 19 de outubro"
+   }
+  },
+  {
+   "id": "Q7754",
+   "p3": "Q60594638",
+   "eulogies": [
+    "mr:1021-dasius-et-socii"
+   ],
+   "labels": {
+    "it": "Dasio, Zotico e Caio",
+    "en": "Gaius, Dasius and Zoticus",
+    "la": "Dasius, Gaius et Zoticus",
+    "fr": "Dase, Zotique et Caius"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 21 ottobre",
+    "en": "Roman Martyrology, 21 October",
+    "la": "Martyrologium Romanum, die 21 octobris",
+    "es": "Martirologio romano, 21 de octubre",
+    "fr": "Martyrologe romain, 21 octobre",
+    "de": "Römisches Martyrologium, 21. Oktober",
+    "pt": "Martirológio Romano, 21 de outubro"
+   }
+  },
+  {
+   "id": "Q7755",
+   "p3": "Q2667038",
+   "eulogies": [
+    "mr:1022-nunilo-et-alodia"
+   ],
+   "labels": {
+    "it": "Nunilone e Alodia",
+    "en": "Nunilo and Alodia",
+    "la": "Nunilo et Alodia",
+    "es": "Alodia y Nunilo",
+    "fr": "Élodie et Nunilo",
+    "de": "Nunilo und Alodia",
+    "pt": "Nunilo e Alódia"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 22 ottobre",
+    "en": "Roman Martyrology, 22 October",
+    "la": "Martyrologium Romanum, die 22 octobris",
+    "es": "Martirologio romano, 22 de octubre",
+    "fr": "Martyrologe romain, 22 octobre",
+    "de": "Römisches Martyrologium, 22. Oktober",
+    "pt": "Martirológio Romano, 22 de outubro"
+   }
+  },
+  {
+   "id": "Q7756",
+   "p3": "Q7455543",
+   "eulogies": [
+    "mr:1023-servandus-et-germanus"
+   ],
+   "labels": {
+    "it": "Servando e Germano",
+    "en": "Servandus and Germanus",
+    "es": "Servando y Germán",
+    "de": "Servandus und Germanus",
+    "la": "Servandus et Germanus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 23 ottobre",
+    "en": "Roman Martyrology, 23 October",
+    "la": "Martyrologium Romanum, die 23 octobris",
+    "es": "Martirologio romano, 23 de octubre",
+    "fr": "Martyrologe romain, 23 octobre",
+    "de": "Römisches Martyrologium, 23. Oktober",
+    "pt": "Martirológio Romano, 23 de outubro"
+   }
+  },
+  {
+   "id": "Q7757",
+   "p3": "Q3295958",
+   "eulogies": [
+    "mr:1024-arethas-et-socii"
+   ],
+   "labels": {
+    "en": "Martyrs of Najran",
+    "fr": "martyrs de Najran",
+    "it": "Areta e compagni",
+    "la": "Arethas et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 24 ottobre",
+    "en": "Roman Martyrology, 24 October",
+    "la": "Martyrologium Romanum, die 24 octobris",
+    "es": "Martirologio romano, 24 de octubre",
+    "fr": "Martyrologe romain, 24 octobre",
+    "de": "Römisches Martyrologium, 24. Oktober",
+    "pt": "Martirológio Romano, 24 de outubro"
+   }
+  },
+  {
+   "id": "Q7758",
+   "p3": "Q1088478",
+   "eulogies": [
+    "mr:1025-chrysanthus-et-daria"
+   ],
+   "labels": {
+    "it": "Crisante e Daria",
+    "en": "Saints Chrysanthus and Daria",
+    "la": "Chrysanthus et Daria",
+    "es": "Crisanto y Daría",
+    "fr": "Crisant et Daria (saints)",
+    "de": "Chrysanthus und Daria"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 25 ottobre",
+    "en": "Roman Martyrology, 25 October",
+    "la": "Martyrologium Romanum, die 25 octobris",
+    "es": "Martirologio romano, 25 de octubre",
+    "fr": "Martyrologe romain, 25 octobre",
+    "de": "Römisches Martyrologium, 25. Oktober",
+    "pt": "Martirológio Romano, 25 de outubro"
+   }
+  },
+  {
+   "id": "Q7759",
+   "p3": "Q1140213",
+   "eulogies": [
+    "mr:1025-crispinus-et-crispinianus"
+   ],
+   "labels": {
+    "it": "Crispino e Crispiniano",
+    "en": "Crispin and Crispinian",
+    "la": "Crispinus et Crispinianus",
+    "es": "Crispín y Crispiniano",
+    "fr": "Crépin et Crépinien",
+    "de": "Crispinus und Crispinianus",
+    "pt": "Crispim e Crispiniano"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 25 ottobre",
+    "en": "Roman Martyrology, 25 October",
+    "la": "Martyrologium Romanum, die 25 octobris",
+    "es": "Martirologio romano, 25 de octubre",
+    "fr": "Martyrologe romain, 25 octobre",
+    "de": "Römisches Martyrologium, 25. Oktober",
+    "pt": "Martirológio Romano, 25 de outubro"
+   }
+  },
+  {
+   "id": "Q7760",
+   "p3": "Q24009983",
+   "eulogies": [
+    "mr:1025-martyrius-et-marcianus"
+   ],
+   "labels": {
+    "it": "Marciano e Martirio",
+    "en": "Marcianus and Martyrius",
+    "fr": "Marcien et Martyre",
+    "de": "Markianos und Martyrios",
+    "la": "Martyrius et Marcianus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 25 ottobre",
+    "en": "Roman Martyrology, 25 October",
+    "la": "Martyrologium Romanum, die 25 octobris",
+    "es": "Martirologio romano, 25 de octubre",
+    "fr": "Martyrologe romain, 25 octobre",
+    "de": "Römisches Martyrologium, 25. Oktober",
+    "pt": "Martirológio Romano, 25 de outubro"
+   }
+  },
+  {
+   "id": "Q7761",
+   "p3": "Q11933561",
+   "eulogies": [
+    "mr:1026-lucianus-et-marcianus"
+   ],
+   "labels": {
+    "it": "Luciano e Marciano",
+    "en": "Lucianus and Marcianus",
+    "es": "Lucía y Marciano",
+    "fr": "Lucien et Marcien",
+    "de": "Lucianus und Marcianus",
+    "la": "Lucianus et Marcianus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 26 ottobre",
+    "en": "Roman Martyrology, 26 October",
+    "la": "Martyrologium Romanum, die 26 octobris",
+    "es": "Martirologio romano, 26 de octubre",
+    "fr": "Martyrologe romain, 26 octobre",
+    "de": "Römisches Martyrologium, 26. Oktober",
+    "pt": "Martirológio Romano, 26 de outubro"
+   }
+  },
+  {
+   "id": "Q7762",
+   "p3": "Q11954656",
+   "eulogies": [
+    "mr:1028-vincentius-et-socii"
+   ],
+   "labels": {
+    "en": "Vinsenti, Sabina na Kristeta",
+    "es": "Vicente, Sabina y Cristeta de Talavera la Vieja, Cáceres",
+    "pt": "Vicente, Sabina e Cristeta",
+    "it": "Vincenzo e compagni",
+    "la": "Vincentius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 28 ottobre",
+    "en": "Roman Martyrology, 28 October",
+    "la": "Martyrologium Romanum, die 28 octobris",
+    "es": "Martirologio romano, 28 de octubre",
+    "fr": "Martyrologe romain, 28 octobre",
+    "de": "Römisches Martyrologium, 28. Oktober",
+    "pt": "Martirológio Romano, 28 de outubro"
+   }
+  },
+  {
+   "id": "Q7763",
+   "p3": "Q11914022",
+   "eulogies": [
+    "mr:1030-claudius-et-socii"
+   ],
+   "labels": {
+    "it": "Claudio, Luperco e Vittorico",
+    "en": "Claudius, Lupercius, and Victorius",
+    "es": "Claudio, Lupercio y Victorio",
+    "fr": "Claude, Luperque et Victorien (saints)",
+    "la": "Claudius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 30 ottobre",
+    "en": "Roman Martyrology, 30 October",
+    "la": "Martyrologium Romanum, die 30 octobris",
+    "es": "Martirologio romano, 30 de octubre",
+    "fr": "Martyrologe romain, 30 octobre",
+    "de": "Römisches Martyrologium, 30. Oktober",
+    "pt": "Martirológio Romano, 30 de outubro"
+   }
+  },
+  {
+   "id": "Q7764",
+   "p3": "Q4691256",
+   "eulogies": [
+    "mr:1102-carterius-et-socii"
+   ],
+   "labels": {
+    "en": "Agapius, Atticus, Carterius, Styriacus, Tobias, Eudoxius, Nictopolion, and Companions",
+    "es": "Agapio, Atico, Carterio, Estiriaco, Tobías, Eudoxio, Nictopolio y compañeros",
+    "fr": "Agapius, Atticus, Carterius, Styriaque, Tobias, Eudoxe, Nictopolion et leurs companions",
+    "it": "Carterio e compagni",
+    "la": "Carterius et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 2 novembre",
+    "en": "Roman Martyrology, 2 November",
+    "la": "Martyrologium Romanum, die 2 novembris",
+    "es": "Martirologio romano, 2 de noviembre",
+    "fr": "Martyrologe romain, 2 novembre",
+    "de": "Römisches Martyrologium, 2. November",
+    "pt": "Martirológio Romano, 2 de novembro"
+   }
+  },
+  {
+   "id": "Q7765",
+   "p3": "Q21328789",
+   "eulogies": [
+    "mr:1104-nicandrus-et-hermes"
+   ],
+   "labels": {
+    "it": "Nicandro ed Ermete",
+    "en": "Nicander and Hermaeus",
+    "es": "Nicandro y Ermete",
+    "fr": "Nicandros et Hermaios",
+    "de": "Nicander und Hermaeus",
+    "la": "Nicandrus et Hermes"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 4 novembre",
+    "en": "Roman Martyrology, 4 November",
+    "la": "Martyrologium Romanum, die 4 novembris",
+    "es": "Martirologio romano, 4 de noviembre",
+    "fr": "Martyrologe romain, 4 novembre",
+    "de": "Römisches Martyrologium, 4. November",
+    "pt": "Martirológio Romano, 4 de novembro"
+   }
+  },
+  {
+   "id": "Q7766",
+   "p3": "Q203177",
+   "eulogies": [
+    "mr:1104-vitalis-et-agricola"
+   ],
+   "labels": {
+    "it": "Vitale e Agricola",
+    "en": "Vitalis and Agricola",
+    "la": "Vitalis et Agricola",
+    "es": "Vidal y Agrícola",
+    "fr": "Vital et Agricole",
+    "de": "Vitalis und Agricola"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 4 novembre",
+    "en": "Roman Martyrology, 4 November",
+    "la": "Martyrologium Romanum, die 4 novembris",
+    "es": "Martirologio romano, 4 de noviembre",
+    "fr": "Martyrologe romain, 4 novembre",
+    "de": "Römisches Martyrologium, 4. November",
+    "pt": "Martirológio Romano, 4 de novembro"
+   }
+  },
+  {
+   "id": "Q7767",
+   "p3": "Q135925988",
+   "eulogies": [
+    "mr:1106-callinicus-et-socii"
+   ],
+   "labels": {
+    "it": "Callinico e compagni",
+    "fr": "Callinique et ses compagnons",
+    "la": "Callinicus et socii",
+    "en": "Callinicus and companions"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 6 novembre",
+    "en": "Roman Martyrology, 6 November",
+    "la": "Martyrologium Romanum, die 6 novembris",
+    "es": "Martirologio romano, 6 de noviembre",
+    "fr": "Martyrologe romain, 6 novembre",
+    "de": "Römisches Martyrologium, 6. November",
+    "pt": "Martirológio Romano, 6 de novembro"
+   }
+  },
+  {
+   "id": "Q7768",
+   "p3": "Q1301757",
+   "eulogies": [
+    "mr:1108-simpronianus-et-socii"
+   ],
+   "labels": {
+    "it": "Santi Quattro Coronati",
+    "en": "Four Crowned Martyrs",
+    "la": "Quatuor coronati",
+    "es": "Cuatro Santos Coronados",
+    "fr": "Quatre Saints couronnés",
+    "de": "Vier Gekrönte",
+    "pt": "Quatro Mártires Coroados"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 8 novembre",
+    "en": "Roman Martyrology, 8 November",
+    "la": "Martyrologium Romanum, die 8 novembris",
+    "es": "Martirologio romano, 8 de noviembre",
+    "fr": "Martyrologe romain, 8 novembre",
+    "de": "Römisches Martyrologium, 8. November",
+    "pt": "Martirológio Romano, 8 de novembro"
+   }
+  },
+  {
+   "id": "Q7769",
+   "p3": "Q1481639",
+   "eulogies": [
+    "mr:1112-benedictus-et-socii"
+   ],
+   "labels": {
+    "en": "Five Martyr Brothers",
+    "es": "Fünf Heilige Brüder",
+    "fr": "Martyrs de Międzyrzecz",
+    "de": "Fünf Heilige Brüder",
+    "it": "Benedetto e compagni",
+    "la": "Benedictus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 12 novembre",
+    "en": "Roman Martyrology, 12 November",
+    "la": "Martyrologium Romanum, die 12 novembris",
+    "es": "Martirologio romano, 12 de noviembre",
+    "fr": "Martyrologe romain, 12 novembre",
+    "de": "Römisches Martyrologium, 12. November",
+    "pt": "Martirológio Romano, 12 de novembro"
+   }
+  },
+  {
+   "id": "Q7770",
+   "p3": "Q3413495",
+   "eulogies": [
+    "mr:1114-nicolaus-tavelic-et-socii"
+   ],
+   "labels": {
+    "en": "Nikola Tavelić and companions",
+    "es": "Cuatro mártires de Tierra Santa",
+    "fr": "Quatre martyrs de Terre Sainte",
+    "it": "Nicola Tavelic e compagni",
+    "la": "Nicolaus Tavelic et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 14 novembre",
+    "en": "Roman Martyrology, 14 November",
+    "la": "Martyrologium Romanum, die 14 novembris",
+    "es": "Martirologio romano, 14 de noviembre",
+    "fr": "Martyrologe romain, 14 novembre",
+    "de": "Römisches Martyrologium, 14. November",
+    "pt": "Martirológio Romano, 14 de novembro"
+   }
+  },
+  {
+   "id": "Q7771",
+   "p3": "Q115940857",
+   "eulogies": [
+    "mr:1115-marinus-et-anianus"
+   ],
+   "labels": {
+    "it": "Marino e Aniano",
+    "en": "Marinus and Anianus",
+    "la": "Marinus et Anianus",
+    "es": "Marino y Aniano",
+    "fr": "Marin et Anien",
+    "de": "Marinus und Anianus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 15 novembre",
+    "en": "Roman Martyrology, 15 November",
+    "la": "Martyrologium Romanum, die 15 novembris",
+    "es": "Martirologio romano, 15 de noviembre",
+    "fr": "Martyrologe romain, 15 novembre",
+    "de": "Römisches Martyrologium, 15. November",
+    "pt": "Martirológio Romano, 15 de novembro"
+   }
+  },
+  {
+   "id": "Q7772",
+   "p3": "Q1752755",
+   "eulogies": [
+    "mr:1118-maria-gabriela-hinojosa-y-naveros-et-socii"
+   ],
+   "labels": {
+    "es": "Siete mártires de Madrid",
+    "de": "Sieben Märtyrerinnen von Madrid",
+    "it": "Maria del Rifugio e compagne",
+    "la": "Beatae Maria Gabriela Hinojosa y Naveros et socii",
+    "en": "Mary of Refuge Hinojosa y Naveros and companions"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 18 novembre",
+    "en": "Roman Martyrology, 18 November",
+    "la": "Martyrologium Romanum, die 18 novembris",
+    "es": "Martirologio romano, 18 de noviembre",
+    "fr": "Martyrologe romain, 18 novembre",
+    "de": "Römisches Martyrologium, 18. November",
+    "pt": "Martirológio Romano, 18 de novembro"
+   }
+  },
+  {
+   "id": "Q7773",
+   "p3": "Q5460376",
+   "eulogies": [
+    "mr:1124-flora-et-maria"
+   ],
+   "labels": {
+    "it": "Flora e Marta di Cordova",
+    "en": "Flora and Maria",
+    "es": "Flora y María",
+    "fr": "Flore et Marie de Cordoue",
+    "la": "Flora et Maria"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 24 novembre",
+    "en": "Roman Martyrology, 24 November",
+    "la": "Martyrologium Romanum, die 24 novembris",
+    "es": "Martirologio romano, 24 de noviembre",
+    "fr": "Martyrologe romain, 24 novembre",
+    "de": "Römisches Martyrologium, 24. November",
+    "pt": "Martirológio Romano, 24 de novembro"
+   }
+  },
+  {
+   "id": "Q7774",
+   "p3": "Q3473885",
+   "eulogies": [
+    "mr:1127-facundus-et-primitivus"
+   ],
+   "labels": {
+    "it": "Facondo e Primitivo",
+    "en": "Facundus and Primitivus",
+    "la": "Facundus et Primitivus",
+    "es": "Facundo y Primitivo",
+    "fr": "Facundus et Primitivus",
+    "de": "Facundus und Primitivus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 27 novembre",
+    "en": "Roman Martyrology, 27 November",
+    "la": "Martyrologium Romanum, die 27 novembris",
+    "es": "Martirologio romano, 27 de noviembre",
+    "fr": "Martyrologe romain, 27 novembre",
+    "de": "Römisches Martyrologium, 27. November",
+    "pt": "Martirológio Romano, 27 de novembro"
+   }
+  },
+  {
+   "id": "Q7775",
+   "p3": "Q113882069",
+   "eulogies": [
+    "mr:1129-petrus-berthelot-et-thomas-rodriguez"
+   ],
+   "labels": {
+    "it": "Dionigi della Natività e Redento della Croce",
+    "en": "Denis and Redemptus",
+    "de": "Dionysius von der Geburt des Herrn und Redemptus vom Kreuz",
+    "la": "Petrus Berthelot et Thomas Rodriguez"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 29 novembre",
+    "en": "Roman Martyrology, 29 November",
+    "la": "Martyrologium Romanum, die 29 novembris",
+    "es": "Martirologio romano, 29 de noviembre",
+    "fr": "Martyrologe romain, 29 novembre",
+    "de": "Römisches Martyrologium, 29. November",
+    "pt": "Martirológio Romano, 29 de novembro"
+   }
+  },
+  {
+   "id": "Q7776",
+   "p3": "Q4162017",
+   "eulogies": [
+    "mr:1206-martyres-africae"
+   ],
+   "labels": {
+    "en": "Denise, Dativa, Leontia, Tertius, Emilianus, Boniface, Majoricus, and Servus",
+    "it": "martiri della persecuzione vandalica",
+    "la": "Martyres Africae"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 6 dicembre",
+    "en": "Roman Martyrology, 6 December",
+    "la": "Martyrologium Romanum, die 6 decembris",
+    "es": "Martirologio romano, 6 de diciembre",
+    "fr": "Martyrologe romain, 6 décembre",
+    "de": "Römisches Martyrologium, 6. Dezember",
+    "pt": "Martirológio Romano, 6 de dezembro"
+   }
+  },
+  {
+   "id": "Q7777",
+   "p3": "Q19999551",
+   "eulogies": [
+    "mr:1213-eustratius-et-socii"
+   ],
+   "labels": {
+    "it": "Eustrazio, Aussenzio, Eugenio, Mardario e Oreste",
+    "en": "Eustratius, Auxentius, Eugene, Mardarius, and Orestes",
+    "la": "Eustratius et sociorum",
+    "fr": "Auxence, Eustrate, Eugène, Mardarius et Oreste"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 13 dicembre",
+    "en": "Roman Martyrology, 13 December",
+    "la": "Martyrologium Romanum, die 13 decembris",
+    "es": "Martirologio romano, 13 de diciembre",
+    "fr": "Martyrologe romain, 13 décembre",
+    "de": "Römisches Martyrologium, 13. Dezember",
+    "pt": "Martirológio Romano, 13 de dezembro"
+   }
+  },
+  {
+   "id": "Q7778",
+   "p3": "Q85979195",
+   "eulogies": [
+    "mr:1222-chaeremon-et-socii"
+   ],
+   "labels": {
+    "it": "Cheremone di Nilopoli e compagni",
+    "la": "Chaeremon et socii",
+    "en": "Chaeremon and companions"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 22 dicembre",
+    "en": "Roman Martyrology, 22 December",
+    "la": "Martyrologium Romanum, die 22 decembris",
+    "es": "Martirologio romano, 22 de diciembre",
+    "fr": "Martyrologe romain, 22 décembre",
+    "de": "Römisches Martyrologium, 22. Dezember",
+    "pt": "Martirológio Romano, 22 de dezembro"
+   }
+  },
+  {
+   "id": "Q7779",
+   "p3": "Q3592726",
+   "eulogies": [
+    "mr:1223-theodulus-et-socii"
+   ],
+   "labels": {
+    "it": "Dieci martiri di Creta",
+    "en": "Ten Holy Martyrs of Crete",
+    "es": "Evaristo",
+    "fr": "Crète",
+    "la": "Theodulus et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 23 dicembre",
+    "en": "Roman Martyrology, 23 December",
+    "la": "Martyrologium Romanum, die 23 decembris",
+    "es": "Martirologio romano, 23 de diciembre",
+    "fr": "Martyrologe romain, 23 décembre",
+    "de": "Römisches Martyrologium, 23. Dezember",
+    "pt": "Martirológio Romano, 23 de dezembro"
+   }
+  },
+  {
+   "id": "Q7780",
+   "p3": "Q110263903",
+   "eulogies": [
+    "mr:1225-iovinus-et-basileus"
+   ],
+   "labels": {
+    "en": "Jovinus and Basileus",
+    "es": "Jovino y Basileo",
+    "de": "Jovinus und Basileus",
+    "it": "Giovino e Basileo",
+    "la": "Iovinus et Basileus"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 25 dicembre",
+    "en": "Roman Martyrology, 25 December",
+    "la": "Martyrologium Romanum, die 25 decembris",
+    "es": "Martirologio romano, 25 de diciembre",
+    "fr": "Martyrologe romain, 25 décembre",
+    "de": "Römisches Martyrologium, 25. Dezember",
+    "pt": "Martirológio Romano, 25 de dezembro"
+   }
+  },
+  {
+   "id": "Q7781",
+   "p3": "Q3850284",
+   "eulogies": [
+    "mr:1226-agnes-phila-et-lucia-khambang"
+   ],
+   "labels": {
+    "it": "Martiri della Thailandia",
+    "en": "Martyrs of Songkhon, Thailand",
+    "es": "Mártires de Songkhon, Tailandia",
+    "fr": "Martyrs de Songkhon",
+    "de": "Märtyrer von Thailand",
+    "la": "Beatae Agnes Phila et Lucia Khambang"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 26 dicembre",
+    "en": "Roman Martyrology, 26 December",
+    "la": "Martyrologium Romanum, die 26 decembris",
+    "es": "Martirologio romano, 26 de diciembre",
+    "fr": "Martyrologe romain, 26 décembre",
+    "de": "Römisches Martyrologium, 26. Dezember",
+    "pt": "Martirológio Romano, 26 de dezembro"
+   }
+  },
+  {
+   "id": "Q7782",
+   "p3": "Q3067955",
+   "eulogies": [
+    "mr:1227-theodorus-graptus"
+   ],
+   "labels": {
+    "it": "Teodoro e Teofane",
+    "en": "Theodorus and Theophanes",
+    "fr": "Théodore et Théophane Graptoi",
+    "de": "Theodoros und Theophanes",
+    "la": "Theodorus et Theophanes"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 27 dicembre",
+    "en": "Roman Martyrology, 27 December",
+    "la": "Martyrologium Romanum, die 27 decembris",
+    "es": "Martirologio romano, 27 de diciembre",
+    "fr": "Martyrologe romain, 27 décembre",
+    "de": "Römisches Martyrologium, 27. Dezember",
+    "pt": "Martirológio Romano, 27 de dezembro"
+   }
+  },
+  {
+   "id": "Q7783",
+   "p3": "Q154005",
+   "eulogies": [
+    "mr:1228-innocentes"
+   ],
+   "labels": {
+    "en": "Day of the Holy Innocents",
+    "la": "Dies Sanctorum Innocentium",
+    "es": "Día de los Santos Inocentes",
+    "fr": "Jour des Saints Innocents",
+    "de": "Tag der Unschuldigen Kinder",
+    "pt": "Dia dos Santos Inocentes",
+    "it": "Innocenti martiri"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 28 dicembre",
+    "en": "Roman Martyrology, 28 December",
+    "la": "Martyrologium Romanum, die 28 decembris",
+    "es": "Martirologio romano, 28 de diciembre",
+    "fr": "Martyrologe romain, 28 décembre",
+    "de": "Römisches Martyrologium, 28. Dezember",
+    "pt": "Martirológio Romano, 28 de dezembro"
+   }
+  },
+  {
+   "id": "Q7784",
+   "p3": "Q20058182",
+   "eulogies": [
+    "mr:1231-donata-et-socii"
+   ],
+   "labels": {
+    "it": "Donata e compagne",
+    "en": "Donata, Paulina, Rogata, Dominanda, Serotina, Saturnina and Hilaria",
+    "es": "Donata, Paulina, Rogata, Dominanda, Serotina, Saturnina e Hilaria",
+    "la": "Donata et socii"
+   },
+   "descriptions": {
+    "it": "Martirologio Romano, 31 dicembre",
+    "en": "Roman Martyrology, 31 December",
+    "la": "Martyrologium Romanum, die 31 decembris",
+    "es": "Martirologio romano, 31 de diciembre",
+    "fr": "Martyrologe romain, 31 décembre",
+    "de": "Römisches Martyrologium, 31. Dezember",
+    "pt": "Martirológio Romano, 31 de dezembro"
+   }
+  }
+ ]
+}

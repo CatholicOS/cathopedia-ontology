@@ -1,0 +1,44 @@
+Q961	P1	Q85				
+Q962	P40	Q961				
+Q734	P1	Q725	stated	Q962|7 gennaio		
+Q736	P1	Q728	derived	Q962|17 gennaio ; Q635|p. 520		
+Q743	P1	Q725	stated	Q962|28 gennaio		
+Q746	P1	Q726	stated	Q962|3 febbraio ; Q635|p. 532		
+Q748	P1	Q725	derived	Q962|6 febbraio ; Q635|p. 532		
+Q750	P1	Q725	stated	Q962|8 febbraio		
+Q754	P1	Q728	stated	Q962|21 febbraio ; Q635|p. 536		
+Q791	P1	Q725	stated	Q962|5 aprile		
+Q795	P1	Q727	stated	Q962|21 aprile ; Q635|p. 550		
+Q797	P1	Q726	stated	Q962|23 aprile		
+Q798	P1	Q725	stated	Q962|24 aprile		
+Q799	P1	Q725	stated	Q962|28 aprile		
+Q802	P1	Q725	stated	Q962|30 aprile		
+Q834	P1	Q725	stated	Q962|20 maggio		
+Q837	P1	Q726	derived	Q962|25 maggio		
+Q838	P1	Q726	stated	Q962|25 maggio ; Q635|p. 564		
+Q839	P1	Q725	stated	Q962|25 maggio		
+Q841	P1	Q727	stated	Q635|p. 566 ; Q962|27 maggio		
+Q844	P1	Q720	stated	Q962|2 giugno ; Q635|p. 571		
+Q847	P1	Q726	stated	Q962|5 giugno ; Q635|p. 572		
+Q850	P1	Q725	stated	Q962|13 giugno		
+Q851	P1	Q728	stated	Q962|19 giugno ; Q635|p. 575		
+Q888	P1	Q725	stated	Q962|4 luglio		
+Q892	P1	Q728	stated	Q962|11 luglio ; Q635|p. 590		
+Q895	P1	Q725	stated	Q962|15 luglio		
+Q897	P1	Q725	stated	Q962|21 luglio		
+Q899	P1	Q726	stated	Q962|24 luglio		
+Q899	P1	Q728	stated	Q962|24 luglio ; Q635|p. 597		
+Q904	P1	Q725	stated	Q962|2 agosto		
+Q909	P1	Q725	stated	Q962|9 agosto		
+Q911	P1	Q725	stated	Q962|11 agosto		
+Q915	P1	Q725	stated	Q962|14 agosto		
+Q744	P1	Q725	derived	Q962|31 gennaio		
+Q789	P1	Q725	derived	Q962|2 aprile		
+Q848	P1	Q725	derived	Q962|6 giugno		
+Q889	P1	Q725	derived	Q962|5 luglio		
+Q894	P1	Q725	derived	Q962|14 luglio		
+Q901	P1	Q725	derived	Q962|31 luglio		
+Q902	P1	Q725	derived	Q962|1 agosto		
+Q907	P1	Q725	derived	Q962|7 agosto		
+Q908	P1	Q725	derived	Q962|8 agosto		
+Q922	P1	Q725	derived	Q962|25 agosto		

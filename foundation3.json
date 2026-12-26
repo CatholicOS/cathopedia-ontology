@@ -1,0 +1,100 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P29",
+   "labels": {
+    "it": "tipo di fondamento",
+    "en": "kind of support",
+    "la": "genus fundamenti",
+    "es": "tipo de fundamento",
+    "fr": "type de fondement",
+    "de": "Art der Begründung",
+    "pt": "tipo de fundamento"
+   },
+   "descriptions": {
+    "it": "qualificatore: indica se la fonte afferma la cosa o se essa ne deriva",
+    "en": "qualifier: whether the source states the claim or the claim is derived from it",
+    "la": "indicat utrum fons rem affirmet an res ex fonte deducatur",
+    "es": "calificador: indica si la fuente afirma la cosa o si esta se deriva de ella",
+    "fr": "qualificatif : indique si la source affirme la chose ou si celle-ci en est déduite",
+    "de": "Qualifikator: gibt an, ob die Quelle die Aussage macht oder ob sie daraus abgeleitet ist",
+    "pt": "qualificador: indica se a fonte afirma a coisa ou se esta dela deriva"
+   },
+   "datatype": "wikibase-item"
+  }
+ ],
+ "items": [
+  {
+   "id": "Q34",
+   "labels": {
+    "it": "Lumen gentium",
+    "en": "Lumen gentium",
+    "la": "Lumen gentium",
+    "es": "Lumen gentium",
+    "fr": "Lumen gentium",
+    "de": "Lumen gentium",
+    "pt": "Lumen gentium"
+   },
+   "descriptions": {
+    "it": "costituzione dogmatica del Concilio Vaticano II sulla Chiesa, 1964",
+    "en": "dogmatic constitution of the Second Vatican Council on the Church, 1964",
+    "la": "constitutio dogmatica Concilii Vaticani II de Ecclesia, 1964",
+    "es": "constitución dogmática del Concilio Vaticano II sobre la Iglesia, 1964",
+    "fr": "constitution dogmatique du concile Vatican II sur l’Église, 1964",
+    "de": "dogmatische Konstitution des Zweiten Vatikanischen Konzils über die Kirche, 1964",
+    "pt": "constituição dogmática do Concílio Vaticano II sobre a Igreja, 1964"
+   }
+  },
+  {
+   "id": "Q35",
+   "labels": {
+    "it": "affermato",
+    "en": "stated",
+    "la": "affirmatum",
+    "es": "afirmado",
+    "fr": "affirmé",
+    "de": "ausgesagt",
+    "pt": "afirmado"
+   },
+   "descriptions": {
+    "it": "la fonte lo dice, con queste parole o con parole equivalenti",
+    "en": "the source says it, in these or equivalent words",
+    "la": "fons id dicit, his verbis vel aequivalentibus",
+    "es": "la fuente lo dice, con estas palabras o con otras equivalentes",
+    "fr": "la source le dit, en ces termes ou en termes équivalents",
+    "de": "die Quelle sagt es, mit diesen oder gleichwertigen Worten",
+    "pt": "a fonte di-lo, com estas palavras ou com outras equivalentes"
+   }
+  },
+  {
+   "id": "Q36",
+   "labels": {
+    "it": "derivato",
+    "en": "derived",
+    "la": "deductum",
+    "es": "derivado",
+    "fr": "déduit",
+    "de": "abgeleitet",
+    "pt": "derivado"
+   },
+   "descriptions": {
+    "it": "segue da ciò che dicono le fonti, date le definizioni qui adottate",
+    "en": "it follows from what the sources say, given the definitions adopted here",
+    "la": "sequitur ex iis quae fontes dicunt, positis definitionibus hic receptis",
+    "es": "se sigue de lo que dicen las fuentes, dadas las definiciones adoptadas aquí",
+    "fr": "découle de ce que disent les sources, selon les définitions adoptées ici",
+    "de": "folgt aus dem, was die Quellen sagen, nach den hier angenommenen Definitionen",
+    "pt": "decorre do que dizem as fontes, dadas as definições aqui adotadas"
+   }
+  }
+ ]
+}

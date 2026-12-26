@@ -1,0 +1,583 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P64",
+   "labels": {
+    "it": "corrisponde a",
+    "en": "corresponds to",
+    "la": "respondet",
+    "es": "corresponde a",
+    "fr": "correspond à",
+    "de": "entspricht",
+    "pt": "corresponde a"
+   },
+   "descriptions": {
+    "it": "realtà a cui questa corrisponde, così che l’una rispecchia l’altra; si scrive in entrambe le direzioni",
+    "en": "what this corresponds to, so that each mirrors the other; written in both directions",
+    "la": "id cui hoc respondet, ita ut alterum alterum referat; in utramque partem scribitur",
+    "es": "realidad a la que esta corresponde, de modo que una refleja la otra; se escribe en ambas direcciones",
+    "fr": "réalité à laquelle celle-ci correspond, de sorte que l’une reflète l’autre ; s’écrit dans les deux sens",
+    "de": "das, dem dies entspricht, sodass das eine das andere widerspiegelt; wird in beide Richtungen eingetragen",
+    "pt": "realidade a que esta corresponde, de modo que uma reflete a outra; escreve-se nos dois sentidos"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P65",
+   "labels": {
+    "it": "testimonia",
+    "en": "bears witness to",
+    "la": "testatur",
+    "es": "da testimonio de",
+    "fr": "témoigne de",
+    "de": "bezeugt",
+    "pt": "testemunha"
+   },
+   "descriptions": {
+    "it": "realtà della fede di cui il libro liturgico è testimone autorevole",
+    "en": "the reality of faith to which the liturgical book is an authoritative witness",
+    "la": "res fidei cuius liber liturgicus testis est auctoritate praeditus",
+    "es": "realidad de la fe de la que el libro litúrgico es testigo autorizado",
+    "fr": "réalité de la foi dont le livre liturgique est un témoin autorisé",
+    "de": "Wirklichkeit des Glaubens, deren maßgeblicher Zeuge das liturgische Buch ist",
+    "pt": "realidade da fé de que o livro litúrgico é testemunha autorizada"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P66",
+   "labels": {
+    "it": "normativo per",
+    "en": "normative for",
+    "la": "normam praebet",
+    "es": "normativo para",
+    "fr": "normatif pour",
+    "de": "maßgeblich für",
+    "pt": "normativo para"
+   },
+   "descriptions": {
+    "it": "rito la cui celebrazione il libro liturgico regola con i suoi testi e le sue norme",
+    "en": "the rite whose celebration the liturgical book governs by its texts and norms",
+    "la": "ritus cuius celebrationem liber liturgicus textibus et normis suis regit",
+    "es": "rito cuya celebración el libro litúrgico regula con sus textos y sus normas",
+    "fr": "rite dont le livre liturgique règle la célébration par ses textes et ses normes",
+    "de": "Ritus, dessen Feier das liturgische Buch durch seine Texte und Normen regelt",
+    "pt": "rito cuja celebração o livro litúrgico regula com os seus textos e normas"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P67",
+   "labels": {
+    "it": "approvato da",
+    "en": "approved by",
+    "la": "approbatus a",
+    "es": "aprobado por",
+    "fr": "approuvé par",
+    "de": "approbiert von",
+    "pt": "aprovado por"
+   },
+   "descriptions": {
+    "it": "autorità che ha approvato il testo: il Papa per un’edizione tipica, la Conferenza Episcopale per una traduzione",
+    "en": "the authority that approved the text: the Pope for a typical edition, the episcopal conference for a translation",
+    "la": "auctoritas quae textum approbavit: Summus Pontifex pro editione typica, Conferentia Episcoporum pro versione",
+    "es": "autoridad que aprobó el texto: el Papa para una edición típica, la conferencia episcopal para una traducción",
+    "fr": "autorité qui a approuvé le texte : le pape pour une édition typique, la conférence épiscopale pour une traduction",
+    "de": "Autorität, die den Text approbiert hat: der Papst bei einer Typikalausgabe, die Bischofskonferenz bei einer Übersetzung",
+    "pt": "autoridade que aprovou o texto: o Papa para uma edição típica, a conferência episcopal para uma tradução"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P68",
+   "labels": {
+    "it": "confermato da",
+    "en": "confirmed by",
+    "la": "confirmatus a",
+    "es": "confirmado por",
+    "fr": "confirmé par",
+    "de": "bestätigt von",
+    "pt": "confirmado por"
+   },
+   "descriptions": {
+    "it": "autorità che ha confermato il testo approvato da un’altra, come la Sede Apostolica per le traduzioni dei libri liturgici",
+    "en": "the authority that confirmed a text approved by another, as the Apostolic See does for translations of liturgical books",
+    "la": "auctoritas quae textum ab alia approbatum confirmavit, ut Sedes Apostolica versiones librorum liturgicorum",
+    "es": "autoridad que confirmó el texto aprobado por otra, como la Sede Apostólica para las traducciones de los libros litúrgicos",
+    "fr": "autorité qui a confirmé le texte approuvé par une autre, comme le Siège apostolique pour les traductions des livres liturgiques",
+    "de": "Autorität, die einen von anderer Seite approbierten Text bestätigt hat, wie der Apostolische Stuhl die Übersetzungen liturgischer Bücher",
+    "pt": "autoridade que confirmou o texto aprovado por outra, como a Sé Apostólica para as traduções dos livros litúrgicos"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P69",
+   "labels": {
+    "it": "edizione emendata di",
+    "en": "emended edition of",
+    "la": "editio emendata",
+    "es": "edición enmendada de",
+    "fr": "édition corrigée de",
+    "de": "verbesserte Ausgabe von",
+    "pt": "edição emendada de"
+   },
+   "descriptions": {
+    "it": "edizione di cui questa corregge e integra il testo, restando la stessa edizione tipica (editio emendata)",
+    "en": "the edition whose text this one corrects and completes while remaining the same typical edition (editio emendata)",
+    "la": "editio cuius textum haec corrigit et supplet, eadem editione typica manente",
+    "es": "edición cuyo texto esta corrige y completa, sin dejar de ser la misma edición típica (editio emendata)",
+    "fr": "édition dont celle-ci corrige et complète le texte, tout en restant la même édition typique (editio emendata)",
+    "de": "Ausgabe, deren Text diese berichtigt und ergänzt, wobei sie dieselbe Typikalausgabe bleibt (editio emendata)",
+    "pt": "edição cujo texto esta corrige e completa, continuando a ser a mesma edição típica (editio emendata)"
+   },
+   "datatype": "wikibase-item"
+  },
+  {
+   "id": "P70",
+   "labels": {
+    "it": "traduzione di",
+    "en": "translation of",
+    "la": "versio",
+    "es": "traducción de",
+    "fr": "traduction de",
+    "de": "Übersetzung von",
+    "pt": "tradução de"
+   },
+   "descriptions": {
+    "it": "edizione nella lingua originale da cui questa è tradotta",
+    "en": "the edition in the original language from which this one is translated",
+    "la": "editio in lingua originali ex qua haec vertitur",
+    "es": "edición en la lengua original de la que esta se traduce",
+    "fr": "édition en langue originale à partir de laquelle celle-ci est traduite",
+    "de": "Ausgabe in der Originalsprache, aus der diese übersetzt ist",
+    "pt": "edição na língua original a partir da qual esta é traduzida"
+   },
+   "datatype": "wikibase-item"
+  }
+ ],
+ "items": [
+  {
+   "id": "Q1097",
+   "labels": {
+    "it": "lex orandi",
+    "en": "lex orandi",
+    "la": "lex orandi",
+    "es": "lex orandi",
+    "fr": "lex orandi",
+    "de": "lex orandi",
+    "pt": "lex orandi"
+   },
+   "descriptions": {
+    "it": "la legge della preghiera: la fede della Chiesa come è celebrata nella liturgia, che corrisponde alla legge del credere",
+    "en": "the law of prayer: the Church’s faith as celebrated in the liturgy, which corresponds to the law of belief",
+    "la": "lex orandi: fides Ecclesiae prout in liturgia celebratur, quae legi credendi respondet",
+    "es": "la ley de la oración: la fe de la Iglesia tal como se celebra en la liturgia, que corresponde a la ley de la fe",
+    "fr": "la loi de la prière : la foi de l’Église telle qu’elle est célébrée dans la liturgie, qui correspond à la loi de la foi",
+    "de": "das Gesetz des Betens: der Glaube der Kirche, wie er in der Liturgie gefeiert wird, der dem Gesetz des Glaubens entspricht",
+    "pt": "a lei da oração: a fé da Igreja tal como é celebrada na liturgia, que corresponde à lei da fé"
+   }
+  },
+  {
+   "id": "Q1098",
+   "labels": {
+    "it": "lex credendi",
+    "en": "lex credendi",
+    "la": "lex credendi",
+    "es": "lex credendi",
+    "fr": "lex credendi",
+    "de": "lex credendi",
+    "pt": "lex credendi"
+   },
+   "descriptions": {
+    "it": "la legge del credere: la fede della Chiesa come è creduta e professata, a cui corrisponde la legge della preghiera",
+    "en": "the law of belief: the Church’s faith as believed and professed, to which the law of prayer corresponds",
+    "la": "lex credendi: fides Ecclesiae prout creditur et profitetur, cui lex orandi respondet",
+    "es": "la ley de la fe: la fe de la Iglesia tal como se cree y se profesa, a la que corresponde la ley de la oración",
+    "fr": "la loi de la foi : la foi de l’Église telle qu’elle est crue et professée, à laquelle correspond la loi de la prière",
+    "de": "das Gesetz des Glaubens: der Glaube der Kirche, wie er geglaubt und bekannt wird, dem das Gesetz des Betens entspricht",
+    "pt": "a lei da fé: a fé da Igreja tal como é crida e professada, à qual corresponde a lei da oração"
+   }
+  },
+  {
+   "id": "Q1099",
+   "labels": {
+    "it": "lex vivendi",
+    "en": "lex vivendi",
+    "la": "lex vivendi",
+    "es": "lex vivendi",
+    "fr": "lex vivendi",
+    "de": "lex vivendi",
+    "pt": "lex vivendi"
+   },
+   "descriptions": {
+    "it": "la legge del vivere: la fede della Chiesa come è vissuta, nell’unità con la fede celebrata e con la fede creduta",
+    "en": "the law of living: the Church’s faith as lived, in unity with the faith celebrated and the faith believed",
+    "la": "lex vivendi: fides Ecclesiae prout vivitur, una cum fide celebrata et credita",
+    "es": "la ley de la vida: la fe de la Iglesia tal como se vive, en unidad con la fe celebrada y la fe creída",
+    "fr": "la loi de la vie : la foi de l’Église telle qu’elle est vécue, dans l’unité avec la foi célébrée et la foi crue",
+    "de": "das Gesetz des Lebens: der Glaube der Kirche, wie er gelebt wird, in Einheit mit dem gefeierten und dem geglaubten Glauben",
+    "pt": "a lei da vida: a fé da Igreja tal como é vivida, em unidade com a fé celebrada e a fé crida"
+   }
+  },
+  {
+   "id": "Q1100",
+   "labels": {
+    "it": "ars celebrandi",
+    "en": "ars celebrandi",
+    "la": "ars celebrandi",
+    "es": "ars celebrandi",
+    "fr": "ars celebrandi",
+    "de": "ars celebrandi",
+    "pt": "ars celebrandi"
+   },
+   "descriptions": {
+    "it": "l’arte del celebrare, che unisce gesti e parole nella fedeltà al modello rituale proposto dal libro liturgico",
+    "en": "the art of celebrating, which joins gestures and words in fidelity to the ritual pattern set out by the liturgical book",
+    "la": "ars celebrandi, quae gestus et verba coniungit, formae rituali a libro liturgico propositae fidelis",
+    "es": "el arte de celebrar, que une gestos y palabras con fidelidad al modelo ritual propuesto por el libro litúrgico",
+    "fr": "l’art de célébrer, qui unit gestes et paroles dans la fidélité au modèle rituel proposé par le livre liturgique",
+    "de": "die Kunst des Feierns, die Gesten und Worte in Treue zur rituellen Ordnung des liturgischen Buches verbindet",
+    "pt": "a arte de celebrar, que une gestos e palavras na fidelidade ao modelo ritual proposto pelo livro litúrgico"
+   }
+  },
+  {
+   "id": "Q1101",
+   "labels": {
+    "it": "rito romano",
+    "en": "Roman Rite",
+    "la": "ritus Romanus",
+    "es": "rito romano",
+    "fr": "rite romain",
+    "de": "römischer Ritus",
+    "pt": "rito romano"
+   },
+   "descriptions": {
+    "it": "il principale rito liturgico della Chiesa latina, di cui il Messale Romano è segno e strumento di unità",
+    "en": "the principal liturgical rite of the Latin Church, of which the Roman Missal is the sign and instrument of unity",
+    "la": "praecipuus ritus liturgicus Ecclesiae Latinae, cuius unitatis Missale Romanum signum et instrumentum est",
+    "es": "el principal rito litúrgico de la Iglesia latina, del que el Misal Romano es signo e instrumento de unidad",
+    "fr": "le principal rite liturgique de l’Église latine, dont le Missel romain est le signe et l’instrument d’unité",
+    "de": "der wichtigste liturgische Ritus der lateinischen Kirche, dessen Zeichen und Werkzeug der Einheit das Römische Messbuch ist",
+    "pt": "o principal rito litúrgico da Igreja latina, de que o Missal Romano é sinal e instrumento de unidade"
+   }
+  },
+  {
+   "id": "Q1102",
+   "labels": {
+    "it": "edizione tipica",
+    "en": "typical edition",
+    "la": "editio typica",
+    "es": "edición típica",
+    "fr": "édition typique",
+    "de": "Typikalausgabe",
+    "pt": "edição típica"
+   },
+   "descriptions": {
+    "it": "edizione latina di un libro liturgico che la Sede Apostolica dichiara tipica, cioè modello di ogni altra edizione e traduzione",
+    "en": "a Latin edition of a liturgical book that the Apostolic See declares typical, the model for every other edition and translation",
+    "la": "editio Latina libri liturgici quam Sedes Apostolica typicam declarat, exemplar omnium aliarum editionum et versionum",
+    "es": "edición latina de un libro litúrgico que la Sede Apostólica declara típica, modelo de toda otra edición y traducción",
+    "fr": "édition latine d’un livre liturgique que le Siège apostolique déclare typique, modèle de toute autre édition et traduction",
+    "de": "lateinische Ausgabe eines liturgischen Buches, die der Apostolische Stuhl für typisch erklärt, Vorbild jeder anderen Ausgabe und Übersetzung",
+    "pt": "edição latina de um livro litúrgico que a Sé Apostólica declara típica, modelo de qualquer outra edição e tradução"
+   }
+  },
+  {
+   "id": "Q1103",
+   "labels": {
+    "it": "traduzione approvata",
+    "en": "approved translation",
+    "la": "versio approbata",
+    "es": "traducción aprobada",
+    "fr": "traduction approuvée",
+    "de": "approbierte Übersetzung",
+    "pt": "tradução aprovada"
+   },
+   "descriptions": {
+    "it": "edizione di un libro liturgico in una lingua viva, approvata dalla Conferenza Episcopale, confermata dalla Sede Apostolica e tipica per quella lingua",
+    "en": "an edition of a liturgical book in a living language, approved by the episcopal conference, confirmed by the Apostolic See and typical for that language",
+    "la": "editio libri liturgici lingua vernacula, a Conferentia Episcoporum approbata, a Sede Apostolica confirmata et pro ea lingua typica",
+    "es": "edición de un libro litúrgico en una lengua viva, aprobada por la conferencia episcopal, confirmada por la Sede Apostólica y típica para esa lengua",
+    "fr": "édition d’un livre liturgique dans une langue vivante, approuvée par la conférence épiscopale, confirmée par le Siège apostolique et typique pour cette langue",
+    "de": "Ausgabe eines liturgischen Buches in einer lebenden Sprache, von der Bischofskonferenz approbiert, vom Apostolischen Stuhl bestätigt und für diese Sprache typisch",
+    "pt": "edição de um livro litúrgico numa língua viva, aprovada pela conferência episcopal, confirmada pela Sé Apostólica e típica para essa língua"
+   }
+  },
+  {
+   "id": "Q1104",
+   "labels": {
+    "it": "Sede Apostolica",
+    "en": "Apostolic See",
+    "la": "Sedes Apostolica",
+    "es": "Sede Apostólica",
+    "fr": "Siège apostolique",
+    "de": "Apostolischer Stuhl",
+    "pt": "Sé Apostólica"
+   },
+   "descriptions": {
+    "it": "il Romano Pontefice e, con lui, la Segreteria di Stato e gli altri organismi della Curia Romana (can. 361)",
+    "en": "the Roman Pontiff and, with him, the Secretariat of State and the other institutes of the Roman Curia (can. 361)",
+    "la": "Romanus Pontifex atque, cum eo, Secretaria Status et alia Curiae Romanae instituta (can. 361)",
+    "es": "el Romano Pontífice y, con él, la Secretaría de Estado y los demás organismos de la Curia Romana (can. 361)",
+    "fr": "le Pontife romain et, avec lui, la Secrétairerie d’État et les autres organismes de la Curie romaine (can. 361)",
+    "de": "der Papst und mit ihm das Staatssekretariat und die übrigen Einrichtungen der Römischen Kurie (can. 361)",
+    "pt": "o Romano Pontífice e, com ele, a Secretaria de Estado e os demais organismos da Cúria Romana (cân. 361)"
+   }
+  },
+  {
+   "id": "Q1105",
+   "labels": {
+    "it": "Conferenza Episcopale",
+    "en": "episcopal conference",
+    "la": "Conferentia Episcoporum",
+    "es": "conferencia episcopal",
+    "fr": "conférence épiscopale",
+    "de": "Bischofskonferenz",
+    "pt": "conferência episcopal"
+   },
+   "descriptions": {
+    "it": "unione dei vescovi di una nazione o di un territorio che esercitano insieme alcune funzioni pastorali (can. 447)",
+    "en": "the bishops of a nation or territory joined together to exercise certain pastoral functions jointly (can. 447)",
+    "la": "coetus Episcoporum alicuius nationis vel territorii, munera quaedam pastoralia coniunctim exercentium (can. 447)",
+    "es": "unión de los obispos de una nación o de un territorio que ejercen juntos algunas funciones pastorales (can. 447)",
+    "fr": "union des évêques d’une nation ou d’un territoire qui exercent ensemble certaines charges pastorales (can. 447)",
+    "de": "Zusammenschluss der Bischöfe einer Nation oder eines Gebietes, die gemeinsam bestimmte pastorale Aufgaben wahrnehmen (can. 447)",
+    "pt": "união dos bispos de uma nação ou território que exercem em conjunto algumas funções pastorais (cân. 447)"
+   }
+  },
+  {
+   "id": "Q1106",
+   "labels": {
+    "it": "Conferenza Episcopale Italiana",
+    "en": "Italian Episcopal Conference",
+    "la": "Conferentia Episcopalis Italiae",
+    "es": "Conferencia Episcopal Italiana",
+    "fr": "Conférence épiscopale italienne",
+    "de": "Italienische Bischofskonferenz",
+    "pt": "Conferência Episcopal Italiana"
+   },
+   "descriptions": {
+    "it": "la conferenza dei vescovi d’Italia, che ha approvato la terza edizione italiana del Messale Romano",
+    "en": "the conference of the bishops of Italy, which approved the third Italian edition of the Roman Missal",
+    "la": "Conferentia Episcoporum Italiae, quae tertiam editionem Italicam Missalis Romani approbavit",
+    "es": "la conferencia de los obispos de Italia, que aprobó la tercera edición italiana del Misal Romano",
+    "fr": "la conférence des évêques d’Italie, qui a approuvé la troisième édition italienne du Missel romain",
+    "de": "die Konferenz der Bischöfe Italiens, die die dritte italienische Ausgabe des Römischen Messbuchs approbiert hat",
+    "pt": "a conferência dos bispos de Itália, que aprovou a terceira edição italiana do Missal Romano"
+   }
+  },
+  {
+   "id": "Q1107",
+   "labels": {
+    "it": "Conferenza dei vescovi cattolici degli Stati Uniti",
+    "en": "United States Conference of Catholic Bishops",
+    "la": "Conferentia Episcoporum Catholicorum Civitatum Foederatarum",
+    "es": "Conferencia de Obispos Católicos de los Estados Unidos",
+    "fr": "Conférence des évêques catholiques des États-Unis",
+    "de": "Bischofskonferenz der Vereinigten Staaten",
+    "pt": "Conferência dos Bispos Católicos dos Estados Unidos"
+   },
+   "descriptions": {
+    "it": "la conferenza dei vescovi degli Stati Uniti d’America (USCCB), che ha approvato l’edizione inglese del Messale Romano del 2011",
+    "en": "the conference of the bishops of the United States of America (USCCB), which approved the 2011 English edition of the Roman Missal",
+    "la": "Conferentia Episcoporum Civitatum Foederatarum Americae (USCCB), quae editionem Anglicam Missalis Romani anni 2011 approbavit",
+    "es": "la conferencia de los obispos de los Estados Unidos de América (USCCB), que aprobó la edición inglesa del Misal Romano de 2011",
+    "fr": "la conférence des évêques des États-Unis d’Amérique (USCCB), qui a approuvé l’édition anglaise du Missel romain de 2011",
+    "de": "die Konferenz der Bischöfe der Vereinigten Staaten von Amerika (USCCB), die die englische Ausgabe des Römischen Messbuchs von 2011 approbiert hat",
+    "pt": "a conferência dos bispos dos Estados Unidos da América (USCCB), que aprovou a edição inglesa do Missal Romano de 2011"
+   }
+  },
+  {
+   "id": "Q1108",
+   "labels": {
+    "it": "Missale Romanum (costituzione apostolica)",
+    "en": "Missale Romanum (apostolic constitution)",
+    "la": "Missale Romanum (constitutio apostolica)",
+    "es": "Missale Romanum (constitución apostólica)",
+    "fr": "Missale Romanum (constitution apostolique)",
+    "de": "Missale Romanum (Apostolische Konstitution)",
+    "pt": "Missale Romanum (constituição apostólica)"
+   },
+   "descriptions": {
+    "it": "costituzione apostolica di san Paolo VI che promulga il Messale Romano rinnovato a norma del Concilio Vaticano II, 3 aprile 1969",
+    "en": "the apostolic constitution of Saint Paul VI promulgating the Roman Missal renewed by decree of the Second Vatican Council, 3 April 1969",
+    "la": "constitutio apostolica sancti Pauli VI qua Missale Romanum ex decreto Concilii Vaticani II instauratum promulgatur, die 3 aprilis 1969",
+    "es": "constitución apostólica de san Pablo VI que promulga el Misal Romano renovado según el Concilio Vaticano II, 3 de abril de 1969",
+    "fr": "constitution apostolique de saint Paul VI promulguant le Missel romain renouvelé selon le concile Vatican II, 3 avril 1969",
+    "de": "Apostolische Konstitution des heiligen Paul VI., die das nach dem Zweiten Vatikanischen Konzil erneuerte Römische Messbuch promulgiert, 3. April 1969",
+    "pt": "constituição apostólica de são Paulo VI que promulga o Missal Romano renovado segundo o Concílio Vaticano II, 3 de abril de 1969"
+   }
+  },
+  {
+   "id": "Q1109",
+   "labels": {
+    "it": "decreto sull’edizione tipica del Messale Romano (1970)",
+    "en": "decree on the typical edition of the Roman Missal (1970)",
+    "la": "decretum de editione typica Missalis Romani (1970)",
+    "es": "decreto sobre la edición típica del Misal Romano (1970)",
+    "fr": "décret sur l’édition typique du Missel romain (1970)",
+    "de": "Dekret über die Typikalausgabe des Römischen Messbuchs (1970)",
+    "pt": "decreto sobre a edição típica do Missal Romano (1970)"
+   },
+   "descriptions": {
+    "it": "decreto della Sacra Congregazione per il Culto Divino che promulga e dichiara tipica la nuova edizione del Messale Romano, 26 marzo 1970 (Prot. n. 166/70)",
+    "en": "the decree of the Sacred Congregation for Divine Worship promulgating the new edition of the Roman Missal and declaring it typical, 26 March 1970 (Prot. n. 166/70)",
+    "la": "decretum Sacrae Congregationis pro Cultu Divino quo nova editio Missalis Romani promulgatur et typica declaratur, die 26 martii 1970 (Prot. n. 166/70)",
+    "es": "decreto de la Sagrada Congregación para el Culto Divino que promulga y declara típica la nueva edición del Misal Romano, 26 de marzo de 1970 (Prot. n. 166/70)",
+    "fr": "décret de la Sacrée Congrégation pour le culte divin promulguant la nouvelle édition du Missel romain et la déclarant typique, 26 mars 1970 (Prot. n. 166/70)",
+    "de": "Dekret der Kongregation für den Gottesdienst, das die neue Ausgabe des Römischen Messbuchs promulgiert und für typisch erklärt, 26. März 1970 (Prot. n. 166/70)",
+    "pt": "decreto da Sagrada Congregação para o Culto Divino que promulga e declara típica a nova edição do Missal Romano, 26 de março de 1970 (Prot. n. 166/70)"
+   }
+  },
+  {
+   "id": "Q1110",
+   "labels": {
+    "it": "decreto sulla seconda edizione tipica del Messale Romano",
+    "en": "decree on the second typical edition of the Roman Missal",
+    "la": "decretum de editione typica altera Missalis Romani",
+    "es": "decreto sobre la segunda edición típica del Misal Romano",
+    "fr": "décret sur la deuxième édition typique du Missel romain",
+    "de": "Dekret über die zweite Typikalausgabe des Römischen Messbuchs",
+    "pt": "decreto sobre a segunda edição típica do Missal Romano"
+   },
+   "descriptions": {
+    "it": "decreto della Sacra Congregazione per il Culto Divino che pubblica e dichiara tipica la seconda edizione del Messale Romano, 27 marzo 1975 (Prot. n. 1970/74)",
+    "en": "the decree of the Sacred Congregation for Divine Worship issuing the second edition of the Roman Missal and declaring it typical, 27 March 1975 (Prot. n. 1970/74)",
+    "la": "decretum Sacrae Congregationis pro Cultu Divino quo editio altera Missalis Romani emittitur et typica declaratur, die 27 martii 1975 (Prot. n. 1970/74)",
+    "es": "decreto de la Sagrada Congregación para el Culto Divino que publica y declara típica la segunda edición del Misal Romano, 27 de marzo de 1975 (Prot. n. 1970/74)",
+    "fr": "décret de la Sacrée Congrégation pour le culte divin publiant la deuxième édition du Missel romain et la déclarant typique, 27 mars 1975 (Prot. n. 1970/74)",
+    "de": "Dekret der Kongregation für den Gottesdienst, das die zweite Ausgabe des Römischen Messbuchs herausgibt und für typisch erklärt, 27. März 1975 (Prot. n. 1970/74)",
+    "pt": "decreto da Sagrada Congregação para o Culto Divino que publica e declara típica a segunda edição do Missal Romano, 27 de março de 1975 (Prot. n. 1970/74)"
+   }
+  },
+  {
+   "id": "Q1111",
+   "labels": {
+    "it": "decreto sulla terza edizione tipica del Messale Romano",
+    "en": "decree on the third typical edition of the Roman Missal",
+    "la": "decretum de editione typica tertia Missalis Romani",
+    "es": "decreto sobre la tercera edición típica del Misal Romano",
+    "fr": "décret sur la troisième édition typique du Missel romain",
+    "de": "Dekret über die dritte Typikalausgabe des Römischen Messbuchs",
+    "pt": "decreto sobre a terceira edição típica do Missal Romano"
+   },
+   "descriptions": {
+    "it": "decreto della Congregazione per il Culto Divino e la Disciplina dei Sacramenti che pubblica e dichiara tipica la terza edizione del Messale Romano, 20 aprile 2000 (Prot. n. 143/00/L)",
+    "en": "the decree of the Congregation for Divine Worship and the Discipline of the Sacraments publishing the third edition of the Roman Missal and declaring it typical, 20 April 2000 (Prot. n. 143/00/L)",
+    "la": "decretum Congregationis de Cultu Divino et Disciplina Sacramentorum quo editio tertia Missalis Romani editur et typica declaratur, die 20 aprilis 2000 (Prot. n. 143/00/L)",
+    "es": "decreto de la Congregación para el Culto Divino y la Disciplina de los Sacramentos que publica y declara típica la tercera edición del Misal Romano, 20 de abril de 2000 (Prot. n. 143/00/L)",
+    "fr": "décret de la Congrégation pour le culte divin et la discipline des sacrements publiant la troisième édition du Missel romain et la déclarant typique, 20 avril 2000 (Prot. n. 143/00/L)",
+    "de": "Dekret der Kongregation für den Gottesdienst und die Sakramentenordnung, das die dritte Ausgabe des Römischen Messbuchs veröffentlicht und für typisch erklärt, 20. April 2000 (Prot. n. 143/00/L)",
+    "pt": "decreto da Congregação para o Culto Divino e a Disciplina dos Sacramentos que publica e declara típica a terceira edição do Missal Romano, 20 de abril de 2000 (Prot. n. 143/00/L)"
+   }
+  },
+  {
+   "id": "Q1112",
+   "labels": {
+    "it": "Messale Romano (edizione tipica, 1970)",
+    "en": "Roman Missal (typical edition, 1970)",
+    "la": "Missale Romanum (editio typica, 1970)",
+    "es": "Misal Romano (edición típica, 1970)",
+    "fr": "Missel romain (édition typique, 1970)",
+    "de": "Römisches Messbuch (Typikalausgabe, 1970)",
+    "pt": "Missal Romano (edição típica, 1970)"
+   },
+   "descriptions": {
+    "it": "prima edizione tipica latina del Messale Romano rinnovato a norma del Concilio Vaticano II, promulgata nel 1970",
+    "en": "the first Latin typical edition of the Roman Missal renewed by decree of the Second Vatican Council, promulgated in 1970",
+    "la": "prima editio typica Missalis Romani ex decreto Concilii Vaticani II instaurati, anno 1970 promulgata",
+    "es": "primera edición típica latina del Misal Romano renovado según el Concilio Vaticano II, promulgada en 1970",
+    "fr": "première édition typique latine du Missel romain renouvelé selon le concile Vatican II, promulguée en 1970",
+    "de": "erste lateinische Typikalausgabe des nach dem Zweiten Vatikanischen Konzil erneuerten Römischen Messbuchs, 1970 promulgiert",
+    "pt": "primeira edição típica latina do Missal Romano renovado segundo o Concílio Vaticano II, promulgada em 1970"
+   }
+  },
+  {
+   "id": "Q1113",
+   "labels": {
+    "it": "Messale Romano (ristampa emendata, 1971)",
+    "en": "Roman Missal (emended reprint, 1971)",
+    "la": "Missale Romanum (reimpressio emendata, 1971)",
+    "es": "Misal Romano (reimpresión enmendada, 1971)",
+    "fr": "Missel romain (réimpression corrigée, 1971)",
+    "de": "Römisches Messbuch (verbesserter Nachdruck, 1971)",
+    "pt": "Missal Romano (reimpressão emendada, 1971)"
+   },
+   "descriptions": {
+    "it": "ristampa emendata della prima edizione tipica latina del Messale Romano, 1971",
+    "en": "the emended reprint of the first Latin typical edition of the Roman Missal, 1971",
+    "la": "reimpressio emendata primae editionis typicae Missalis Romani, 1971",
+    "es": "reimpresión enmendada de la primera edición típica latina del Misal Romano, 1971",
+    "fr": "réimpression corrigée de la première édition typique latine du Missel romain, 1971",
+    "de": "verbesserter Nachdruck der ersten lateinischen Typikalausgabe des Römischen Messbuchs, 1971",
+    "pt": "reimpressão emendada da primeira edição típica latina do Missal Romano, 1971"
+   }
+  },
+  {
+   "id": "Q1114",
+   "labels": {
+    "it": "Messale Romano (seconda edizione tipica, 1975)",
+    "en": "Roman Missal (second typical edition, 1975)",
+    "la": "Missale Romanum (editio typica altera, 1975)",
+    "es": "Misal Romano (segunda edición típica, 1975)",
+    "fr": "Missel romain (deuxième édition typique, 1975)",
+    "de": "Römisches Messbuch (zweite Typikalausgabe, 1975)",
+    "pt": "Missal Romano (segunda edição típica, 1975)"
+   },
+   "descriptions": {
+    "it": "seconda edizione tipica latina del Messale Romano, approvata da san Paolo VI e pubblicata nel 1975",
+    "en": "the second Latin typical edition of the Roman Missal, approved by Saint Paul VI and issued in 1975",
+    "la": "editio typica altera Missalis Romani, a sancto Paulo VI approbata et anno 1975 emissa",
+    "es": "segunda edición típica latina del Misal Romano, aprobada por san Pablo VI y publicada en 1975",
+    "fr": "deuxième édition typique latine du Missel romain, approuvée par saint Paul VI et publiée en 1975",
+    "de": "zweite lateinische Typikalausgabe des Römischen Messbuchs, vom heiligen Paul VI. approbiert und 1975 herausgegeben",
+    "pt": "segunda edição típica latina do Missal Romano, aprovada por são Paulo VI e publicada em 1975"
+   }
+  },
+  {
+   "id": "Q1115",
+   "labels": {
+    "it": "Messale Romano (terza edizione tipica emendata, 2008)",
+    "en": "Roman Missal (third typical edition, emended, 2008)",
+    "la": "Missale Romanum (editio typica tertia emendata, 2008)",
+    "es": "Misal Romano (tercera edición típica enmendada, 2008)",
+    "fr": "Missel romain (troisième édition typique corrigée, 2008)",
+    "de": "Römisches Messbuch (dritte Typikalausgabe, verbessert, 2008)",
+    "pt": "Missal Romano (terceira edição típica emendada, 2008)"
+   },
+   "descriptions": {
+    "it": "terza edizione tipica latina del Messale Romano nella forma emendata del 2008",
+    "en": "the third Latin typical edition of the Roman Missal in its emended form of 2008",
+    "la": "editio typica tertia Missalis Romani, forma emendata anni 2008",
+    "es": "tercera edición típica latina del Misal Romano en su forma enmendada de 2008",
+    "fr": "troisième édition typique latine du Missel romain dans sa forme corrigée de 2008",
+    "de": "dritte lateinische Typikalausgabe des Römischen Messbuchs in ihrer verbesserten Fassung von 2008",
+    "pt": "terceira edição típica latina do Missal Romano na sua forma emendada de 2008"
+   }
+  }
+ ],
+ "rules": {
+  "property_requires_class_add": [
+   {
+    "properties": [
+     "P66",
+     "P69",
+     "P70"
+    ],
+    "classes": [
+     "Q1093"
+    ]
+   }
+  ],
+  "P48_rule_add_class": "Q1093"
+ }
+}

@@ -1,0 +1,1206 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q1040",
+   "article": "Santi martiri vietnamiti",
+   "labels": {
+    "it": "Andrea Dung-Lac e compagni",
+    "en": "Andrew Dung-Lac and companions",
+    "la": "Andreas Dung Lac et socii",
+    "es": "Andrés Dung-Lac y compañeros",
+    "fr": "André Dung-Lac et ses compagnons",
+    "de": "Andreas Dung-Lac und Gefährten",
+    "pt": "André Dung-Lac e companheiros"
+   },
+   "descriptions": {
+    "it": "i 117 martiri del Vietnam, vescovi, presbiteri e laici, vietnamiti, spagnoli e francesi, uccisi nelle persecuzioni tra il 1745 e il 1862",
+    "en": "the 117 martyrs of Vietnam, bishops, priests and lay people, Vietnamese, Spanish and French, killed in the persecutions between 1745 and 1862",
+    "la": "centum septendecim martyres Vietnamenses, episcopi, presbyteri et laici, Vietnamenses, Hispani et Galli, in persecutionibus inter annos 1745 et 1862 necati",
+    "es": "los 117 mártires de Vietnam, obispos, presbíteros y laicos, vietnamitas, españoles y franceses, asesinados en las persecuciones entre 1745 y 1862",
+    "fr": "les 117 martyrs du Vietnam, évêques, prêtres et laïcs, vietnamiens, espagnols et français, tués lors des persécutions entre 1745 et 1862",
+    "de": "die 117 Märtyrer Vietnams, Bischöfe, Priester und Laien, Vietnamesen, Spanier und Franzosen, getötet in den Verfolgungen zwischen 1745 und 1862",
+    "pt": "os 117 mártires do Vietname, bispos, presbíteros e leigos, vietnamitas, espanhóis e franceses, mortos nas perseguições entre 1745 e 1862"
+   }
+  },
+  {
+   "id": "Q1041",
+   "article": "San Martino de Porres",
+   "labels": {
+    "it": "Martino de Porres",
+    "en": "Martin de Porres",
+    "la": "Martinus de Porres",
+    "es": "Martín de Porres",
+    "fr": "Martin de Porres",
+    "de": "Martin von Porres",
+    "pt": "Martinho de Porres"
+   },
+   "descriptions": {
+    "it": "figlio di un cavaliere spagnolo e di una ex schiava nera, fratello coadiutore domenicano a Lima († 1639), curò come barbiere chirurgo confratelli, poveri e malati",
+    "en": "son of a Spanish knight and a freed Black slave, a Dominican lay brother at Lima († 1639) who as barber-surgeon cared for his brethren, the poor and the sick",
+    "la": "filius equitis Hispani et mulieris nigrae olim servae, frater conversus Ordinis Praedicatorum Limae († 1639), qui ut chirurgus fratres, pauperes et aegrotos curavit",
+    "es": "hijo de un caballero español y de una antigua esclava negra, hermano cooperador dominico en Lima († 1639), cuidó como barbero cirujano a sus hermanos, a los pobres y a los enfermos",
+    "fr": "fils d’un chevalier espagnol et d’une ancienne esclave noire, frère convers dominicain à Lima († 1639), il soigna comme barbier-chirurgien ses frères, les pauvres et les malades",
+    "de": "Sohn eines spanischen Ritters und einer freigelassenen schwarzen Sklavin, Dominikanerlaienbruder in Lima († 1639), pflegte als Bader und Wundarzt Mitbrüder, Arme und Kranke",
+    "pt": "filho de um cavaleiro espanhol e de uma antiga escrava negra, irmão cooperador dominicano em Lima († 1639), cuidou como barbeiro-cirurgião dos confrades, dos pobres e dos doentes"
+   }
+  },
+  {
+   "id": "Q1042",
+   "article": "San Carlo Borromeo",
+   "labels": {
+    "it": "Carlo Borromeo",
+    "en": "Charles Borromeo",
+    "la": "Carolus Borromeo",
+    "es": "Carlos Borromeo",
+    "fr": "Charles Borromée",
+    "de": "Karl Borromäus",
+    "pt": "Carlos Borromeu"
+   },
+   "descriptions": {
+    "it": "cardinale nipote di Pio IV, arcivescovo di Milano († 1584), attuò la riforma del Concilio di Trento con sinodi, visite pastorali e seminari",
+    "en": "cardinal nephew of Pius IV, archbishop of Milan († 1584), he carried out the reform of the Council of Trent through synods, pastoral visits and seminaries",
+    "la": "a Pio IV avunculo inter cardinales cooptatus, archiepiscopus Mediolanensis († 1584), reformationem Concilii Tridentini synodis, visitationibus et seminariis ad effectum adduxit",
+    "es": "cardenal sobrino de Pío IV, arzobispo de Milán († 1584), aplicó la reforma del Concilio de Trento con sínodos, visitas pastorales y seminarios",
+    "fr": "cardinal-neveu de Pie IV, archevêque de Milan († 1584), il mit en œuvre la réforme du concile de Trente par des synodes, des visites pastorales et des séminaires",
+    "de": "Kardinalnepot Pius’ IV., Erzbischof von Mailand († 1584), setzte die Reform des Konzils von Trient mit Synoden, Visitationen und Seminaren um",
+    "pt": "cardeal sobrinho de Pio IV, arcebispo de Milão († 1584), aplicou a reforma do Concílio de Trento com sínodos, visitas pastorais e seminários"
+   }
+  },
+  {
+   "id": "Q1043",
+   "article": "Papa Leone I",
+   "labels": {
+    "it": "Leone Magno",
+    "en": "Leo the Great",
+    "la": "Leo Magnus",
+    "es": "León Magno",
+    "fr": "Léon le Grand",
+    "de": "Leo der Große",
+    "pt": "Leão Magno"
+   },
+   "descriptions": {
+    "it": "papa dal 440 al 461, maestro della fede nel mistero del Verbo incarnato, affermata dal Concilio di Calcedonia, e pastore di Roma tra le invasioni",
+    "en": "pope from 440 to 461, teacher of the faith in the mystery of the Word incarnate affirmed by the Council of Chalcedon, and pastor of Rome amid the invasions",
+    "la": "papa ab anno 440 ad 461, fidei magister de mysterio Verbi incarnati in Concilio Chalcedonensi affirmato, et Urbis pastor inter invasiones",
+    "es": "papa de 440 a 461, maestro de la fe en el misterio del Verbo encarnado afirmado por el Concilio de Calcedonia, y pastor de Roma entre las invasiones",
+    "fr": "pape de 440 à 461, maître de la foi dans le mystère du Verbe incarné affirmé par le concile de Chalcédoine, et pasteur de Rome au milieu des invasions",
+    "de": "Papst von 440 bis 461, Lehrer des Glaubens an das Geheimnis des menschgewordenen Wortes, das das Konzil von Chalkedon bekannte, und Hirte Roms in den Invasionen",
+    "pt": "papa de 440 a 461, mestre da fé no mistério do Verbo encarnado afirmado pelo Concílio de Calcedónia, e pastor de Roma entre as invasões"
+   }
+  },
+  {
+   "id": "Q1044",
+   "article": "San Martino di Tours",
+   "labels": {
+    "it": "Martino di Tours",
+    "en": "Martin of Tours",
+    "la": "Martinus Turonensis",
+    "es": "Martín de Tours",
+    "fr": "Martin de Tours",
+    "de": "Martin von Tours",
+    "pt": "Martinho de Tours"
+   },
+   "descriptions": {
+    "it": "soldato che, ancora catecumeno, divise il mantello con un povero; eremita e monaco a Ligugé, vescovo di Tours († 397), evangelizzò le campagne della Gallia",
+    "en": "a soldier who, still a catechumen, shared his cloak with a poor man; hermit and monk at Ligugé, bishop of Tours († 397), he evangelised the countryside of Gaul",
+    "la": "miles qui, adhuc catechumenus, Christum in paupere veste sua contexit; eremita et monachus Locogiaci, episcopus Turonensis († 397), ruricolas Galliae evangelizavit",
+    "es": "soldado que, todavía catecúmeno, compartió su capa con un pobre; ermitaño y monje en Ligugé, obispo de Tours († 397), evangelizó los campos de la Galia",
+    "fr": "soldat qui, encore catéchumène, partagea son manteau avec un pauvre ; ermite et moine à Ligugé, évêque de Tours († 397), il évangélisa les campagnes de la Gaule",
+    "de": "Soldat, der noch als Katechumene seinen Mantel mit einem Armen teilte; Einsiedler und Mönch in Ligugé, Bischof von Tours († 397), missionierte das Land Galliens",
+    "pt": "soldado que, ainda catecúmeno, partilhou a capa com um pobre; eremita e monge em Ligugé, bispo de Tours († 397), evangelizou os campos da Gália"
+   }
+  },
+  {
+   "id": "Q1045",
+   "article": "San Giosafat Kuncewycz",
+   "labels": {
+    "it": "Giosafat Kuncewicz",
+    "en": "Josaphat Kuntsevych",
+    "la": "Iosaphat Kuncewicz",
+    "es": "Josafat Kuncewicz",
+    "fr": "Josaphat Kuntsevych",
+    "de": "Josaphat Kunzewitsch",
+    "pt": "Josafá Kuncewicz"
+   },
+   "descriptions": {
+    "it": "monaco basiliano e arcivescovo di Polotsk, promotore dell’unione dei Ruteni con Roma, ucciso a Vicebsk nel 1623 per l’unità della Chiesa",
+    "en": "Basilian monk and archbishop of Polotsk who promoted the union of the Ruthenians with Rome, killed at Vitebsk in 1623 for the unity of the Church",
+    "la": "monachus Basilianus et archiepiscopus Polocensis Ruthenorum, unitatis cum Sede Romana fautor, Vitepsci anno 1623 pro unitate Ecclesiae occisus",
+    "es": "monje basiliano y arzobispo de Pólotsk, promotor de la unión de los rutenos con Roma, asesinado en Vítebsk en 1623 por la unidad de la Iglesia",
+    "fr": "moine basilien et archevêque de Polotsk, artisan de l’union des Ruthènes avec Rome, tué à Vitebsk en 1623 pour l’unité de l’Église",
+    "de": "Basilianermönch und Erzbischof von Polazk, Förderer der Union der Ruthenen mit Rom, 1623 in Witebsk für die Einheit der Kirche getötet",
+    "pt": "monge basiliano e arcebispo de Polotsk, promotor da união dos rutenos com Roma, morto em Vitebsk em 1623 pela unidade da Igreja"
+   }
+  },
+  {
+   "id": "Q1046",
+   "article": "Sant'Alberto Magno",
+   "labels": {
+    "it": "Alberto Magno",
+    "en": "Albert the Great",
+    "la": "Albertus Magnus",
+    "es": "Alberto Magno",
+    "fr": "Albert le Grand",
+    "de": "Albert der Große",
+    "pt": "Alberto Magno"
+   },
+   "descriptions": {
+    "it": "domenicano, filosofo e teologo, maestro di Tommaso d’Aquino a Parigi, unì la fede alle scienze naturali; vescovo di Ratisbona per due anni, morì a Colonia (1280)",
+    "en": "Dominican, philosopher and theologian, teacher of Thomas Aquinas at Paris, he joined faith to natural science; bishop of Regensburg for two years, he died at Cologne (1280)",
+    "la": "e Fratribus Praedicatoribus, philosophus et theologus, Thomae de Aquino Parisiis magister, fidem cum scientia naturali coniunxit; episcopus Ratisbonensis, Coloniae obiit (1280)",
+    "es": "dominico, filósofo y teólogo, maestro de Tomás de Aquino en París, unió la fe a las ciencias naturales; obispo de Ratisbona dos años, murió en Colonia (1280)",
+    "fr": "dominicain, philosophe et théologien, maître de Thomas d’Aquin à Paris, il unit la foi aux sciences naturelles ; évêque de Ratisbonne deux ans, il mourut à Cologne (1280)",
+    "de": "Dominikaner, Philosoph und Theologe, in Paris Lehrer des Thomas von Aquin, verband Glauben und Naturwissenschaft; zwei Jahre Bischof von Regensburg, starb in Köln (1280)",
+    "pt": "dominicano, filósofo e teólogo, mestre de Tomás de Aquino em Paris, uniu a fé às ciências naturais; bispo de Ratisbona por dois anos, morreu em Colónia (1280)"
+   }
+  },
+  {
+   "id": "Q1047",
+   "article": "Santa Margherita di Scozia",
+   "labels": {
+    "it": "Margherita di Scozia",
+    "en": "Margaret of Scotland",
+    "la": "Margarita Scotiae",
+    "es": "Margarita de Escocia",
+    "fr": "Marguerite d’Écosse",
+    "de": "Margareta von Schottland",
+    "pt": "Margarida da Escócia"
+   },
+   "descriptions": {
+    "it": "nata in Ungheria, sposa del re Malcolm III di Scozia e madre di otto figli († 1093), promosse la riforma della Chiesa nel regno e la carità verso i poveri",
+    "en": "born in Hungary, wife of King Malcolm III of Scotland and mother of eight († 1093), she promoted the reform of the Church in the kingdom and charity to the poor",
+    "la": "in Hungaria nata, Malcolmi III regis Scotiae coniux et octo filiorum mater († 1093), reformationem Ecclesiae in regno et largitatem erga pauperes promovit",
+    "es": "nacida en Hungría, esposa del rey Malcolm III de Escocia y madre de ocho hijos († 1093), promovió la reforma de la Iglesia en el reino y la caridad con los pobres",
+    "fr": "née en Hongrie, épouse du roi Malcolm III d’Écosse et mère de huit enfants († 1093), elle promut la réforme de l’Église dans le royaume et la charité envers les pauvres",
+    "de": "in Ungarn geboren, Gemahlin König Malcolms III. von Schottland und Mutter von acht Kindern († 1093), förderte die Reform der Kirche im Reich und die Sorge für die Armen",
+    "pt": "nascida na Hungria, esposa do rei Malcolm III da Escócia e mãe de oito filhos († 1093), promoveu a reforma da Igreja no reino e a caridade para com os pobres"
+   }
+  },
+  {
+   "id": "Q1048",
+   "article": "Santa Gertrude di Helfta",
+   "labels": {
+    "it": "Gertrude di Helfta",
+    "en": "Gertrude the Great",
+    "la": "Gertrudis Magna",
+    "es": "Gertrudis la Magna",
+    "fr": "Gertrude la Grande",
+    "de": "Gertrud die Große",
+    "pt": "Gertrudes a Grande"
+   },
+   "descriptions": {
+    "it": "affidata da bambina al monastero di Helfta, dove visse tutta la vita († 1301/2), mistica nutrita della Bibbia e dei Padri, cantò l’amore di Dio per l’umanità",
+    "en": "entrusted as a child to the monastery of Helfta, where she spent her whole life († 1301/2), a mystic nourished on the Bible and the Fathers who sang of God’s love for humanity",
+    "la": "puella monasterio Helpithensi tradita, ubi totam vitam egit († 1301/2), mystica Sacris Litteris et Patribus nutrita, amorem Dei erga homines cecinit",
+    "es": "confiada de niña al monasterio de Helfta, donde vivió toda su vida († 1301/2), mística alimentada de la Biblia y de los Padres, cantó el amor de Dios por la humanidad",
+    "fr": "confiée enfant au monastère d’Helfta, où elle passa toute sa vie († 1301/2), mystique nourrie de la Bible et des Pères, elle chanta l’amour de Dieu pour l’humanité",
+    "de": "als Kind dem Kloster Helfta anvertraut, wo sie ihr ganzes Leben verbrachte († 1301/2), aus Bibel und Vätern genährte Mystikerin, die Gottes Liebe zu den Menschen besang",
+    "pt": "confiada em criança ao mosteiro de Helfta, onde viveu toda a vida († 1301/2), mística alimentada pela Bíblia e pelos Padres, cantou o amor de Deus pela humanidade"
+   }
+  },
+  {
+   "id": "Q1049",
+   "article": "Sant'Elisabetta d'Ungheria",
+   "labels": {
+    "it": "Elisabetta d’Ungheria",
+    "en": "Elizabeth of Hungary",
+    "la": "Elisabeth Hungariae",
+    "es": "Isabel de Hungría",
+    "fr": "Élisabeth de Hongrie",
+    "de": "Elisabeth von Thüringen",
+    "pt": "Isabel da Hungria"
+   },
+   "descriptions": {
+    "it": "principessa d’Ungheria, sposa di Ludovico di Turingia e madre di tre figli; vedova, attratta dallo spirito francescano, servì i poveri nell’ospedale da lei fondato a Marburgo († 1231)",
+    "en": "princess of Hungary, wife of Louis of Thuringia and mother of three; widowed and drawn to the Franciscan spirit, she served the poor in the hospital she founded at Marburg († 1231)",
+    "la": "regis Hungariae filia, Ludovici comitis Thuringiae coniux et trium filiorum mater; vidua, spiritu franciscali allecta, pauperibus in nosocomio a se condito Marburgi servivit († 1231)",
+    "es": "princesa de Hungría, esposa de Luis de Turingia y madre de tres hijos; viuda, atraída por el espíritu franciscano, sirvió a los pobres en el hospital que fundó en Marburgo († 1231)",
+    "fr": "princesse de Hongrie, épouse de Louis de Thuringe et mère de trois enfants ; veuve, attirée par l’esprit franciscain, elle servit les pauvres dans l’hôpital qu’elle fonda à Marbourg († 1231)",
+    "de": "ungarische Königstochter, Gemahlin Ludwigs von Thüringen und Mutter von drei Kindern; als Witwe vom franziskanischen Geist ergriffen, diente sie den Armen in ihrem Spital in Marburg († 1231)",
+    "pt": "princesa da Hungria, esposa de Luís da Turíngia e mãe de três filhos; viúva, atraída pelo espírito franciscano, serviu os pobres no hospital que fundou em Marburgo († 1231)"
+   }
+  },
+  {
+   "id": "Q1050",
+   "article": "Santa Cecilia",
+   "labels": {
+    "it": "Cecilia di Roma",
+    "en": "Cecilia of Rome",
+    "la": "Caecilia Romana",
+    "es": "Cecilia de Roma",
+    "fr": "Cécile de Rome",
+    "de": "Cäcilia von Rom",
+    "pt": "Cecília de Roma"
+   },
+   "descriptions": {
+    "it": "vergine e martire romana (III secolo), venerata nella basilica di Trastevere e ricordata nel Canone Romano; patrona della musica",
+    "en": "Roman virgin and martyr (3rd century), venerated in the basilica in Trastevere and remembered in the Roman Canon; patroness of music",
+    "la": "virgo et martyr Romana (saeculo III), in basilica Transtiberina culta et in Canone Romano memorata; musicae patrona",
+    "es": "virgen y mártir romana (siglo III), venerada en la basílica del Trastévere y recordada en el Canon Romano; patrona de la música",
+    "fr": "vierge et martyre romaine (IIIe siècle), vénérée dans la basilique du Trastevere et nommée au Canon romain ; patronne de la musique",
+    "de": "römische Jungfrau und Märtyrin (3. Jahrhundert), verehrt in der Basilika in Trastevere und im Römischen Kanon genannt; Patronin der Kirchenmusik",
+    "pt": "virgem e mártir romana (século III), venerada na basílica do Trastevere e recordada no Cânone Romano; padroeira da música"
+   }
+  },
+  {
+   "id": "Q1051",
+   "article": "Papa Clemente I",
+   "labels": {
+    "it": "Clemente I papa",
+    "en": "Pope Clement I",
+    "la": "Clemens I papa",
+    "es": "Clemente I papa",
+    "fr": "Clément Ier pape",
+    "de": "Papst Klemens I.",
+    "pt": "Clemente I papa"
+   },
+   "descriptions": {
+    "it": "terzo successore di Pietro a Roma (92-99), autore della lettera ai Corinzi che esorta alla concordia; ricordato nel Canone Romano",
+    "en": "third successor of Peter at Rome (92–99), author of the letter to the Corinthians urging concord; remembered in the Roman Canon",
+    "la": "tertius post beatum Petrum Romanam rexit Ecclesiam (92-99), epistulae ad Corinthios de concordia auctor; in Canone Romano memoratus",
+    "es": "tercer sucesor de Pedro en Roma (92-99), autor de la carta a los corintios que exhorta a la concordia; recordado en el Canon Romano",
+    "fr": "troisième successeur de Pierre à Rome (92-99), auteur de la lettre aux Corinthiens qui exhorte à la concorde ; nommé au Canon romain",
+    "de": "dritter Nachfolger des Petrus in Rom (92–99), Verfasser des Briefes an die Korinther, der zur Eintracht mahnt; im Römischen Kanon genannt",
+    "pt": "terceiro sucessor de Pedro em Roma (92-99), autor da carta aos coríntios que exorta à concórdia; recordado no Cânone Romano"
+   }
+  },
+  {
+   "id": "Q1052",
+   "article": "San Colombano",
+   "labels": {
+    "it": "Colombano",
+    "en": "Columbanus",
+    "la": "Columbanus",
+    "es": "Columbano",
+    "fr": "Colomban",
+    "de": "Kolumban",
+    "pt": "Columbano"
+   },
+   "descriptions": {
+    "it": "monaco irlandese di Bangor, pellegrino per Cristo in Europa, fondò i monasteri di Luxeuil e Bobbio, dove morì (615)",
+    "en": "Irish monk of Bangor, a pilgrim for Christ in Europe, he founded the monasteries of Luxeuil and Bobbio, where he died (615)",
+    "la": "monachus Hibernus Bencorensis, pro Christo peregrinus in Europa, Luxoviense et Bobiense monasteria fundavit, ubi obiit (615)",
+    "es": "monje irlandés de Bangor, peregrino por Cristo en Europa, fundó los monasterios de Luxeuil y Bobbio, donde murió (615)",
+    "fr": "moine irlandais de Bangor, pèlerin pour le Christ en Europe, il fonda les monastères de Luxeuil et de Bobbio, où il mourut (615)",
+    "de": "irischer Mönch aus Bangor, Pilger für Christus in Europa, gründete die Klöster Luxeuil und Bobbio, wo er starb (615)",
+    "pt": "monge irlandês de Bangor, peregrino por Cristo na Europa, fundou os mosteiros de Luxeuil e Bobbio, onde morreu (615)"
+   }
+  },
+  {
+   "id": "Q1053",
+   "article": "Sant'Andrea Dung-Lac",
+   "labels": {
+    "it": "Andrea Dung-Lac",
+    "en": "Andrew Dung-Lac",
+    "la": "Andreas Dung Lac",
+    "es": "Andrés Dung-Lac",
+    "fr": "André Dung-Lac",
+    "de": "Andreas Dung-Lac",
+    "pt": "André Dung-Lac"
+   },
+   "descriptions": {
+    "it": "vietnamita venduto da bambino a un catechista, divenne catechista e presbitero; decapitato ad Hanoi il 21 dicembre 1839 per aver rifiutato di calpestare la croce",
+    "en": "Vietnamese sold as a child to a catechist, he became a catechist and priest; beheaded at Hanoi on 21 December 1839 for refusing to trample on the cross",
+    "la": "Vietnamensis puer catechistae venditus, catechista et presbyter factus; Hanoii die 21 decembris 1839 decollatus, cum crucem calcare renuisset",
+    "es": "vietnamita vendido de niño a un catequista, llegó a ser catequista y presbítero; decapitado en Hanói el 21 de diciembre de 1839 por negarse a pisar la cruz",
+    "fr": "Vietnamien vendu enfant à un catéchiste, il devint catéchiste puis prêtre ; décapité à Hanoï le 21 décembre 1839 pour avoir refusé de fouler la croix",
+    "de": "als Kind an einen Katecheten verkaufter Vietnamese, wurde Katechet und Priester; am 21. Dezember 1839 in Hanoi enthauptet, weil er sich weigerte, das Kreuz zu treten",
+    "pt": "vietnamita vendido em criança a um catequista, tornou-se catequista e presbítero; decapitado em Hanói a 21 de dezembro de 1839 por se recusar a pisar a cruz"
+   }
+  },
+  {
+   "id": "Q1054",
+   "article": "Santa Caterina d'Alessandria",
+   "labels": {
+    "it": "Caterina d’Alessandria",
+    "en": "Catherine of Alexandria",
+    "la": "Catharina Alexandrina",
+    "es": "Catalina de Alejandría",
+    "fr": "Catherine d’Alexandrie",
+    "de": "Katharina von Alexandrien",
+    "pt": "Catarina de Alexandria"
+   },
+   "descriptions": {
+    "it": "vergine e martire di Alessandria (III-IV secolo) che, secondo la sua Passione, difese la fede davanti ai sapienti pagani; venerata nel monastero del Sinai",
+    "en": "virgin and martyr of Alexandria (3rd–4th century) who, according to her Passion, defended the faith before the pagan philosophers; venerated in the monastery of Sinai",
+    "la": "virgo et martyr Alexandrina (saeculo III-IV) quae, secundum eius Passionem, fidem coram sapientibus paganis defendit; in coenobio montis Sina culta",
+    "es": "virgen y mártir de Alejandría (siglos III-IV) que, según su Pasión, defendió la fe ante los sabios paganos; venerada en el monasterio del Sinaí",
+    "fr": "vierge et martyre d’Alexandrie (IIIe-IVe siècle) qui, selon sa Passion, défendit la foi devant les sages païens ; vénérée au monastère du Sinaï",
+    "de": "Jungfrau und Märtyrin aus Alexandria (3./4. Jahrhundert), die nach ihrer Passio den Glauben vor heidnischen Gelehrten verteidigte; verehrt im Katharinenkloster am Sinai",
+    "pt": "virgem e mártir de Alexandria (séculos III-IV) que, segundo a sua Paixão, defendeu a fé diante dos sábios pagãos; venerada no mosteiro do Sinai"
+   }
+  },
+  {
+   "id": "Q1055",
+   "article": "San Francesco Saverio",
+   "labels": {
+    "it": "Francesco Saverio",
+    "en": "Francis Xavier",
+    "la": "Franciscus Xaverius",
+    "es": "Francisco Javier",
+    "fr": "François Xavier",
+    "de": "Franz Xaver",
+    "pt": "Francisco Xavier"
+   },
+   "descriptions": {
+    "it": "navarrese, tra i primi compagni di Ignazio di Loyola, missionario gesuita in India, nelle Molucche e in Giappone; morì sull’isola di Shangchuan davanti alla Cina (1552)",
+    "en": "from Navarre, one of the first companions of Ignatius of Loyola, Jesuit missionary in India, the Moluccas and Japan; he died on the island of Shangchuan off China (1552)",
+    "la": "Navarrus, ex primis sancti Ignatii sociis, missionarius e Societate Iesu in India, Moluccis et Iaponia; in insula Sanciana prope Sinas obiit (1552)",
+    "es": "navarro, de los primeros compañeros de Ignacio de Loyola, misionero jesuita en la India, las Molucas y Japón; murió en la isla de Shangchuan frente a China (1552)",
+    "fr": "Navarrais, l’un des premiers compagnons d’Ignace de Loyola, missionnaire jésuite en Inde, aux Moluques et au Japon ; il mourut sur l’île de Shangchuan face à la Chine (1552)",
+    "de": "Navarrese, einer der ersten Gefährten des Ignatius von Loyola, Jesuitenmissionar in Indien, auf den Molukken und in Japan; starb auf der Insel Shangchuan vor China (1552)",
+    "pt": "navarro, dos primeiros companheiros de Inácio de Loyola, missionário jesuíta na Índia, nas Molucas e no Japão; morreu na ilha de Shangchuan diante da China (1552)"
+   }
+  },
+  {
+   "id": "Q1056",
+   "article": "San Giovanni Damasceno",
+   "labels": {
+    "it": "Giovanni Damasceno",
+    "en": "John Damascene",
+    "la": "Ioannes Damascenus",
+    "es": "Juan Damasceno",
+    "fr": "Jean Damascène",
+    "de": "Johannes von Damaskus",
+    "pt": "João Damasceno"
+   },
+   "descriptions": {
+    "it": "di famiglia araba cristiana alla corte di Damasco, monaco nella laura di San Saba e presbitero; difese il culto delle immagini sacre e compose inni (VIII secolo)",
+    "en": "of a Christian Arab family at the court of Damascus, a monk of the laura of Saint Sabas and priest; he defended the veneration of sacred images and wrote hymns (8th century)",
+    "la": "e familia Arabica christiana in aula Damascena, monachus laurae Sancti Sabae et presbyter; cultum sacrarum imaginum defendit et hymnos composuit (saeculo VIII)",
+    "es": "de familia árabe cristiana en la corte de Damasco, monje de la laura de San Sabas y presbítero; defendió el culto de las imágenes sagradas y compuso himnos (siglo VIII)",
+    "fr": "d’une famille arabe chrétienne de la cour de Damas, moine de la laure de Saint-Sabas et prêtre ; il défendit le culte des saintes images et composa des hymnes (VIIIe siècle)",
+    "de": "aus einer christlich-arabischen Familie am Hof von Damaskus, Mönch der Laura Mar Saba und Priester; verteidigte die Verehrung der heiligen Bilder und dichtete Hymnen (8. Jahrhundert)",
+    "pt": "de família árabe cristã da corte de Damasco, monge da laura de São Sabas e presbítero; defendeu o culto das imagens sagradas e compôs hinos (século VIII)"
+   }
+  },
+  {
+   "id": "Q1057",
+   "article": "San Nicola di Bari",
+   "labels": {
+    "it": "Nicola di Myra",
+    "en": "Nicholas of Myra",
+    "la": "Nicolaus Myrensis",
+    "es": "Nicolás de Mira",
+    "fr": "Nicolas de Myre",
+    "de": "Nikolaus von Myra",
+    "pt": "Nicolau de Mira"
+   },
+   "descriptions": {
+    "it": "vescovo di Myra in Licia (IV secolo), le cui reliquie riposano a Bari dal 1087; dal suo nome fiorirono tradizioni di carità legate al Natale",
+    "en": "bishop of Myra in Lycia (4th century), whose relics have rested at Bari since 1087; traditions of charity linked to Christmas grew up around his name",
+    "la": "episcopus Myrensis in Lycia (saeculo IV), cuius reliquiae ab anno 1087 Bari quiescunt; eius nomine opera caritatis Nativitati Domini coniuncta floruerunt",
+    "es": "obispo de Mira en Licia (siglo IV), cuyas reliquias reposan en Bari desde 1087; de su nombre nacieron tradiciones de caridad ligadas a la Navidad",
+    "fr": "évêque de Myre en Lycie (IVe siècle), dont les reliques reposent à Bari depuis 1087 ; autour de son nom fleurirent des traditions de charité liées à Noël",
+    "de": "Bischof von Myra in Lykien (4. Jahrhundert), dessen Reliquien seit 1087 in Bari ruhen; um seinen Namen entstanden weihnachtliche Bräuche der Nächstenliebe",
+    "pt": "bispo de Mira na Lícia (século IV), cujas relíquias repousam em Bari desde 1087; do seu nome nasceram tradições de caridade ligadas ao Natal"
+   }
+  },
+  {
+   "id": "Q1058",
+   "article": "Sant'Ambrogio di Milano",
+   "labels": {
+    "it": "Ambrogio di Milano",
+    "en": "Ambrose of Milan",
+    "la": "Ambrosius Mediolanensis",
+    "es": "Ambrosio de Milán",
+    "fr": "Ambroise de Milan",
+    "de": "Ambrosius von Mailand",
+    "pt": "Ambrósio de Milão"
+   },
+   "descriptions": {
+    "it": "governatore romano acclamato vescovo di Milano ancora catecumeno (374), difese la fede contro gli ariani e la libertà della Chiesa; predicatore e autore di inni († 397)",
+    "en": "a Roman governor acclaimed bishop of Milan while still a catechumen (374), he defended the faith against the Arians and the freedom of the Church; preacher and hymn writer († 397)",
+    "la": "praefectus Romanus, adhuc catechumenus episcopus Mediolanensis acclamatus (374), fidem adversus Arianos et libertatem Ecclesiae defendit; praedicator et hymnorum auctor († 397)",
+    "es": "gobernador romano aclamado obispo de Milán siendo aún catecúmeno (374), defendió la fe contra los arrianos y la libertad de la Iglesia; predicador y autor de himnos († 397)",
+    "fr": "gouverneur romain acclamé évêque de Milan alors qu’il était encore catéchumène (374), il défendit la foi contre les ariens et la liberté de l’Église ; prédicateur et auteur d’hymnes († 397)",
+    "de": "römischer Statthalter, noch als Katechumene zum Bischof von Mailand ausgerufen (374), verteidigte den Glauben gegen die Arianer und die Freiheit der Kirche; Prediger und Hymnendichter († 397)",
+    "pt": "governador romano aclamado bispo de Milão ainda catecúmeno (374), defendeu a fé contra os arianos e a liberdade da Igreja; pregador e autor de hinos († 397)"
+   }
+  },
+  {
+   "id": "Q1059",
+   "article": "San Giovanni Diego Cuauhtlatoatzin",
+   "labels": {
+    "it": "Giovanni Diego Cuauhtlatoatzin",
+    "en": "Juan Diego Cuauhtlatoatzin",
+    "la": "Ioannes Didacus Cuauhtlatoatzin",
+    "es": "Juan Diego Cuauhtlatoatzin",
+    "fr": "Juan Diego Cuauhtlatoatzin",
+    "de": "Juan Diego Cuauhtlatoatzin",
+    "pt": "João Diogo Cuauhtlatoatzin"
+   },
+   "descriptions": {
+    "it": "indio messicano tra i primi battezzati, nel 1531 ebbe sulla collina del Tepeyac la visione della Vergine di Guadalupe e custodì fino alla morte il suo santuario († 1548)",
+    "en": "Mexican native among the first to be baptised, in 1531 he saw the Virgin of Guadalupe on the hill of Tepeyac and kept her shrine until his death († 1548)",
+    "la": "Indus Mexicanus inter primos baptizatus, anno 1531 in colle Tepeyac Beatam Mariam Virginem de Guadalupe vidit eiusque sanctuarium usque ad mortem custodivit († 1548)",
+    "es": "indígena mexicano entre los primeros bautizados, en 1531 vio a la Virgen de Guadalupe en el cerro del Tepeyac y custodió su santuario hasta su muerte († 1548)",
+    "fr": "Indien du Mexique parmi les premiers baptisés, il vit en 1531 la Vierge de Guadalupe sur la colline du Tepeyac et garda son sanctuaire jusqu’à sa mort († 1548)",
+    "de": "mexikanischer Indio, einer der ersten Getauften, sah 1531 auf dem Hügel Tepeyac die Jungfrau von Guadalupe und hütete bis zu seinem Tod ihr Heiligtum († 1548)",
+    "pt": "indígena mexicano entre os primeiros batizados, em 1531 viu a Virgem de Guadalupe na colina do Tepeyac e guardou o seu santuário até à morte († 1548)"
+   }
+  },
+  {
+   "id": "Q1060",
+   "article": "Papa Damaso I",
+   "labels": {
+    "it": "Damaso I papa",
+    "en": "Pope Damasus I",
+    "la": "Damasus I papa",
+    "es": "Dámaso I papa",
+    "fr": "Damase Ier pape",
+    "de": "Papst Damasus I.",
+    "pt": "Dâmaso I papa"
+   },
+   "descriptions": {
+    "it": "diacono di papa Liberio e suo successore (366-384), difese l’unità della Chiesa e il primato della Sede Apostolica, onorò i martiri con epigrafi e affidò a Girolamo la revisione della Bibbia latina",
+    "en": "deacon of Pope Liberius and his successor (366–384), he defended the unity of the Church and the primacy of the Apostolic See, honoured the martyrs with epigrams and entrusted Jerome with revising the Latin Bible",
+    "la": "Liberii papae diaconus et successor (366-384), unitatem Ecclesiae et Sedis Apostolicae primatum defendit, martyrum sepulcra versibus ornavit et Hieronymo Bibliorum Latinorum recognitionem commisit",
+    "es": "diácono del papa Liberio y su sucesor (366-384), defendió la unidad de la Iglesia y el primado de la Sede Apostólica, honró a los mártires con epigramas y encargó a Jerónimo revisar la Biblia latina",
+    "fr": "diacre du pape Libère puis son successeur (366-384), il défendit l’unité de l’Église et la primauté du Siège apostolique, honora les martyrs par des épigrammes et confia à Jérôme la révision de la Bible latine",
+    "de": "Diakon Papst Liberius’ und sein Nachfolger (366–384), verteidigte die Einheit der Kirche und den Primat des Apostolischen Stuhls, ehrte die Märtyrer mit Epigrammen und ließ Hieronymus die lateinische Bibel überarbeiten",
+    "pt": "diácono do papa Libério e seu sucessor (366-384), defendeu a unidade da Igreja e o primado da Sé Apostólica, honrou os mártires com epigramas e confiou a Jerónimo a revisão da Bíblia latina"
+   }
+  },
+  {
+   "id": "Q1061",
+   "article": "Santa Lucia",
+   "labels": {
+    "it": "Lucia di Siracusa",
+    "en": "Lucy of Syracuse",
+    "la": "Lucia Syracusana",
+    "es": "Lucía de Siracusa",
+    "fr": "Lucie de Syracuse",
+    "de": "Lucia von Syrakus",
+    "pt": "Luzia de Siracusa"
+   },
+   "descriptions": {
+    "it": "vergine e martire sepolta a Siracusa, uccisa probabilmente nella persecuzione di Diocleziano; ricordata nel Canone Romano, è invocata come protettrice della vista",
+    "en": "virgin and martyr buried at Syracuse, probably killed in the persecution of Diocletian; remembered in the Roman Canon, she is invoked as protector of sight",
+    "la": "virgo et martyr Syracusis sepulta, in persecutione Diocletiani probabiliter necata; in Canone Romano memorata, ut visus tutrix invocatur",
+    "es": "virgen y mártir sepultada en Siracusa, asesinada probablemente en la persecución de Diocleciano; recordada en el Canon Romano, es invocada como protectora de la vista",
+    "fr": "vierge et martyre ensevelie à Syracuse, tuée probablement lors de la persécution de Dioclétien ; nommée au Canon romain, elle est invoquée comme protectrice de la vue",
+    "de": "in Syrakus bestattete Jungfrau und Märtyrin, wohl in der Verfolgung Diokletians getötet; im Römischen Kanon genannt, wird sie als Schützerin des Augenlichts angerufen",
+    "pt": "virgem e mártir sepultada em Siracusa, morta provavelmente na perseguição de Diocleciano; recordada no Cânone Romano, é invocada como protetora da vista"
+   }
+  },
+  {
+   "id": "Q1062",
+   "article": "San Giovanni della Croce",
+   "labels": {
+    "it": "Giovanni della Croce",
+    "en": "John of the Cross",
+    "la": "Ioannes a Cruce",
+    "es": "Juan de la Cruz",
+    "fr": "Jean de la Croix",
+    "de": "Johannes vom Kreuz",
+    "pt": "João da Cruz"
+   },
+   "descriptions": {
+    "it": "carmelitano che con Teresa d’Avila diede inizio alla riforma dei Carmelitani Scalzi; perseguitato dai confratelli, cantò la notte oscura e la fiamma d’amore di Dio († 1591)",
+    "en": "Carmelite who with Teresa of Ávila began the reform of the Discalced Carmelites; persecuted by his brethren, he sang of the dark night and the living flame of God’s love († 1591)",
+    "la": "Carmelita qui, sancta Teresia suadente, reformationem Carmelitarum Discalceatorum incohavit; a fratribus vexatus, noctem obscuram et flammam amoris Dei cecinit († 1591)",
+    "es": "carmelita que con Teresa de Ávila inició la reforma de los Carmelitas Descalzos; perseguido por sus hermanos, cantó la noche oscura y la llama de amor de Dios († 1591)",
+    "fr": "carme qui avec Thérèse d’Avila commença la réforme des Carmes déchaux ; persécuté par ses frères, il chanta la nuit obscure et la vive flamme d’amour de Dieu († 1591)",
+    "de": "Karmelit, der mit Teresa von Ávila die Reform der Unbeschuhten Karmeliten begann; von Mitbrüdern verfolgt, besang er die dunkle Nacht und die lebendige Liebesflamme Gottes († 1591)",
+    "pt": "carmelita que com Teresa de Ávila iniciou a reforma dos Carmelitas Descalços; perseguido pelos irmãos, cantou a noite escura e a chama de amor de Deus († 1591)"
+   }
+  },
+  {
+   "id": "Q1063",
+   "article": "San Pietro Canisio",
+   "labels": {
+    "it": "Pietro Canisio",
+    "en": "Peter Canisius",
+    "la": "Petrus Canisius",
+    "es": "Pedro Canisio",
+    "fr": "Pierre Canisius",
+    "de": "Petrus Canisius",
+    "pt": "Pedro Canísio"
+   },
+   "descriptions": {
+    "it": "gesuita olandese († 1597), protagonista della restaurazione cattolica in Germania dopo la Riforma, con la predicazione, i catechismi e la formazione del clero",
+    "en": "Dutch Jesuit († 1597), a leader of the Catholic restoration in Germany after the Reformation through preaching, catechisms and the formation of clergy",
+    "la": "Iesuita Batavus († 1597), restaurationis catholicae in Germania post Reformationem praecipuus auctor praedicatione, catechismis et cleri institutione",
+    "es": "jesuita neerlandés († 1597), protagonista de la restauración católica en Alemania tras la Reforma con la predicación, los catecismos y la formación del clero",
+    "fr": "jésuite néerlandais († 1597), artisan de la restauration catholique en Allemagne après la Réforme par la prédication, les catéchismes et la formation du clergé",
+    "de": "niederländischer Jesuit († 1597), führend in der katholischen Erneuerung Deutschlands nach der Reformation durch Predigt, Katechismen und Priesterbildung",
+    "pt": "jesuíta neerlandês († 1597), protagonista da restauração católica na Alemanha depois da Reforma com a pregação, os catecismos e a formação do clero"
+   }
+  },
+  {
+   "id": "Q1064",
+   "article": "San Giovanni da Kety",
+   "labels": {
+    "it": "Giovanni da Kęty",
+    "en": "John of Kanty",
+    "la": "Ioannes de Kęty",
+    "es": "Juan de Kenty",
+    "fr": "Jean de Kenty",
+    "de": "Johannes Cantius",
+    "pt": "João Câncio"
+   },
+   "descriptions": {
+    "it": "presbitero, filosofo e teologo, professore all’università di Cracovia († 1473), noto per la rettitudine di vita e la bontà verso i poveri",
+    "en": "priest, philosopher and theologian, professor at the University of Kraków († 1473), known for the uprightness of his life and his kindness to the poor",
+    "la": "presbyter, philosophus et theologus, in Academia Cracoviensi professor († 1473), vitae integritate et benignitate erga pauperes notus",
+    "es": "presbítero, filósofo y teólogo, profesor en la universidad de Cracovia († 1473), conocido por la rectitud de su vida y su bondad con los pobres",
+    "fr": "prêtre, philosophe et théologien, professeur à l’université de Cracovie († 1473), connu pour la droiture de sa vie et sa bonté envers les pauvres",
+    "de": "Priester, Philosoph und Theologe, Professor an der Universität Krakau († 1473), bekannt für die Lauterkeit seines Lebens und seine Güte zu den Armen",
+    "pt": "presbítero, filósofo e teólogo, professor na universidade de Cracóvia († 1473), conhecido pela retidão de vida e pela bondade para com os pobres"
+   }
+  },
+  {
+   "id": "Q1065",
+   "article": "San Tommaso Becket",
+   "labels": {
+    "it": "Tommaso Becket",
+    "en": "Thomas Becket",
+    "la": "Thomas Becket",
+    "es": "Tomás Becket",
+    "fr": "Thomas Becket",
+    "de": "Thomas Becket",
+    "pt": "Tomás Becket"
+   },
+   "descriptions": {
+    "it": "cancelliere del re Enrico II e arcivescovo di Canterbury, esule per la libertà della Chiesa; tornato in patria, fu ucciso nella sua cattedrale nel 1170",
+    "en": "chancellor of King Henry II and archbishop of Canterbury, exiled for the freedom of the Church; back home, he was killed in his cathedral in 1170",
+    "la": "Henrici II regis cancellarius et archiepiscopus Cantuariensis, pro Ecclesiae libertate exsul; in patriam reversus, in ecclesia cathedrali anno 1170 occisus",
+    "es": "canciller del rey Enrique II y arzobispo de Canterbury, desterrado por la libertad de la Iglesia; de vuelta en su patria, fue asesinado en su catedral en 1170",
+    "fr": "chancelier du roi Henri II et archevêque de Cantorbéry, exilé pour la liberté de l’Église ; revenu dans sa patrie, il fut tué dans sa cathédrale en 1170",
+    "de": "Kanzler König Heinrichs II. und Erzbischof von Canterbury, für die Freiheit der Kirche verbannt; nach der Rückkehr 1170 in seiner Kathedrale ermordet",
+    "pt": "chanceler do rei Henrique II e arcebispo de Cantuária, exilado pela liberdade da Igreja; de regresso à pátria, foi morto na sua catedral em 1170"
+   }
+  },
+  {
+   "id": "Q1066",
+   "article": "Papa Silvestro I",
+   "labels": {
+    "it": "Silvestro I papa",
+    "en": "Pope Sylvester I",
+    "la": "Silvester I papa",
+    "es": "Silvestre I papa",
+    "fr": "Sylvestre Ier pape",
+    "de": "Papst Silvester I.",
+    "pt": "Silvestre I papa"
+   },
+   "descriptions": {
+    "it": "papa dal 314 al 335, quando la Chiesa trovò la pace sotto Costantino e Roma vide sorgere le prime grandi basiliche; nel suo pontificato si tenne il Concilio di Nicea (325)",
+    "en": "pope from 314 to 335, when the Church found peace under Constantine and the first great basilicas rose in Rome; the Council of Nicaea (325) met during his pontificate",
+    "la": "papa ab anno 314 ad 335, quo tempore Ecclesia sub Constantino pacem invenit et Romae primae magnae basilicae exstructae sunt; eo pontifice Concilium Nicaenum (325) celebratum est",
+    "es": "papa de 314 a 335, cuando la Iglesia halló la paz con Constantino y en Roma surgieron las primeras grandes basílicas; en su pontificado se celebró el Concilio de Nicea (325)",
+    "fr": "pape de 314 à 335, quand l’Église trouva la paix sous Constantin et que s’élevèrent à Rome les premières grandes basiliques ; le concile de Nicée (325) se tint sous son pontificat",
+    "de": "Papst von 314 bis 335, als die Kirche unter Konstantin Frieden fand und in Rom die ersten großen Basiliken entstanden; in seinem Pontifikat tagte das Konzil von Nizäa (325)",
+    "pt": "papa de 314 a 335, quando a Igreja encontrou a paz sob Constantino e em Roma surgiram as primeiras grandes basílicas; no seu pontificado celebrou-se o Concílio de Niceia (325)"
+   }
+  },
+  {
+   "id": "Q1067",
+   "article": null,
+   "labels": {
+    "it": "San Martino de Porres, religioso",
+    "en": "Saint Martin de Porres, Religious",
+    "la": "Sancti Martini de Porres, religiosi",
+    "es": "San Martín de Porres, religioso",
+    "fr": "Saint Martin de Porres, religieux",
+    "de": "Hl. Martin von Porres, Ordensmann",
+    "pt": "São Martinho de Porres, religioso"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 3 novembre che celebra Martino de Porres, umile servo dei malati",
+    "en": "optional memorial of 3 November that celebrates Martin de Porres, humble servant of the sick",
+    "la": "memoria ad libitum diei 3 novembris qua Martinus de Porres, humilis aegrotorum minister, celebratur",
+    "es": "memoria libre del 3 de noviembre que celebra a Martín de Porres, humilde servidor de los enfermos",
+    "fr": "mémoire facultative du 3 novembre qui célèbre Martin de Porres, humble serviteur des malades",
+    "de": "nicht gebotener Gedenktag am 3. November, der Martin von Porres feiert, den demütigen Diener der Kranken",
+    "pt": "memória facultativa de 3 de novembro que celebra Martinho de Porres, humilde servidor dos doentes"
+   },
+   "key": "StMartinPorres"
+  },
+  {
+   "id": "Q1068",
+   "article": null,
+   "labels": {
+    "it": "San Carlo Borromeo, vescovo",
+    "en": "Saint Charles Borromeo, Bishop",
+    "la": "Sancti Caroli Borromeo, episcopi",
+    "es": "San Carlos Borromeo, obispo",
+    "fr": "Saint Charles Borromée, évêque",
+    "de": "Hl. Karl Borromäus, Bischof",
+    "pt": "São Carlos Borromeu, bispo"
+   },
+   "descriptions": {
+    "it": "memoria del 4 novembre che celebra Carlo Borromeo, pastore della riforma cattolica",
+    "en": "memorial of 4 November that celebrates Charles Borromeo, pastor of the Catholic reform",
+    "la": "memoria diei 4 novembris qua Carolus Borromeo, reformationis catholicae pastor, celebratur",
+    "es": "memoria del 4 de noviembre que celebra a Carlos Borromeo, pastor de la reforma católica",
+    "fr": "mémoire du 4 novembre qui célèbre Charles Borromée, pasteur de la réforme catholique",
+    "de": "gebotener Gedenktag am 4. November, der Karl Borromäus feiert, den Hirten der katholischen Reform",
+    "pt": "memória de 4 de novembro que celebra Carlos Borromeu, pastor da reforma católica"
+   },
+   "key": "StCharlesBorromeo"
+  },
+  {
+   "id": "Q1069",
+   "article": null,
+   "labels": {
+    "it": "San Leone Magno, papa e dottore della Chiesa",
+    "en": "Saint Leo the Great, Pope and Doctor of the Church",
+    "la": "Sancti Leonis Magni, papae et Ecclesiae doctoris",
+    "es": "San León Magno, papa y doctor de la Iglesia",
+    "fr": "Saint Léon le Grand, pape et docteur de l’Église",
+    "de": "Hl. Leo der Große, Papst und Kirchenlehrer",
+    "pt": "São Leão Magno, papa e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria del 10 novembre che celebra Leone Magno, maestro del mistero dell’Incarnazione",
+    "en": "memorial of 10 November that celebrates Leo the Great, teacher of the mystery of the Incarnation",
+    "la": "memoria diei 10 novembris qua Leo Magnus, mysterii Incarnationis magister, celebratur",
+    "es": "memoria del 10 de noviembre que celebra a León Magno, maestro del misterio de la Encarnación",
+    "fr": "mémoire du 10 novembre qui célèbre Léon le Grand, maître du mystère de l’Incarnation",
+    "de": "gebotener Gedenktag am 10. November, der Leo den Großen feiert, den Lehrer des Geheimnisses der Menschwerdung",
+    "pt": "memória de 10 de novembro que celebra Leão Magno, mestre do mistério da Encarnação"
+   },
+   "key": "StLeoGreat"
+  },
+  {
+   "id": "Q1070",
+   "article": null,
+   "labels": {
+    "it": "San Martino di Tours, vescovo",
+    "en": "Saint Martin of Tours, Bishop",
+    "la": "Sancti Martini Turonensis, episcopi",
+    "es": "San Martín de Tours, obispo",
+    "fr": "Saint Martin de Tours, évêque",
+    "de": "Hl. Martin von Tours, Bischof",
+    "pt": "São Martinho de Tours, bispo"
+   },
+   "descriptions": {
+    "it": "memoria dell’11 novembre che celebra Martino di Tours, monaco e pastore",
+    "en": "memorial of 11 November that celebrates Martin of Tours, monk and pastor",
+    "la": "memoria diei 11 novembris qua Martinus Turonensis, monachus et pastor, celebratur",
+    "es": "memoria del 11 de noviembre que celebra a Martín de Tours, monje y pastor",
+    "fr": "mémoire du 11 novembre qui célèbre Martin de Tours, moine et pasteur",
+    "de": "gebotener Gedenktag am 11. November, der Martin von Tours feiert, Mönch und Hirte",
+    "pt": "memória de 11 de novembro que celebra Martinho de Tours, monge e pastor"
+   },
+   "key": "StMartinTours"
+  },
+  {
+   "id": "Q1071",
+   "article": null,
+   "labels": {
+    "it": "San Giosafat, vescovo e martire",
+    "en": "Saint Josaphat, Bishop and Martyr",
+    "la": "Sancti Iosaphat, episcopi et martyris",
+    "es": "San Josafat, obispo y mártir",
+    "fr": "Saint Josaphat, évêque et martyr",
+    "de": "Hl. Josaphat, Bischof und Märtyrer",
+    "pt": "São Josafá, bispo e mártir"
+   },
+   "descriptions": {
+    "it": "memoria del 12 novembre che celebra Giosafat, martire per l’unità della Chiesa",
+    "en": "memorial of 12 November that celebrates Josaphat, martyr for the unity of the Church",
+    "la": "memoria diei 12 novembris qua Iosaphat, pro unitate Ecclesiae martyr, celebratur",
+    "es": "memoria del 12 de noviembre que celebra a Josafat, mártir por la unidad de la Iglesia",
+    "fr": "mémoire du 12 novembre qui célèbre Josaphat, martyr pour l’unité de l’Église",
+    "de": "gebotener Gedenktag am 12. November, der Josaphat feiert, den Märtyrer für die Einheit der Kirche",
+    "pt": "memória de 12 de novembro que celebra Josafá, mártir pela unidade da Igreja"
+   },
+   "key": "StJosaphat"
+  },
+  {
+   "id": "Q1072",
+   "article": null,
+   "labels": {
+    "it": "Sant’Alberto Magno, vescovo e dottore della Chiesa",
+    "en": "Saint Albert the Great, Bishop and Doctor of the Church",
+    "la": "Sancti Alberti Magni, episcopi et Ecclesiae doctoris",
+    "es": "San Alberto Magno, obispo y doctor de la Iglesia",
+    "fr": "Saint Albert le Grand, évêque et docteur de l’Église",
+    "de": "Hl. Albert der Große, Bischof und Kirchenlehrer",
+    "pt": "Santo Alberto Magno, bispo e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 15 novembre che celebra Alberto Magno, maestro della fede e delle scienze",
+    "en": "optional memorial of 15 November that celebrates Albert the Great, teacher of faith and science",
+    "la": "memoria ad libitum diei 15 novembris qua Albertus Magnus, fidei et scientiarum magister, celebratur",
+    "es": "memoria libre del 15 de noviembre que celebra a Alberto Magno, maestro de la fe y de las ciencias",
+    "fr": "mémoire facultative du 15 novembre qui célèbre Albert le Grand, maître de la foi et des sciences",
+    "de": "nicht gebotener Gedenktag am 15. November, der Albert den Großen feiert, den Lehrer des Glaubens und der Wissenschaften",
+    "pt": "memória facultativa de 15 de novembro que celebra Alberto Magno, mestre da fé e das ciências"
+   },
+   "key": "StAlbertGreat"
+  },
+  {
+   "id": "Q1073",
+   "article": null,
+   "labels": {
+    "it": "Santa Margherita di Scozia",
+    "en": "Saint Margaret of Scotland",
+    "la": "Sanctae Margaritae Scotiae",
+    "es": "Santa Margarita de Escocia",
+    "fr": "Sainte Marguerite d’Écosse",
+    "de": "Hl. Margareta von Schottland",
+    "pt": "Santa Margarida da Escócia"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 16 novembre che celebra Margherita di Scozia, sposa, madre e regina",
+    "en": "optional memorial of 16 November that celebrates Margaret of Scotland, wife, mother and queen",
+    "la": "memoria ad libitum diei 16 novembris qua Margarita Scotiae, coniux, mater et regina, celebratur",
+    "es": "memoria libre del 16 de noviembre que celebra a Margarita de Escocia, esposa, madre y reina",
+    "fr": "mémoire facultative du 16 novembre qui célèbre Marguerite d’Écosse, épouse, mère et reine",
+    "de": "nicht gebotener Gedenktag am 16. November, der Margareta von Schottland feiert, Gattin, Mutter und Königin",
+    "pt": "memória facultativa de 16 de novembro que celebra Margarida da Escócia, esposa, mãe e rainha"
+   },
+   "key": "StMargaretScotland"
+  },
+  {
+   "id": "Q1074",
+   "article": null,
+   "labels": {
+    "it": "Santa Gertrude, vergine",
+    "en": "Saint Gertrude, Virgin",
+    "la": "Sanctae Gertrudis, virginis",
+    "es": "Santa Gertrudis, virgen",
+    "fr": "Sainte Gertrude, vierge",
+    "de": "Hl. Gertrud von Helfta, Jungfrau",
+    "pt": "Santa Gertrudes, virgem"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 16 novembre che celebra Gertrude di Helfta, mistica dell’amore di Dio",
+    "en": "optional memorial of 16 November that celebrates Gertrude of Helfta, mystic of God’s love",
+    "la": "memoria ad libitum diei 16 novembris qua Gertrudis Helpithensis, amoris Dei mystica, celebratur",
+    "es": "memoria libre del 16 de noviembre que celebra a Gertrudis de Helfta, mística del amor de Dios",
+    "fr": "mémoire facultative du 16 novembre qui célèbre Gertrude d’Helfta, mystique de l’amour de Dieu",
+    "de": "nicht gebotener Gedenktag am 16. November, der Gertrud von Helfta feiert, die Mystikerin der Liebe Gottes",
+    "pt": "memória facultativa de 16 de novembro que celebra Gertrudes de Helfta, mística do amor de Deus"
+   },
+   "key": "StGertrudeGreat"
+  },
+  {
+   "id": "Q1075",
+   "article": null,
+   "labels": {
+    "it": "Sant’Elisabetta d’Ungheria, religiosa",
+    "en": "Saint Elizabeth of Hungary, Religious",
+    "la": "Sanctae Elisabeth Hungariae, religiosae",
+    "es": "Santa Isabel de Hungría, religiosa",
+    "fr": "Sainte Élisabeth de Hongrie, religieuse",
+    "de": "Hl. Elisabeth von Thüringen, Landgräfin",
+    "pt": "Santa Isabel da Hungria, religiosa"
+   },
+   "descriptions": {
+    "it": "memoria del 17 novembre che celebra Elisabetta d’Ungheria, serva dei poveri e dei malati",
+    "en": "memorial of 17 November that celebrates Elizabeth of Hungary, servant of the poor and the sick",
+    "la": "memoria diei 17 novembris qua Elisabeth Hungariae, pauperum et aegrotorum ministra, celebratur",
+    "es": "memoria del 17 de noviembre que celebra a Isabel de Hungría, servidora de los pobres y los enfermos",
+    "fr": "mémoire du 17 novembre qui célèbre Élisabeth de Hongrie, servante des pauvres et des malades",
+    "de": "gebotener Gedenktag am 17. November, der Elisabeth von Thüringen feiert, die Dienerin der Armen und Kranken",
+    "pt": "memória de 17 de novembro que celebra Isabel da Hungria, serva dos pobres e dos doentes"
+   },
+   "key": "StElizabethHungary"
+  },
+  {
+   "id": "Q1076",
+   "article": null,
+   "labels": {
+    "it": "Santa Cecilia, vergine e martire",
+    "en": "Saint Cecilia, Virgin and Martyr",
+    "la": "Sanctae Caeciliae, virginis et martyris",
+    "es": "Santa Cecilia, virgen y mártir",
+    "fr": "Sainte Cécile, vierge et martyre",
+    "de": "Hl. Cäcilia, Jungfrau und Märtyrin",
+    "pt": "Santa Cecília, virgem e mártir"
+   },
+   "descriptions": {
+    "it": "memoria del 22 novembre che celebra Cecilia, vergine e martire romana",
+    "en": "memorial of 22 November that celebrates Cecilia, Roman virgin and martyr",
+    "la": "memoria diei 22 novembris qua Caecilia, virgo et martyr Romana, celebratur",
+    "es": "memoria del 22 de noviembre que celebra a Cecilia, virgen y mártir romana",
+    "fr": "mémoire du 22 novembre qui célèbre Cécile, vierge et martyre romaine",
+    "de": "gebotener Gedenktag am 22. November, der Cäcilia feiert, die römische Jungfrau und Märtyrin",
+    "pt": "memória de 22 de novembro que celebra Cecília, virgem e mártir romana"
+   },
+   "key": "StCecilia"
+  },
+  {
+   "id": "Q1077",
+   "article": null,
+   "labels": {
+    "it": "San Clemente I, papa e martire",
+    "en": "Saint Clement I, Pope and Martyr",
+    "la": "Sancti Clementis I, papae et martyris",
+    "es": "San Clemente I, papa y mártir",
+    "fr": "Saint Clément Ier, pape et martyr",
+    "de": "Hl. Klemens I., Papst und Märtyrer",
+    "pt": "São Clemente I, papa e mártir"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 23 novembre che celebra Clemente I, papa della concordia",
+    "en": "optional memorial of 23 November that celebrates Clement I, pope of concord",
+    "la": "memoria ad libitum diei 23 novembris qua Clemens I, papa concordiae, celebratur",
+    "es": "memoria libre del 23 de noviembre que celebra a Clemente I, papa de la concordia",
+    "fr": "mémoire facultative du 23 novembre qui célèbre Clément Ier, pape de la concorde",
+    "de": "nicht gebotener Gedenktag am 23. November, der Klemens I. feiert, den Papst der Eintracht",
+    "pt": "memória facultativa de 23 de novembro que celebra Clemente I, papa da concórdia"
+   },
+   "key": "StClementIPope"
+  },
+  {
+   "id": "Q1078",
+   "article": null,
+   "labels": {
+    "it": "San Colombano, abate",
+    "en": "Saint Columban, Abbot",
+    "la": "Sancti Columbani, abbatis",
+    "es": "San Columbano, abad",
+    "fr": "Saint Colomban, abbé",
+    "de": "Hl. Kolumban, Abt",
+    "pt": "São Columbano, abade"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 23 novembre che celebra Colombano, monaco pellegrino per Cristo",
+    "en": "optional memorial of 23 November that celebrates Columban, monk and pilgrim for Christ",
+    "la": "memoria ad libitum diei 23 novembris qua Columbanus, monachus pro Christo peregrinus, celebratur",
+    "es": "memoria libre del 23 de noviembre que celebra a Columbano, monje peregrino por Cristo",
+    "fr": "mémoire facultative du 23 novembre qui célèbre Colomban, moine pèlerin pour le Christ",
+    "de": "nicht gebotener Gedenktag am 23. November, der Kolumban feiert, den Mönch und Pilger für Christus",
+    "pt": "memória facultativa de 23 de novembro que celebra Columbano, monge peregrino por Cristo"
+   },
+   "key": "StColumban"
+  },
+  {
+   "id": "Q1079",
+   "article": null,
+   "labels": {
+    "it": "Santi Andrea Dung-Lac, presbitero, e compagni, martiri",
+    "en": "Saints Andrew Dung-Lac, Priest, and Companions, Martyrs",
+    "la": "Sanctorum Andreae Dung Lac, presbyteri, et sociorum, martyrum",
+    "es": "Santos Andrés Dung-Lac, presbítero, y compañeros, mártires",
+    "fr": "Saints André Dung-Lac, prêtre, et ses compagnons, martyrs",
+    "de": "Hl. Andreas Dung-Lac, Priester, und Gefährten, Märtyrer",
+    "pt": "Santos André Dung-Lac, presbítero, e companheiros, mártires"
+   },
+   "descriptions": {
+    "it": "memoria del 24 novembre che celebra i 117 martiri del Vietnam",
+    "en": "memorial of 24 November that celebrates the 117 martyrs of Vietnam",
+    "la": "memoria diei 24 novembris qua centum septendecim martyres Vietnamenses celebrantur",
+    "es": "memoria del 24 de noviembre que celebra a los 117 mártires de Vietnam",
+    "fr": "mémoire du 24 novembre qui célèbre les 117 martyrs du Vietnam",
+    "de": "gebotener Gedenktag am 24. November, der die 117 Märtyrer Vietnams feiert",
+    "pt": "memória de 24 de novembro que celebra os 117 mártires do Vietname"
+   },
+   "key": "StAndrewDungLac"
+  },
+  {
+   "id": "Q1080",
+   "article": null,
+   "labels": {
+    "it": "Santa Caterina d’Alessandria, vergine e martire",
+    "en": "Saint Catherine of Alexandria, Virgin and Martyr",
+    "la": "Sanctae Catharinae Alexandrinae, virginis et martyris",
+    "es": "Santa Catalina de Alejandría, virgen y mártir",
+    "fr": "Sainte Catherine d’Alexandrie, vierge et martyre",
+    "de": "Hl. Katharina von Alexandrien, Jungfrau und Märtyrin",
+    "pt": "Santa Catarina de Alexandria, virgem e mártir"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 25 novembre che celebra Caterina d’Alessandria, sapiente testimone della fede",
+    "en": "optional memorial of 25 November that celebrates Catherine of Alexandria, wise witness to the faith",
+    "la": "memoria ad libitum diei 25 novembris qua Catharina Alexandrina, sapiens fidei testis, celebratur",
+    "es": "memoria libre del 25 de noviembre que celebra a Catalina de Alejandría, sabia testigo de la fe",
+    "fr": "mémoire facultative du 25 novembre qui célèbre Catherine d’Alexandrie, sage témoin de la foi",
+    "de": "nicht gebotener Gedenktag am 25. November, der Katharina von Alexandrien feiert, die weise Zeugin des Glaubens",
+    "pt": "memória facultativa de 25 de novembro que celebra Catarina de Alexandria, sábia testemunha da fé"
+   },
+   "key": "StCatherineAlexandria"
+  },
+  {
+   "id": "Q1081",
+   "article": null,
+   "labels": {
+    "it": "San Francesco Saverio, presbitero",
+    "en": "Saint Francis Xavier, Priest",
+    "la": "Sancti Francisci Xavier, presbyteri",
+    "es": "San Francisco Javier, presbítero",
+    "fr": "Saint François Xavier, prêtre",
+    "de": "Hl. Franz Xaver, Ordenspriester",
+    "pt": "São Francisco Xavier, presbítero"
+   },
+   "descriptions": {
+    "it": "memoria del 3 dicembre che celebra Francesco Saverio, apostolo delle Indie",
+    "en": "memorial of 3 December that celebrates Francis Xavier, apostle of the Indies",
+    "la": "memoria diei 3 decembris qua Franciscus Xavier, Indiarum apostolus, celebratur",
+    "es": "memoria del 3 de diciembre que celebra a Francisco Javier, apóstol de las Indias",
+    "fr": "mémoire du 3 décembre qui célèbre François Xavier, apôtre des Indes",
+    "de": "gebotener Gedenktag am 3. Dezember, der Franz Xaver feiert, den Apostel Indiens",
+    "pt": "memória de 3 de dezembro que celebra Francisco Xavier, apóstolo das Índias"
+   },
+   "key": "StFrancisXavier"
+  },
+  {
+   "id": "Q1082",
+   "article": null,
+   "labels": {
+    "it": "San Giovanni Damasceno, presbitero e dottore della Chiesa",
+    "en": "Saint John Damascene, Priest and Doctor of the Church",
+    "la": "Sancti Ioannis Damasceni, presbyteri et Ecclesiae doctoris",
+    "es": "San Juan Damasceno, presbítero y doctor de la Iglesia",
+    "fr": "Saint Jean de Damas, prêtre et docteur de l’Église",
+    "de": "Hl. Johannes von Damaskus, Priester und Kirchenlehrer",
+    "pt": "São João Damasceno, presbítero e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 4 dicembre che celebra Giovanni Damasceno, difensore delle sacre immagini",
+    "en": "optional memorial of 4 December that celebrates John Damascene, defender of the sacred images",
+    "la": "memoria ad libitum diei 4 decembris qua Ioannes Damascenus, sacrarum imaginum defensor, celebratur",
+    "es": "memoria libre del 4 de diciembre que celebra a Juan Damasceno, defensor de las imágenes sagradas",
+    "fr": "mémoire facultative du 4 décembre qui célèbre Jean de Damas, défenseur des saintes images",
+    "de": "nicht gebotener Gedenktag am 4. Dezember, der Johannes von Damaskus feiert, den Verteidiger der heiligen Bilder",
+    "pt": "memória facultativa de 4 de dezembro que celebra João Damasceno, defensor das imagens sagradas"
+   },
+   "key": "StJohnDamascene"
+  },
+  {
+   "id": "Q1083",
+   "article": null,
+   "labels": {
+    "it": "San Nicola, vescovo",
+    "en": "Saint Nicholas, Bishop",
+    "la": "Sancti Nicolai, episcopi",
+    "es": "San Nicolás, obispo",
+    "fr": "Saint Nicolas, évêque",
+    "de": "Hl. Nikolaus, Bischof von Myra",
+    "pt": "São Nicolau, bispo"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 6 dicembre che celebra Nicola, vescovo di Myra",
+    "en": "optional memorial of 6 December that celebrates Nicholas, bishop of Myra",
+    "la": "memoria ad libitum diei 6 decembris qua Nicolaus, episcopus Myrensis, celebratur",
+    "es": "memoria libre del 6 de diciembre que celebra a Nicolás, obispo de Mira",
+    "fr": "mémoire facultative du 6 décembre qui célèbre Nicolas, évêque de Myre",
+    "de": "nicht gebotener Gedenktag am 6. Dezember, der Nikolaus feiert, den Bischof von Myra",
+    "pt": "memória facultativa de 6 de dezembro que celebra Nicolau, bispo de Mira"
+   },
+   "key": "StNicholas"
+  },
+  {
+   "id": "Q1084",
+   "article": null,
+   "labels": {
+    "it": "Sant’Ambrogio, vescovo e dottore della Chiesa",
+    "en": "Saint Ambrose, Bishop and Doctor of the Church",
+    "la": "Sancti Ambrosii, episcopi et Ecclesiae doctoris",
+    "es": "San Ambrosio, obispo y doctor de la Iglesia",
+    "fr": "Saint Ambroise, évêque et docteur de l’Église",
+    "de": "Hl. Ambrosius, Bischof und Kirchenlehrer",
+    "pt": "Santo Ambrósio, bispo e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria del 7 dicembre che celebra Ambrogio, pastore e dottore della Chiesa di Milano",
+    "en": "memorial of 7 December that celebrates Ambrose, pastor and doctor of the Church of Milan",
+    "la": "memoria diei 7 decembris qua Ambrosius, Ecclesiae Mediolanensis pastor et doctor, celebratur",
+    "es": "memoria del 7 de diciembre que celebra a Ambrosio, pastor y doctor de la Iglesia de Milán",
+    "fr": "mémoire du 7 décembre qui célèbre Ambroise, pasteur et docteur de l’Église de Milan",
+    "de": "gebotener Gedenktag am 7. Dezember, der Ambrosius feiert, Hirte und Lehrer der Kirche von Mailand",
+    "pt": "memória de 7 de dezembro que celebra Ambrósio, pastor e doutor da Igreja de Milão"
+   },
+   "key": "StAmbrose"
+  },
+  {
+   "id": "Q1085",
+   "article": null,
+   "labels": {
+    "it": "San Giovanni Diego Cuauhtlatoatzin",
+    "en": "Saint Juan Diego Cuauhtlatoatzin",
+    "la": "Sancti Ioannis Didaci Cuauhtlatoatzin",
+    "es": "San Juan Diego Cuauhtlatoatzin",
+    "fr": "Saint Juan Diego Cuauhtlatoatzin",
+    "de": "Hl. Juan Diego Cuauhtlatoatzin",
+    "pt": "São João Diogo Cuauhtlatoatzin"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 9 dicembre che celebra Giovanni Diego, veggente di Guadalupe",
+    "en": "optional memorial of 9 December that celebrates Juan Diego, the seer of Guadalupe",
+    "la": "memoria ad libitum diei 9 decembris qua Ioannes Didacus, cui Beata Virgo de Guadalupe apparuit, celebratur",
+    "es": "memoria libre del 9 de diciembre que celebra a Juan Diego, vidente de Guadalupe",
+    "fr": "mémoire facultative du 9 décembre qui célèbre Juan Diego, voyant de Guadalupe",
+    "de": "nicht gebotener Gedenktag am 9. Dezember, der Juan Diego feiert, den Seher von Guadalupe",
+    "pt": "memória facultativa de 9 de dezembro que celebra João Diogo, vidente de Guadalupe"
+   },
+   "key": "JuanDiego"
+  },
+  {
+   "id": "Q1086",
+   "article": null,
+   "labels": {
+    "it": "San Damaso I, papa",
+    "en": "Saint Damasus I, Pope",
+    "la": "Sancti Damasi I, papae",
+    "es": "San Dámaso I, papa",
+    "fr": "Saint Damase Ier, pape",
+    "de": "Hl. Damasus I., Papst",
+    "pt": "São Dâmaso I, papa"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa dell’11 dicembre che celebra Damaso I, custode della memoria dei martiri",
+    "en": "optional memorial of 11 December that celebrates Damasus I, keeper of the memory of the martyrs",
+    "la": "memoria ad libitum diei 11 decembris qua Damasus I, martyrum memoriae custos, celebratur",
+    "es": "memoria libre del 11 de diciembre que celebra a Dámaso I, custodio de la memoria de los mártires",
+    "fr": "mémoire facultative du 11 décembre qui célèbre Damase Ier, gardien de la mémoire des martyrs",
+    "de": "nicht gebotener Gedenktag am 11. Dezember, der Damasus I. feiert, den Hüter des Gedächtnisses der Märtyrer",
+    "pt": "memória facultativa de 11 de dezembro que celebra Dâmaso I, guardião da memória dos mártires"
+   },
+   "key": "StDamasusIPope"
+  },
+  {
+   "id": "Q1087",
+   "article": null,
+   "labels": {
+    "it": "Santa Lucia, vergine e martire",
+    "en": "Saint Lucy, Virgin and Martyr",
+    "la": "Sanctae Luciae, virginis et martyris",
+    "es": "Santa Lucía, virgen y mártir",
+    "fr": "Sainte Lucie, vierge et martyre",
+    "de": "Hl. Luzia, Jungfrau und Märtyrin",
+    "pt": "Santa Luzia, virgem e mártir"
+   },
+   "descriptions": {
+    "it": "memoria del 13 dicembre che celebra Lucia, vergine e martire di Siracusa",
+    "en": "memorial of 13 December that celebrates Lucy, virgin and martyr of Syracuse",
+    "la": "memoria diei 13 decembris qua Lucia, virgo et martyr Syracusana, celebratur",
+    "es": "memoria del 13 de diciembre que celebra a Lucía, virgen y mártir de Siracusa",
+    "fr": "mémoire du 13 décembre qui célèbre Lucie, vierge et martyre de Syracuse",
+    "de": "gebotener Gedenktag am 13. Dezember, der Luzia feiert, die Jungfrau und Märtyrin von Syrakus",
+    "pt": "memória de 13 de dezembro que celebra Luzia, virgem e mártir de Siracusa"
+   },
+   "key": "StLucySyracuse"
+  },
+  {
+   "id": "Q1088",
+   "article": null,
+   "labels": {
+    "it": "San Giovanni della Croce, presbitero e dottore della Chiesa",
+    "en": "Saint John of the Cross, Priest and Doctor of the Church",
+    "la": "Sancti Ioannis a Cruce, presbyteri et Ecclesiae doctoris",
+    "es": "San Juan de la Cruz, presbítero y doctor de la Iglesia",
+    "fr": "Saint Jean de la Croix, prêtre et docteur de l’Église",
+    "de": "Hl. Johannes vom Kreuz, Ordenspriester und Kirchenlehrer",
+    "pt": "São João da Cruz, presbítero e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria del 14 dicembre che celebra Giovanni della Croce, maestro della notte oscura",
+    "en": "memorial of 14 December that celebrates John of the Cross, teacher of the dark night",
+    "la": "memoria diei 14 decembris qua Ioannes a Cruce, noctis obscurae magister, celebratur",
+    "es": "memoria del 14 de diciembre que celebra a Juan de la Cruz, maestro de la noche oscura",
+    "fr": "mémoire du 14 décembre qui célèbre Jean de la Croix, maître de la nuit obscure",
+    "de": "gebotener Gedenktag am 14. Dezember, der Johannes vom Kreuz feiert, den Lehrer der dunklen Nacht",
+    "pt": "memória de 14 de dezembro que celebra João da Cruz, mestre da noite escura"
+   },
+   "key": "StJohnCross"
+  },
+  {
+   "id": "Q1089",
+   "article": null,
+   "labels": {
+    "it": "San Pietro Canisio, presbitero e dottore della Chiesa",
+    "en": "Saint Peter Canisius, Priest and Doctor of the Church",
+    "la": "Sancti Petri Canisii, presbyteri et Ecclesiae doctoris",
+    "es": "San Pedro Canisio, presbítero y doctor de la Iglesia",
+    "fr": "Saint Pierre Canisius, prêtre et docteur de l’Église",
+    "de": "Hl. Petrus Canisius, Ordenspriester und Kirchenlehrer",
+    "pt": "São Pedro Canísio, presbítero e doutor da Igreja"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 21 dicembre che celebra Pietro Canisio, catechista della Germania",
+    "en": "optional memorial of 21 December that celebrates Peter Canisius, catechist of Germany",
+    "la": "memoria ad libitum diei 21 decembris qua Petrus Canisius, Germaniae catechista, celebratur",
+    "es": "memoria libre del 21 de diciembre que celebra a Pedro Canisio, catequista de Alemania",
+    "fr": "mémoire facultative du 21 décembre qui célèbre Pierre Canisius, catéchiste de l’Allemagne",
+    "de": "nicht gebotener Gedenktag am 21. Dezember, der Petrus Canisius feiert, den Katecheten Deutschlands",
+    "pt": "memória facultativa de 21 de dezembro que celebra Pedro Canísio, catequista da Alemanha"
+   },
+   "key": "StPeterCanisius"
+  },
+  {
+   "id": "Q1090",
+   "article": null,
+   "labels": {
+    "it": "San Giovanni da Kęty, presbitero",
+    "en": "Saint John of Kanty, Priest",
+    "la": "Sancti Ioannis de Kęty, presbyteri",
+    "es": "San Juan de Kenty, presbítero",
+    "fr": "Saint Jean de Kenty, prêtre",
+    "de": "Hl. Johannes von Krakau, Priester",
+    "pt": "São João Câncio, presbítero"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 23 dicembre che celebra Giovanni da Kęty, maestro e amico dei poveri",
+    "en": "optional memorial of 23 December that celebrates John of Kanty, teacher and friend of the poor",
+    "la": "memoria ad libitum diei 23 decembris qua Ioannes de Kęty, magister et pauperum amicus, celebratur",
+    "es": "memoria libre del 23 de diciembre que celebra a Juan de Kenty, maestro y amigo de los pobres",
+    "fr": "mémoire facultative du 23 décembre qui célèbre Jean de Kenty, maître et ami des pauvres",
+    "de": "nicht gebotener Gedenktag am 23. Dezember, der Johannes von Krakau feiert, den Lehrer und Freund der Armen",
+    "pt": "memória facultativa de 23 de dezembro que celebra João Câncio, mestre e amigo dos pobres"
+   },
+   "key": "StJohnKanty"
+  },
+  {
+   "id": "Q1091",
+   "article": null,
+   "labels": {
+    "it": "San Tommaso Becket, vescovo e martire",
+    "en": "Saint Thomas Becket, Bishop and Martyr",
+    "la": "Sancti Thomae Becket, episcopi et martyris",
+    "es": "Santo Tomás Becket, obispo y mártir",
+    "fr": "Saint Thomas Becket, évêque et martyr",
+    "de": "Hl. Thomas Becket, Bischof und Märtyrer",
+    "pt": "São Tomás Becket, bispo e mártir"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 29 dicembre che celebra Tommaso Becket, martire per la libertà della Chiesa",
+    "en": "optional memorial of 29 December that celebrates Thomas Becket, martyr for the freedom of the Church",
+    "la": "memoria ad libitum diei 29 decembris qua Thomas Becket, pro libertate Ecclesiae martyr, celebratur",
+    "es": "memoria libre del 29 de diciembre que celebra a Tomás Becket, mártir por la libertad de la Iglesia",
+    "fr": "mémoire facultative du 29 décembre qui célèbre Thomas Becket, martyr pour la liberté de l’Église",
+    "de": "nicht gebotener Gedenktag am 29. Dezember, der Thomas Becket feiert, den Märtyrer für die Freiheit der Kirche",
+    "pt": "memória facultativa de 29 de dezembro que celebra Tomás Becket, mártir pela liberdade da Igreja"
+   },
+   "key": "StThomasBecket"
+  },
+  {
+   "id": "Q1092",
+   "article": null,
+   "labels": {
+    "it": "San Silvestro I, papa",
+    "en": "Saint Sylvester I, Pope",
+    "la": "Sancti Silvestri I, papae",
+    "es": "San Silvestre I, papa",
+    "fr": "Saint Sylvestre Ier, pape",
+    "de": "Hl. Silvester I., Papst",
+    "pt": "São Silvestre I, papa"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 31 dicembre che celebra Silvestro I, papa al tempo del Concilio di Nicea",
+    "en": "optional memorial of 31 December that celebrates Sylvester I, pope at the time of the Council of Nicaea",
+    "la": "memoria ad libitum diei 31 decembris qua Silvester I, papa tempore Concilii Nicaeni, celebratur",
+    "es": "memoria libre del 31 de diciembre que celebra a Silvestre I, papa en tiempos del Concilio de Nicea",
+    "fr": "mémoire facultative du 31 décembre qui célèbre Sylvestre Ier, pape au temps du concile de Nicée",
+    "de": "nicht gebotener Gedenktag am 31. Dezember, der Silvester I. feiert, den Papst zur Zeit des Konzils von Nizäa",
+    "pt": "memória facultativa de 31 de dezembro que celebra Silvestre I, papa no tempo do Concílio de Niceia"
+   },
+   "key": "StSylvesterIPope"
+  }
+ ]
+}

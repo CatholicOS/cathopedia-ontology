@@ -1,0 +1,60 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q225",
+   "head": "*Misericordia* · Summa I, q. 21, a. 3",
+   "labels": {
+    "it": "misericordia di Dio",
+    "en": "mercy of God",
+    "la": "misericordia Dei",
+    "es": "misericordia de Dios",
+    "fr": "miséricorde de Dieu",
+    "de": "Barmherzigkeit Gottes",
+    "pt": "misericórdia de Deus"
+   },
+   "descriptions": {
+    "it": "attributo divino per cui Dio toglie la miseria delle creature e perdona il peccatore: in lui non è passione, ma opera che si fonda sulla sua bontà",
+    "en": "divine attribute by which God removes the misery of creatures and forgives the sinner: in him it is not a passion but a work founded on his goodness",
+    "la": "attributum divinum quo Deus miseriam creaturarum depellit et peccatori ignoscit: in eo non est passio, sed opus in eius bonitate fundatum",
+    "es": "atributo divino por el que Dios quita la miseria de las criaturas y perdona al pecador: en él no es pasión, sino obra fundada en su bondad",
+    "fr": "attribut divin par lequel Dieu ôte la misère des créatures et pardonne au pécheur : en lui ce n’est pas une passion, mais une œuvre fondée sur sa bonté",
+    "de": "göttliches Attribut, durch das Gott das Elend der Geschöpfe behebt und dem Sünder vergibt: in ihm keine Leidenschaft, sondern ein in seiner Güte gründendes Wirken",
+    "pt": "atributo divino pelo qual Deus tira a miséria das criaturas e perdoa o pecador: nele não é paixão, mas obra fundada na sua bondade"
+   },
+   "article": "Misericordia"
+  },
+  {
+   "id": "Q226",
+   "head": "mercy (virtue), no article · Summa II-II, q. 30, a. 3",
+   "labels": {
+    "it": "misericordia",
+    "en": "mercy",
+    "la": "misericordia",
+    "es": "misericordia",
+    "fr": "miséricorde",
+    "de": "Barmherzigkeit",
+    "pt": "misericórdia"
+   },
+   "descriptions": {
+    "it": "virtù per cui l’uomo, mosso dalla carità, compatisce la miseria altrui e la soccorre secondo la ragione",
+    "en": "virtue by which man, moved by charity, has compassion on another’s misery and relieves it as reason directs",
+    "la": "virtus qua homo, caritate motus, alienae miseriae compatitur eique secundum rationem subvenit",
+    "es": "virtud por la que el hombre, movido por la caridad, se compadece de la miseria ajena y la socorre según la razón",
+    "fr": "vertu par laquelle l’homme, mû par la charité, compatit à la misère d’autrui et la soulage selon la raison",
+    "de": "Tugend, durch die der Mensch, von der Liebe bewegt, mit fremdem Elend mitleidet und ihm nach der Vernunft abhilft",
+    "pt": "virtude pela qual o homem, movido pela caridade, se compadece da miséria alheia e a socorre segundo a razão"
+   },
+   "article": null
+  }
+ ]
+}

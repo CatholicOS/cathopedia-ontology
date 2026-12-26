@@ -1,0 +1,25 @@
+# Generated or cached
+__pycache__/
+*.log
+*.bak*
+report/cache/
+status_dryrun.json
+martyrology_wd.json
+
+# Copyrighted texts: Catechism paragraphs, liturgical norms, Cathopedia article dumps
+ccc-coverage/
+sources/
+jev-theology/
+jev-trial/
+articles/*.wiki
+
+# Names and context extracted from the CEI Italian edition and the 2004 edition text
+it_labels_cei.json
+it_labels_cei_footnotes.json
+it_labels_review.json
+names_review.json
+review-it-labels/
+review-names/
+
+# Superseded by report/index.html
+relazione-cathopedia-dati.html

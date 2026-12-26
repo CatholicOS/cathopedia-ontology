@@ -1,0 +1,455 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P33",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "noto per la nozione",
+    "en": "known by the notion",
+    "la": "innotescit notione",
+    "es": "conocido por la noción",
+    "fr": "connu par la notion",
+    "de": "erkannt durch die Notion",
+    "pt": "conhecido pela noção"
+   },
+   "descriptions": {
+    "it": "nozione per cui la Persona divina è conosciuta",
+    "en": "notion by which the divine Person is known",
+    "la": "notio qua divina Persona innotescit",
+    "es": "noción por la que se conoce a la Persona divina",
+    "fr": "notion par laquelle la Personne divine est connue",
+    "de": "Notion, durch die die göttliche Person erkannt wird",
+    "pt": "noção pela qual a Pessoa divina é conhecida"
+   }
+  },
+  {
+   "id": "P34",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "missione di",
+    "en": "mission of",
+    "la": "missio Personae",
+    "es": "misión de",
+    "fr": "mission de",
+    "de": "Sendung von",
+    "pt": "missão de"
+   },
+   "descriptions": {
+    "it": "Persona divina che è mandata; mai il Padre",
+    "en": "divine Person who is sent; never the Father",
+    "la": "Persona divina quae mittitur; numquam Pater",
+    "es": "Persona divina que es enviada; nunca el Padre",
+    "fr": "Personne divine qui est envoyée ; jamais le Père",
+    "de": "göttliche Person, die gesandt wird; nie der Vater",
+    "pt": "Pessoa divina que é enviada; nunca o Pai"
+   }
+  },
+  {
+   "id": "P35",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "mandato da",
+    "en": "sent by",
+    "la": "missus a",
+    "es": "enviado por",
+    "fr": "envoyé par",
+    "de": "gesandt von",
+    "pt": "enviado por"
+   },
+   "descriptions": {
+    "it": "Persona che manda, come principio della Persona mandata",
+    "en": "Person who sends, as principle of the Person sent",
+    "la": "Persona mittens, ut principium Personae quae mittitur",
+    "es": "Persona que envía, como principio de la Persona enviada",
+    "fr": "Personne qui envoie, comme principe de la Personne envoyée",
+    "de": "sendende Person als Prinzip der gesandten Person",
+    "pt": "Pessoa que envia, como princípio da Pessoa enviada"
+   }
+  },
+  {
+   "id": "P36",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "termine temporale",
+    "en": "temporal term",
+    "la": "terminus temporalis",
+    "es": "término temporal",
+    "fr": "terme temporel",
+    "de": "zeitlicher Terminus",
+    "pt": "termo temporal"
+   },
+   "descriptions": {
+    "it": "effetto nel tempo per cui la Persona mandata è presente in modo nuovo",
+    "en": "effect in time by which the Person sent is present in a new way",
+    "la": "effectus in tempore quo Persona missa novo modo adest",
+    "es": "efecto en el tiempo por el que la Persona enviada está presente de modo nuevo",
+    "fr": "effet dans le temps par lequel la Personne envoyée est présente d’une manière nouvelle",
+    "de": "Wirkung in der Zeit, durch die die gesandte Person auf neue Weise gegenwärtig ist",
+    "pt": "efeito no tempo pelo qual a Pessoa enviada está presente de modo novo"
+   }
+  },
+  {
+   "id": "P37",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "nota della",
+    "en": "mark of",
+    "la": "nota Ecclesiae",
+    "es": "nota de",
+    "fr": "note de",
+    "de": "Kennzeichen von",
+    "pt": "nota da"
+   },
+   "descriptions": {
+    "it": "nota che appartiene alla Chiesa",
+    "en": "mark that belongs to the Church",
+    "la": "nota ad Ecclesiam pertinens",
+    "es": "nota que pertenece a la Iglesia",
+    "fr": "note qui appartient à l’Église",
+    "de": "Wesensmerkmal, das zur Kirche gehört",
+    "pt": "nota que pertence à Igreja"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "Q63",
+   "datatype": null,
+   "labels": {
+    "it": "relazione divina",
+    "en": "divine relation",
+    "la": "relatio divina",
+    "es": "relación divina",
+    "fr": "relation divine",
+    "de": "göttliche Relation",
+    "pt": "relação divina"
+   },
+   "descriptions": {
+    "it": "relazione reale di origine in Dio, realmente identica all’essenza divina",
+    "en": "real relation of origin in God, really identical with the divine essence",
+    "la": "relatio originis realis in Deo, realiter eadem ac essentia divina",
+    "es": "relación real de origen en Dios, realmente idéntica a la esencia divina",
+    "fr": "relation réelle d’origine en Dieu, réellement identique à l’essence divine",
+    "de": "wirkliche Ursprungsbeziehung in Gott, mit dem göttlichen Wesen wirklich identisch",
+    "pt": "relação real de origem em Deus, realmente idêntica à essência divina"
+   }
+  },
+  {
+   "id": "Q64",
+   "datatype": null,
+   "labels": {
+    "it": "nozione divina",
+    "en": "divine notion",
+    "la": "notio divina",
+    "es": "noción divina",
+    "fr": "notion divine",
+    "de": "göttliche Notion",
+    "pt": "noção divina"
+   },
+   "descriptions": {
+    "it": "ragione propria per conoscere una Persona divina; non una Persona né una realtà in più",
+    "en": "the proper ground for knowing a divine Person; not a Person nor a further reality",
+    "la": "propria ratio cognoscendi divinam Personam; neque Persona neque res addita",
+    "es": "razón propia para conocer a una Persona divina; no es una Persona ni una realidad más",
+    "fr": "raison propre de connaître une Personne divine ; ni une Personne ni une réalité de plus",
+    "de": "eigener Erkenntnisgrund einer göttlichen Person; weder eine Person noch eine weitere Wirklichkeit",
+    "pt": "razão própria para conhecer uma Pessoa divina; não é uma Pessoa nem uma realidade a mais"
+   }
+  },
+  {
+   "id": "Q65",
+   "datatype": null,
+   "labels": {
+    "it": "paternità (in Dio)",
+    "en": "paternity (in God)",
+    "la": "paternitas (in divinis)",
+    "es": "paternidad (en Dios)",
+    "fr": "paternité (en Dieu)",
+    "de": "Vaterschaft (in Gott)",
+    "pt": "paternidade (em Deus)"
+   },
+   "descriptions": {
+    "it": "relazione del Padre al Figlio; sussistente, è la Persona del Padre",
+    "en": "relation of the Father to the Son; subsisting, it is the Person of the Father",
+    "la": "relatio Patris ad Filium; subsistens est Persona Patris",
+    "es": "relación del Padre al Hijo; subsistente, es la Persona del Padre",
+    "fr": "relation du Père au Fils ; subsistante, elle est la Personne du Père",
+    "de": "Beziehung des Vaters zum Sohn; als subsistierende ist sie die Person des Vaters",
+    "pt": "relação do Pai ao Filho; subsistente, é a Pessoa do Pai"
+   }
+  },
+  {
+   "id": "Q66",
+   "datatype": null,
+   "labels": {
+    "it": "filiazione (in Dio)",
+    "en": "filiation (in God)",
+    "la": "filiatio (in divinis)",
+    "es": "filiación (en Dios)",
+    "fr": "filiation (en Dieu)",
+    "de": "Sohnschaft (in Gott)",
+    "pt": "filiação (em Deus)"
+   },
+   "descriptions": {
+    "it": "relazione del Figlio al Padre; sussistente, è la Persona del Figlio",
+    "en": "relation of the Son to the Father; subsisting, it is the Person of the Son",
+    "la": "relatio Filii ad Patrem; subsistens est Persona Filii",
+    "es": "relación del Hijo al Padre; subsistente, es la Persona del Hijo",
+    "fr": "relation du Fils au Père ; subsistante, elle est la Personne du Fils",
+    "de": "Beziehung des Sohnes zum Vater; als subsistierende ist sie die Person des Sohnes",
+    "pt": "relação do Filho ao Pai; subsistente, é a Pessoa do Filho"
+   }
+  },
+  {
+   "id": "Q67",
+   "datatype": null,
+   "labels": {
+    "it": "spirazione (in Dio)",
+    "en": "spiration (in God)",
+    "la": "spiratio (in divinis)",
+    "es": "espiración (en Dios)",
+    "fr": "spiration (en Dieu)",
+    "de": "Hauchung (in Gott)",
+    "pt": "espiração (em Deus)"
+   },
+   "descriptions": {
+    "it": "relazione, comune al Padre e al Figlio, del principio allo Spirito Santo; non costituisce una Persona",
+    "en": "relation, common to Father and Son, of the principle to the Holy Spirit; it does not constitute a Person",
+    "la": "relatio principii ad Spiritum Sanctum, Patri et Filio communis; Personam non constituit",
+    "es": "relación del principio al Espíritu Santo, común al Padre y al Hijo; no constituye una Persona",
+    "fr": "relation du principe à l’Esprit Saint, commune au Père et au Fils ; elle ne constitue pas une Personne",
+    "de": "Vater und Sohn gemeinsame Beziehung des Prinzips zum Heiligen Geist; sie konstituiert keine Person",
+    "pt": "relação do princípio ao Espírito Santo, comum ao Pai e ao Filho; não constitui uma Pessoa"
+   }
+  },
+  {
+   "id": "Q68",
+   "datatype": null,
+   "labels": {
+    "it": "processione (relazione)",
+    "en": "procession (relation)",
+    "la": "processio (relatio)",
+    "es": "procesión (relación)",
+    "fr": "procession (relation)",
+    "de": "Hervorgang (Relation)",
+    "pt": "processão (relação)"
+   },
+   "descriptions": {
+    "it": "relazione dello Spirito Santo al Padre e al Figlio; sussistente, è la Persona dello Spirito Santo",
+    "en": "relation of the Holy Spirit to the Father and the Son; subsisting, it is the Person of the Holy Spirit",
+    "la": "relatio Spiritus Sancti ad Patrem et Filium; subsistens est Persona Spiritus Sancti",
+    "es": "relación del Espíritu Santo al Padre y al Hijo; subsistente, es la Persona del Espíritu Santo",
+    "fr": "relation de l’Esprit Saint au Père et au Fils ; subsistante, elle est la Personne de l’Esprit Saint",
+    "de": "Beziehung des Heiligen Geistes zum Vater und zum Sohn; als subsistierende ist sie die Person des Heiligen Geistes",
+    "pt": "relação do Espírito Santo ao Pai e ao Filho; subsistente, é a Pessoa do Espírito Santo"
+   }
+  },
+  {
+   "id": "Q69",
+   "datatype": null,
+   "labels": {
+    "it": "innascibilità",
+    "en": "innascibility",
+    "la": "innascibilitas",
+    "es": "innascibilidad",
+    "fr": "innascibilité",
+    "de": "Ursprungslosigkeit (Innaszibilität)",
+    "pt": "inascibilidade"
+   },
+   "descriptions": {
+    "it": "nozione propria del Padre: non è da altri; è una negazione, non una relazione",
+    "en": "notion proper to the Father: he is not from another; a negation, not a relation",
+    "la": "notio propria Patris: a nullo est; negatio, non relatio",
+    "es": "noción propia del Padre: no es de otro; es una negación, no una relación",
+    "fr": "notion propre au Père : il n’est d’aucun autre ; une négation, non une relation",
+    "de": "dem Vater eigene Notion: er ist von keinem anderen; eine Verneinung, keine Beziehung",
+    "pt": "noção própria do Pai: não é de outro; é uma negação, não uma relação"
+   }
+  },
+  {
+   "id": "Q70",
+   "datatype": null,
+   "labels": {
+    "it": "missione divina",
+    "en": "divine mission",
+    "la": "missio divina",
+    "es": "misión divina",
+    "fr": "mission divine",
+    "de": "göttliche Sendung",
+    "pt": "missão divina"
+   },
+   "descriptions": {
+    "it": "processione eterna di una Persona con un nuovo modo di presenza nella creatura; nel tempo",
+    "en": "eternal procession of a Person with a new way of being present in a creature; in time",
+    "la": "processio aeterna Personae cum novo modo essendi in creatura; temporalis",
+    "es": "procesión eterna de una Persona con un nuevo modo de presencia en la criatura; en el tiempo",
+    "fr": "procession éternelle d’une Personne avec un nouveau mode de présence dans la créature ; dans le temps",
+    "de": "ewiger Hervorgang einer Person mit einer neuen Weise der Gegenwart im Geschöpf; in der Zeit",
+    "pt": "processo eterno de uma Pessoa com um novo modo de presença na criatura; no tempo"
+   }
+  },
+  {
+   "id": "Q71",
+   "datatype": null,
+   "labels": {
+    "it": "missione del Figlio",
+    "en": "mission of the Son",
+    "la": "missio Filii",
+    "es": "misión del Hijo",
+    "fr": "mission du Fils",
+    "de": "Sendung des Sohnes",
+    "pt": "missão do Filho"
+   },
+   "descriptions": {
+    "it": "il Figlio mandato dal Padre, visibilmente nell’Incarnazione e invisibilmente per la grazia",
+    "en": "the Son sent by the Father, visibly in the Incarnation and invisibly by grace",
+    "la": "Filius a Patre missus, visibiliter in Incarnatione, invisibiliter per gratiam",
+    "es": "el Hijo enviado por el Padre, visiblemente en la Encarnación e invisiblemente por la gracia",
+    "fr": "le Fils envoyé par le Père, visiblement dans l’Incarnation et invisiblement par la grâce",
+    "de": "der vom Vater gesandte Sohn, sichtbar in der Menschwerdung und unsichtbar durch die Gnade",
+    "pt": "o Filho enviado pelo Pai, visivelmente na Encarnação e invisivelmente pela graça"
+   }
+  },
+  {
+   "id": "Q72",
+   "datatype": null,
+   "labels": {
+    "it": "missione dello Spirito Santo",
+    "en": "mission of the Holy Spirit",
+    "la": "missio Spiritus Sancti",
+    "es": "misión del Espíritu Santo",
+    "fr": "mission de l’Esprit Saint",
+    "de": "Sendung des Heiligen Geistes",
+    "pt": "missão do Espírito Santo"
+   },
+   "descriptions": {
+    "it": "lo Spirito mandato dal Padre e dal Figlio, visibilmente (Battesimo di Cristo, Pentecoste) e invisibilmente per la grazia",
+    "en": "the Spirit sent by the Father and the Son, visibly (Baptism of Christ, Pentecost) and invisibly by grace",
+    "la": "Spiritus a Patre et Filio missus, visibiliter (in Baptismo Christi, in Pentecoste), invisibiliter per gratiam",
+    "es": "el Espíritu enviado por el Padre y el Hijo, visiblemente (Bautismo de Cristo, Pentecostés) e invisiblemente por la gracia",
+    "fr": "l’Esprit envoyé par le Père et le Fils, visiblement (Baptême du Christ, Pentecôte) et invisiblement par la grâce",
+    "de": "der vom Vater und vom Sohn gesandte Geist, sichtbar (Taufe Christi, Pfingsten) und unsichtbar durch die Gnade",
+    "pt": "o Espírito enviado pelo Pai e pelo Filho, visivelmente (Batismo de Cristo, Pentecostes) e invisivelmente pela graça"
+   }
+  },
+  {
+   "id": "Q73",
+   "datatype": null,
+   "labels": {
+    "it": "potenza divina",
+    "en": "divine power",
+    "la": "potentia divina",
+    "es": "poder divino",
+    "fr": "puissance divine",
+    "de": "göttliche Macht",
+    "pt": "poder divino"
+   },
+   "descriptions": {
+    "it": "attributo comune alle tre Persone, appropriato al Padre",
+    "en": "attribute common to the three Persons, appropriated to the Father",
+    "la": "attributum tribus Personis commune, Patri appropriatum",
+    "es": "atributo común a las tres Personas, apropiado al Padre",
+    "fr": "attribut commun aux trois Personnes, approprié au Père",
+    "de": "den drei Personen gemeinsames Attribut, dem Vater appropriiert",
+    "pt": "atributo comum às três Pessoas, apropriado ao Pai"
+   }
+  },
+  {
+   "id": "Q74",
+   "datatype": null,
+   "labels": {
+    "it": "sapienza divina",
+    "en": "divine wisdom",
+    "la": "sapientia divina",
+    "es": "sabiduría divina",
+    "fr": "sagesse divine",
+    "de": "göttliche Weisheit",
+    "pt": "sabedoria divina"
+   },
+   "descriptions": {
+    "it": "attributo comune alle tre Persone, appropriato al Figlio",
+    "en": "attribute common to the three Persons, appropriated to the Son",
+    "la": "attributum tribus Personis commune, Filio appropriatum",
+    "es": "atributo común a las tres Personas, apropiado al Hijo",
+    "fr": "attribut commun aux trois Personnes, approprié au Fils",
+    "de": "den drei Personen gemeinsames Attribut, dem Sohn appropriiert",
+    "pt": "atributo comum às três Pessoas, apropriado ao Filho"
+   }
+  },
+  {
+   "id": "Q75",
+   "datatype": null,
+   "labels": {
+    "it": "amore divino (essenziale)",
+    "en": "divine love (essential)",
+    "la": "amor divinus (essentialis)",
+    "es": "amor divino (esencial)",
+    "fr": "amour divin (essentiel)",
+    "de": "göttliche Liebe (wesentliche)",
+    "pt": "amor divino (essencial)"
+   },
+   "descriptions": {
+    "it": "amore comune alle tre Persone, appropriato allo Spirito Santo; distinto da Amore come suo nome proprio",
+    "en": "love common to the three Persons, appropriated to the Holy Spirit; distinct from Love as his proper name",
+    "la": "amor tribus Personis communis, Spiritui Sancto appropriatus; distinctus ab Amore ut nomine eius proprio",
+    "es": "amor común a las tres Personas, apropiado al Espíritu Santo; distinto de Amor como su nombre propio",
+    "fr": "amour commun aux trois Personnes, approprié à l’Esprit Saint ; distinct d’Amour comme son nom propre",
+    "de": "den drei Personen gemeinsame Liebe, dem Heiligen Geist appropriiert; verschieden von Liebe als seinem Eigennamen",
+    "pt": "amor comum às três Pessoas, apropriado ao Espírito Santo; distinto de Amor como seu nome próprio"
+   }
+  },
+  {
+   "id": "Q76",
+   "datatype": null,
+   "labels": {
+    "it": "Concilio di Reims (1148)",
+    "en": "Council of Rheims (1148)",
+    "la": "Concilium Remense (1148)",
+    "es": "Concilio de Reims (1148)",
+    "fr": "Concile de Reims (1148)",
+    "de": "Konzil von Reims (1148)",
+    "pt": "Concílio de Reims (1148)"
+   },
+   "descriptions": {
+    "it": "concilio sotto Eugenio III, non ecumenico; professione di fede sulla Trinità",
+    "en": "council under Eugene III, not ecumenical; profession of faith on the Trinity",
+    "la": "concilium sub Eugenio III, non oecumenicum; professio fidei de Trinitate",
+    "es": "concilio bajo Eugenio III, no ecuménico; profesión de fe sobre la Trinidad",
+    "fr": "concile sous Eugène III, non œcuménique ; profession de foi sur la Trinité",
+    "de": "Konzil unter Eugen III., nicht ökumenisch; Glaubensbekenntnis zur Dreifaltigkeit",
+    "pt": "concílio sob Eugénio III, não ecuménico; profissão de fé sobre a Trindade"
+   }
+  },
+  {
+   "id": "Q77",
+   "datatype": null,
+   "labels": {
+    "it": "Divinum illud munus",
+    "en": "Divinum illud munus",
+    "la": "Divinum illud munus",
+    "es": "Divinum illud munus",
+    "fr": "Divinum illud munus",
+    "de": "Divinum illud munus",
+    "pt": "Divinum illud munus"
+   },
+   "descriptions": {
+    "it": "enciclica di Leone XIII sullo Spirito Santo (9 maggio 1897)",
+    "en": "encyclical of Leo XIII on the Holy Spirit (9 May 1897)",
+    "la": "litterae encyclicae Leonis XIII de Spiritu Sancto (9 Maii 1897)",
+    "es": "encíclica de León XIII sobre el Espíritu Santo (9 de mayo de 1897)",
+    "fr": "encyclique de Léon XIII sur l’Esprit Saint (9 mai 1897)",
+    "de": "Enzyklika Leos XIII. über den Heiligen Geist (9. Mai 1897)",
+    "pt": "encíclica de Leão XIII sobre o Espírito Santo (9 de maio de 1897)"
+   }
+  }
+ ]
+}

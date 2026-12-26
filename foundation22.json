@@ -1,0 +1,303 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q342",
+   "article": null,
+   "head": "no article · Optatam totius 16; Veritatis gaudium, Norme applicative, art. 55",
+   "labels": {
+    "it": "storia della Chiesa",
+    "en": "Church history",
+    "la": "historia ecclesiastica",
+    "es": "historia de la Iglesia",
+    "fr": "histoire de l’Église",
+    "de": "Kirchengeschichte",
+    "pt": "história da Igreja"
+   },
+   "descriptions": {
+    "it": "disciplina teologica che studia la vita della Chiesa nel corso dei secoli, tenendo presente il mistero della Chiesa",
+    "en": "theological discipline that studies the life of the Church through the centuries, keeping in view the mystery of the Church",
+    "la": "disciplina theologica quae vitam Ecclesiae per saecula considerat, mysterio Ecclesiae prae oculis habito",
+    "es": "disciplina teológica que estudia la vida de la Iglesia a lo largo de los siglos, teniendo presente el misterio de la Iglesia",
+    "fr": "discipline théologique qui étudie la vie de l’Église au cours des siècles, en gardant présent le mystère de l’Église",
+    "de": "theologische Disziplin, die das Leben der Kirche im Lauf der Jahrhunderte untersucht und dabei das Geheimnis der Kirche vor Augen hat",
+    "pt": "disciplina teológica que estuda a vida da Igreja ao longo dos séculos, tendo presente o mistério da Igreja"
+   }
+  },
+  {
+   "id": "Q343",
+   "article": "Storia del Cristianesimo",
+   "head": "article Storia del Cristianesimo (target of the redirect Storia della Chiesa)",
+   "labels": {
+    "it": "storia del cristianesimo",
+    "en": "history of Christianity",
+    "la": "historia christianismi",
+    "es": "historia del cristianismo",
+    "fr": "histoire du christianisme",
+    "de": "Geschichte des Christentums",
+    "pt": "história do cristianismo"
+   },
+   "descriptions": {
+    "it": "storia della religione cristiana e delle sue istituzioni, dalle origini fino a oggi",
+    "en": "history of the Christian religion and its institutions, from its origins to the present day",
+    "la": "historia religionis christianae eiusque institutorum, ab originibus usque ad hodiernum diem",
+    "es": "historia de la religión cristiana y de sus instituciones, desde los orígenes hasta hoy",
+    "fr": "histoire de la religion chrétienne et de ses institutions, des origines à nos jours",
+    "de": "Geschichte der christlichen Religion und ihrer Einrichtungen von den Anfängen bis heute",
+    "pt": "história da religião cristã e das suas instituições, desde as origens até hoje"
+   }
+  },
+  {
+   "id": "Q344",
+   "article": null,
+   "head": "no article · CCC 2331-2400",
+   "labels": {
+    "it": "morale sessuale",
+    "en": "sexual morality",
+    "la": "moralis sexualis",
+    "es": "moral sexual",
+    "fr": "morale sexuelle",
+    "de": "Sexualmoral",
+    "pt": "moral sexual"
+   },
+   "descriptions": {
+    "it": "branca della teologia morale che studia e orienta l’esperienza e l’agire sessuale umano alla luce della Rivelazione e della vocazione all’amore, in dialogo con l’antropologia e le scienze umane",
+    "en": "branch of moral theology that studies and guides human sexual experience and conduct in the light of Revelation and of the vocation to love, in dialogue with anthropology and the human sciences",
+    "la": "pars theologiae moralis quae experientiam et actionem sexualem humanam sub lumine Revelationis et vocationis ad amorem considerat et dirigit, cum anthropologia et scientiis humanis colloquens",
+    "es": "rama de la teología moral que estudia y orienta la experiencia y la conducta sexual humana a la luz de la Revelación y de la vocación al amor, en diálogo con la antropología y las ciencias humanas",
+    "fr": "branche de la théologie morale qui étudie et oriente l’expérience et l’agir sexuels humains à la lumière de la Révélation et de la vocation à l’amour, en dialogue avec l’anthropologie et les sciences humaines",
+    "de": "Zweig der Moraltheologie, der menschliches sexuelles Erleben und Handeln im Licht der Offenbarung und der Berufung zur Liebe untersucht und orientiert, im Dialog mit Anthropologie und Humanwissenschaften",
+    "pt": "ramo da teologia moral que estuda e orienta a experiência e o agir sexual humano à luz da Revelação e da vocação ao amor, em diálogo com a antropologia e as ciências humanas"
+   }
+  },
+  {
+   "id": "Q345",
+   "article": null,
+   "head": "no article · CCC 1212, 1229",
+   "labels": {
+    "it": "iniziazione cristiana",
+    "en": "Christian initiation",
+    "la": "initiatio christiana",
+    "es": "iniciación cristiana",
+    "fr": "initiation chrétienne",
+    "de": "christliche Initiation",
+    "pt": "iniciação cristã"
+   },
+   "descriptions": {
+    "it": "cammino con cui si diventa cristiani, che ha il suo vertice nei sacramenti del Battesimo, della Confermazione e dell’Eucaristia, fondamento di ogni vita cristiana",
+    "en": "the journey by which one becomes a Christian, culminating in the sacraments of Baptism, Confirmation and the Eucharist, the foundation of every Christian life",
+    "la": "iter quo quis christianus fit, quod in sacramentis Baptismi, Confirmationis et Eucharistiae, totius vitae christianae fundamentis, culminat",
+    "es": "camino por el que uno se hace cristiano, que culmina en los sacramentos del Bautismo, la Confirmación y la Eucaristía, fundamento de toda vida cristiana",
+    "fr": "chemin par lequel on devient chrétien, qui culmine dans les sacrements du baptême, de la confirmation et de l’eucharistie, fondement de toute vie chrétienne",
+    "de": "Weg, auf dem man Christ wird, der in den Sakramenten der Taufe, der Firmung und der Eucharistie gipfelt, dem Fundament jedes christlichen Lebens",
+    "pt": "caminho pelo qual alguém se torna cristão, que culmina nos sacramentos do Batismo, da Confirmação e da Eucaristia, fundamento de toda a vida cristã"
+   }
+  },
+  {
+   "id": "Q346",
+   "article": "Dottrina della Chiesa cattolica",
+   "head": "article Dottrina della Chiesa cattolica (also target of the redirect Dottrina cristiana); Jev concept",
+   "labels": {
+    "it": "dottrina della Chiesa cattolica",
+    "en": "doctrine of the Catholic Church",
+    "la": "doctrina Ecclesiae catholicae",
+    "es": "doctrina de la Iglesia católica",
+    "fr": "doctrine de l’Église catholique",
+    "de": "Lehre der katholischen Kirche",
+    "pt": "doutrina da Igreja católica"
+   },
+   "descriptions": {
+    "it": "insieme degli insegnamenti della Chiesa cattolica in materia di fede e di costumi",
+    "en": "the body of the Catholic Church’s teachings on faith and morals",
+    "la": "summa doctrinarum Ecclesiae catholicae de fide et moribus",
+    "es": "conjunto de las enseñanzas de la Iglesia católica en materia de fe y de costumbres",
+    "fr": "ensemble des enseignements de l’Église catholique en matière de foi et de mœurs",
+    "de": "Gesamtheit der Lehren der katholischen Kirche in Fragen des Glaubens und der Sitten",
+    "pt": "conjunto dos ensinamentos da Igreja católica em matéria de fé e de costumes"
+   }
+  },
+  {
+   "id": "Q347",
+   "article": null,
+   "cat": "Categoria:Storia della Chiesa",
+   "labels": {
+    "it": "Categoria:Storia della Chiesa",
+    "en": "Categoria:Storia della Chiesa",
+    "la": "Categoria:Storia della Chiesa",
+    "es": "Categoria:Storia della Chiesa",
+    "fr": "Categoria:Storia della Chiesa",
+    "de": "Categoria:Storia della Chiesa",
+    "pt": "Categoria:Storia della Chiesa"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q343"
+    ]
+   ]
+  },
+  {
+   "id": "Q348",
+   "article": null,
+   "cat": "Categoria:Morale sessuale",
+   "labels": {
+    "it": "Categoria:Morale sessuale",
+    "en": "Categoria:Morale sessuale",
+    "la": "Categoria:Morale sessuale",
+    "es": "Categoria:Morale sessuale",
+    "fr": "Categoria:Morale sessuale",
+    "de": "Categoria:Morale sessuale",
+    "pt": "Categoria:Morale sessuale"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q344"
+    ]
+   ]
+  },
+  {
+   "id": "Q349",
+   "article": null,
+   "cat": "Categoria:Iniziazione cristiana",
+   "labels": {
+    "it": "Categoria:Iniziazione cristiana",
+    "en": "Categoria:Iniziazione cristiana",
+    "la": "Categoria:Iniziazione cristiana",
+    "es": "Categoria:Iniziazione cristiana",
+    "fr": "Categoria:Iniziazione cristiana",
+    "de": "Categoria:Iniziazione cristiana",
+    "pt": "Categoria:Iniziazione cristiana"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q345"
+    ]
+   ]
+  },
+  {
+   "id": "Q350",
+   "article": null,
+   "cat": "Categoria:Dottrina della Chiesa cattolica",
+   "labels": {
+    "it": "Categoria:Dottrina della Chiesa cattolica",
+    "en": "Categoria:Dottrina della Chiesa cattolica",
+    "la": "Categoria:Dottrina della Chiesa cattolica",
+    "es": "Categoria:Dottrina della Chiesa cattolica",
+    "fr": "Categoria:Dottrina della Chiesa cattolica",
+    "de": "Categoria:Dottrina della Chiesa cattolica",
+    "pt": "Categoria:Dottrina della Chiesa cattolica"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q346"
+    ]
+   ]
+  },
+  {
+   "id": "Q351",
+   "article": null,
+   "cat": "Categoria:Dottrina cristiana",
+   "labels": {
+    "it": "Categoria:Dottrina cristiana",
+    "en": "Categoria:Dottrina cristiana",
+    "la": "Categoria:Dottrina cristiana",
+    "es": "Categoria:Dottrina cristiana",
+    "fr": "Categoria:Dottrina cristiana",
+    "de": "Categoria:Dottrina cristiana",
+    "pt": "Categoria:Dottrina cristiana"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q346"
+    ]
+   ]
+  },
+  {
+   "id": "Q352",
+   "article": null,
+   "cat": "Categoria:Teologia cristiana",
+   "labels": {
+    "it": "Categoria:Teologia cristiana",
+    "en": "Categoria:Teologia cristiana",
+    "la": "Categoria:Teologia cristiana",
+    "es": "Categoria:Teologia cristiana",
+    "fr": "Categoria:Teologia cristiana",
+    "de": "Categoria:Teologia cristiana",
+    "pt": "Categoria:Teologia cristiana"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P53",
+    [
+     "Q227"
+    ]
+   ]
+  }
+ ]
+}

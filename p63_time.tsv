@@ -1,0 +1,225 @@
+Q573	P63	m:la:Dominica I Adventus	stated	Q1095|p. 121		
+Q573	P63	m:it:I domenica di Avvento	stated	Q635|p. 5		
+Q573	P63	m:en:First Sunday of Advent	stated	Q1096|p. 139		
+Q574	P63	m:la:Dominica II Adventus	stated	Q1095|p. 128		
+Q574	P63	m:it:II domenica di Avvento	stated	Q635|p. 12		
+Q574	P63	m:en:Second Sunday of Advent	stated	Q1096|p. 146		
+Q575	P63	m:la:Dominica III Adventus	stated	Q1095|p. 135		
+Q575	P63	m:it:III domenica di Avvento	stated	Q635|p. 19		
+Q575	P63	m:en:Third Sunday of Advent	stated	Q1096|p. 153		
+Q576	P63	m:la:Dominica IV Adventus	stated	Q1095|p. 141		
+Q576	P63	m:it:IV domenica di Avvento	stated	Q635|p. 25		
+Q576	P63	m:en:Fourth Sunday of Advent	stated	Q1096|p. 159		
+Q542	P63	m:la:In Nativitate Domini	stated	Q1095|p. 153		
+Q542	P63	m:it:Natale del Signore	stated	Q635|p. 37		
+Q542	P63	m:en:The Nativity of the Lord [Christmas]	stated	Q1096|p. 169		
+Q546	P63	m:la:S. Familiæ Iesu, Mariæ et Ioseph	stated	Q1095|p. 161		
+Q546	P63	m:it:Santa Famiglia di Gesù, Maria e Giuseppe	stated	Q635|p. 41		
+Q546	P63	m:en:The Holy Family of Jesus, Mary and Joseph	stated	Q1096|p. 176		
+Q543	P63	m:la:Sollemnitas Sanctæ Dei Genetricis Mariæ	stated	Q1095|p. 166		
+Q543	P63	m:it:Maria santissima Madre di Dio	stated	Q635|p. 45		
+Q543	P63	m:en:Solemnity of Mary, the Holy Mother of God	stated	Q1096|p. 182		
+Q577	P63	m:la:Dominica II post Nativitatem	stated	Q1095|p. 169		
+Q577	P63	m:it:II domenica dopo Natale	stated	Q635|p. 46		
+Q577	P63	m:en:Second Sunday after the Nativity [Christmas]	stated	Q1096|p. 184		
+Q544	P63	m:la:In Epiphania Domini	stated	Q1095|p. 173		
+Q544	P63	m:it:Epifania del Signore	stated	Q635|p. 53		
+Q544	P63	m:en:The Epiphany of the Lord	stated	Q1096|p. 185		
+Q545	P63	m:la:In Baptismate Domini	stated	Q1095|p. 190		
+Q545	P63	m:it:Battesimo del Signore	stated	Q635|p. 62		
+Q545	P63	m:en:The Baptism of the Lord	stated	Q1096|p. 202		
+Q547	P63	m:la:Feria quarta Cinerum	stated	Q1095|p. 197		
+Q547	P63	m:it:Mercoledì delle Ceneri	stated	Q635|p. 69		
+Q547	P63	m:en:Ash Wednesday	stated	Q1096|p. 209		
+Q578	P63	m:la:Dominica I in Quadragesima	stated	Q1095|p. 206		
+Q578	P63	m:it:I domenica di Quaresima	stated	Q635|p. 75		
+Q578	P63	m:en:First Sunday of Lent	stated	Q1096|p. 216		
+Q579	P63	m:la:Dominica II in Quadragesima	stated	Q1095|p. 218		
+Q579	P63	m:it:II domenica di Quaresima	stated	Q635|p. 83		
+Q579	P63	m:en:Second Sunday of Lent	stated	Q1096|p. 226		
+Q580	P63	m:la:Dominica III in Quadragesima	stated	Q1095|p. 227		
+Q580	P63	m:it:III domenica di Quaresima	stated	Q635|p. 91		
+Q580	P63	m:en:Third Sunday of Lent	stated	Q1096|p. 236		
+Q581	P63	m:la:Dominica IV in Quadragesima	stated	Q1095|p. 240		
+Q581	P63	m:it:IV domenica di Quaresima	stated	Q635|p. 99		
+Q581	P63	m:en:Fourth Sunday of Lent	stated	Q1096|p. 246		
+Q582	P63	m:la:Dominica V in Quadragesima	stated	Q1095|p. 255		
+Q582	P63	m:it:V domenica di Quaresima	stated	Q635|p. 108		
+Q582	P63	m:en:Fifth Sunday of Lent	stated	Q1096|p. 256		
+Q548	P63	m:la:Dominica in Palmis de Passione Domini	stated	Q1095|p. 271		
+Q548	P63	m:it:Domenica delle Palme: Passione del Signore	stated	Q635|p. 118		
+Q548	P63	m:en:Palm Sunday of the Passion of the Lord	stated	Q1096|p. 273		
+Q583	P63	m:la:Feria II Hebdomadæ Sanctæ	stated	Q1095|pp. 285–290		
+Q583	P63	m:it:Lunedì della Settimana Santa	stated	Q635|p. 126		
+Q583	P63	m:en:Monday of Holy Week	stated	Q1096|p. 287		
+Q584	P63	m:la:Feria III Hebdomadæ Sanctæ	stated	Q1095|pp. 285–290		
+Q584	P63	m:it:Martedì della Settimana Santa	stated	Q635|p. 127		
+Q584	P63	m:en:Tuesday of Holy Week	stated	Q1096|p. 288		
+Q585	P63	m:la:Feria IV Hebdomadæ Sanctæ	stated	Q1095|pp. 285–290		
+Q585	P63	m:it:Mercoledì della Settimana Santa	stated	Q635|p. 128		
+Q585	P63	m:en:Wednesday of Holy Week	stated	Q1096|p. 289		
+Q549	P63	m:la:Feria V in Cena Domini	stated	Q1095|p. 299		
+Q549	P63	m:it:Giovedì Santo «Cena del Signore»	stated	Q635|p. 137		
+Q549	P63	m:en:Thursday of the Lord’s Supper	stated	Q1096|p. 299		
+Q550	P63	m:la:Feria VI in Passione Domini	stated	Q1095|p. 313		
+Q550	P63	m:it:Venerdì Santo «Passione del Signore»	stated	Q635|p. 151		
+Q550	P63	m:en:Friday of the Passion of the Lord [Good Friday]	stated	Q1096|p. 314		
+Q551	P63	m:la:Vigilia paschalis in nocte sancta	stated	Q1095|p. 337		
+Q551	P63	m:it:Veglia Pasquale nella notte santa	stated	Q635|p. 169		
+Q551	P63	m:en:The Easter Vigil in the Holy Night	stated	Q1096|p. 343		
+Q552	P63	m:la:Dominica Paschæ in Resurrectione Domini	stated	Q1095|p. 337		
+Q552	P63	m:it:Domenica di Pasqua «Risurrezione del Signore»	stated	Q635|p. 169		
+Q587	P63	m:la:Feria II infra octavam Paschæ	stated	Q1095|pp. 380–385		
+Q587	P63	m:it:Lunedì fra l’Ottava di Pasqua	stated	Q635|p. 196		
+Q587	P63	m:en:Monday within the Octave of Easter	stated	Q1096|p. 389		
+Q588	P63	m:la:Feria III infra octavam Paschæ	stated	Q1095|pp. 380–385		
+Q588	P63	m:it:Martedì fra l’Ottava di Pasqua	stated	Q635|p. 197		
+Q588	P63	m:en:Tuesday within the Octave of Easter	stated	Q1096|p. 390		
+Q589	P63	m:la:Feria IV infra octavam Paschæ	stated	Q1095|pp. 380–385		
+Q589	P63	m:it:Mercoledì fra l’Ottava di Pasqua	stated	Q635|p. 198		
+Q589	P63	m:en:Wednesday within the Octave of Easter	stated	Q1096|p. 391		
+Q590	P63	m:la:Feria V infra octavam Paschæ	stated	Q1095|pp. 380–385		
+Q590	P63	m:it:Giovedì fra l’Ottava di Pasqua	stated	Q635|p. 199		
+Q590	P63	m:en:Thursday within the Octave of Easter	stated	Q1096|p. 392		
+Q591	P63	m:la:Feria VI infra octavam Paschæ	stated	Q1095|pp. 380–385		
+Q591	P63	m:it:Venerdì fra l’Ottava di Pasqua	stated	Q635|p. 200		
+Q591	P63	m:en:Friday within the Octave of Easter	stated	Q1096|p. 393		
+Q592	P63	m:la:Sabbato infra octavam Paschæ	stated	Q1095|pp. 380–385		
+Q592	P63	m:it:Sabato fra l’Ottava di Pasqua	stated	Q635|p. 201		
+Q592	P63	m:en:Saturday within the Octave of Easter	stated	Q1096|p. 394		
+Q593	P63	m:la:Dominica II Paschæ seu de divina Misericordia	stated	Q1095|p. 386		
+Q593	P63	m:it:II domenica di Pasqua o della Divina Misericordia	stated	Q635|p. 202		
+Q593	P63	m:en:Second Sunday of Easter (or of Divine Mercy)	stated	Q1096|p. 395		
+Q594	P63	m:la:Dominica III Paschæ	stated	Q1095|p. 395		
+Q594	P63	m:it:III domenica di Pasqua	stated	Q635|p. 210		
+Q594	P63	m:en:Third Sunday of Easter	stated	Q1096|p. 403		
+Q595	P63	m:la:Dominica IV Paschæ	stated	Q1095|p. 403		
+Q595	P63	m:it:IV domenica di Pasqua	stated	Q635|p. 217		
+Q595	P63	m:en:Fourth Sunday of Easter	stated	Q1096|p. 411		
+Q596	P63	m:la:Dominica V Paschæ	stated	Q1095|p. 410		
+Q596	P63	m:it:V domenica di Pasqua	stated	Q635|p. 224		
+Q596	P63	m:en:Fifth Sunday of Easter	stated	Q1096|p. 418		
+Q597	P63	m:la:Dominica VI Paschæ	stated	Q1095|p. 417		
+Q597	P63	m:it:VI domenica di Pasqua	stated	Q635|p. 231		
+Q597	P63	m:en:Sixth Sunday of Easter	stated	Q1096|p. 425		
+Q553	P63	m:la:In Ascensione Domini	stated	Q1095|p. 423		
+Q553	P63	m:it:Ascensione del Signore	stated	Q635|p. 239		
+Q553	P63	m:en:The Ascension of the Lord	stated	Q1096|p. 429		
+Q598	P63	m:la:Dominica VII Paschæ	stated	Q1095|p. 433		
+Q598	P63	m:it:VII domenica di Pasqua	stated	Q635|p. 242		
+Q598	P63	m:en:Seventh Sunday of Easter	stated	Q1096|p. 438		
+Q554	P63	m:la:Dominica Pentecostes	stated	Q1095|p. 443		
+Q554	P63	m:it:Domenica di Pentecoste	stated	Q635|p. 251		
+Q554	P63	m:en:Pentecost Sunday	stated	Q1096|p. 445		
+Q555	P63	m:la:Sanctissimæ Trinitatis	stated	Q1095|p. 485		
+Q555	P63	m:it:Santissima Trinità	stated	Q635|p. 300		
+Q555	P63	m:en:The Most Holy Trinity	stated	Q1096|p. 495		
+Q556	P63	m:la:Sanctissimi Corporis et Sanguinis Christi	stated	Q1095|p. 489		
+Q556	P63	m:it:Santissimo Corpo e Sangue di Cristo	stated	Q635|p. 302		
+Q556	P63	m:en:The Most Holy Body and Blood of Christ (Corpus Christi)	stated	Q1096|p. 499		
+Q631	P63	m:la:Sacratissimi Cordis Iesu	stated	Q1095|p. 492		
+Q631	P63	m:it:Sacratissimo Cuore di Gesù	stated	Q635|p. 304		
+Q631	P63	m:en:The Most Sacred Heart of Jesus	stated	Q1096|p. 502		
+Q557	P63	m:la:Domini nostri Iesu Christi universorum Regis	stated	Q1095|p. 496		
+Q557	P63	m:it:Nostro Signore Gesù Cristo Re dell’universo	stated	Q635|p. 296		
+Q557	P63	m:en:Our Lord Jesus Christ, King of the Universe	stated	Q1096|p. 505		
+Q632	P63	m:la:Immaculati Cordis beatæ Mariæ Virginis	stated	Q1095|p. 761		
+Q632	P63	m:it:Cuore immacolato della beata Vergine Maria	stated	Q635|p. 568		
+Q632	P63	m:en:The Immaculate Heart of the Blessed Virgin Mary	stated	Q1096|p. 869		
+Q633	P63	m:it:Beata Vergine Maria Madre della Chiesa	stated	Q635|p. 568		
+Q599	P63	m:la:Dominica II “per annum”	stated	Q1095|pp. 450–484		
+Q599	P63	m:it:II domenica	stated	Q635|p. 264		
+Q599	P63	m:en:Second Sunday in Ordinary Time	stated	Q1096|p. 462		
+Q600	P63	m:la:Dominica III “per annum”	stated	Q1095|pp. 450–484		
+Q600	P63	m:it:III domenica	stated	Q635|p. 265		
+Q600	P63	m:en:Third Sunday in Ordinary Time	stated	Q1096|p. 463		
+Q601	P63	m:la:Dominica IV “per annum”	stated	Q1095|pp. 450–484		
+Q601	P63	m:it:IV domenica	stated	Q635|p. 266		
+Q601	P63	m:en:Fourth Sunday in Ordinary Time	stated	Q1096|p. 464		
+Q602	P63	m:la:Dominica V “per annum”	stated	Q1095|pp. 450–484		
+Q602	P63	m:it:V domenica	stated	Q635|p. 267		
+Q602	P63	m:en:Fifth Sunday in Ordinary Time	stated	Q1096|p. 465		
+Q603	P63	m:la:Dominica VI “per annum”	stated	Q1095|pp. 450–484		
+Q603	P63	m:it:VI domenica	stated	Q635|p. 268		
+Q603	P63	m:en:Sixth Sunday in Ordinary Time	stated	Q1096|p. 466		
+Q604	P63	m:la:Dominica VII “per annum”	stated	Q1095|pp. 450–484		
+Q604	P63	m:it:VII domenica	stated	Q635|p. 269		
+Q604	P63	m:en:Seventh Sunday in Ordinary Time	stated	Q1096|p. 467		
+Q605	P63	m:la:Dominica VIII “per annum”	stated	Q1095|pp. 450–484		
+Q605	P63	m:it:VIII domenica	stated	Q635|p. 270		
+Q605	P63	m:en:Eighth Sunday in Ordinary Time	stated	Q1096|p. 468		
+Q606	P63	m:la:Dominica IX “per annum”	stated	Q1095|pp. 450–484		
+Q606	P63	m:it:IX domenica	stated	Q635|p. 271		
+Q606	P63	m:en:Ninth Sunday in Ordinary Time	stated	Q1096|p. 469		
+Q607	P63	m:la:Dominica X “per annum”	stated	Q1095|pp. 450–484		
+Q607	P63	m:it:X domenica	stated	Q635|p. 272		
+Q607	P63	m:en:Tenth Sunday in Ordinary Time	stated	Q1096|p. 470		
+Q608	P63	m:la:Dominica XI “per annum”	stated	Q1095|pp. 450–484		
+Q608	P63	m:it:XI domenica	stated	Q635|p. 273		
+Q608	P63	m:en:Eleventh Sunday in Ordinary Time	stated	Q1096|p. 471		
+Q609	P63	m:la:Dominica XII “per annum”	stated	Q1095|pp. 450–484		
+Q609	P63	m:it:XII domenica	stated	Q635|p. 274		
+Q609	P63	m:en:Twelfth Sunday in Ordinary Time	stated	Q1096|p. 472		
+Q610	P63	m:la:Dominica XIII “per annum”	stated	Q1095|pp. 450–484		
+Q610	P63	m:it:XIII domenica	stated	Q635|p. 275		
+Q610	P63	m:en:Thirteenth Sunday in Ordinary Time	stated	Q1096|p. 473		
+Q611	P63	m:la:Dominica XIV “per annum”	stated	Q1095|pp. 450–484		
+Q611	P63	m:it:XIV domenica	stated	Q635|p. 276		
+Q611	P63	m:en:Fourteenth Sunday in Ordinary Time	stated	Q1096|p. 474		
+Q612	P63	m:la:Dominica XV “per annum”	stated	Q1095|pp. 450–484		
+Q612	P63	m:it:XV domenica	stated	Q635|p. 277		
+Q612	P63	m:en:Fifteenth Sunday in Ordinary Time	stated	Q1096|p. 475		
+Q613	P63	m:la:Dominica XVI “per annum”	stated	Q1095|pp. 450–484		
+Q613	P63	m:it:XVI domenica	stated	Q635|p. 278		
+Q613	P63	m:en:Sixteenth Sunday in Ordinary Time	stated	Q1096|p. 476		
+Q614	P63	m:la:Dominica XVII “per annum”	stated	Q1095|pp. 450–484		
+Q614	P63	m:it:XVII domenica	stated	Q635|p. 279		
+Q614	P63	m:en:Seventeenth Sunday in Ordinary Time	stated	Q1096|p. 477		
+Q615	P63	m:la:Dominica XVIII “per annum”	stated	Q1095|pp. 450–484		
+Q615	P63	m:it:XVIII domenica	stated	Q635|p. 280		
+Q615	P63	m:en:Eighteenth Sunday in Ordinary Time	stated	Q1096|p. 478		
+Q616	P63	m:la:Dominica XIX “per annum”	stated	Q1095|pp. 450–484		
+Q616	P63	m:it:XIX domenica	stated	Q635|p. 281		
+Q616	P63	m:en:Nineteenth Sunday in Ordinary Time	stated	Q1096|p. 479		
+Q617	P63	m:la:Dominica XX “per annum”	stated	Q1095|pp. 450–484		
+Q617	P63	m:it:XX domenica	stated	Q635|p. 282		
+Q617	P63	m:en:Twentieth Sunday in Ordinary Time	stated	Q1096|p. 480		
+Q618	P63	m:la:Dominica XXI “per annum”	stated	Q1095|pp. 450–484		
+Q618	P63	m:it:XXI domenica	stated	Q635|p. 283		
+Q618	P63	m:en:Twenty-First Sunday in Ordinary Time	stated	Q1096|p. 481		
+Q619	P63	m:la:Dominica XXII “per annum”	stated	Q1095|pp. 450–484		
+Q619	P63	m:it:XXII domenica	stated	Q635|p. 284		
+Q619	P63	m:en:Twenty-Second Sunday in Ordinary Time	stated	Q1096|p. 482		
+Q620	P63	m:la:Dominica XXIII “per annum”	stated	Q1095|pp. 450–484		
+Q620	P63	m:it:XXIII domenica	stated	Q635|p. 285		
+Q620	P63	m:en:Twenty-Third Sunday in Ordinary Time	stated	Q1096|p. 483		
+Q621	P63	m:la:Dominica XXIV “per annum”	stated	Q1095|pp. 450–484		
+Q621	P63	m:it:XXIV domenica	stated	Q635|p. 286		
+Q621	P63	m:en:Twenty-Fourth Sunday in Ordinary Time	stated	Q1096|p. 484		
+Q622	P63	m:la:Dominica XXV “per annum”	stated	Q1095|pp. 450–484		
+Q622	P63	m:it:XXV domenica	stated	Q635|p. 287		
+Q622	P63	m:en:Twenty-Fifth Sunday in Ordinary Time	stated	Q1096|p. 485		
+Q623	P63	m:la:Dominica XXVI “per annum”	stated	Q1095|pp. 450–484		
+Q623	P63	m:it:XXVI domenica	stated	Q635|p. 288		
+Q623	P63	m:en:Twenty-Sixth Sunday in Ordinary Time	stated	Q1096|p. 486		
+Q624	P63	m:la:Dominica XXVII “per annum”	stated	Q1095|pp. 450–484		
+Q624	P63	m:it:XXVII domenica	stated	Q635|p. 289		
+Q624	P63	m:en:Twenty-Seventh Sunday in Ordinary Time	stated	Q1096|p. 487		
+Q625	P63	m:la:Dominica XXVIII “per annum”	stated	Q1095|pp. 450–484		
+Q625	P63	m:it:XXVIII domenica	stated	Q635|p. 290		
+Q625	P63	m:en:Twenty-Eighth Sunday in Ordinary Time	stated	Q1096|p. 488		
+Q626	P63	m:la:Dominica XXIX “per annum”	stated	Q1095|pp. 450–484		
+Q626	P63	m:it:XXIX domenica	stated	Q635|p. 291		
+Q626	P63	m:en:Twenty-Ninth Sunday in Ordinary Time	stated	Q1096|p. 489		
+Q627	P63	m:la:Dominica XXX “per annum”	stated	Q1095|pp. 450–484		
+Q627	P63	m:it:XXX domenica	stated	Q635|p. 292		
+Q627	P63	m:en:Thirtieth Sunday in Ordinary Time	stated	Q1096|p. 490		
+Q628	P63	m:la:Dominica XXXI “per annum”	stated	Q1095|pp. 450–484		
+Q628	P63	m:it:XXXI domenica	stated	Q635|p. 293		
+Q628	P63	m:en:Thirty-First Sunday in Ordinary Time	stated	Q1096|p. 491		
+Q629	P63	m:la:Dominica XXXII “per annum”	stated	Q1095|pp. 450–484		
+Q629	P63	m:it:XXXII domenica	stated	Q635|p. 294		
+Q629	P63	m:en:Thirty-Second Sunday in Ordinary Time	stated	Q1096|p. 492		
+Q630	P63	m:la:Dominica XXXIII “per annum”	stated	Q1095|pp. 450–484		
+Q630	P63	m:it:XXXIII domenica	stated	Q635|p. 295		
+Q630	P63	m:en:Thirty-Third Sunday in Ordinary Time	stated	Q1096|p. 493		

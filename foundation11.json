@@ -1,0 +1,37 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q135",
+   "labels": {
+    "it": "giustizia",
+    "en": "justice",
+    "la": "iustitia",
+    "es": "justicia",
+    "fr": "justice",
+    "de": "Gerechtigkeit",
+    "pt": "justiça"
+   },
+   "descriptions": {
+    "it": "virtù morale: costante e ferma volontà di dare a Dio e al prossimo ciò che è loro dovuto",
+    "en": "moral virtue: the constant and firm will to give their due to God and neighbor",
+    "la": "virtus moralis: constans et firma voluntas tribuendi Deo et proximo quod eis debetur",
+    "es": "virtud moral: constante y firme voluntad de dar a Dios y al prójimo lo que les es debido",
+    "fr": "vertu morale : constante et ferme volonté de donner à Dieu et au prochain ce qui leur est dû",
+    "de": "sittliche Tugend: der beständige, feste Wille, Gott und dem Nächsten das zu geben, was ihnen gebührt",
+    "pt": "virtude moral: constante e firme vontade de dar a Deus e ao próximo o que lhes é devido"
+   },
+   "article": "Giustizia",
+   "source": "CCC 1807"
+  }
+ ]
+}

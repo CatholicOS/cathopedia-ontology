@@ -1,0 +1,338 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P52",
+   "article": null,
+   "head": "no article · property · Summa I, q. 1, a. 5, ad 2; Fides et ratio 77",
+   "labels": {
+    "it": "ancella di",
+    "en": "handmaid of",
+    "la": "ancilla",
+    "es": "sierva de",
+    "fr": "servante de",
+    "de": "Dienerin von",
+    "pt": "serva de"
+   },
+   "descriptions": {
+    "it": "la disciplina soggetto è usata da una scienza superiore per manifestare meglio ciò che essa insegna; non implica sottomissione servile né perdita di autonomia",
+    "en": "the subject discipline is used by a higher science to make clearer what that science teaches; it implies no servile subjection and no loss of autonomy",
+    "la": "disciplina subiecta a scientia superiore adhibetur ad maiorem manifestationem eorum quae illa tradit; servilem subiectionem vel amissionem autonomiae non importat",
+    "es": "la disciplina sujeto es usada por una ciencia superior para manifestar mejor lo que esta enseña; no implica sumisión servil ni pérdida de autonomía",
+    "fr": "la discipline sujet est utilisée par une science supérieure pour mieux manifester ce que celle-ci enseigne ; cela n’implique ni soumission servile ni perte d’autonomie",
+    "de": "die Subjekt-Disziplin wird von einer höheren Wissenschaft gebraucht, um deren Lehre deutlicher zu machen; ohne knechtische Unterordnung und ohne Verlust der Eigenständigkeit",
+    "pt": "a disciplina sujeito é usada por uma ciência superior para manifestar melhor o que esta ensina; não implica submissão servil nem perda de autonomia"
+   },
+   "datatype": "wikibase-item"
+  }
+ ],
+ "items": [
+  {
+   "id": "Q249",
+   "article": "Filosofia",
+   "head": "*Filosofia* · Summa I, q. 1, a. 5, ad 2; Fides et ratio 77",
+   "labels": {
+    "it": "filosofia",
+    "en": "philosophy",
+    "la": "philosophia",
+    "es": "filosofía",
+    "fr": "philosophie",
+    "de": "Philosophie",
+    "pt": "filosofia"
+   },
+   "descriptions": {
+    "it": "ricerca della verità condotta con la luce naturale della ragione, sulle cause ultime delle cose; la teologia se ne serve come di un’ancella, rispettandone l’autonomia",
+    "en": "the search for truth by the natural light of reason, about the ultimate causes of things; theology uses it as a handmaid, respecting its autonomy",
+    "la": "inquisitio veritatis lumine naturalis rationis de ultimis rerum causis; theologia ea utitur tamquam ancilla, eius autonomia servata",
+    "es": "búsqueda de la verdad con la luz natural de la razón, sobre las causas últimas de las cosas; la teología se sirve de ella como de una sierva, respetando su autonomía",
+    "fr": "recherche de la vérité par la lumière naturelle de la raison, sur les causes ultimes des choses ; la théologie s’en sert comme d’une servante, en respectant son autonomie",
+    "de": "Suche nach der Wahrheit im natürlichen Licht der Vernunft über die letzten Ursachen der Dinge; die Theologie bedient sich ihrer als Magd und achtet ihre Eigenständigkeit",
+    "pt": "busca da verdade com a luz natural da razão, sobre as causas últimas das coisas; a teologia serve-se dela como de uma serva, respeitando a sua autonomia"
+   }
+  },
+  {
+   "id": "Q250",
+   "article": null,
+   "head": "no article · class · parallel to Q87",
+   "labels": {
+    "it": "disciplina filosofica",
+    "en": "philosophical discipline",
+    "la": "disciplina philosophica",
+    "es": "disciplina filosófica",
+    "fr": "discipline philosophique",
+    "de": "philosophische Disziplin",
+    "pt": "disciplina filosófica"
+   },
+   "descriptions": {
+    "it": "branca della filosofia, distinta per il suo oggetto, che procede con la sola luce naturale della ragione",
+    "en": "branch of philosophy, distinguished by its object, that proceeds by the natural light of reason alone",
+    "la": "pars philosophiae, obiecto suo distincta, quae solo lumine naturalis rationis procedit",
+    "es": "rama de la filosofía, distinguida por su objeto, que procede con la sola luz natural de la razón",
+    "fr": "branche de la philosophie, distinguée par son objet, qui procède par la seule lumière naturelle de la raison",
+    "de": "Zweig der Philosophie, durch seinen Gegenstand unterschieden, der allein im natürlichen Licht der Vernunft vorgeht",
+    "pt": "ramo da filosofia, distinto pelo seu objeto, que procede só com a luz natural da razão"
+   }
+  },
+  {
+   "id": "Q251",
+   "article": null,
+   "head": "no article · metaphysics · Veritatis gaudium, Norme applicative, art. 55; In Metaph., prooemium; Fides et ratio 83 (Categoria:Metafisica exists)",
+   "labels": {
+    "it": "metafisica",
+    "en": "metaphysics",
+    "la": "metaphysica",
+    "es": "metafísica",
+    "fr": "métaphysique",
+    "de": "Metaphysik",
+    "pt": "metafísica"
+   },
+   "descriptions": {
+    "it": "parte principale della filosofia che studia l’ente in quanto ente e le sue prime cause; detta filosofia prima e, in quanto considera Dio come principio dell’ente, teologia naturale",
+    "en": "the chief part of philosophy, which studies being as being and its first causes; called first philosophy and, as it considers God as the principle of being, natural theology",
+    "la": "praecipua pars philosophiae, quae ens inquantum ens eiusque primas causas considerat; dicitur prima philosophia et, inquantum Deum ut principium entis considerat, theologia naturalis",
+    "es": "parte principal de la filosofía que estudia el ente en cuanto ente y sus primeras causas; llamada filosofía primera y, en cuanto considera a Dios como principio del ente, teología natural",
+    "fr": "partie principale de la philosophie, qui étudie l’étant en tant qu’étant et ses causes premières ; dite philosophie première et, en tant qu’elle considère Dieu comme principe de l’étant, théologie naturelle",
+    "de": "Hauptteil der Philosophie, der das Seiende als Seiendes und seine ersten Ursachen untersucht; erste Philosophie und, sofern sie Gott als Prinzip des Seienden betrachtet, natürliche Theologie",
+    "pt": "parte principal da filosofia que estuda o ente enquanto ente e as suas primeiras causas; chamada filosofia primeira e, enquanto considera Deus como princípio do ente, teologia natural"
+   }
+  },
+  {
+   "id": "Q252",
+   "article": null,
+   "head": "no article · natural theology · Veritatis gaudium, Norme applicative, art. 55; Summa I, q. 1, a. 1, ad 2; Super De Trinitate, q. 5, a. 4",
+   "labels": {
+    "it": "teologia naturale",
+    "en": "natural theology",
+    "la": "theologia naturalis",
+    "es": "teología natural",
+    "fr": "théologie naturelle",
+    "de": "natürliche Theologie",
+    "pt": "teologia natural"
+   },
+   "descriptions": {
+    "it": "parte della metafisica che conosce Dio con la luce naturale della ragione, come principio dell’ente; differisce per genere dalla teologia della sacra dottrina",
+    "en": "part of metaphysics that knows God by the natural light of reason, as the principle of being; it differs in kind from the theology of sacred doctrine",
+    "la": "pars metaphysicae quae Deum lumine naturalis rationis cognoscit ut principium entis; differt secundum genus a theologia quae ad sacram doctrinam pertinet",
+    "es": "parte de la metafísica que conoce a Dios con la luz natural de la razón, como principio del ente; difiere en género de la teología de la doctrina sagrada",
+    "fr": "partie de la métaphysique qui connaît Dieu par la lumière naturelle de la raison, comme principe de l’étant ; elle diffère par le genre de la théologie de la doctrine sacrée",
+    "de": "Teil der Metaphysik, der Gott im natürlichen Licht der Vernunft als Prinzip des Seienden erkennt; der Gattung nach verschieden von der Theologie der heiligen Lehre",
+    "pt": "parte da metafísica que conhece Deus com a luz natural da razão, como princípio do ente; difere em género da teologia da doutrina sagrada"
+   }
+  },
+  {
+   "id": "Q253",
+   "article": "Teodicea",
+   "head": "*Teodicea* · the article",
+   "labels": {
+    "it": "teodicea",
+    "en": "theodicy",
+    "la": "theodicaea",
+    "es": "teodicea",
+    "fr": "théodicée",
+    "de": "Theodizee",
+    "pt": "teodiceia"
+   },
+   "descriptions": {
+    "it": "parte della teologia naturale che, con la sola ragione, mostra che l’esistenza del male nel mondo non contraddice la bontà, la sapienza e la giustizia di Dio",
+    "en": "part of natural theology that shows, by reason alone, that the existence of evil in the world does not contradict God’s goodness, wisdom and justice",
+    "la": "pars theologiae naturalis quae, sola ratione, ostendit mali in mundo exsistentiam bonitati, sapientiae et iustitiae Dei non repugnare",
+    "es": "parte de la teología natural que muestra, con la sola razón, que la existencia del mal en el mundo no contradice la bondad, la sabiduría y la justicia de Dios",
+    "fr": "partie de la théologie naturelle qui montre, par la seule raison, que l’existence du mal dans le monde ne contredit pas la bonté, la sagesse et la justice de Dieu",
+    "de": "Teil der natürlichen Theologie, der allein mit der Vernunft zeigt, dass das Böse in der Welt der Güte, Weisheit und Gerechtigkeit Gottes nicht widerspricht",
+    "pt": "parte da teologia natural que mostra, só com a razão, que a existência do mal no mundo não contradiz a bondade, a sabedoria e a justiça de Deus"
+   }
+  },
+  {
+   "id": "Q254",
+   "article": null,
+   "head": "no article · Veritatis gaudium, Norme applicative, art. 55",
+   "labels": {
+    "it": "filosofia della natura",
+    "en": "philosophy of nature",
+    "la": "philosophia naturalis",
+    "es": "filosofía de la naturaleza",
+    "fr": "philosophie de la nature",
+    "de": "Naturphilosophie",
+    "pt": "filosofia da natureza"
+   },
+   "descriptions": {
+    "it": "parte della filosofia che studia il mondo corporeo e mobile nelle sue cause e nei suoi principi più generali; detta anche cosmologia",
+    "en": "part of philosophy that studies the bodily, changing world in its most general causes and principles; also called cosmology",
+    "la": "pars philosophiae quae mundum corporeum et mobilem in generalissimis eius causis et principiis considerat; dicitur etiam cosmologia",
+    "es": "parte de la filosofía que estudia el mundo corpóreo y móvil en sus causas y principios más generales; llamada también cosmología",
+    "fr": "partie de la philosophie qui étudie le monde corporel et changeant dans ses causes et ses principes les plus généraux ; dite aussi cosmologie",
+    "de": "Teil der Philosophie, der die körperliche, bewegte Welt in ihren allgemeinsten Ursachen und Prinzipien untersucht; auch Kosmologie genannt",
+    "pt": "parte da filosofia que estuda o mundo corpóreo e móvel nas suas causas e princípios mais gerais; chamada também cosmologia"
+   }
+  },
+  {
+   "id": "Q255",
+   "article": null,
+   "head": "no article · Veritatis gaudium, Norme applicative, art. 55",
+   "labels": {
+    "it": "filosofia dell’uomo",
+    "en": "philosophy of man",
+    "la": "philosophia hominis",
+    "es": "filosofía del hombre",
+    "fr": "philosophie de l’homme",
+    "de": "Philosophie des Menschen",
+    "pt": "filosofia do homem"
+   },
+   "descriptions": {
+    "it": "parte della filosofia che studia l’uomo, la sua anima spirituale e le sue facoltà, l’intelligenza, la volontà e la libertà; detta anche antropologia filosofica",
+    "en": "part of philosophy that studies man, his spiritual soul and his faculties, intellect, will and freedom; also called philosophical anthropology",
+    "la": "pars philosophiae quae hominem considerat, eius animam spiritualem et potentias, intellectum, voluntatem et libertatem; dicitur etiam anthropologia philosophica",
+    "es": "parte de la filosofía que estudia al hombre, su alma espiritual y sus facultades, la inteligencia, la voluntad y la libertad; llamada también antropología filosófica",
+    "fr": "partie de la philosophie qui étudie l’homme, son âme spirituelle et ses facultés, l’intelligence, la volonté et la liberté ; dite aussi anthropologie philosophique",
+    "de": "Teil der Philosophie, der den Menschen, seine geistige Seele und seine Vermögen, Verstand, Wille und Freiheit, untersucht; auch philosophische Anthropologie genannt",
+    "pt": "parte da filosofia que estuda o homem, a sua alma espiritual e as suas faculdades, a inteligência, a vontade e a liberdade; chamada também antropologia filosófica"
+   }
+  },
+  {
+   "id": "Q256",
+   "article": null,
+   "head": "no article · Veritatis gaudium, Norme applicative, art. 55 (Categoria:Etica exists)",
+   "labels": {
+    "it": "filosofia morale",
+    "en": "moral philosophy",
+    "la": "philosophia moralis",
+    "es": "filosofía moral",
+    "fr": "philosophie morale",
+    "de": "Moralphilosophie",
+    "pt": "filosofia moral"
+   },
+   "descriptions": {
+    "it": "parte della filosofia che studia l’agire umano libero in ordine al bene e al fine ultimo, alla luce della ragione; detta anche etica",
+    "en": "part of philosophy that studies free human action in relation to the good and the last end, in the light of reason; also called ethics",
+    "la": "pars philosophiae quae actionem humanam liberam in ordine ad bonum et finem ultimum, lumine rationis, considerat; dicitur etiam ethica",
+    "es": "parte de la filosofía que estudia el obrar humano libre en orden al bien y al fin último, a la luz de la razón; llamada también ética",
+    "fr": "partie de la philosophie qui étudie l’agir humain libre en vue du bien et de la fin dernière, à la lumière de la raison ; dite aussi éthique",
+    "de": "Teil der Philosophie, der das freie menschliche Handeln im Hinblick auf das Gute und das letzte Ziel im Licht der Vernunft untersucht; auch Ethik genannt",
+    "pt": "parte da filosofia que estuda o agir humano livre em ordem ao bem e ao fim último, à luz da razão; chamada também ética"
+   }
+  },
+  {
+   "id": "Q257",
+   "article": null,
+   "head": "no article · Veritatis gaudium, Norme applicative, art. 55",
+   "labels": {
+    "it": "filosofia politica",
+    "en": "political philosophy",
+    "la": "philosophia politica",
+    "es": "filosofía política",
+    "fr": "philosophie politique",
+    "de": "politische Philosophie",
+    "pt": "filosofia política"
+   },
+   "descriptions": {
+    "it": "parte della filosofia morale che studia la vita sociale e la comunità politica, il bene comune, l’autorità e la legge",
+    "en": "part of moral philosophy that studies social life and the political community, the common good, authority and law",
+    "la": "pars philosophiae moralis quae vitam socialem et communitatem politicam, bonum commune, auctoritatem et legem considerat",
+    "es": "parte de la filosofía moral que estudia la vida social y la comunidad política, el bien común, la autoridad y la ley",
+    "fr": "partie de la philosophie morale qui étudie la vie sociale et la communauté politique, le bien commun, l’autorité et la loi",
+    "de": "Teil der Moralphilosophie, der das gesellschaftliche Leben und die politische Gemeinschaft, das Gemeinwohl, die Autorität und das Gesetz untersucht",
+    "pt": "parte da filosofia moral que estuda a vida social e a comunidade política, o bem comum, a autoridade e a lei"
+   }
+  },
+  {
+   "id": "Q258",
+   "article": null,
+   "head": "no article · Veritatis gaudium, Norme applicative, art. 55",
+   "labels": {
+    "it": "logica",
+    "en": "logic",
+    "la": "logica",
+    "es": "lógica",
+    "fr": "logique",
+    "de": "Logik",
+    "pt": "lógica"
+   },
+   "descriptions": {
+    "it": "disciplina filosofica che studia le leggi del retto pensare: il concetto, il giudizio e il ragionamento",
+    "en": "philosophical discipline that studies the laws of right thinking: concept, judgment and reasoning",
+    "la": "disciplina philosophica quae leges recte cogitandi considerat: conceptum, iudicium et ratiocinium",
+    "es": "disciplina filosófica que estudia las leyes del recto pensar: el concepto, el juicio y el razonamiento",
+    "fr": "discipline philosophique qui étudie les lois de la pensée droite : le concept, le jugement et le raisonnement",
+    "de": "philosophische Disziplin, die die Gesetze des richtigen Denkens untersucht: Begriff, Urteil und Schluss",
+    "pt": "disciplina filosófica que estuda as leis do reto pensar: o conceito, o juízo e o raciocínio"
+   }
+  },
+  {
+   "id": "Q259",
+   "article": null,
+   "head": "no article · Veritatis gaudium, Norme applicative, art. 55 (Categoria:Gnoseologia exists)",
+   "labels": {
+    "it": "filosofia della conoscenza",
+    "en": "philosophy of knowledge",
+    "la": "philosophia cognitionis",
+    "es": "filosofía del conocimiento",
+    "fr": "philosophie de la connaissance",
+    "de": "Erkenntnislehre",
+    "pt": "filosofia do conhecimento"
+   },
+   "descriptions": {
+    "it": "parte della filosofia che studia la conoscenza umana, la sua possibilità, il suo valore e la sua capacità di raggiungere la verità; detta anche gnoseologia",
+    "en": "part of philosophy that studies human knowledge, its possibility, its value and its power to reach the truth; also called epistemology",
+    "la": "pars philosophiae quae cognitionem humanam, eius possibilitatem, valorem et facultatem veritatem attingendi considerat; dicitur etiam gnoseologia",
+    "es": "parte de la filosofía que estudia el conocimiento humano, su posibilidad, su valor y su capacidad de alcanzar la verdad; llamada también gnoseología",
+    "fr": "partie de la philosophie qui étudie la connaissance humaine, sa possibilité, sa valeur et sa capacité d’atteindre la vérité ; dite aussi gnoséologie",
+    "de": "Teil der Philosophie, der die menschliche Erkenntnis, ihre Möglichkeit, ihren Wert und ihre Fähigkeit, die Wahrheit zu erreichen, untersucht; auch Gnoseologie genannt",
+    "pt": "parte da filosofia que estuda o conhecimento humano, a sua possibilidade, o seu valor e a sua capacidade de alcançar a verdade; chamada também gnosiologia"
+   }
+  },
+  {
+   "id": "Q260",
+   "article": "Filosofia della religione",
+   "head": "*Filosofia della religione* · the article",
+   "labels": {
+    "it": "filosofia della religione",
+    "en": "philosophy of religion",
+    "la": "philosophia religionis",
+    "es": "filosofía de la religión",
+    "fr": "philosophie de la religion",
+    "de": "Religionsphilosophie",
+    "pt": "filosofia da religião"
+   },
+   "descriptions": {
+    "it": "disciplina filosofica che studia con la ragione l’essenza della religione; presuppone la metafisica come filosofia prima",
+    "en": "philosophical discipline that studies by reason the essence of religion; it presupposes metaphysics as first philosophy",
+    "la": "disciplina philosophica quae essentiam religionis ratione considerat; metaphysicam ut primam philosophiam praesupponit",
+    "es": "disciplina filosófica que estudia con la razón la esencia de la religión; presupone la metafísica como filosofía primera",
+    "fr": "discipline philosophique qui étudie par la raison l’essence de la religion ; elle présuppose la métaphysique comme philosophie première",
+    "de": "philosophische Disziplin, die mit der Vernunft das Wesen der Religion untersucht; sie setzt die Metaphysik als erste Philosophie voraus",
+    "pt": "disciplina filosófica que estuda com a razão a essência da religião; pressupõe a metafísica como filosofia primeira"
+   }
+  },
+  {
+   "id": "Q261",
+   "article": "Fides et Ratio",
+   "head": "*Fides et Ratio* · source item",
+   "labels": {
+    "it": "Fides et ratio",
+    "en": "Fides et ratio",
+    "la": "Fides et ratio",
+    "es": "Fides et ratio",
+    "fr": "Fides et ratio",
+    "de": "Fides et ratio",
+    "pt": "Fides et ratio"
+   },
+   "descriptions": {
+    "it": "lettera enciclica di Giovanni Paolo II sui rapporti tra fede e ragione (14 settembre 1998)",
+    "en": "encyclical letter of John Paul II on the relationship between faith and reason (14 September 1998)",
+    "la": "litterae encyclicae Ioannis Pauli II de necessitudine inter fidem et rationem (14 septembris 1998)",
+    "es": "carta encíclica de Juan Pablo II sobre las relaciones entre fe y razón (14 de septiembre de 1998)",
+    "fr": "lettre encyclique de Jean-Paul II sur les rapports entre la foi et la raison (14 septembre 1998)",
+    "de": "Enzyklika Johannes Pauls II. über das Verhältnis von Glaube und Vernunft (14. September 1998)",
+    "pt": "carta encíclica de João Paulo II sobre as relações entre fé e razão (14 de setembro de 1998)"
+   }
+  }
+ ]
+}

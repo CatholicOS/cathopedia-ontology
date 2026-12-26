@@ -1,0 +1,4004 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "create": [
+  {
+   "rp": "rp:alexander-i",
+   "p3": "Q80028",
+   "loc": "n. 6",
+   "labels": {
+    "it": "Alessandro I papa",
+    "en": "Pope Alexander I",
+    "la": "Alexander I papa",
+    "es": "Alejandro I papa",
+    "fr": "Alexandre Ier pape",
+    "de": "Papst Alexander I.",
+    "pt": "Alexandre I papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 109 al 119",
+    "en": "Pope from 109 to 119",
+    "la": "Papa ab anno 109 ad 119",
+    "es": "Papa de 109 a 119",
+    "fr": "Pape de 109 à 119",
+    "de": "Papst von 109 bis 119",
+    "pt": "Papa de 109 a 119"
+   }
+  },
+  {
+   "rp": "rp:marcellinus-i",
+   "p3": "Q160373",
+   "loc": "n. 29",
+   "labels": {
+    "it": "Marcellino papa",
+    "en": "Pope Marcellinus",
+    "la": "Marcellinus papa",
+    "es": "Marcelino papa",
+    "fr": "Marcellin pape",
+    "de": "Papst Marcellinus",
+    "pt": "Marcelino papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 296 al 304",
+    "en": "Pope from 296 to 304",
+    "la": "Papa ab anno 296 ad 304",
+    "es": "Papa de 296 a 304",
+    "fr": "Pape de 296 à 304",
+    "de": "Papst von 296 bis 304",
+    "pt": "Papa de 296 a 304"
+   }
+  },
+  {
+   "rp": "rp:liberius-i",
+   "p3": "Q102105",
+   "loc": "n. 36",
+   "labels": {
+    "it": "Liberio papa",
+    "en": "Pope Liberius",
+    "la": "Liberius papa",
+    "es": "Liberio papa",
+    "fr": "Libère pape",
+    "de": "Papst Liberius",
+    "pt": "Libério papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 352 al 366",
+    "en": "Pope from 352 to 366",
+    "la": "Papa ab anno 352 ad 366",
+    "es": "Papa de 352 a 366",
+    "fr": "Pape de 352 à 366",
+    "de": "Papst von 352 bis 366",
+    "pt": "Papa de 352 a 366"
+   }
+  },
+  {
+   "rp": "rp:anastasius-ii",
+   "p3": "Q132786",
+   "loc": "n. 50",
+   "labels": {
+    "it": "Anastasio II papa",
+    "en": "Pope Anastasius II",
+    "la": "Anastasius II papa",
+    "es": "Anastasio II papa",
+    "fr": "Anastase II pape",
+    "de": "Papst Anastasius II.",
+    "pt": "Anastácio II papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 496 al 498",
+    "en": "Pope from 496 to 498",
+    "la": "Papa ab anno 496 ad 498",
+    "es": "Papa de 496 a 498",
+    "fr": "Pape de 496 à 498",
+    "de": "Papst von 496 bis 498",
+    "pt": "Papa de 496 a 498"
+   }
+  },
+  {
+   "rp": "rp:bonifatius-ii",
+   "p3": "Q103300",
+   "loc": "n. 55",
+   "labels": {
+    "it": "Bonifacio II papa",
+    "en": "Pope Boniface II",
+    "la": "Bonifatius II papa",
+    "es": "Bonifacio II papa",
+    "fr": "Boniface II pape",
+    "de": "Papst Bonifatius II.",
+    "pt": "Bonifácio II papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 530 al 532",
+    "en": "Pope from 530 to 532",
+    "la": "Papa ab anno 530 ad 532",
+    "es": "Papa de 530 a 532",
+    "fr": "Pape de 530 à 532",
+    "de": "Papst von 530 bis 532",
+    "pt": "Papa de 530 a 532"
+   }
+  },
+  {
+   "rp": "rp:ioannes-ii",
+   "p3": "Q168736",
+   "loc": "n. 56",
+   "labels": {
+    "it": "Giovanni II papa",
+    "en": "Pope John II",
+    "la": "Ioannes II papa",
+    "es": "Juan II papa",
+    "fr": "Jean II pape",
+    "de": "Papst Johannes II.",
+    "pt": "João II papa"
+   },
+   "descriptions": {
+    "it": "Mercurio, papa dal 532 al 535",
+    "en": "Mercurio, pope from 532 to 535",
+    "la": "Mercurio, papa ab anno 532 ad 535",
+    "es": "Mercurio, papa de 532 a 535",
+    "fr": "Mercurio, pape de 532 à 535",
+    "de": "Mercurio, Papst von 532 bis 535",
+    "pt": "Mercurio, papa de 532 a 535"
+   }
+  },
+  {
+   "rp": "rp:vigilius-i",
+   "p3": "Q168734",
+   "loc": "n. 59",
+   "labels": {
+    "it": "Vigilio papa",
+    "en": "Pope Vigilius",
+    "la": "Vigilius papa",
+    "es": "Vigilio papa",
+    "fr": "Vigile pape",
+    "de": "Papst Vigilius",
+    "pt": "Vigílio papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 537 al 555",
+    "en": "Pope from 537 to 555",
+    "la": "Papa ab anno 537 ad 555",
+    "es": "Papa de 537 a 555",
+    "fr": "Pape de 537 à 555",
+    "de": "Papst von 537 bis 555",
+    "pt": "Papa de 537 a 555"
+   }
+  },
+  {
+   "rp": "rp:pelagius-i",
+   "p3": "Q170303",
+   "loc": "n. 60",
+   "labels": {
+    "it": "Pelagio I papa",
+    "en": "Pope Pelagius I",
+    "la": "Pelagius I papa",
+    "es": "Pelagio I papa",
+    "fr": "Pélage Ier pape",
+    "de": "Papst Pelagius I.",
+    "pt": "Pelágio I papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 556 al 561",
+    "en": "Pope from 556 to 561",
+    "la": "Papa ab anno 556 ad 561",
+    "es": "Papa de 556 a 561",
+    "fr": "Pape de 556 à 561",
+    "de": "Papst von 556 bis 561",
+    "pt": "Papa de 556 a 561"
+   }
+  },
+  {
+   "rp": "rp:ioannes-iii",
+   "p3": "Q103260",
+   "loc": "n. 61",
+   "labels": {
+    "it": "Giovanni III papa",
+    "en": "Pope John III",
+    "la": "Ioannes III papa",
+    "es": "Juan III papa",
+    "fr": "Jean III pape",
+    "de": "Papst Johannes III.",
+    "pt": "João III papa"
+   },
+   "descriptions": {
+    "it": "Catalino, papa dal 561 al 574",
+    "en": "Catalino, pope from 561 to 574",
+    "la": "Catalino, papa ab anno 561 ad 574",
+    "es": "Catalino, papa de 561 a 574",
+    "fr": "Catalino, pape de 561 à 574",
+    "de": "Catalino, Papst von 561 bis 574",
+    "pt": "Catalino, papa de 561 a 574"
+   }
+  },
+  {
+   "rp": "rp:benedictus-i",
+   "p3": "Q151902",
+   "loc": "n. 62",
+   "labels": {
+    "it": "Benedetto I papa",
+    "en": "Pope Benedict I",
+    "la": "Benedictus I papa",
+    "es": "Benedicto I papa",
+    "fr": "Benoît Ier pape",
+    "de": "Papst Benedikt I.",
+    "pt": "Bento I papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 575 al 579",
+    "en": "Pope from 575 to 579",
+    "la": "Papa ab anno 575 ad 579",
+    "es": "Papa de 575 a 579",
+    "fr": "Pape de 575 à 579",
+    "de": "Papst von 575 bis 579",
+    "pt": "Papa de 575 a 579"
+   }
+  },
+  {
+   "rp": "rp:pelagius-ii",
+   "p3": "Q151908",
+   "loc": "n. 63",
+   "labels": {
+    "it": "Pelagio II papa",
+    "en": "Pope Pelagius II",
+    "la": "Pelagius II papa",
+    "es": "Pelagio II papa",
+    "fr": "Pélage II pape",
+    "de": "Papst Pelagius II.",
+    "pt": "Pelágio II papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 579 al 590",
+    "en": "Pope from 579 to 590",
+    "la": "Papa ab anno 579 ad 590",
+    "es": "Papa de 579 a 590",
+    "fr": "Pape de 579 à 590",
+    "de": "Papst von 579 bis 590",
+    "pt": "Papa de 579 a 590"
+   }
+  },
+  {
+   "rp": "rp:sabinianus-i",
+   "p3": "Q170498",
+   "loc": "n. 65",
+   "labels": {
+    "it": "Sabiniano papa",
+    "en": "Pope Sabinian",
+    "la": "Sabinianus papa",
+    "es": "Sabiniano papa",
+    "fr": "Sabinien pape",
+    "de": "Papst Sabinianus",
+    "pt": "Sabiniano papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 604 al 606",
+    "en": "Pope from 604 to 606",
+    "la": "Papa ab anno 604 ad 606",
+    "es": "Papa de 604 a 606",
+    "fr": "Pape de 604 à 606",
+    "de": "Papst von 604 bis 606",
+    "pt": "Papa de 604 a 606"
+   }
+  },
+  {
+   "rp": "rp:bonifatius-iii",
+   "p3": "Q170297",
+   "loc": "n. 66",
+   "labels": {
+    "it": "Bonifacio III papa",
+    "en": "Pope Boniface III",
+    "la": "Bonifatius III papa",
+    "es": "Bonifacio III papa",
+    "fr": "Boniface III pape",
+    "de": "Papst Bonifatius III.",
+    "pt": "Bonifácio III papa"
+   },
+   "descriptions": {
+    "it": "Papa nel 607",
+    "en": "Pope in 607",
+    "la": "Papa anno 607",
+    "es": "Papa en 607",
+    "fr": "Pape en 607",
+    "de": "Papst im Jahr 607",
+    "pt": "Papa em 607"
+   }
+  },
+  {
+   "rp": "rp:bonifatius-v",
+   "p3": "Q170299",
+   "loc": "n. 69",
+   "labels": {
+    "it": "Bonifacio V papa",
+    "en": "Pope Boniface V",
+    "la": "Bonifatius V papa",
+    "es": "Bonifacio V papa",
+    "fr": "Boniface V pape",
+    "de": "Papst Bonifatius V.",
+    "pt": "Bonifácio V papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 619 al 625",
+    "en": "Pope from 619 to 625",
+    "la": "Papa ab anno 619 ad 625",
+    "es": "Papa de 619 a 625",
+    "fr": "Pape de 619 à 625",
+    "de": "Papst von 619 bis 625",
+    "pt": "Papa de 619 a 625"
+   }
+  },
+  {
+   "rp": "rp:honorius-i",
+   "p3": "Q170502",
+   "loc": "n. 70",
+   "labels": {
+    "it": "Onorio I papa",
+    "en": "Pope Honorius I",
+    "la": "Honorius I papa",
+    "es": "Honorio I papa",
+    "fr": "Honorius Ier pape",
+    "de": "Papst Honorius I.",
+    "pt": "Honório I papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 625 al 638",
+    "en": "Pope from 625 to 638",
+    "la": "Papa ab anno 625 ad 638",
+    "es": "Papa de 625 a 638",
+    "fr": "Pape de 625 à 638",
+    "de": "Papst von 625 bis 638",
+    "pt": "Papa de 625 a 638"
+   }
+  },
+  {
+   "rp": "rp:severinus-i",
+   "p3": "Q199486",
+   "loc": "n. 71",
+   "labels": {
+    "it": "Severino papa",
+    "en": "Pope Severinus",
+    "la": "Severinus papa",
+    "es": "Severino papa",
+    "fr": "Séverin pape",
+    "de": "Papst Severinus",
+    "pt": "Severino papa"
+   },
+   "descriptions": {
+    "it": "Papa nel 640",
+    "en": "Pope in 640",
+    "la": "Papa anno 640",
+    "es": "Papa en 640",
+    "fr": "Pape en 640",
+    "de": "Papst im Jahr 640",
+    "pt": "Papa em 640"
+   }
+  },
+  {
+   "rp": "rp:ioannes-iv",
+   "p3": "Q199491",
+   "loc": "n. 72",
+   "labels": {
+    "it": "Giovanni IV papa",
+    "en": "Pope John IV",
+    "la": "Ioannes IV papa",
+    "es": "Juan IV papa",
+    "fr": "Jean IV pape",
+    "de": "Papst Johannes IV.",
+    "pt": "João IV papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 640 al 642",
+    "en": "Pope from 640 to 642",
+    "la": "Papa ab anno 640 ad 642",
+    "es": "Papa de 640 a 642",
+    "fr": "Pape de 640 à 642",
+    "de": "Papst von 640 bis 642",
+    "pt": "Papa de 640 a 642"
+   }
+  },
+  {
+   "rp": "rp:theodorus-i",
+   "p3": "Q104244",
+   "loc": "n. 73",
+   "labels": {
+    "it": "Teodoro I papa",
+    "en": "Pope Theodore I",
+    "la": "Theodorus I papa",
+    "es": "Teodoro I papa",
+    "fr": "Théodore Ier pape",
+    "de": "Papst Theodor I.",
+    "pt": "Teodoro I papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 642 al 649",
+    "en": "Pope from 642 to 649",
+    "la": "Papa ab anno 642 ad 649",
+    "es": "Papa de 642 a 649",
+    "fr": "Pape de 642 à 649",
+    "de": "Papst von 642 bis 649",
+    "pt": "Papa de 642 a 649"
+   }
+  },
+  {
+   "rp": "rp:adeodatus-ii",
+   "p3": "Q103396",
+   "loc": "n. 77",
+   "labels": {
+    "it": "Adeodato II papa",
+    "en": "Pope Adeodatus II",
+    "la": "Adeodatus II papa",
+    "es": "Adeodato II papa",
+    "fr": "Adéodat II pape",
+    "de": "Papst Adeodatus II.",
+    "pt": "Adeodato II papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 672 al 676",
+    "en": "Pope from 672 to 676",
+    "la": "Papa ab anno 672 ad 676",
+    "es": "Papa de 672 a 676",
+    "fr": "Pape de 672 à 676",
+    "de": "Papst von 672 bis 676",
+    "pt": "Papa de 672 a 676"
+   }
+  },
+  {
+   "rp": "rp:donus-i",
+   "p3": "Q103545",
+   "loc": "n. 78",
+   "labels": {
+    "it": "Dono papa",
+    "en": "Pope Donus",
+    "la": "Donus papa",
+    "es": "Dono papa",
+    "fr": "Donus pape",
+    "de": "Papst Donus",
+    "pt": "Dono papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 676 al 678",
+    "en": "Pope from 676 to 678",
+    "la": "Papa ab anno 676 ad 678",
+    "es": "Papa de 676 a 678",
+    "fr": "Pape de 676 à 678",
+    "de": "Papst von 676 bis 678",
+    "pt": "Papa de 676 a 678"
+   }
+  },
+  {
+   "rp": "rp:ioannes-v",
+   "p3": "Q199533",
+   "loc": "n. 82",
+   "labels": {
+    "it": "Giovanni V papa",
+    "en": "Pope John V",
+    "la": "Ioannes V papa",
+    "es": "Juan V papa",
+    "fr": "Jean V pape",
+    "de": "Papst Johannes V.",
+    "pt": "João V papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 685 al 686",
+    "en": "Pope from 685 to 686",
+    "la": "Papa ab anno 685 ad 686",
+    "es": "Papa de 685 a 686",
+    "fr": "Pape de 685 à 686",
+    "de": "Papst von 685 bis 686",
+    "pt": "Papa de 685 a 686"
+   }
+  },
+  {
+   "rp": "rp:conon-i",
+   "p3": "Q171537",
+   "loc": "n. 83",
+   "labels": {
+    "it": "Conone papa",
+    "en": "Pope Conon",
+    "la": "Conon papa",
+    "es": "Conón papa",
+    "fr": "Conon pape",
+    "de": "Papst Konon",
+    "pt": "Cónon papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 686 al 687",
+    "en": "Pope from 686 to 687",
+    "la": "Papa ab anno 686 ad 687",
+    "es": "Papa de 686 a 687",
+    "fr": "Pape de 686 à 687",
+    "de": "Papst von 686 bis 687",
+    "pt": "Papa de 686 a 687"
+   }
+  },
+  {
+   "rp": "rp:ioannes-vi",
+   "p3": "Q199487",
+   "loc": "n. 85",
+   "labels": {
+    "it": "Giovanni VI papa",
+    "en": "Pope John VI",
+    "la": "Ioannes VI papa",
+    "es": "Juan VI papa",
+    "fr": "Jean VI pape",
+    "de": "Papst Johannes VI.",
+    "pt": "João VI papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 701 al 705",
+    "en": "Pope from 701 to 705",
+    "la": "Papa ab anno 701 ad 705",
+    "es": "Papa de 701 a 705",
+    "fr": "Pape de 701 à 705",
+    "de": "Papst von 701 bis 705",
+    "pt": "Papa de 701 a 705"
+   }
+  },
+  {
+   "rp": "rp:ioannes-vii",
+   "p3": "Q199496",
+   "loc": "n. 86",
+   "labels": {
+    "it": "Giovanni VII papa",
+    "en": "Pope John VII",
+    "la": "Ioannes VII papa",
+    "es": "Juan VII papa",
+    "fr": "Jean VII pape",
+    "de": "Papst Johannes VII.",
+    "pt": "João VII papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 705 al 707",
+    "en": "Pope from 705 to 707",
+    "la": "Papa ab anno 705 ad 707",
+    "es": "Papa de 705 a 707",
+    "fr": "Pape de 705 à 707",
+    "de": "Papst von 705 bis 707",
+    "pt": "Papa de 705 a 707"
+   }
+  },
+  {
+   "rp": "rp:sisinnius-i",
+   "p3": "Q103277",
+   "loc": "n. 87",
+   "labels": {
+    "it": "Sisinnio papa",
+    "en": "Pope Sisinnius",
+    "la": "Sisinnius papa",
+    "es": "Sisinio papa",
+    "fr": "Sisinnius pape",
+    "de": "Papst Sisinnius",
+    "pt": "Sisínio papa"
+   },
+   "descriptions": {
+    "it": "Papa nel 708",
+    "en": "Pope in 708",
+    "la": "Papa anno 708",
+    "es": "Papa en 708",
+    "fr": "Pape en 708",
+    "de": "Papst im Jahr 708",
+    "pt": "Papa em 708"
+   }
+  },
+  {
+   "rp": "rp:constantinus-i",
+   "p3": "Q103314",
+   "loc": "n. 88",
+   "labels": {
+    "it": "Costantino papa",
+    "en": "Pope Constantine",
+    "la": "Constantinus papa",
+    "es": "Constantino I papa",
+    "fr": "Constantin pape",
+    "de": "Papst Konstantin I.",
+    "pt": "Constantino I papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 708 al 715",
+    "en": "Pope from 708 to 715",
+    "la": "Papa ab anno 708 ad 715",
+    "es": "Papa de 708 a 715",
+    "fr": "Pape de 708 à 715",
+    "de": "Papst von 708 bis 715",
+    "pt": "Papa de 708 a 715"
+   }
+  },
+  {
+   "rp": "rp:stephanus-iii",
+   "p3": "Q320531",
+   "loc": "n. 94",
+   "labels": {
+    "it": "Stefano III papa",
+    "en": "Pope Stephen III",
+    "la": "Stephanus III papa",
+    "es": "Esteban III papa",
+    "fr": "Étienne III pape",
+    "de": "Papst Stephan III.",
+    "pt": "Estêvão III papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 768 al 772",
+    "en": "Pope from 768 to 772",
+    "la": "Papa ab anno 768 ad 772",
+    "es": "Papa de 768 a 772",
+    "fr": "Pape de 768 à 772",
+    "de": "Papst von 768 bis 772",
+    "pt": "Papa de 768 a 772"
+   }
+  },
+  {
+   "rp": "rp:hadrianus-i",
+   "p3": "Q103292",
+   "loc": "n. 95",
+   "labels": {
+    "it": "Adriano I papa",
+    "en": "Pope Adrian I",
+    "la": "Hadrianus I papa",
+    "es": "Adriano I papa",
+    "fr": "Adrien Ier pape",
+    "de": "Papst Hadrian I.",
+    "pt": "Adriano I papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 772 al 795",
+    "en": "Pope from 772 to 795",
+    "la": "Papa ab anno 772 ad 795",
+    "es": "Papa de 772 a 795",
+    "fr": "Pape de 772 à 795",
+    "de": "Papst von 772 bis 795",
+    "pt": "Papa de 772 a 795"
+   }
+  },
+  {
+   "rp": "rp:stephanus-iv",
+   "p3": "Q193854",
+   "loc": "n. 97",
+   "labels": {
+    "it": "Stefano IV papa",
+    "en": "Pope Stephen IV",
+    "la": "Stephanus IV papa",
+    "es": "Esteban IV papa",
+    "fr": "Étienne IV pape",
+    "de": "Papst Stephan IV.",
+    "pt": "Estêvão IV papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 816 al 817",
+    "en": "Pope from 816 to 817",
+    "la": "Papa ab anno 816 ad 817",
+    "es": "Papa de 816 a 817",
+    "fr": "Pape de 816 à 817",
+    "de": "Papst von 816 bis 817",
+    "pt": "Papa de 816 a 817"
+   }
+  },
+  {
+   "rp": "rp:eugenius-ii",
+   "p3": "Q104205",
+   "loc": "n. 99",
+   "labels": {
+    "it": "Eugenio II papa",
+    "en": "Pope Eugene II",
+    "la": "Eugenius II papa",
+    "es": "Eugenio II papa",
+    "fr": "Eugène II pape",
+    "de": "Papst Eugen II.",
+    "pt": "Eugénio II papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 824 al 827",
+    "en": "Pope from 824 to 827",
+    "la": "Papa ab anno 824 ad 827",
+    "es": "Papa de 824 a 827",
+    "fr": "Pape de 824 à 827",
+    "de": "Papst von 824 bis 827",
+    "pt": "Papa de 824 a 827"
+   }
+  },
+  {
+   "rp": "rp:valentinus-i",
+   "p3": "Q168733",
+   "loc": "n. 100",
+   "labels": {
+    "it": "Valentino papa",
+    "en": "Pope Valentine",
+    "la": "Valentinus papa",
+    "es": "Valentín papa",
+    "fr": "Valentin pape",
+    "de": "Papst Valentin",
+    "pt": "Valentino papa"
+   },
+   "descriptions": {
+    "it": "Papa nel 827",
+    "en": "Pope in 827",
+    "la": "Papa anno 827",
+    "es": "Papa en 827",
+    "fr": "Pape en 827",
+    "de": "Papst im Jahr 827",
+    "pt": "Papa em 827"
+   }
+  },
+  {
+   "rp": "rp:gregorius-iv",
+   "p3": "Q167052",
+   "loc": "n. 101",
+   "labels": {
+    "it": "Gregorio IV papa",
+    "en": "Pope Gregory IV",
+    "la": "Gregorius IV papa",
+    "es": "Gregorio IV papa",
+    "fr": "Grégoire IV pape",
+    "de": "Papst Gregor IV.",
+    "pt": "Gregório IV papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 828 al 844",
+    "en": "Pope from 828 to 844",
+    "la": "Papa ab anno 828 ad 844",
+    "es": "Papa de 828 a 844",
+    "fr": "Pape de 828 à 844",
+    "de": "Papst von 828 bis 844",
+    "pt": "Papa de 828 a 844"
+   }
+  },
+  {
+   "rp": "rp:sergius-ii",
+   "p3": "Q228644",
+   "loc": "n. 102",
+   "labels": {
+    "it": "Sergio II papa",
+    "en": "Pope Sergius II",
+    "la": "Sergius II papa",
+    "es": "Sergio II papa",
+    "fr": "Serge II pape",
+    "de": "Papst Sergius II.",
+    "pt": "Sérgio II papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 844 al 847",
+    "en": "Pope from 844 to 847",
+    "la": "Papa ab anno 844 ad 847",
+    "es": "Papa de 844 a 847",
+    "fr": "Pape de 844 à 847",
+    "de": "Papst von 844 bis 847",
+    "pt": "Papa de 844 a 847"
+   }
+  },
+  {
+   "rp": "rp:benedictus-iii",
+   "p3": "Q172445",
+   "loc": "n. 104",
+   "labels": {
+    "it": "Benedetto III papa",
+    "en": "Pope Benedict III",
+    "la": "Benedictus III papa",
+    "es": "Benedicto III papa",
+    "fr": "Benoît III pape",
+    "de": "Papst Benedikt III.",
+    "pt": "Bento III papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 855 al 858",
+    "en": "Pope from 855 to 858",
+    "la": "Papa ab anno 855 ad 858",
+    "es": "Papa de 855 a 858",
+    "fr": "Pape de 855 à 858",
+    "de": "Papst von 855 bis 858",
+    "pt": "Papa de 855 a 858"
+   }
+  },
+  {
+   "rp": "rp:hadrianus-ii",
+   "p3": "Q173995",
+   "loc": "n. 106",
+   "labels": {
+    "it": "Adriano II papa",
+    "en": "Pope Adrian II",
+    "la": "Hadrianus II papa",
+    "es": "Adriano II papa",
+    "fr": "Adrien II pape",
+    "de": "Papst Hadrian II.",
+    "pt": "Adriano II papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 867 al 872",
+    "en": "Pope from 867 to 872",
+    "la": "Papa ab anno 867 ad 872",
+    "es": "Papa de 867 a 872",
+    "fr": "Pape de 867 à 872",
+    "de": "Papst von 867 bis 872",
+    "pt": "Papa de 867 a 872"
+   }
+  },
+  {
+   "rp": "rp:ioannes-viii",
+   "p3": "Q170504",
+   "loc": "n. 107",
+   "labels": {
+    "it": "Giovanni VIII papa",
+    "en": "Pope John VIII",
+    "la": "Ioannes VIII papa",
+    "es": "Juan VIII papa",
+    "fr": "Jean VIII pape",
+    "de": "Papst Johannes VIII.",
+    "pt": "João VIII papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 872 al 882",
+    "en": "Pope from 872 to 882",
+    "la": "Papa ab anno 872 ad 882",
+    "es": "Papa de 872 a 882",
+    "fr": "Pape de 872 à 882",
+    "de": "Papst von 872 bis 882",
+    "pt": "Papa de 872 a 882"
+   }
+  },
+  {
+   "rp": "rp:marinus-i",
+   "p3": "Q227721",
+   "loc": "n. 108",
+   "labels": {
+    "it": "Marino I papa",
+    "en": "Pope Marinus I",
+    "la": "Marinus I papa",
+    "es": "Marino I papa",
+    "fr": "Marin Ier pape",
+    "de": "Papst Marinus I.",
+    "pt": "Marinho I papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 882 al 884",
+    "en": "Pope from 882 to 884",
+    "la": "Papa ab anno 882 ad 884",
+    "es": "Papa de 882 a 884",
+    "fr": "Pape de 882 à 884",
+    "de": "Papst von 882 bis 884",
+    "pt": "Papa de 882 a 884"
+   }
+  },
+  {
+   "rp": "rp:stephanus-v",
+   "p3": "Q245030",
+   "loc": "n. 110",
+   "labels": {
+    "it": "Stefano V papa",
+    "en": "Pope Stephen V",
+    "la": "Stephanus V papa",
+    "es": "Esteban V papa",
+    "fr": "Étienne V pape",
+    "de": "Papst Stephan V.",
+    "pt": "Estêvão V papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 885 al 891",
+    "en": "Pope from 885 to 891",
+    "la": "Papa ab anno 885 ad 891",
+    "es": "Papa de 885 a 891",
+    "fr": "Pape de 885 à 891",
+    "de": "Papst von 885 bis 891",
+    "pt": "Papa de 885 a 891"
+   }
+  },
+  {
+   "rp": "rp:formosus-i",
+   "p3": "Q170499",
+   "loc": "n. 111",
+   "labels": {
+    "it": "Formoso papa",
+    "en": "Pope Formosus",
+    "la": "Formosus papa",
+    "es": "Formoso papa",
+    "fr": "Formose pape",
+    "de": "Papst Formosus",
+    "pt": "Formoso papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 891 al 896",
+    "en": "Pope from 891 to 896",
+    "la": "Papa ab anno 891 ad 896",
+    "es": "Papa de 891 a 896",
+    "fr": "Pape de 891 à 896",
+    "de": "Papst von 891 bis 896",
+    "pt": "Papa de 891 a 896"
+   }
+  },
+  {
+   "rp": "rp:bonifatius-vi",
+   "p3": "Q178071",
+   "loc": "n. 112",
+   "labels": {
+    "it": "Bonifacio VI papa",
+    "en": "Pope Boniface VI",
+    "la": "Bonifatius VI papa",
+    "es": "Bonifacio VI papa",
+    "fr": "Boniface VI pape",
+    "de": "Papst Bonifatius VI.",
+    "pt": "Bonifácio VI papa"
+   },
+   "descriptions": {
+    "it": "Papa nel 896",
+    "en": "Pope in 896",
+    "la": "Papa anno 896",
+    "es": "Papa en 896",
+    "fr": "Pape en 896",
+    "de": "Papst im Jahr 896",
+    "pt": "Papa em 896"
+   }
+  },
+  {
+   "rp": "rp:stephanus-vi",
+   "p3": "Q238947",
+   "loc": "n. 113",
+   "labels": {
+    "it": "Stefano VI papa",
+    "en": "Pope Stephen VI",
+    "la": "Stephanus VI papa",
+    "es": "Esteban VI papa",
+    "fr": "Étienne VI pape",
+    "de": "Papst Stephan VI.",
+    "pt": "Estêvão VI papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 896 al 897",
+    "en": "Pope from 896 to 897",
+    "la": "Papa ab anno 896 ad 897",
+    "es": "Papa de 896 a 897",
+    "fr": "Pape de 896 à 897",
+    "de": "Papst von 896 bis 897",
+    "pt": "Papa de 896 a 897"
+   }
+  },
+  {
+   "rp": "rp:romanus-i",
+   "p3": "Q170500",
+   "loc": "n. 114",
+   "labels": {
+    "it": "Romano papa",
+    "en": "Pope Romanus",
+    "la": "Romanus papa",
+    "es": "Romano papa",
+    "fr": "Romain pape",
+    "de": "Papst Romanus",
+    "pt": "Romano papa"
+   },
+   "descriptions": {
+    "it": "Papa nel 897",
+    "en": "Pope in 897",
+    "la": "Papa anno 897",
+    "es": "Papa en 897",
+    "fr": "Pape en 897",
+    "de": "Papst im Jahr 897",
+    "pt": "Papa em 897"
+   }
+  },
+  {
+   "rp": "rp:theodorus-ii",
+   "p3": "Q172432",
+   "loc": "n. 115",
+   "labels": {
+    "it": "Teodoro II papa",
+    "en": "Pope Theodore II",
+    "la": "Theodorus II papa",
+    "es": "Teodoro II papa",
+    "fr": "Théodore II pape",
+    "de": "Papst Theodor II.",
+    "pt": "Teodoro II papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 897 al 898",
+    "en": "Pope from 897 to 898",
+    "la": "Papa ab anno 897 ad 898",
+    "es": "Papa de 897 a 898",
+    "fr": "Pape de 897 à 898",
+    "de": "Papst von 897 bis 898",
+    "pt": "Papa de 897 a 898"
+   }
+  },
+  {
+   "rp": "rp:ioannes-ix",
+   "p3": "Q227961",
+   "loc": "n. 116",
+   "labels": {
+    "it": "Giovanni IX papa",
+    "en": "Pope John IX",
+    "la": "Ioannes IX papa",
+    "es": "Juan IX papa",
+    "fr": "Jean IX pape",
+    "de": "Papst Johannes IX.",
+    "pt": "João IX papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 898 al 900",
+    "en": "Pope from 898 to 900",
+    "la": "Papa ab anno 898 ad 900",
+    "es": "Papa de 898 a 900",
+    "fr": "Pape de 898 à 900",
+    "de": "Papst von 898 bis 900",
+    "pt": "Papa de 898 a 900"
+   }
+  },
+  {
+   "rp": "rp:benedictus-iv",
+   "p3": "Q182463",
+   "loc": "n. 117",
+   "labels": {
+    "it": "Benedetto IV papa",
+    "en": "Pope Benedict IV",
+    "la": "Benedictus IV papa",
+    "es": "Benedicto IV papa",
+    "fr": "Benoît IV pape",
+    "de": "Papst Benedikt IV.",
+    "pt": "Bento IV papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 900 al 903",
+    "en": "Pope from 900 to 903",
+    "la": "Papa ab anno 900 ad 903",
+    "es": "Papa de 900 a 903",
+    "fr": "Pape de 900 à 903",
+    "de": "Papst von 900 bis 903",
+    "pt": "Papa de 900 a 903"
+   }
+  },
+  {
+   "rp": "rp:leo-v",
+   "p3": "Q172404",
+   "loc": "n. 118",
+   "labels": {
+    "it": "Leone V papa",
+    "en": "Pope Leo V",
+    "la": "Leo V papa",
+    "es": "León V papa",
+    "fr": "Léon V pape",
+    "de": "Papst Leo V.",
+    "pt": "Leão V papa"
+   },
+   "descriptions": {
+    "it": "Papa nel 903",
+    "en": "Pope in 903",
+    "la": "Papa anno 903",
+    "es": "Papa en 903",
+    "fr": "Pape en 903",
+    "de": "Papst im Jahr 903",
+    "pt": "Papa em 903"
+   }
+  },
+  {
+   "rp": "rp:sergius-iii",
+   "p3": "Q172424",
+   "loc": "n. 119",
+   "labels": {
+    "it": "Sergio III papa",
+    "en": "Pope Sergius III",
+    "la": "Sergius III papa",
+    "es": "Sergio III papa",
+    "fr": "Serge III pape",
+    "de": "Papst Sergius III.",
+    "pt": "Sérgio III papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 904 al 911",
+    "en": "Pope from 904 to 911",
+    "la": "Papa ab anno 904 ad 911",
+    "es": "Papa de 904 a 911",
+    "fr": "Pape de 904 à 911",
+    "de": "Papst von 904 bis 911",
+    "pt": "Papa de 904 a 911"
+   }
+  },
+  {
+   "rp": "rp:anastasius-iii",
+   "p3": "Q103431",
+   "loc": "n. 120",
+   "labels": {
+    "it": "Anastasio III papa",
+    "en": "Pope Anastasius III",
+    "la": "Anastasius III papa",
+    "es": "Anastasio III papa",
+    "fr": "Anastase III pape",
+    "de": "Papst Anastasius III.",
+    "pt": "Anastácio III papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 911 al 913",
+    "en": "Pope from 911 to 913",
+    "la": "Papa ab anno 911 ad 913",
+    "es": "Papa de 911 a 913",
+    "fr": "Pape de 911 à 913",
+    "de": "Papst von 911 bis 913",
+    "pt": "Papa de 911 a 913"
+   }
+  },
+  {
+   "rp": "rp:lando-i",
+   "p3": "Q104798",
+   "loc": "n. 121",
+   "labels": {
+    "it": "Lando papa",
+    "en": "Pope Lando",
+    "la": "Lando papa",
+    "es": "Landón papa",
+    "fr": "Landon pape",
+    "de": "Papst Lando",
+    "pt": "Lando papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 913 al 914",
+    "en": "Pope from 913 to 914",
+    "la": "Papa ab anno 913 ad 914",
+    "es": "Papa de 913 a 914",
+    "fr": "Pape de 913 à 914",
+    "de": "Papst von 913 bis 914",
+    "pt": "Papa de 913 a 914"
+   }
+  },
+  {
+   "rp": "rp:ioannes-x",
+   "p3": "Q227976",
+   "loc": "n. 122",
+   "labels": {
+    "it": "Giovanni X papa",
+    "en": "Pope John X",
+    "la": "Ioannes X papa",
+    "es": "Juan X papa",
+    "fr": "Jean X pape",
+    "de": "Papst Johannes X.",
+    "pt": "João X papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 914 al 928",
+    "en": "Pope from 914 to 928",
+    "la": "Papa ab anno 914 ad 928",
+    "es": "Papa de 914 a 928",
+    "fr": "Pape de 914 à 928",
+    "de": "Papst von 914 bis 928",
+    "pt": "Papa de 914 a 928"
+   }
+  },
+  {
+   "rp": "rp:leo-vi",
+   "p3": "Q103795",
+   "loc": "n. 123",
+   "labels": {
+    "it": "Leone VI papa",
+    "en": "Pope Leo VI",
+    "la": "Leo VI papa",
+    "es": "León VI papa",
+    "fr": "Léon VI pape",
+    "de": "Papst Leo VI.",
+    "pt": "Leão VI papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 928 al 929",
+    "en": "Pope from 928 to 929",
+    "la": "Papa ab anno 928 ad 929",
+    "es": "Papa de 928 a 929",
+    "fr": "Pape de 928 à 929",
+    "de": "Papst von 928 bis 929",
+    "pt": "Papa de 928 a 929"
+   }
+  },
+  {
+   "rp": "rp:stephanus-vii",
+   "p3": "Q235920",
+   "loc": "n. 124",
+   "labels": {
+    "it": "Stefano VII papa",
+    "en": "Pope Stephen VII",
+    "la": "Stephanus VII papa",
+    "es": "Esteban VII papa",
+    "fr": "Étienne VII pape",
+    "de": "Papst Stephan VII.",
+    "pt": "Estêvão VII papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 929 al 931",
+    "en": "Pope from 929 to 931",
+    "la": "Papa ab anno 929 ad 931",
+    "es": "Papa de 929 a 931",
+    "fr": "Pape de 929 à 931",
+    "de": "Papst von 929 bis 931",
+    "pt": "Papa de 929 a 931"
+   }
+  },
+  {
+   "rp": "rp:ioannes-xi",
+   "p3": "Q181959",
+   "loc": "n. 125",
+   "labels": {
+    "it": "Giovanni XI papa",
+    "en": "Pope John XI",
+    "la": "Ioannes XI papa",
+    "es": "Juan XI papa",
+    "fr": "Jean XI pape",
+    "de": "Papst Johannes XI.",
+    "pt": "João XI papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 931 al 936",
+    "en": "Pope from 931 to 936",
+    "la": "Papa ab anno 931 ad 936",
+    "es": "Papa de 931 a 936",
+    "fr": "Pape de 931 à 936",
+    "de": "Papst von 931 bis 936",
+    "pt": "Papa de 931 a 936"
+   }
+  },
+  {
+   "rp": "rp:leo-vii",
+   "p3": "Q182489",
+   "loc": "n. 126",
+   "labels": {
+    "it": "Leone VII papa",
+    "en": "Pope Leo VII",
+    "la": "Leo VII papa",
+    "es": "León VII papa",
+    "fr": "Léon VII pape",
+    "de": "Papst Leo VII.",
+    "pt": "Leão VII papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 936 al 939",
+    "en": "Pope from 936 to 939",
+    "la": "Papa ab anno 936 ad 939",
+    "es": "Papa de 936 a 939",
+    "fr": "Pape de 936 à 939",
+    "de": "Papst von 936 bis 939",
+    "pt": "Papa de 936 a 939"
+   }
+  },
+  {
+   "rp": "rp:stephanus-viii",
+   "p3": "Q222500",
+   "loc": "n. 127",
+   "labels": {
+    "it": "Stefano VIII papa",
+    "en": "Pope Stephen VIII",
+    "la": "Stephanus VIII papa",
+    "es": "Esteban VIII papa",
+    "fr": "Étienne VIII pape",
+    "de": "Papst Stephan VIII.",
+    "pt": "Estêvão VIII papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 939 al 942",
+    "en": "Pope from 939 to 942",
+    "la": "Papa ab anno 939 ad 942",
+    "es": "Papa de 939 a 942",
+    "fr": "Pape de 939 à 942",
+    "de": "Papst von 939 bis 942",
+    "pt": "Papa de 939 a 942"
+   }
+  },
+  {
+   "rp": "rp:marinus-ii",
+   "p3": "Q103423",
+   "loc": "n. 128",
+   "labels": {
+    "it": "Marino II papa",
+    "en": "Pope Marinus II",
+    "la": "Marinus II papa",
+    "es": "Marino II papa",
+    "fr": "Marin II pape",
+    "de": "Papst Marinus II.",
+    "pt": "Marinho II papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 942 al 946",
+    "en": "Pope from 942 to 946",
+    "la": "Papa ab anno 942 ad 946",
+    "es": "Papa de 942 a 946",
+    "fr": "Pape de 942 à 946",
+    "de": "Papst von 942 bis 946",
+    "pt": "Papa de 942 a 946"
+   }
+  },
+  {
+   "rp": "rp:agapitus-ii",
+   "p3": "Q103389",
+   "loc": "n. 129",
+   "labels": {
+    "it": "Agapito II papa",
+    "en": "Pope Agapetus II",
+    "la": "Agapitus II papa",
+    "es": "Agapito II papa",
+    "fr": "Agapet II pape",
+    "de": "Papst Agapitus II.",
+    "pt": "Agapito II papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 946 al 955",
+    "en": "Pope from 946 to 955",
+    "la": "Papa ab anno 946 ad 955",
+    "es": "Papa de 946 a 955",
+    "fr": "Pape de 946 à 955",
+    "de": "Papst von 946 bis 955",
+    "pt": "Papa de 946 a 955"
+   }
+  },
+  {
+   "rp": "rp:ioannes-xii",
+   "p3": "Q172933",
+   "loc": "n. 130",
+   "labels": {
+    "it": "Giovanni XII papa",
+    "en": "Pope John XII",
+    "la": "Ioannes XII papa",
+    "es": "Juan XII papa",
+    "fr": "Jean XII pape",
+    "de": "Papst Johannes XII.",
+    "pt": "João XII papa"
+   },
+   "descriptions": {
+    "it": "Ottaviano, papa dal 955 al 964",
+    "en": "Ottaviano, pope from 955 to 964",
+    "la": "Ottaviano, papa ab anno 955 ad 964",
+    "es": "Ottaviano, papa de 955 a 964",
+    "fr": "Ottaviano, pape de 955 à 964",
+    "de": "Ottaviano, Papst von 955 bis 964",
+    "pt": "Ottaviano, papa de 955 a 964"
+   }
+  },
+  {
+   "rp": "rp:leo-viii",
+   "p3": "Q227965",
+   "loc": "n. 131",
+   "labels": {
+    "it": "Leone VIII papa",
+    "en": "Pope Leo VIII",
+    "la": "Leo VIII papa",
+    "es": "León VIII papa",
+    "fr": "Léon VIII pape",
+    "de": "Papst Leo VIII.",
+    "pt": "Leão VIII papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 963 al 965",
+    "en": "Pope from 963 to 965",
+    "la": "Papa ab anno 963 ad 965",
+    "es": "Papa de 963 a 965",
+    "fr": "Pape de 963 à 965",
+    "de": "Papst von 963 bis 965",
+    "pt": "Papa de 963 a 965"
+   }
+  },
+  {
+   "rp": "rp:benedictus-v",
+   "p3": "Q170559",
+   "loc": "n. 132",
+   "labels": {
+    "it": "Benedetto V papa",
+    "en": "Pope Benedict V",
+    "la": "Benedictus V papa",
+    "es": "Benedicto V papa",
+    "fr": "Benoît V pape",
+    "de": "Papst Benedikt V.",
+    "pt": "Bento V papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 964 al 965",
+    "en": "Pope from 964 to 965",
+    "la": "Papa ab anno 964 ad 965",
+    "es": "Papa de 964 a 965",
+    "fr": "Pape de 964 à 965",
+    "de": "Papst von 964 bis 965",
+    "pt": "Papa de 964 a 965"
+   }
+  },
+  {
+   "rp": "rp:ioannes-xiii",
+   "p3": "Q181952",
+   "loc": "n. 133",
+   "labels": {
+    "it": "Giovanni XIII papa",
+    "en": "Pope John XIII",
+    "la": "Ioannes XIII papa",
+    "es": "Juan XIII papa",
+    "fr": "Jean XIII pape",
+    "de": "Papst Johannes XIII.",
+    "pt": "João XIII papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 965 al 972",
+    "en": "Pope from 965 to 972",
+    "la": "Papa ab anno 965 ad 972",
+    "es": "Papa de 965 a 972",
+    "fr": "Pape de 965 à 972",
+    "de": "Papst von 965 bis 972",
+    "pt": "Papa de 965 a 972"
+   }
+  },
+  {
+   "rp": "rp:benedictus-vi",
+   "p3": "Q179882",
+   "loc": "n. 134",
+   "labels": {
+    "it": "Benedetto VI papa",
+    "en": "Pope Benedict VI",
+    "la": "Benedictus VI papa",
+    "es": "Benedicto VI papa",
+    "fr": "Benoît VI pape",
+    "de": "Papst Benedikt VI.",
+    "pt": "Bento VI papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 973 al 974",
+    "en": "Pope from 973 to 974",
+    "la": "Papa ab anno 973 ad 974",
+    "es": "Papa de 973 a 974",
+    "fr": "Pape de 973 à 974",
+    "de": "Papst von 973 bis 974",
+    "pt": "Papa de 973 a 974"
+   }
+  },
+  {
+   "rp": "rp:benedictus-vii",
+   "p3": "Q179697",
+   "loc": "n. 135",
+   "labels": {
+    "it": "Benedetto VII papa",
+    "en": "Pope Benedict VII",
+    "la": "Benedictus VII papa",
+    "es": "Benedicto VII papa",
+    "fr": "Benoît VII pape",
+    "de": "Papst Benedikt VII.",
+    "pt": "Bento VII papa"
+   },
+   "descriptions": {
+    "it": "Papa dal 974 al 983",
+    "en": "Pope from 974 to 983",
+    "la": "Papa ab anno 974 ad 983",
+    "es": "Papa de 974 a 983",
+    "fr": "Pape de 974 à 983",
+    "de": "Papst von 974 bis 983",
+    "pt": "Papa de 974 a 983"
+   }
+  },
+  {
+   "rp": "rp:ioannes-xiv",
+   "p3": "Q227972",
+   "loc": "n. 136",
+   "labels": {
+    "it": "Giovanni XIV papa",
+    "en": "Pope John XIV",
+    "la": "Ioannes XIV papa",
+    "es": "Juan XIV papa",
+    "fr": "Jean XIV pape",
+    "de": "Papst Johannes XIV.",
+    "pt": "João XIV papa"
+   },
+   "descriptions": {
+    "it": "Pietro, papa dal 983 al 984",
+    "en": "Pietro, pope from 983 to 984",
+    "la": "Pietro, papa ab anno 983 ad 984",
+    "es": "Pietro, papa de 983 a 984",
+    "fr": "Pietro, pape de 983 à 984",
+    "de": "Pietro, Papst von 983 bis 984",
+    "pt": "Pietro, papa de 983 a 984"
+   }
+  },
+  {
+   "rp": "rp:gregorius-v",
+   "p3": "Q58571",
+   "loc": "n. 138",
+   "labels": {
+    "it": "Gregorio V papa",
+    "en": "Pope Gregory V",
+    "la": "Gregorius V papa",
+    "es": "Gregorio V papa",
+    "fr": "Grégoire V pape",
+    "de": "Papst Gregor V.",
+    "pt": "Gregório V papa"
+   },
+   "descriptions": {
+    "it": "Brunone di Carinzia, papa dal 996 al 999",
+    "en": "Brunone di Carinzia, pope from 996 to 999",
+    "la": "Brunone di Carinzia, papa ab anno 996 ad 999",
+    "es": "Brunone di Carinzia, papa de 996 a 999",
+    "fr": "Brunone di Carinzia, pape de 996 à 999",
+    "de": "Brunone di Carinzia, Papst von 996 bis 999",
+    "pt": "Brunone di Carinzia, papa de 996 a 999"
+   }
+  },
+  {
+   "rp": "rp:silvester-ii",
+   "p3": "Q172383",
+   "loc": "n. 139",
+   "labels": {
+    "it": "Silvestro II papa",
+    "en": "Pope Sylvester II",
+    "la": "Silvester II papa",
+    "es": "Silvestre II papa",
+    "fr": "Sylvestre II pape",
+    "de": "Papst Silvester II.",
+    "pt": "Silvestre II papa"
+   },
+   "descriptions": {
+    "it": "Gerbert, papa dal 999 al 1003",
+    "en": "Gerbert, pope from 999 to 1003",
+    "la": "Gerbert, papa ab anno 999 ad 1003",
+    "es": "Gerbert, papa de 999 a 1003",
+    "fr": "Gerbert, pape de 999 à 1003",
+    "de": "Gerbert, Papst von 999 bis 1003",
+    "pt": "Gerbert, papa de 999 a 1003"
+   }
+  },
+  {
+   "rp": "rp:ioannes-xvii",
+   "p3": "Q227963",
+   "loc": "n. 140",
+   "labels": {
+    "it": "Giovanni XVII papa",
+    "en": "Pope John XVII",
+    "la": "Ioannes XVII papa",
+    "es": "Juan XVII papa",
+    "fr": "Jean XVII pape",
+    "de": "Papst Johannes XVII.",
+    "pt": "João XVII papa"
+   },
+   "descriptions": {
+    "it": "Siccone, papa nel 1003",
+    "en": "Siccone, pope in 1003",
+    "la": "Siccone, papa anno 1003",
+    "es": "Siccone, papa en 1003",
+    "fr": "Siccone, pape en 1003",
+    "de": "Siccone, Papst im Jahr 1003",
+    "pt": "Siccone, papa em 1003"
+   }
+  },
+  {
+   "rp": "rp:ioannes-xviii",
+   "p3": "Q179702",
+   "loc": "n. 141",
+   "labels": {
+    "it": "Giovanni XVIII papa",
+    "en": "Pope John XVIII",
+    "la": "Ioannes XVIII papa",
+    "es": "Juan XVIII papa",
+    "fr": "Jean XVIII pape",
+    "de": "Papst Johannes XVIII.",
+    "pt": "João XVIII papa"
+   },
+   "descriptions": {
+    "it": "Fasano, papa dal 1003 al 1009",
+    "en": "Fasano, pope from 1003 to 1009",
+    "la": "Fasano, papa ab anno 1003 ad 1009",
+    "es": "Fasano, papa de 1003 a 1009",
+    "fr": "Fasano, pape de 1003 à 1009",
+    "de": "Fasano, Papst von 1003 bis 1009",
+    "pt": "Fasano, papa de 1003 a 1009"
+   }
+  },
+  {
+   "rp": "rp:sergius-iv",
+   "p3": "Q227970",
+   "loc": "n. 142",
+   "labels": {
+    "it": "Sergio IV papa",
+    "en": "Pope Sergius IV",
+    "la": "Sergius IV papa",
+    "es": "Sergio IV papa",
+    "fr": "Serge IV pape",
+    "de": "Papst Sergius IV.",
+    "pt": "Sérgio IV papa"
+   },
+   "descriptions": {
+    "it": "Pietro, papa dal 1009 al 1012",
+    "en": "Pietro, pope from 1009 to 1012",
+    "la": "Pietro, papa ab anno 1009 ad 1012",
+    "es": "Pietro, papa de 1009 a 1012",
+    "fr": "Pietro, pape de 1009 à 1012",
+    "de": "Pietro, Papst von 1009 bis 1012",
+    "pt": "Pietro, papa de 1009 a 1012"
+   }
+  },
+  {
+   "rp": "rp:benedictus-viii",
+   "p3": "Q162102",
+   "loc": "n. 143",
+   "labels": {
+    "it": "Benedetto VIII papa",
+    "en": "Pope Benedict VIII",
+    "la": "Benedictus VIII papa",
+    "es": "Benedicto VIII papa",
+    "fr": "Benoît VIII pape",
+    "de": "Papst Benedikt VIII.",
+    "pt": "Bento VIII papa"
+   },
+   "descriptions": {
+    "it": "Teofilatto dei conti di Tuscolo, papa dal 1012 al 1024",
+    "en": "Teofilatto dei conti di Tuscolo, pope from 1012 to 1024",
+    "la": "Teofilatto dei conti di Tuscolo, papa ab anno 1012 ad 1024",
+    "es": "Teofilatto dei conti di Tuscolo, papa de 1012 a 1024",
+    "fr": "Teofilatto dei conti di Tuscolo, pape de 1012 à 1024",
+    "de": "Teofilatto dei conti di Tuscolo, Papst von 1012 bis 1024",
+    "pt": "Teofilatto dei conti di Tuscolo, papa de 1012 a 1024"
+   }
+  },
+  {
+   "rp": "rp:ioannes-xix",
+   "p3": "Q227978",
+   "loc": "n. 144",
+   "labels": {
+    "it": "Giovanni XIX papa",
+    "en": "Pope John XIX",
+    "la": "Ioannes XIX papa",
+    "es": "Juan XIX papa",
+    "fr": "Jean XIX pape",
+    "de": "Papst Johannes XIX.",
+    "pt": "João XIX papa"
+   },
+   "descriptions": {
+    "it": "Romano dei conti di Tuscolo, papa dal 1024 al 1032",
+    "en": "Romano dei conti di Tuscolo, pope from 1024 to 1032",
+    "la": "Romano dei conti di Tuscolo, papa ab anno 1024 ad 1032",
+    "es": "Romano dei conti di Tuscolo, papa de 1024 a 1032",
+    "fr": "Romano dei conti di Tuscolo, pape de 1024 à 1032",
+    "de": "Romano dei conti di Tuscolo, Papst von 1024 bis 1032",
+    "pt": "Romano dei conti di Tuscolo, papa de 1024 a 1032"
+   }
+  },
+  {
+   "rp": "rp:benedictus-ix",
+   "p3": "Q178799",
+   "loc": "n. 145, 147, 150",
+   "labels": {
+    "it": "Benedetto IX papa",
+    "en": "Pope Benedict IX",
+    "la": "Benedictus IX papa",
+    "es": "Benedicto IX papa",
+    "fr": "Benoît IX pape",
+    "de": "Papst Benedikt IX.",
+    "pt": "Bento IX papa"
+   },
+   "descriptions": {
+    "it": "Teofilatto dei conti di Tuscolo, papa tre volte tra il 1032 e il 1048",
+    "en": "Teofilatto dei conti di Tuscolo, pope three times between 1032 and 1048",
+    "la": "Teofilatto dei conti di Tuscolo, ter papa inter annos 1032 et 1048",
+    "es": "Teofilatto dei conti di Tuscolo, papa tres veces entre 1032 y 1048",
+    "fr": "Teofilatto dei conti di Tuscolo, pape à trois reprises entre 1032 et 1048",
+    "de": "Teofilatto dei conti di Tuscolo, dreimal Papst zwischen 1032 und 1048",
+    "pt": "Teofilatto dei conti di Tuscolo, papa três vezes entre 1032 e 1048"
+   }
+  },
+  {
+   "rp": "rp:silvester-iii",
+   "p3": "Q46090",
+   "loc": "n. 146",
+   "labels": {
+    "it": "Silvestro III papa",
+    "en": "Pope Sylvester III",
+    "la": "Silvester III papa",
+    "es": "Silvestre III papa",
+    "fr": "Sylvestre III pape",
+    "de": "Papst Silvester III.",
+    "pt": "Silvestre III papa"
+   },
+   "descriptions": {
+    "it": "Giovanni, papa nel 1045",
+    "en": "Giovanni, pope in 1045",
+    "la": "Giovanni, papa anno 1045",
+    "es": "Giovanni, papa en 1045",
+    "fr": "Giovanni, pape en 1045",
+    "de": "Giovanni, Papst im Jahr 1045",
+    "pt": "Giovanni, papa em 1045"
+   }
+  },
+  {
+   "rp": "rp:gregorius-vi",
+   "p3": "Q227981",
+   "loc": "n. 148",
+   "labels": {
+    "it": "Gregorio VI papa",
+    "en": "Pope Gregory VI",
+    "la": "Gregorius VI papa",
+    "es": "Gregorio VI papa",
+    "fr": "Grégoire VI pape",
+    "de": "Papst Gregor VI.",
+    "pt": "Gregório VI papa"
+   },
+   "descriptions": {
+    "it": "Giovanni Graziano, papa dal 1045 al 1046",
+    "en": "Giovanni Graziano, pope from 1045 to 1046",
+    "la": "Giovanni Graziano, papa ab anno 1045 ad 1046",
+    "es": "Giovanni Graziano, papa de 1045 a 1046",
+    "fr": "Giovanni Graziano, pape de 1045 à 1046",
+    "de": "Giovanni Graziano, Papst von 1045 bis 1046",
+    "pt": "Giovanni Graziano, papa de 1045 a 1046"
+   }
+  },
+  {
+   "rp": "rp:damasus-ii",
+   "p3": "Q60063",
+   "loc": "n. 151",
+   "labels": {
+    "it": "Damaso II papa",
+    "en": "Pope Damasus II",
+    "la": "Damasus II papa",
+    "es": "Dámaso II papa",
+    "fr": "Damase II pape",
+    "de": "Papst Damasus II.",
+    "pt": "Dâmaso II papa"
+   },
+   "descriptions": {
+    "it": "Poppo, papa nel 1048",
+    "en": "Poppo, pope in 1048",
+    "la": "Poppo, papa anno 1048",
+    "es": "Poppo, papa en 1048",
+    "fr": "Poppo, pape en 1048",
+    "de": "Poppo, Papst im Jahr 1048",
+    "pt": "Poppo, papa em 1048"
+   }
+  },
+  {
+   "rp": "rp:victor-ii",
+   "p3": "Q58563",
+   "loc": "n. 153",
+   "labels": {
+    "it": "Vittore II papa",
+    "en": "Pope Victor II",
+    "la": "Victor II papa",
+    "es": "Víctor II papa",
+    "fr": "Victor II pape",
+    "de": "Papst Viktor II.",
+    "pt": "Vítor II papa"
+   },
+   "descriptions": {
+    "it": "Gebhard von Dollnstein-Hirschberg, papa dal 1055 al 1057",
+    "en": "Gebhard von Dollnstein-Hirschberg, pope from 1055 to 1057",
+    "la": "Gebhard von Dollnstein-Hirschberg, papa ab anno 1055 ad 1057",
+    "es": "Gebhard von Dollnstein-Hirschberg, papa de 1055 a 1057",
+    "fr": "Gebhard von Dollnstein-Hirschberg, pape de 1055 à 1057",
+    "de": "Gebhard von Dollnstein-Hirschberg, Papst von 1055 bis 1057",
+    "pt": "Gebhard von Dollnstein-Hirschberg, papa de 1055 a 1057"
+   }
+  },
+  {
+   "rp": "rp:stephanus-ix",
+   "p3": "Q58568",
+   "loc": "n. 154",
+   "labels": {
+    "it": "Stefano IX papa",
+    "en": "Pope Stephen IX",
+    "la": "Stephanus IX papa",
+    "es": "Esteban IX papa",
+    "fr": "Étienne IX pape",
+    "de": "Papst Stephan IX.",
+    "pt": "Estêvão IX papa"
+   },
+   "descriptions": {
+    "it": "Frédéric de Lorraine, papa dal 1057 al 1058",
+    "en": "Frédéric de Lorraine, pope from 1057 to 1058",
+    "la": "Frédéric de Lorraine, papa ab anno 1057 ad 1058",
+    "es": "Frédéric de Lorraine, papa de 1057 a 1058",
+    "fr": "Frédéric de Lorraine, pape de 1057 à 1058",
+    "de": "Frédéric de Lorraine, Papst von 1057 bis 1058",
+    "pt": "Frédéric de Lorraine, papa de 1057 a 1058"
+   }
+  },
+  {
+   "rp": "rp:nicolaus-ii",
+   "p3": "Q117840",
+   "loc": "n. 155",
+   "labels": {
+    "it": "Niccolò II papa",
+    "en": "Pope Nicholas II",
+    "la": "Nicolaus II papa",
+    "es": "Nicolás II papa",
+    "fr": "Nicolas II pape",
+    "de": "Papst Nikolaus II.",
+    "pt": "Nicolau II papa"
+   },
+   "descriptions": {
+    "it": "Gérard, papa dal 1059 al 1061",
+    "en": "Gérard, pope from 1059 to 1061",
+    "la": "Gérard, papa ab anno 1059 ad 1061",
+    "es": "Gérard, papa de 1059 a 1061",
+    "fr": "Gérard, pape de 1059 à 1061",
+    "de": "Gérard, Papst von 1059 bis 1061",
+    "pt": "Gérard, papa de 1059 a 1061"
+   }
+  },
+  {
+   "rp": "rp:alexander-ii",
+   "p3": "Q171112",
+   "loc": "n. 156",
+   "labels": {
+    "it": "Alessandro II papa",
+    "en": "Pope Alexander II",
+    "la": "Alexander II papa",
+    "es": "Alejandro II papa",
+    "fr": "Alexandre II pape",
+    "de": "Papst Alexander II.",
+    "pt": "Alexandre II papa"
+   },
+   "descriptions": {
+    "it": "Anselmo, papa dal 1061 al 1073",
+    "en": "Anselmo, pope from 1061 to 1073",
+    "la": "Anselmo, papa ab anno 1061 ad 1073",
+    "es": "Anselmo, papa de 1061 a 1073",
+    "fr": "Anselmo, pape de 1061 à 1073",
+    "de": "Anselmo, Papst von 1061 bis 1073",
+    "pt": "Anselmo, papa de 1061 a 1073"
+   }
+  },
+  {
+   "rp": "rp:paschalis-ii",
+   "p3": "Q227967",
+   "loc": "n. 160",
+   "labels": {
+    "it": "Pasquale II papa",
+    "en": "Pope Paschal II",
+    "la": "Paschalis II papa",
+    "es": "Pascual II papa",
+    "fr": "Pascal II pape",
+    "de": "Papst Paschalis II.",
+    "pt": "Pascoal II papa"
+   },
+   "descriptions": {
+    "it": "Raniero, papa dal 1099 al 1118",
+    "en": "Raniero, pope from 1099 to 1118",
+    "la": "Raniero, papa ab anno 1099 ad 1118",
+    "es": "Raniero, papa de 1099 a 1118",
+    "fr": "Raniero, pape de 1099 à 1118",
+    "de": "Raniero, Papst von 1099 bis 1118",
+    "pt": "Raniero, papa de 1099 a 1118"
+   }
+  },
+  {
+   "rp": "rp:gelasius-ii",
+   "p3": "Q180882",
+   "loc": "n. 161",
+   "labels": {
+    "it": "Gelasio II papa",
+    "en": "Pope Gelasius II",
+    "la": "Gelasius II papa",
+    "es": "Gelasio II papa",
+    "fr": "Gélase II pape",
+    "de": "Papst Gelasius II.",
+    "pt": "Gelásio II papa"
+   },
+   "descriptions": {
+    "it": "Giovanni Caetani, papa dal 1118 al 1119",
+    "en": "Giovanni Caetani, pope from 1118 to 1119",
+    "la": "Giovanni Caetani, papa ab anno 1118 ad 1119",
+    "es": "Giovanni Caetani, papa de 1118 a 1119",
+    "fr": "Giovanni Caetani, pape de 1118 à 1119",
+    "de": "Giovanni Caetani, Papst von 1118 bis 1119",
+    "pt": "Giovanni Caetani, papa de 1118 a 1119"
+   }
+  },
+  {
+   "rp": "rp:callistus-ii",
+   "p3": "Q170654",
+   "loc": "n. 162",
+   "labels": {
+    "it": "Callisto II papa",
+    "en": "Pope Callixtus II",
+    "la": "Callistus II papa",
+    "es": "Calixto II papa",
+    "fr": "Calixte II pape",
+    "de": "Papst Calixt II.",
+    "pt": "Calisto II papa"
+   },
+   "descriptions": {
+    "it": "Guido di Borgogna, papa dal 1119 al 1124",
+    "en": "Guido di Borgogna, pope from 1119 to 1124",
+    "la": "Guido di Borgogna, papa ab anno 1119 ad 1124",
+    "es": "Guido di Borgogna, papa de 1119 a 1124",
+    "fr": "Guido di Borgogna, pape de 1119 à 1124",
+    "de": "Guido di Borgogna, Papst von 1119 bis 1124",
+    "pt": "Guido di Borgogna, papa de 1119 a 1124"
+   }
+  },
+  {
+   "rp": "rp:honorius-ii",
+   "p3": "Q173071",
+   "loc": "n. 163",
+   "labels": {
+    "it": "Onorio II papa",
+    "en": "Pope Honorius II",
+    "la": "Honorius II papa",
+    "es": "Honorio II papa",
+    "fr": "Honorius II pape",
+    "de": "Papst Honorius II.",
+    "pt": "Honório II papa"
+   },
+   "descriptions": {
+    "it": "Lamberto Scannabecchi, papa dal 1124 al 1130",
+    "en": "Lamberto Scannabecchi, pope from 1124 to 1130",
+    "la": "Lamberto Scannabecchi, papa ab anno 1124 ad 1130",
+    "es": "Lamberto Scannabecchi, papa de 1124 a 1130",
+    "fr": "Lamberto Scannabecchi, pape de 1124 à 1130",
+    "de": "Lamberto Scannabecchi, Papst von 1124 bis 1130",
+    "pt": "Lamberto Scannabecchi, papa de 1124 a 1130"
+   }
+  },
+  {
+   "rp": "rp:innocentius-ii",
+   "p3": "Q170386",
+   "loc": "n. 164",
+   "labels": {
+    "it": "Innocenzo II papa",
+    "en": "Pope Innocent II",
+    "la": "Innocentius II papa",
+    "es": "Inocencio II papa",
+    "fr": "Innocent II pape",
+    "de": "Papst Innozenz II.",
+    "pt": "Inocêncio II papa"
+   },
+   "descriptions": {
+    "it": "Gregorio Papareschi, papa dal 1130 al 1143",
+    "en": "Gregorio Papareschi, pope from 1130 to 1143",
+    "la": "Gregorio Papareschi, papa ab anno 1130 ad 1143",
+    "es": "Gregorio Papareschi, papa de 1130 a 1143",
+    "fr": "Gregorio Papareschi, pape de 1130 à 1143",
+    "de": "Gregorio Papareschi, Papst von 1130 bis 1143",
+    "pt": "Gregorio Papareschi, papa de 1130 a 1143"
+   }
+  },
+  {
+   "rp": "rp:caelestinus-ii",
+   "p3": "Q171144",
+   "loc": "n. 165",
+   "labels": {
+    "it": "Celestino II papa",
+    "en": "Pope Celestine II",
+    "la": "Caelestinus II papa",
+    "es": "Celestino II papa",
+    "fr": "Célestin II pape",
+    "de": "Papst Coelestin II.",
+    "pt": "Celestino II papa"
+   },
+   "descriptions": {
+    "it": "Guido, papa dal 1143 al 1144",
+    "en": "Guido, pope from 1143 to 1144",
+    "la": "Guido, papa ab anno 1143 ad 1144",
+    "es": "Guido, papa de 1143 a 1144",
+    "fr": "Guido, pape de 1143 à 1144",
+    "de": "Guido, Papst von 1143 bis 1144",
+    "pt": "Guido, papa de 1143 a 1144"
+   }
+  },
+  {
+   "rp": "rp:lucius-ii",
+   "p3": "Q170385",
+   "loc": "n. 166",
+   "labels": {
+    "it": "Lucio II papa",
+    "en": "Pope Lucius II",
+    "la": "Lucius II papa",
+    "es": "Lucio II papa",
+    "fr": "Lucius II pape",
+    "de": "Papst Lucius II.",
+    "pt": "Lúcio II papa"
+   },
+   "descriptions": {
+    "it": "Gerardo, papa dal 1144 al 1145",
+    "en": "Gerardo, pope from 1144 to 1145",
+    "la": "Gerardo, papa ab anno 1144 ad 1145",
+    "es": "Gerardo, papa de 1144 a 1145",
+    "fr": "Gerardo, pape de 1144 à 1145",
+    "de": "Gerardo, Papst von 1144 bis 1145",
+    "pt": "Gerardo, papa de 1144 a 1145"
+   }
+  },
+  {
+   "rp": "rp:anastasius-iv",
+   "p3": "Q179389",
+   "loc": "n. 168",
+   "labels": {
+    "it": "Anastasio IV papa",
+    "en": "Pope Anastasius IV",
+    "la": "Anastasius IV papa",
+    "es": "Anastasio IV papa",
+    "fr": "Anastase IV pape",
+    "de": "Papst Anastasius IV.",
+    "pt": "Anastácio IV papa"
+   },
+   "descriptions": {
+    "it": "Corrado, papa dal 1153 al 1154",
+    "en": "Corrado, pope from 1153 to 1154",
+    "la": "Corrado, papa ab anno 1153 ad 1154",
+    "es": "Corrado, papa de 1153 a 1154",
+    "fr": "Corrado, pape de 1153 à 1154",
+    "de": "Corrado, Papst von 1153 bis 1154",
+    "pt": "Corrado, papa de 1153 a 1154"
+   }
+  },
+  {
+   "rp": "rp:hadrianus-iv",
+   "p3": "Q132845",
+   "loc": "n. 169",
+   "labels": {
+    "it": "Adriano IV papa",
+    "en": "Pope Adrian IV",
+    "la": "Hadrianus IV papa",
+    "es": "Adriano IV papa",
+    "fr": "Adrien IV pape",
+    "de": "Papst Hadrian IV.",
+    "pt": "Adriano IV papa"
+   },
+   "descriptions": {
+    "it": "Nicholas Breakspear, papa dal 1154 al 1159",
+    "en": "Nicholas Breakspear, pope from 1154 to 1159",
+    "la": "Nicholas Breakspear, papa ab anno 1154 ad 1159",
+    "es": "Nicholas Breakspear, papa de 1154 a 1159",
+    "fr": "Nicholas Breakspear, pape de 1154 à 1159",
+    "de": "Nicholas Breakspear, Papst von 1154 bis 1159",
+    "pt": "Nicholas Breakspear, papa de 1154 a 1159"
+   }
+  },
+  {
+   "rp": "rp:alexander-iii",
+   "p3": "Q160116",
+   "loc": "n. 170",
+   "labels": {
+    "it": "Alessandro III papa",
+    "en": "Pope Alexander III",
+    "la": "Alexander III papa",
+    "es": "Alejandro III papa",
+    "fr": "Alexandre III pape",
+    "de": "Papst Alexander III.",
+    "pt": "Alexandre III papa"
+   },
+   "descriptions": {
+    "it": "Rolando Bandinelli, papa dal 1159 al 1181",
+    "en": "Rolando Bandinelli, pope from 1159 to 1181",
+    "la": "Rolando Bandinelli, papa ab anno 1159 ad 1181",
+    "es": "Rolando Bandinelli, papa de 1159 a 1181",
+    "fr": "Rolando Bandinelli, pape de 1159 à 1181",
+    "de": "Rolando Bandinelli, Papst von 1159 bis 1181",
+    "pt": "Rolando Bandinelli, papa de 1159 a 1181"
+   }
+  },
+  {
+   "rp": "rp:lucius-iii",
+   "p3": "Q182474",
+   "loc": "n. 171",
+   "labels": {
+    "it": "Lucio III papa",
+    "en": "Pope Lucius III",
+    "la": "Lucius III papa",
+    "es": "Lucio III papa",
+    "fr": "Lucius III pape",
+    "de": "Papst Lucius III.",
+    "pt": "Lúcio III papa"
+   },
+   "descriptions": {
+    "it": "Ubaldo Allucingoli, papa dal 1181 al 1185",
+    "en": "Ubaldo Allucingoli, pope from 1181 to 1185",
+    "la": "Ubaldo Allucingoli, papa ab anno 1181 ad 1185",
+    "es": "Ubaldo Allucingoli, papa de 1181 a 1185",
+    "fr": "Ubaldo Allucingoli, pape de 1181 à 1185",
+    "de": "Ubaldo Allucingoli, Papst von 1181 bis 1185",
+    "pt": "Ubaldo Allucingoli, papa de 1181 a 1185"
+   }
+  },
+  {
+   "rp": "rp:urbanus-iii",
+   "p3": "Q171520",
+   "loc": "n. 172",
+   "labels": {
+    "it": "Urbano III papa",
+    "en": "Pope Urban III",
+    "la": "Urbanus III papa",
+    "es": "Urbano III papa",
+    "fr": "Urbain III pape",
+    "de": "Papst Urban III.",
+    "pt": "Urbano III papa"
+   },
+   "descriptions": {
+    "it": "Umberto Crivelli, papa dal 1185 al 1187",
+    "en": "Umberto Crivelli, pope from 1185 to 1187",
+    "la": "Umberto Crivelli, papa ab anno 1185 ad 1187",
+    "es": "Umberto Crivelli, papa de 1185 a 1187",
+    "fr": "Umberto Crivelli, pape de 1185 à 1187",
+    "de": "Umberto Crivelli, Papst von 1185 bis 1187",
+    "pt": "Umberto Crivelli, papa de 1185 a 1187"
+   }
+  },
+  {
+   "rp": "rp:gregorius-viii",
+   "p3": "Q101866",
+   "loc": "n. 173",
+   "labels": {
+    "it": "Gregorio VIII papa",
+    "en": "Pope Gregory VIII",
+    "la": "Gregorius VIII papa",
+    "es": "Gregorio VIII papa",
+    "fr": "Grégoire VIII pape",
+    "de": "Papst Gregor VIII.",
+    "pt": "Gregório VIII papa"
+   },
+   "descriptions": {
+    "it": "Alberto di Morra, papa nel 1187",
+    "en": "Alberto di Morra, pope in 1187",
+    "la": "Alberto di Morra, papa anno 1187",
+    "es": "Alberto di Morra, papa en 1187",
+    "fr": "Alberto di Morra, pape en 1187",
+    "de": "Alberto di Morra, Papst im Jahr 1187",
+    "pt": "Alberto di Morra, papa em 1187"
+   }
+  },
+  {
+   "rp": "rp:clemens-iii",
+   "p3": "Q171001",
+   "loc": "n. 174",
+   "labels": {
+    "it": "Clemente III papa",
+    "en": "Pope Clement III",
+    "la": "Clemens III papa",
+    "es": "Clemente III papa",
+    "fr": "Clément III pape",
+    "de": "Papst Clemens III.",
+    "pt": "Clemente III papa"
+   },
+   "descriptions": {
+    "it": "Paolo Scolari, papa dal 1187 al 1191",
+    "en": "Paolo Scolari, pope from 1187 to 1191",
+    "la": "Paolo Scolari, papa ab anno 1187 ad 1191",
+    "es": "Paolo Scolari, papa de 1187 a 1191",
+    "fr": "Paolo Scolari, pape de 1187 à 1191",
+    "de": "Paolo Scolari, Papst von 1187 bis 1191",
+    "pt": "Paolo Scolari, papa de 1187 a 1191"
+   }
+  },
+  {
+   "rp": "rp:gregorius-ix",
+   "p3": "Q124831",
+   "loc": "n. 178",
+   "labels": {
+    "it": "Gregorio IX papa",
+    "en": "Pope Gregory IX",
+    "la": "Gregorius IX papa",
+    "es": "Gregorio IX papa",
+    "fr": "Grégoire IX pape",
+    "de": "Papst Gregor IX.",
+    "pt": "Gregório IX papa"
+   },
+   "descriptions": {
+    "it": "Ugolino di Segni, papa dal 1227 al 1241",
+    "en": "Ugolino di Segni, pope from 1227 to 1241",
+    "la": "Ugolino di Segni, papa ab anno 1227 ad 1241",
+    "es": "Ugolino di Segni, papa de 1227 a 1241",
+    "fr": "Ugolino di Segni, pape de 1227 à 1241",
+    "de": "Ugolino di Segni, Papst von 1227 bis 1241",
+    "pt": "Ugolino di Segni, papa de 1227 a 1241"
+   }
+  },
+  {
+   "rp": "rp:caelestinus-iv",
+   "p3": "Q171238",
+   "loc": "n. 179",
+   "labels": {
+    "it": "Celestino IV papa",
+    "en": "Pope Celestine IV",
+    "la": "Caelestinus IV papa",
+    "es": "Celestino IV papa",
+    "fr": "Célestin IV pape",
+    "de": "Papst Coelestin IV.",
+    "pt": "Celestino IV papa"
+   },
+   "descriptions": {
+    "it": "Goffredo da Castiglione, papa nel 1241",
+    "en": "Goffredo da Castiglione, pope in 1241",
+    "la": "Goffredo da Castiglione, papa anno 1241",
+    "es": "Goffredo da Castiglione, papa en 1241",
+    "fr": "Goffredo da Castiglione, pape en 1241",
+    "de": "Goffredo da Castiglione, Papst im Jahr 1241",
+    "pt": "Goffredo da Castiglione, papa em 1241"
+   }
+  },
+  {
+   "rp": "rp:innocentius-iv",
+   "p3": "Q160609",
+   "loc": "n. 180",
+   "labels": {
+    "it": "Innocenzo IV papa",
+    "en": "Pope Innocent IV",
+    "la": "Innocentius IV papa",
+    "es": "Inocencio IV papa",
+    "fr": "Innocent IV pape",
+    "de": "Papst Innozenz IV.",
+    "pt": "Inocêncio IV papa"
+   },
+   "descriptions": {
+    "it": "Sinibaldo Fieschi, papa dal 1243 al 1254",
+    "en": "Sinibaldo Fieschi, pope from 1243 to 1254",
+    "la": "Sinibaldo Fieschi, papa ab anno 1243 ad 1254",
+    "es": "Sinibaldo Fieschi, papa de 1243 a 1254",
+    "fr": "Sinibaldo Fieschi, pape de 1243 à 1254",
+    "de": "Sinibaldo Fieschi, Papst von 1243 bis 1254",
+    "pt": "Sinibaldo Fieschi, papa de 1243 a 1254"
+   }
+  },
+  {
+   "rp": "rp:alexander-iv",
+   "p3": "Q169915",
+   "loc": "n. 181",
+   "labels": {
+    "it": "Alessandro IV papa",
+    "en": "Pope Alexander IV",
+    "la": "Alexander IV papa",
+    "es": "Alejandro IV papa",
+    "fr": "Alexandre IV pape",
+    "de": "Papst Alexander IV.",
+    "pt": "Alexandre IV papa"
+   },
+   "descriptions": {
+    "it": "Rinaldo di Jenne, papa dal 1254 al 1261",
+    "en": "Rinaldo di Jenne, pope from 1254 to 1261",
+    "la": "Rinaldo di Jenne, papa ab anno 1254 ad 1261",
+    "es": "Rinaldo di Jenne, papa de 1254 a 1261",
+    "fr": "Rinaldo di Jenne, pape de 1254 à 1261",
+    "de": "Rinaldo di Jenne, Papst von 1254 bis 1261",
+    "pt": "Rinaldo di Jenne, papa de 1254 a 1261"
+   }
+  },
+  {
+   "rp": "rp:urbanus-iv",
+   "p3": "Q169305",
+   "loc": "n. 182",
+   "labels": {
+    "it": "Urbano IV papa",
+    "en": "Pope Urban IV",
+    "la": "Urbanus IV papa",
+    "es": "Urbano IV papa",
+    "fr": "Urbain IV pape",
+    "de": "Papst Urban IV.",
+    "pt": "Urbano IV papa"
+   },
+   "descriptions": {
+    "it": "Jacques Pantaléon, papa dal 1261 al 1264",
+    "en": "Jacques Pantaléon, pope from 1261 to 1264",
+    "la": "Jacques Pantaléon, papa ab anno 1261 ad 1264",
+    "es": "Jacques Pantaléon, papa de 1261 a 1264",
+    "fr": "Jacques Pantaléon, pape de 1261 à 1264",
+    "de": "Jacques Pantaléon, Papst von 1261 bis 1264",
+    "pt": "Jacques Pantaléon, papa de 1261 a 1264"
+   }
+  },
+  {
+   "rp": "rp:clemens-iv",
+   "p3": "Q172928",
+   "loc": "n. 183",
+   "labels": {
+    "it": "Clemente IV papa",
+    "en": "Pope Clement IV",
+    "la": "Clemens IV papa",
+    "es": "Clemente IV papa",
+    "fr": "Clément IV pape",
+    "de": "Papst Clemens IV.",
+    "pt": "Clemente IV papa"
+   },
+   "descriptions": {
+    "it": "Gui Foulques, papa dal 1265 al 1268",
+    "en": "Gui Foulques, pope from 1265 to 1268",
+    "la": "Gui Foulques, papa ab anno 1265 ad 1268",
+    "es": "Gui Foulques, papa de 1265 a 1268",
+    "fr": "Gui Foulques, pape de 1265 à 1268",
+    "de": "Gui Foulques, Papst von 1265 bis 1268",
+    "pt": "Gui Foulques, papa de 1265 a 1268"
+   }
+  },
+  {
+   "rp": "rp:hadrianus-v",
+   "p3": "Q173000",
+   "loc": "n. 186",
+   "labels": {
+    "it": "Adriano V papa",
+    "en": "Pope Adrian V",
+    "la": "Hadrianus V papa",
+    "es": "Adriano V papa",
+    "fr": "Adrien V pape",
+    "de": "Papst Hadrian V.",
+    "pt": "Adriano V papa"
+   },
+   "descriptions": {
+    "it": "Ottobono Fieschi, papa nel 1276",
+    "en": "Ottobono Fieschi, pope in 1276",
+    "la": "Ottobono Fieschi, papa anno 1276",
+    "es": "Ottobono Fieschi, papa en 1276",
+    "fr": "Ottobono Fieschi, pape en 1276",
+    "de": "Ottobono Fieschi, Papst im Jahr 1276",
+    "pt": "Ottobono Fieschi, papa em 1276"
+   }
+  },
+  {
+   "rp": "rp:ioannes-xxi",
+   "p3": "Q172916",
+   "loc": "n. 187",
+   "labels": {
+    "it": "Giovanni XXI papa",
+    "en": "Pope John XXI",
+    "la": "Ioannes XXI papa",
+    "es": "Juan XXI papa",
+    "fr": "Jean XXI pape",
+    "de": "Papst Johannes XXI.",
+    "pt": "João XXI papa"
+   },
+   "descriptions": {
+    "it": "Pedro Julião, papa dal 1276 al 1277",
+    "en": "Pedro Julião, pope from 1276 to 1277",
+    "la": "Pedro Julião, papa ab anno 1276 ad 1277",
+    "es": "Pedro Julião, papa de 1276 a 1277",
+    "fr": "Pedro Julião, pape de 1276 à 1277",
+    "de": "Pedro Julião, Papst von 1276 bis 1277",
+    "pt": "Pedro Julião, papa de 1276 a 1277"
+   }
+  },
+  {
+   "rp": "rp:nicolaus-iii",
+   "p3": "Q170859",
+   "loc": "n. 188",
+   "labels": {
+    "it": "Niccolò III papa",
+    "en": "Pope Nicholas III",
+    "la": "Nicolaus III papa",
+    "es": "Nicolás III papa",
+    "fr": "Nicolas III pape",
+    "de": "Papst Nikolaus III.",
+    "pt": "Nicolau III papa"
+   },
+   "descriptions": {
+    "it": "Giovanni Gaetano Orsini, papa dal 1277 al 1280",
+    "en": "Giovanni Gaetano Orsini, pope from 1277 to 1280",
+    "la": "Giovanni Gaetano Orsini, papa ab anno 1277 ad 1280",
+    "es": "Giovanni Gaetano Orsini, papa de 1277 a 1280",
+    "fr": "Giovanni Gaetano Orsini, pape de 1277 à 1280",
+    "de": "Giovanni Gaetano Orsini, Papst von 1277 bis 1280",
+    "pt": "Giovanni Gaetano Orsini, papa de 1277 a 1280"
+   }
+  },
+  {
+   "rp": "rp:martinus-iv",
+   "p3": "Q227719",
+   "loc": "n. 189",
+   "labels": {
+    "it": "Martino IV papa",
+    "en": "Pope Martin IV",
+    "la": "Martinus IV papa",
+    "es": "Martín IV papa",
+    "fr": "Martin IV pape",
+    "de": "Papst Martin IV.",
+    "pt": "Martinho IV papa"
+   },
+   "descriptions": {
+    "it": "Simon de Brie, papa dal 1281 al 1285",
+    "en": "Simon de Brie, pope from 1281 to 1285",
+    "la": "Simon de Brie, papa ab anno 1281 ad 1285",
+    "es": "Simon de Brie, papa de 1281 a 1285",
+    "fr": "Simon de Brie, pape de 1281 à 1285",
+    "de": "Simon de Brie, Papst von 1281 bis 1285",
+    "pt": "Simon de Brie, papa de 1281 a 1285"
+   }
+  },
+  {
+   "rp": "rp:honorius-iv",
+   "p3": "Q227743",
+   "loc": "n. 190",
+   "labels": {
+    "it": "Onorio IV papa",
+    "en": "Pope Honorius IV",
+    "la": "Honorius IV papa",
+    "es": "Honorio IV papa",
+    "fr": "Honorius IV pape",
+    "de": "Papst Honorius IV.",
+    "pt": "Honório IV papa"
+   },
+   "descriptions": {
+    "it": "Giacomo Savelli, papa dal 1285 al 1287",
+    "en": "Giacomo Savelli, pope from 1285 to 1287",
+    "la": "Giacomo Savelli, papa ab anno 1285 ad 1287",
+    "es": "Giacomo Savelli, papa de 1285 a 1287",
+    "fr": "Giacomo Savelli, pape de 1285 à 1287",
+    "de": "Giacomo Savelli, Papst von 1285 bis 1287",
+    "pt": "Giacomo Savelli, papa de 1285 a 1287"
+   }
+  },
+  {
+   "rp": "rp:nicolaus-iv",
+   "p3": "Q103625",
+   "loc": "n. 191",
+   "labels": {
+    "it": "Niccolò IV papa",
+    "en": "Pope Nicholas IV",
+    "la": "Nicolaus IV papa",
+    "es": "Nicolás IV papa",
+    "fr": "Nicolas IV pape",
+    "de": "Papst Nikolaus IV.",
+    "pt": "Nicolau IV papa"
+   },
+   "descriptions": {
+    "it": "Girolamo, papa dal 1288 al 1292",
+    "en": "Girolamo, pope from 1288 to 1292",
+    "la": "Girolamo, papa ab anno 1288 ad 1292",
+    "es": "Girolamo, papa de 1288 a 1292",
+    "fr": "Girolamo, pape de 1288 à 1292",
+    "de": "Girolamo, Papst von 1288 bis 1292",
+    "pt": "Girolamo, papa de 1288 a 1292"
+   }
+  },
+  {
+   "rp": "rp:bonifatius-viii",
+   "p3": "Q134646",
+   "loc": "n. 193",
+   "labels": {
+    "it": "Bonifacio VIII papa",
+    "en": "Pope Boniface VIII",
+    "la": "Bonifatius VIII papa",
+    "es": "Bonifacio VIII papa",
+    "fr": "Boniface VIII pape",
+    "de": "Papst Bonifatius VIII.",
+    "pt": "Bonifácio VIII papa"
+   },
+   "descriptions": {
+    "it": "Benedetto Caetani, papa dal 1294 al 1303",
+    "en": "Benedetto Caetani, pope from 1294 to 1303",
+    "la": "Benedetto Caetani, papa ab anno 1294 ad 1303",
+    "es": "Benedetto Caetani, papa de 1294 a 1303",
+    "fr": "Benedetto Caetani, pape de 1294 à 1303",
+    "de": "Benedetto Caetani, Papst von 1294 bis 1303",
+    "pt": "Benedetto Caetani, papa de 1294 a 1303"
+   }
+  },
+  {
+   "rp": "rp:clemens-v",
+   "p3": "Q131463",
+   "loc": "n. 195",
+   "labels": {
+    "it": "Clemente V papa",
+    "en": "Pope Clement V",
+    "la": "Clemens V papa",
+    "es": "Clemente V papa",
+    "fr": "Clément V pape",
+    "de": "Papst Clemens V.",
+    "pt": "Clemente V papa"
+   },
+   "descriptions": {
+    "it": "Bertrand de Got, papa dal 1305 al 1314",
+    "en": "Bertrand de Got, pope from 1305 to 1314",
+    "la": "Bertrand de Got, papa ab anno 1305 ad 1314",
+    "es": "Bertrand de Got, papa de 1305 a 1314",
+    "fr": "Bertrand de Got, pape de 1305 à 1314",
+    "de": "Bertrand de Got, Papst von 1305 bis 1314",
+    "pt": "Bertrand de Got, papa de 1305 a 1314"
+   }
+  },
+  {
+   "rp": "rp:ioannes-xxii",
+   "p3": "Q165568",
+   "loc": "n. 196",
+   "labels": {
+    "it": "Giovanni XXII papa",
+    "en": "Pope John XXII",
+    "la": "Ioannes XXII papa",
+    "es": "Juan XXII papa",
+    "fr": "Jean XXII pape",
+    "de": "Papst Johannes XXII.",
+    "pt": "João XXII papa"
+   },
+   "descriptions": {
+    "it": "Jacques Duèse, papa dal 1316 al 1334",
+    "en": "Jacques Duèse, pope from 1316 to 1334",
+    "la": "Jacques Duèse, papa ab anno 1316 ad 1334",
+    "es": "Jacques Duèse, papa de 1316 a 1334",
+    "fr": "Jacques Duèse, pape de 1316 à 1334",
+    "de": "Jacques Duèse, Papst von 1316 bis 1334",
+    "pt": "Jacques Duèse, papa de 1316 a 1334"
+   }
+  },
+  {
+   "rp": "rp:benedictus-xii",
+   "p3": "Q170389",
+   "loc": "n. 197",
+   "labels": {
+    "it": "Benedetto XII papa",
+    "en": "Pope Benedict XII",
+    "la": "Benedictus XII papa",
+    "es": "Benedicto XII papa",
+    "fr": "Benoît XII pape",
+    "de": "Papst Benedikt XII.",
+    "pt": "Bento XII papa"
+   },
+   "descriptions": {
+    "it": "Jacques Fournier, papa dal 1334 al 1342",
+    "en": "Jacques Fournier, pope from 1334 to 1342",
+    "la": "Jacques Fournier, papa ab anno 1334 ad 1342",
+    "es": "Jacques Fournier, papa de 1334 a 1342",
+    "fr": "Jacques Fournier, pape de 1334 à 1342",
+    "de": "Jacques Fournier, Papst von 1334 bis 1342",
+    "pt": "Jacques Fournier, papa de 1334 a 1342"
+   }
+  },
+  {
+   "rp": "rp:clemens-vi",
+   "p3": "Q170863",
+   "loc": "n. 198",
+   "labels": {
+    "it": "Clemente VI papa",
+    "en": "Pope Clement VI",
+    "la": "Clemens VI papa",
+    "es": "Clemente VI papa",
+    "fr": "Clément VI pape",
+    "de": "Papst Clemens VI.",
+    "pt": "Clemente VI papa"
+   },
+   "descriptions": {
+    "it": "Pierre Roger, papa dal 1342 al 1352",
+    "en": "Pierre Roger, pope from 1342 to 1352",
+    "la": "Pierre Roger, papa ab anno 1342 ad 1352",
+    "es": "Pierre Roger, papa de 1342 a 1352",
+    "fr": "Pierre Roger, pape de 1342 à 1352",
+    "de": "Pierre Roger, Papst von 1342 bis 1352",
+    "pt": "Pierre Roger, papa de 1342 a 1352"
+   }
+  },
+  {
+   "rp": "rp:innocentius-vi",
+   "p3": "Q169288",
+   "loc": "n. 199",
+   "labels": {
+    "it": "Innocenzo VI papa",
+    "en": "Pope Innocent VI",
+    "la": "Innocentius VI papa",
+    "es": "Inocencio VI papa",
+    "fr": "Innocent VI pape",
+    "de": "Papst Innozenz VI.",
+    "pt": "Inocêncio VI papa"
+   },
+   "descriptions": {
+    "it": "Étienne Aubert, papa dal 1352 al 1362",
+    "en": "Étienne Aubert, pope from 1352 to 1362",
+    "la": "Étienne Aubert, papa ab anno 1352 ad 1362",
+    "es": "Étienne Aubert, papa de 1352 a 1362",
+    "fr": "Étienne Aubert, pape de 1352 à 1362",
+    "de": "Étienne Aubert, Papst von 1352 bis 1362",
+    "pt": "Étienne Aubert, papa de 1352 a 1362"
+   }
+  },
+  {
+   "rp": "rp:gregorius-xi",
+   "p3": "Q169594",
+   "loc": "n. 201",
+   "labels": {
+    "it": "Gregorio XI papa",
+    "en": "Pope Gregory XI",
+    "la": "Gregorius XI papa",
+    "es": "Gregorio XI papa",
+    "fr": "Grégoire XI pape",
+    "de": "Papst Gregor XI.",
+    "pt": "Gregório XI papa"
+   },
+   "descriptions": {
+    "it": "Pierre Roger de Beaufort, papa dal 1370 al 1378",
+    "en": "Pierre Roger de Beaufort, pope from 1370 to 1378",
+    "la": "Pierre Roger de Beaufort, papa ab anno 1370 ad 1378",
+    "es": "Pierre Roger de Beaufort, papa de 1370 a 1378",
+    "fr": "Pierre Roger de Beaufort, pape de 1370 à 1378",
+    "de": "Pierre Roger de Beaufort, Papst von 1370 bis 1378",
+    "pt": "Pierre Roger de Beaufort, papa de 1370 a 1378"
+   }
+  },
+  {
+   "rp": "rp:urbanus-vi",
+   "p3": "Q171626",
+   "loc": "n. 202",
+   "labels": {
+    "it": "Urbano VI papa",
+    "en": "Pope Urban VI",
+    "la": "Urbanus VI papa",
+    "es": "Urbano VI papa",
+    "fr": "Urbain VI pape",
+    "de": "Papst Urban VI.",
+    "pt": "Urbano VI papa"
+   },
+   "descriptions": {
+    "it": "Bartolomeo Prignano, papa dal 1378 al 1389",
+    "en": "Bartolomeo Prignano, pope from 1378 to 1389",
+    "la": "Bartolomeo Prignano, papa ab anno 1378 ad 1389",
+    "es": "Bartolomeo Prignano, papa de 1378 a 1389",
+    "fr": "Bartolomeo Prignano, pape de 1378 à 1389",
+    "de": "Bartolomeo Prignano, Papst von 1378 bis 1389",
+    "pt": "Bartolomeo Prignano, papa de 1378 a 1389"
+   }
+  },
+  {
+   "rp": "rp:bonifatius-ix",
+   "p3": "Q165561",
+   "loc": "n. 203",
+   "labels": {
+    "it": "Bonifacio IX papa",
+    "en": "Pope Boniface IX",
+    "la": "Bonifatius IX papa",
+    "es": "Bonifacio IX papa",
+    "fr": "Boniface IX pape",
+    "de": "Papst Bonifatius IX.",
+    "pt": "Bonifácio IX papa"
+   },
+   "descriptions": {
+    "it": "Pietro Tomacelli, papa dal 1389 al 1404",
+    "en": "Pietro Tomacelli, pope from 1389 to 1404",
+    "la": "Pietro Tomacelli, papa ab anno 1389 ad 1404",
+    "es": "Pietro Tomacelli, papa de 1389 a 1404",
+    "fr": "Pietro Tomacelli, pape de 1389 à 1404",
+    "de": "Pietro Tomacelli, Papst von 1389 bis 1404",
+    "pt": "Pietro Tomacelli, papa de 1389 a 1404"
+   }
+  },
+  {
+   "rp": "rp:innocentius-vii",
+   "p3": "Q227713",
+   "loc": "n. 204",
+   "labels": {
+    "it": "Innocenzo VII papa",
+    "en": "Pope Innocent VII",
+    "la": "Innocentius VII papa",
+    "es": "Inocencio VII papa",
+    "fr": "Innocent VII pape",
+    "de": "Papst Innozenz VII.",
+    "pt": "Inocêncio VII papa"
+   },
+   "descriptions": {
+    "it": "Cosma Migliorati, papa dal 1404 al 1406",
+    "en": "Cosma Migliorati, pope from 1404 to 1406",
+    "la": "Cosma Migliorati, papa ab anno 1404 ad 1406",
+    "es": "Cosma Migliorati, papa de 1404 a 1406",
+    "fr": "Cosma Migliorati, pape de 1404 à 1406",
+    "de": "Cosma Migliorati, Papst von 1404 bis 1406",
+    "pt": "Cosma Migliorati, papa de 1404 a 1406"
+   }
+  },
+  {
+   "rp": "rp:gregorius-xii",
+   "p3": "Q227694",
+   "loc": "n. 205",
+   "labels": {
+    "it": "Gregorio XII papa",
+    "en": "Pope Gregory XII",
+    "la": "Gregorius XII papa",
+    "es": "Gregorio XII papa",
+    "fr": "Grégoire XII pape",
+    "de": "Papst Gregor XII.",
+    "pt": "Gregório XII papa"
+   },
+   "descriptions": {
+    "it": "Angelo Correr, papa dal 1406 al 1415",
+    "en": "Angelo Correr, pope from 1406 to 1415",
+    "la": "Angelo Correr, papa ab anno 1406 ad 1415",
+    "es": "Angelo Correr, papa de 1406 a 1415",
+    "fr": "Angelo Correr, pape de 1406 à 1415",
+    "de": "Angelo Correr, Papst von 1406 bis 1415",
+    "pt": "Angelo Correr, papa de 1406 a 1415"
+   }
+  },
+  {
+   "rp": "rp:martinus-v",
+   "p3": "Q169612",
+   "loc": "n. 206",
+   "labels": {
+    "it": "Martino V papa",
+    "en": "Pope Martin V",
+    "la": "Martinus V papa",
+    "es": "Martín V papa",
+    "fr": "Martin V pape",
+    "de": "Papst Martin V.",
+    "pt": "Martinho V papa"
+   },
+   "descriptions": {
+    "it": "Oddone Colonna, papa dal 1417 al 1431",
+    "en": "Oddone Colonna, pope from 1417 to 1431",
+    "la": "Oddone Colonna, papa ab anno 1417 ad 1431",
+    "es": "Oddone Colonna, papa de 1417 a 1431",
+    "fr": "Oddone Colonna, pape de 1417 à 1431",
+    "de": "Oddone Colonna, Papst von 1417 bis 1431",
+    "pt": "Oddone Colonna, papa de 1417 a 1431"
+   }
+  },
+  {
+   "rp": "rp:eugenius-iv",
+   "p3": "Q167561",
+   "loc": "n. 207",
+   "labels": {
+    "it": "Eugenio IV papa",
+    "en": "Pope Eugene IV",
+    "la": "Eugenius IV papa",
+    "es": "Eugenio IV papa",
+    "fr": "Eugène IV pape",
+    "de": "Papst Eugen IV.",
+    "pt": "Eugénio IV papa"
+   },
+   "descriptions": {
+    "it": "Gabriele Condulmer, papa dal 1431 al 1447",
+    "en": "Gabriele Condulmer, pope from 1431 to 1447",
+    "la": "Gabriele Condulmer, papa ab anno 1431 ad 1447",
+    "es": "Gabriele Condulmer, papa de 1431 a 1447",
+    "fr": "Gabriele Condulmer, pape de 1431 à 1447",
+    "de": "Gabriele Condulmer, Papst von 1431 bis 1447",
+    "pt": "Gabriele Condulmer, papa de 1431 a 1447"
+   }
+  },
+  {
+   "rp": "rp:nicolaus-v",
+   "p3": "Q134588",
+   "loc": "n. 208",
+   "labels": {
+    "it": "Niccolò V papa",
+    "en": "Pope Nicholas V",
+    "la": "Nicolaus V papa",
+    "es": "Nicolás V papa",
+    "fr": "Nicolas V pape",
+    "de": "Papst Nikolaus V.",
+    "pt": "Nicolau V papa"
+   },
+   "descriptions": {
+    "it": "Tommaso Parentucelli, papa dal 1447 al 1455",
+    "en": "Tommaso Parentucelli, pope from 1447 to 1455",
+    "la": "Tommaso Parentucelli, papa ab anno 1447 ad 1455",
+    "es": "Tommaso Parentucelli, papa de 1447 a 1455",
+    "fr": "Tommaso Parentucelli, pape de 1447 à 1455",
+    "de": "Tommaso Parentucelli, Papst von 1447 bis 1455",
+    "pt": "Tommaso Parentucelli, papa de 1447 a 1455"
+   }
+  },
+  {
+   "rp": "rp:pius-ii",
+   "p3": "Q101437",
+   "loc": "n. 210",
+   "labels": {
+    "it": "Pio II papa",
+    "en": "Pope Pius II",
+    "la": "Pius II papa",
+    "es": "Pío II papa",
+    "fr": "Pie II pape",
+    "de": "Papst Pius II.",
+    "pt": "Pio II papa"
+   },
+   "descriptions": {
+    "it": "Enea Silvio Piccolomini, papa dal 1458 al 1464",
+    "en": "Enea Silvio Piccolomini, pope from 1458 to 1464",
+    "la": "Enea Silvio Piccolomini, papa ab anno 1458 ad 1464",
+    "es": "Enea Silvio Piccolomini, papa de 1458 a 1464",
+    "fr": "Enea Silvio Piccolomini, pape de 1458 à 1464",
+    "de": "Enea Silvio Piccolomini, Papst von 1458 bis 1464",
+    "pt": "Enea Silvio Piccolomini, papa de 1458 a 1464"
+   }
+  },
+  {
+   "rp": "rp:paulus-ii",
+   "p3": "Q102605",
+   "loc": "n. 211",
+   "labels": {
+    "it": "Paolo II papa",
+    "en": "Pope Paul II",
+    "la": "Paulus II papa",
+    "es": "Paulo II papa",
+    "fr": "Paul II pape",
+    "de": "Papst Paul II.",
+    "pt": "Paulo II papa"
+   },
+   "descriptions": {
+    "it": "Pietro Barbo, papa dal 1464 al 1471",
+    "en": "Pietro Barbo, pope from 1464 to 1471",
+    "la": "Pietro Barbo, papa ab anno 1464 ad 1471",
+    "es": "Pietro Barbo, papa de 1464 a 1471",
+    "fr": "Pietro Barbo, pape de 1464 à 1471",
+    "de": "Pietro Barbo, Papst von 1464 bis 1471",
+    "pt": "Pietro Barbo, papa de 1464 a 1471"
+   }
+  },
+  {
+   "rp": "rp:innocentius-viii",
+   "p3": "Q161351",
+   "loc": "n. 213",
+   "labels": {
+    "it": "Innocenzo VIII papa",
+    "en": "Pope Innocent VIII",
+    "la": "Innocentius VIII papa",
+    "es": "Inocencio VIII papa",
+    "fr": "Innocent VIII pape",
+    "de": "Papst Innozenz VIII.",
+    "pt": "Inocêncio VIII papa"
+   },
+   "descriptions": {
+    "it": "Giovanni Battista Cibo, papa dal 1484 al 1492",
+    "en": "Giovanni Battista Cibo, pope from 1484 to 1492",
+    "la": "Giovanni Battista Cibo, papa ab anno 1484 ad 1492",
+    "es": "Giovanni Battista Cibo, papa de 1484 a 1492",
+    "fr": "Giovanni Battista Cibo, pape de 1484 à 1492",
+    "de": "Giovanni Battista Cibo, Papst von 1484 bis 1492",
+    "pt": "Giovanni Battista Cibo, papa de 1484 a 1492"
+   }
+  },
+  {
+   "rp": "rp:alexander-vi",
+   "p3": "Q108316",
+   "loc": "n. 214",
+   "labels": {
+    "it": "Alessandro VI papa",
+    "en": "Pope Alexander VI",
+    "la": "Alexander VI papa",
+    "es": "Alejandro VI papa",
+    "fr": "Alexandre VI pape",
+    "de": "Papst Alexander VI.",
+    "pt": "Alexandre VI papa"
+   },
+   "descriptions": {
+    "it": "Rodrigo de Borja, papa dal 1492 al 1503",
+    "en": "Rodrigo de Borja, pope from 1492 to 1503",
+    "la": "Rodrigo de Borja, papa ab anno 1492 ad 1503",
+    "es": "Rodrigo de Borja, papa de 1492 a 1503",
+    "fr": "Rodrigo de Borja, pape de 1492 à 1503",
+    "de": "Rodrigo de Borja, Papst von 1492 bis 1503",
+    "pt": "Rodrigo de Borja, papa de 1492 a 1503"
+   }
+  },
+  {
+   "rp": "rp:pius-iii",
+   "p3": "Q160030",
+   "loc": "n. 215",
+   "labels": {
+    "it": "Pio III papa",
+    "en": "Pope Pius III",
+    "la": "Pius III papa",
+    "es": "Pío III papa",
+    "fr": "Pie III pape",
+    "de": "Papst Pius III.",
+    "pt": "Pio III papa"
+   },
+   "descriptions": {
+    "it": "Francesco Todeschini-Piccolomini, papa nel 1503",
+    "en": "Francesco Todeschini-Piccolomini, pope in 1503",
+    "la": "Francesco Todeschini-Piccolomini, papa anno 1503",
+    "es": "Francesco Todeschini-Piccolomini, papa en 1503",
+    "fr": "Francesco Todeschini-Piccolomini, pape en 1503",
+    "de": "Francesco Todeschini-Piccolomini, Papst im Jahr 1503",
+    "pt": "Francesco Todeschini-Piccolomini, papa em 1503"
+   }
+  },
+  {
+   "rp": "rp:iulius-ii",
+   "p3": "Q80516",
+   "loc": "n. 216",
+   "labels": {
+    "it": "Giulio II papa",
+    "en": "Pope Julius II",
+    "la": "Iulius II papa",
+    "es": "Julio II papa",
+    "fr": "Jules II pape",
+    "de": "Papst Julius II.",
+    "pt": "Júlio II papa"
+   },
+   "descriptions": {
+    "it": "Giuliano della Rovere, papa dal 1503 al 1513",
+    "en": "Giuliano della Rovere, pope from 1503 to 1513",
+    "la": "Giuliano della Rovere, papa ab anno 1503 ad 1513",
+    "es": "Giuliano della Rovere, papa de 1503 a 1513",
+    "fr": "Giuliano della Rovere, pape de 1503 à 1513",
+    "de": "Giuliano della Rovere, Papst von 1503 bis 1513",
+    "pt": "Giuliano della Rovere, papa de 1503 a 1513"
+   }
+  },
+  {
+   "rp": "rp:leo-x",
+   "p3": "Q49237",
+   "loc": "n. 217",
+   "labels": {
+    "it": "Leone X papa",
+    "en": "Pope Leo X",
+    "la": "Leo X papa",
+    "es": "León X papa",
+    "fr": "Léon X pape",
+    "de": "Papst Leo X.",
+    "pt": "Leão X papa"
+   },
+   "descriptions": {
+    "it": "Giovanni de' Medici, papa dal 1513 al 1521",
+    "en": "Giovanni de' Medici, pope from 1513 to 1521",
+    "la": "Giovanni de' Medici, papa ab anno 1513 ad 1521",
+    "es": "Giovanni de' Medici, papa de 1513 a 1521",
+    "fr": "Giovanni de' Medici, pape de 1513 à 1521",
+    "de": "Giovanni de' Medici, Papst von 1513 bis 1521",
+    "pt": "Giovanni de' Medici, papa de 1513 a 1521"
+   }
+  },
+  {
+   "rp": "rp:hadrianus-vi",
+   "p3": "Q57087",
+   "loc": "n. 218",
+   "labels": {
+    "it": "Adriano VI papa",
+    "en": "Pope Adrian VI",
+    "la": "Hadrianus VI papa",
+    "es": "Adriano VI papa",
+    "fr": "Adrien VI pape",
+    "de": "Papst Hadrian VI.",
+    "pt": "Adriano VI papa"
+   },
+   "descriptions": {
+    "it": "Adriaan Florensz, papa dal 1522 al 1523",
+    "en": "Adriaan Florensz, pope from 1522 to 1523",
+    "la": "Adriaan Florensz, papa ab anno 1522 ad 1523",
+    "es": "Adriaan Florensz, papa de 1522 a 1523",
+    "fr": "Adriaan Florensz, pape de 1522 à 1523",
+    "de": "Adriaan Florensz, Papst von 1522 bis 1523",
+    "pt": "Adriaan Florensz, papa de 1522 a 1523"
+   }
+  },
+  {
+   "rp": "rp:clemens-vii",
+   "p3": "Q83159",
+   "loc": "n. 219",
+   "labels": {
+    "it": "Clemente VII papa",
+    "en": "Pope Clement VII",
+    "la": "Clemens VII papa",
+    "es": "Clemente VII papa",
+    "fr": "Clément VII pape",
+    "de": "Papst Clemens VII.",
+    "pt": "Clemente VII papa"
+   },
+   "descriptions": {
+    "it": "Giulio de' Medici, papa dal 1523 al 1534",
+    "en": "Giulio de' Medici, pope from 1523 to 1534",
+    "la": "Giulio de' Medici, papa ab anno 1523 ad 1534",
+    "es": "Giulio de' Medici, papa de 1523 a 1534",
+    "fr": "Giulio de' Medici, pape de 1523 à 1534",
+    "de": "Giulio de' Medici, Papst von 1523 bis 1534",
+    "pt": "Giulio de' Medici, papa de 1523 a 1534"
+   }
+  },
+  {
+   "rp": "rp:paulus-iii",
+   "p3": "Q133001",
+   "loc": "n. 220",
+   "labels": {
+    "it": "Paolo III papa",
+    "en": "Pope Paul III",
+    "la": "Paulus III papa",
+    "es": "Paulo III papa",
+    "fr": "Paul III pape",
+    "de": "Papst Paul III.",
+    "pt": "Paulo III papa"
+   },
+   "descriptions": {
+    "it": "Alessandro Farnese, papa dal 1534 al 1549",
+    "en": "Alessandro Farnese, pope from 1534 to 1549",
+    "la": "Alessandro Farnese, papa ab anno 1534 ad 1549",
+    "es": "Alessandro Farnese, papa de 1534 a 1549",
+    "fr": "Alessandro Farnese, pape de 1534 à 1549",
+    "de": "Alessandro Farnese, Papst von 1534 bis 1549",
+    "pt": "Alessandro Farnese, papa de 1534 a 1549"
+   }
+  },
+  {
+   "rp": "rp:iulius-iii",
+   "p3": "Q169911",
+   "loc": "n. 221",
+   "labels": {
+    "it": "Giulio III papa",
+    "en": "Pope Julius III",
+    "la": "Iulius III papa",
+    "es": "Julio III papa",
+    "fr": "Jules III pape",
+    "de": "Papst Julius III.",
+    "pt": "Júlio III papa"
+   },
+   "descriptions": {
+    "it": "Giovanni Maria Ciocchi del Monte, papa dal 1550 al 1555",
+    "en": "Giovanni Maria Ciocchi del Monte, pope from 1550 to 1555",
+    "la": "Giovanni Maria Ciocchi del Monte, papa ab anno 1550 ad 1555",
+    "es": "Giovanni Maria Ciocchi del Monte, papa de 1550 a 1555",
+    "fr": "Giovanni Maria Ciocchi del Monte, pape de 1550 à 1555",
+    "de": "Giovanni Maria Ciocchi del Monte, Papst von 1550 bis 1555",
+    "pt": "Giovanni Maria Ciocchi del Monte, papa de 1550 a 1555"
+   }
+  },
+  {
+   "rp": "rp:marcellus-ii",
+   "p3": "Q101776",
+   "loc": "n. 222",
+   "labels": {
+    "it": "Marcello II papa",
+    "en": "Pope Marcellus II",
+    "la": "Marcellus II papa",
+    "es": "Marcelo II papa",
+    "fr": "Marcel II pape",
+    "de": "Papst Marcellus II.",
+    "pt": "Marcelo II papa"
+   },
+   "descriptions": {
+    "it": "Marcello Cervini, papa nel 1555",
+    "en": "Marcello Cervini, pope in 1555",
+    "la": "Marcello Cervini, papa anno 1555",
+    "es": "Marcello Cervini, papa en 1555",
+    "fr": "Marcello Cervini, pape en 1555",
+    "de": "Marcello Cervini, Papst im Jahr 1555",
+    "pt": "Marcello Cervini, papa em 1555"
+   }
+  },
+  {
+   "rp": "rp:paulus-iv",
+   "p3": "Q101430",
+   "loc": "n. 223",
+   "labels": {
+    "it": "Paolo IV papa",
+    "en": "Pope Paul IV",
+    "la": "Paulus IV papa",
+    "es": "Paulo IV papa",
+    "fr": "Paul IV pape",
+    "de": "Papst Paul IV.",
+    "pt": "Paulo IV papa"
+   },
+   "descriptions": {
+    "it": "Gian Pietro Carafa, papa dal 1555 al 1559",
+    "en": "Gian Pietro Carafa, pope from 1555 to 1559",
+    "la": "Gian Pietro Carafa, papa ab anno 1555 ad 1559",
+    "es": "Gian Pietro Carafa, papa de 1555 a 1559",
+    "fr": "Gian Pietro Carafa, pape de 1555 à 1559",
+    "de": "Gian Pietro Carafa, Papst von 1555 bis 1559",
+    "pt": "Gian Pietro Carafa, papa de 1555 a 1559"
+   }
+  },
+  {
+   "rp": "rp:pius-iv",
+   "p3": "Q161983",
+   "loc": "n. 224",
+   "labels": {
+    "it": "Pio IV papa",
+    "en": "Pope Pius IV",
+    "la": "Pius IV papa",
+    "es": "Pío IV papa",
+    "fr": "Pie IV pape",
+    "de": "Papst Pius IV.",
+    "pt": "Pio IV papa"
+   },
+   "descriptions": {
+    "it": "Giovan Angelo Medici, papa dal 1559 al 1565",
+    "en": "Giovan Angelo Medici, pope from 1559 to 1565",
+    "la": "Giovan Angelo Medici, papa ab anno 1559 ad 1565",
+    "es": "Giovan Angelo Medici, papa de 1559 a 1565",
+    "fr": "Giovan Angelo Medici, pape de 1559 à 1565",
+    "de": "Giovan Angelo Medici, Papst von 1559 bis 1565",
+    "pt": "Giovan Angelo Medici, papa de 1559 a 1565"
+   }
+  },
+  {
+   "rp": "rp:gregorius-xiii",
+   "p3": "Q83029",
+   "loc": "n. 226",
+   "labels": {
+    "it": "Gregorio XIII papa",
+    "en": "Pope Gregory XIII",
+    "la": "Gregorius XIII papa",
+    "es": "Gregorio XIII papa",
+    "fr": "Grégoire XIII pape",
+    "de": "Papst Gregor XIII.",
+    "pt": "Gregório XIII papa"
+   },
+   "descriptions": {
+    "it": "Ugo Boncompagni, papa dal 1572 al 1585",
+    "en": "Ugo Boncompagni, pope from 1572 to 1585",
+    "la": "Ugo Boncompagni, papa ab anno 1572 ad 1585",
+    "es": "Ugo Boncompagni, papa de 1572 a 1585",
+    "fr": "Ugo Boncompagni, pape de 1572 à 1585",
+    "de": "Ugo Boncompagni, Papst von 1572 bis 1585",
+    "pt": "Ugo Boncompagni, papa de 1572 a 1585"
+   }
+  },
+  {
+   "rp": "rp:xystus-v",
+   "p3": "Q133350",
+   "loc": "n. 227",
+   "labels": {
+    "it": "Sisto V papa",
+    "en": "Pope Sixtus V",
+    "la": "Xystus V papa",
+    "es": "Sixto V papa",
+    "fr": "Sixte V pape",
+    "de": "Papst Sixtus V.",
+    "pt": "Sisto V papa"
+   },
+   "descriptions": {
+    "it": "Felice Peretti, papa dal 1585 al 1590",
+    "en": "Felice Peretti, pope from 1585 to 1590",
+    "la": "Felice Peretti, papa ab anno 1585 ad 1590",
+    "es": "Felice Peretti, papa de 1585 a 1590",
+    "fr": "Felice Peretti, pape de 1585 à 1590",
+    "de": "Felice Peretti, Papst von 1585 bis 1590",
+    "pt": "Felice Peretti, papa de 1585 a 1590"
+   }
+  },
+  {
+   "rp": "rp:urbanus-vii",
+   "p3": "Q134337",
+   "loc": "n. 228",
+   "labels": {
+    "it": "Urbano VII papa",
+    "en": "Pope Urban VII",
+    "la": "Urbanus VII papa",
+    "es": "Urbano VII papa",
+    "fr": "Urbain VII pape",
+    "de": "Papst Urban VII.",
+    "pt": "Urbano VII papa"
+   },
+   "descriptions": {
+    "it": "Giambattista Castagna, papa nel 1590",
+    "en": "Giambattista Castagna, pope in 1590",
+    "la": "Giambattista Castagna, papa anno 1590",
+    "es": "Giambattista Castagna, papa en 1590",
+    "fr": "Giambattista Castagna, pape en 1590",
+    "de": "Giambattista Castagna, Papst im Jahr 1590",
+    "pt": "Giambattista Castagna, papa em 1590"
+   }
+  },
+  {
+   "rp": "rp:gregorius-xiv",
+   "p3": "Q171622",
+   "loc": "n. 229",
+   "labels": {
+    "it": "Gregorio XIV papa",
+    "en": "Pope Gregory XIV",
+    "la": "Gregorius XIV papa",
+    "es": "Gregorio XIV papa",
+    "fr": "Grégoire XIV pape",
+    "de": "Papst Gregor XIV.",
+    "pt": "Gregório XIV papa"
+   },
+   "descriptions": {
+    "it": "Niccolò Sfondrati, papa dal 1590 al 1591",
+    "en": "Niccolò Sfondrati, pope from 1590 to 1591",
+    "la": "Niccolò Sfondrati, papa ab anno 1590 ad 1591",
+    "es": "Niccolò Sfondrati, papa de 1590 a 1591",
+    "fr": "Niccolò Sfondrati, pape de 1590 à 1591",
+    "de": "Niccolò Sfondrati, Papst von 1590 bis 1591",
+    "pt": "Niccolò Sfondrati, papa de 1590 a 1591"
+   }
+  },
+  {
+   "rp": "rp:innocentius-ix",
+   "p3": "Q167959",
+   "loc": "n. 230",
+   "labels": {
+    "it": "Innocenzo IX papa",
+    "en": "Pope Innocent IX",
+    "la": "Innocentius IX papa",
+    "es": "Inocencio IX papa",
+    "fr": "Innocent IX pape",
+    "de": "Papst Innozenz IX.",
+    "pt": "Inocêncio IX papa"
+   },
+   "descriptions": {
+    "it": "Giovan Antonio Facchinetti, papa nel 1591",
+    "en": "Giovan Antonio Facchinetti, pope in 1591",
+    "la": "Giovan Antonio Facchinetti, papa anno 1591",
+    "es": "Giovan Antonio Facchinetti, papa en 1591",
+    "fr": "Giovan Antonio Facchinetti, pape en 1591",
+    "de": "Giovan Antonio Facchinetti, Papst im Jahr 1591",
+    "pt": "Giovan Antonio Facchinetti, papa em 1591"
+   }
+  },
+  {
+   "rp": "rp:clemens-viii",
+   "p3": "Q170395",
+   "loc": "n. 231",
+   "labels": {
+    "it": "Clemente VIII papa",
+    "en": "Pope Clement VIII",
+    "la": "Clemens VIII papa",
+    "es": "Clemente VIII papa",
+    "fr": "Clément VIII pape",
+    "de": "Papst Clemens VIII.",
+    "pt": "Clemente VIII papa"
+   },
+   "descriptions": {
+    "it": "Ippolito Aldobrandini, papa dal 1592 al 1605",
+    "en": "Ippolito Aldobrandini, pope from 1592 to 1605",
+    "la": "Ippolito Aldobrandini, papa ab anno 1592 ad 1605",
+    "es": "Ippolito Aldobrandini, papa de 1592 a 1605",
+    "fr": "Ippolito Aldobrandini, pape de 1592 à 1605",
+    "de": "Ippolito Aldobrandini, Papst von 1592 bis 1605",
+    "pt": "Ippolito Aldobrandini, papa de 1592 a 1605"
+   }
+  },
+  {
+   "rp": "rp:leo-xi",
+   "p3": "Q132716",
+   "loc": "n. 232",
+   "labels": {
+    "it": "Leone XI papa",
+    "en": "Pope Leo XI",
+    "la": "Leo XI papa",
+    "es": "León XI papa",
+    "fr": "Léon XI pape",
+    "de": "Papst Leo XI.",
+    "pt": "Leão XI papa"
+   },
+   "descriptions": {
+    "it": "Alessandro de' Medici, papa nel 1605",
+    "en": "Alessandro de' Medici, pope in 1605",
+    "la": "Alessandro de' Medici, papa anno 1605",
+    "es": "Alessandro de' Medici, papa en 1605",
+    "fr": "Alessandro de' Medici, pape en 1605",
+    "de": "Alessandro de' Medici, Papst im Jahr 1605",
+    "pt": "Alessandro de' Medici, papa em 1605"
+   }
+  },
+  {
+   "rp": "rp:gregorius-xv",
+   "p3": "Q132692",
+   "loc": "n. 234",
+   "labels": {
+    "it": "Gregorio XV papa",
+    "en": "Pope Gregory XV",
+    "la": "Gregorius XV papa",
+    "es": "Gregorio XV papa",
+    "fr": "Grégoire XV pape",
+    "de": "Papst Gregor XV.",
+    "pt": "Gregório XV papa"
+   },
+   "descriptions": {
+    "it": "Alessandro Ludovisi, papa dal 1621 al 1623",
+    "en": "Alessandro Ludovisi, pope from 1621 to 1623",
+    "la": "Alessandro Ludovisi, papa ab anno 1621 ad 1623",
+    "es": "Alessandro Ludovisi, papa de 1621 a 1623",
+    "fr": "Alessandro Ludovisi, pape de 1621 à 1623",
+    "de": "Alessandro Ludovisi, Papst von 1621 bis 1623",
+    "pt": "Alessandro Ludovisi, papa de 1621 a 1623"
+   }
+  },
+  {
+   "rp": "rp:innocentius-x",
+   "p3": "Q101266",
+   "loc": "n. 236",
+   "labels": {
+    "it": "Innocenzo X papa",
+    "en": "Pope Innocent X",
+    "la": "Innocentius X papa",
+    "es": "Inocencio X papa",
+    "fr": "Innocent X pape",
+    "de": "Papst Innozenz X.",
+    "pt": "Inocêncio X papa"
+   },
+   "descriptions": {
+    "it": "Giovanni Battista Pamphilj, papa dal 1644 al 1655",
+    "en": "Giovanni Battista Pamphilj, pope from 1644 to 1655",
+    "la": "Giovanni Battista Pamphilj, papa ab anno 1644 ad 1655",
+    "es": "Giovanni Battista Pamphilj, papa de 1644 a 1655",
+    "fr": "Giovanni Battista Pamphilj, pape de 1644 à 1655",
+    "de": "Giovanni Battista Pamphilj, Papst von 1644 bis 1655",
+    "pt": "Giovanni Battista Pamphilj, papa de 1644 a 1655"
+   }
+  },
+  {
+   "rp": "rp:alexander-vii",
+   "p3": "Q127254",
+   "loc": "n. 237",
+   "labels": {
+    "it": "Alessandro VII papa",
+    "en": "Pope Alexander VII",
+    "la": "Alexander VII papa",
+    "es": "Alejandro VII papa",
+    "fr": "Alexandre VII pape",
+    "de": "Papst Alexander VII.",
+    "pt": "Alexandre VII papa"
+   },
+   "descriptions": {
+    "it": "Fabio Chigi, papa dal 1655 al 1667",
+    "en": "Fabio Chigi, pope from 1655 to 1667",
+    "la": "Fabio Chigi, papa ab anno 1655 ad 1667",
+    "es": "Fabio Chigi, papa de 1655 a 1667",
+    "fr": "Fabio Chigi, pape de 1655 à 1667",
+    "de": "Fabio Chigi, Papst von 1655 bis 1667",
+    "pt": "Fabio Chigi, papa de 1655 a 1667"
+   }
+  },
+  {
+   "rp": "rp:clemens-ix",
+   "p3": "Q155961",
+   "loc": "n. 238",
+   "labels": {
+    "it": "Clemente IX papa",
+    "en": "Pope Clement IX",
+    "la": "Clemens IX papa",
+    "es": "Clemente IX papa",
+    "fr": "Clément IX pape",
+    "de": "Papst Clemens IX.",
+    "pt": "Clemente IX papa"
+   },
+   "descriptions": {
+    "it": "Giulio Rospigliosi, papa dal 1667 al 1669",
+    "en": "Giulio Rospigliosi, pope from 1667 to 1669",
+    "la": "Giulio Rospigliosi, papa ab anno 1667 ad 1669",
+    "es": "Giulio Rospigliosi, papa de 1667 a 1669",
+    "fr": "Giulio Rospigliosi, pape de 1667 à 1669",
+    "de": "Giulio Rospigliosi, Papst von 1667 bis 1669",
+    "pt": "Giulio Rospigliosi, papa de 1667 a 1669"
+   }
+  },
+  {
+   "rp": "rp:clemens-xiv",
+   "p3": "Q131587",
+   "loc": "n. 249",
+   "labels": {
+    "it": "Clemente XIV papa",
+    "en": "Pope Clement XIV",
+    "la": "Clemens XIV papa",
+    "es": "Clemente XIV papa",
+    "fr": "Clément XIV pape",
+    "de": "Papst Clemens XIV.",
+    "pt": "Clemente XIV papa"
+   },
+   "descriptions": {
+    "it": "Giovanni Vincenzo Antonio Ganganelli, papa dal 1769 al 1774",
+    "en": "Giovanni Vincenzo Antonio Ganganelli, pope from 1769 to 1774",
+    "la": "Giovanni Vincenzo Antonio Ganganelli, papa ab anno 1769 ad 1774",
+    "es": "Giovanni Vincenzo Antonio Ganganelli, papa de 1769 a 1774",
+    "fr": "Giovanni Vincenzo Antonio Ganganelli, pape de 1769 à 1774",
+    "de": "Giovanni Vincenzo Antonio Ganganelli, Papst von 1769 bis 1774",
+    "pt": "Giovanni Vincenzo Antonio Ganganelli, papa de 1769 a 1774"
+   }
+  },
+  {
+   "rp": "rp:pius-viii",
+   "p3": "Q4443",
+   "loc": "n. 253",
+   "labels": {
+    "it": "Pio VIII papa",
+    "en": "Pope Pius VIII",
+    "la": "Pius VIII papa",
+    "es": "Pío VIII papa",
+    "fr": "Pie VIII pape",
+    "de": "Papst Pius VIII.",
+    "pt": "Pio VIII papa"
+   },
+   "descriptions": {
+    "it": "Francesco Saverio Castiglioni, papa dal 1829 al 1830",
+    "en": "Francesco Saverio Castiglioni, pope from 1829 to 1830",
+    "la": "Francesco Saverio Castiglioni, papa ab anno 1829 ad 1830",
+    "es": "Francesco Saverio Castiglioni, papa de 1829 a 1830",
+    "fr": "Francesco Saverio Castiglioni, pape de 1829 à 1830",
+    "de": "Francesco Saverio Castiglioni, Papst von 1829 bis 1830",
+    "pt": "Francesco Saverio Castiglioni, papa de 1829 a 1830"
+   }
+  },
+  {
+   "rp": "rp:ioannes-paulus-i",
+   "p3": "Q37278",
+   "loc": "n. 263",
+   "labels": {
+    "it": "Giovanni Paolo I papa",
+    "en": "Pope John Paul I",
+    "la": "Ioannes Paulus I papa",
+    "es": "Juan Pablo I papa",
+    "fr": "Jean-Paul Ier pape",
+    "de": "Papst Johannes Paul I.",
+    "pt": "João Paulo I papa"
+   },
+   "descriptions": {
+    "it": "Albino Luciani, papa nel 1978",
+    "en": "Albino Luciani, pope in 1978",
+    "la": "Albino Luciani, papa anno 1978",
+    "es": "Albino Luciani, papa en 1978",
+    "fr": "Albino Luciani, pape en 1978",
+    "de": "Albino Luciani, Papst im Jahr 1978",
+    "pt": "Albino Luciani, papa em 1978"
+   }
+  },
+  {
+   "rp": "rp:leo-xiv",
+   "p3": "Q6109517",
+   "loc": "n. 267",
+   "labels": {
+    "it": "Leone XIV papa",
+    "en": "Pope Leo XIV",
+    "la": "Leo XIV papa",
+    "es": "León XIV papa",
+    "fr": "Léon XIV pape",
+    "de": "Papst Leo XIV.",
+    "pt": "Leão XIV papa"
+   },
+   "descriptions": {
+    "it": "Robert Francis Prevost, papa dal 2025",
+    "en": "Robert Francis Prevost, pope since 2025",
+    "la": "Robert Francis Prevost, papa ab anno 2025",
+    "es": "Robert Francis Prevost, papa desde 2025",
+    "fr": "Robert Francis Prevost, pape depuis 2025",
+    "de": "Robert Francis Prevost, Papst seit 2025",
+    "pt": "Robert Francis Prevost, papa desde 2025"
+   }
+  }
+ ],
+ "type": [
+  {
+   "id": "Q170",
+   "rp": "rp:petrus",
+   "loc": "n. 1"
+  },
+  {
+   "id": "Q5992",
+   "rp": "rp:linus-i",
+   "loc": "n. 2"
+  },
+  {
+   "id": "Q2851",
+   "rp": "rp:anacletus-i",
+   "loc": "n. 3"
+  },
+  {
+   "id": "Q1051",
+   "rp": "rp:clemens-i",
+   "loc": "n. 4"
+  },
+  {
+   "id": "Q6566",
+   "rp": "rp:evaristus-i",
+   "loc": "n. 5"
+  },
+  {
+   "id": "Q2493",
+   "rp": "rp:xystus-i",
+   "loc": "n. 7"
+  },
+  {
+   "id": "Q1147",
+   "rp": "rp:telesphorus-i",
+   "loc": "n. 8"
+  },
+  {
+   "id": "Q1264",
+   "rp": "rp:hyginus-i",
+   "loc": "n. 9"
+  },
+  {
+   "id": "Q4163",
+   "rp": "rp:pius-i",
+   "loc": "n. 10"
+  },
+  {
+   "id": "Q2776",
+   "rp": "rp:anicetus-i",
+   "loc": "n. 11"
+  },
+  {
+   "id": "Q2815",
+   "rp": "rp:soter-i",
+   "loc": "n. 12"
+  },
+  {
+   "id": "Q3314",
+   "rp": "rp:eleutherius-i",
+   "loc": "n. 13"
+  },
+  {
+   "id": "Q4590",
+   "rp": "rp:victor-i",
+   "loc": "n. 14"
+  },
+  {
+   "id": "Q7428",
+   "rp": "rp:zephyrinus-i",
+   "loc": "n. 15"
+  },
+  {
+   "id": "Q996",
+   "rp": "rp:callistus-i",
+   "loc": "n. 16"
+  },
+  {
+   "id": "Q3206",
+   "rp": "rp:urbanus-i",
+   "loc": "n. 17"
+  },
+  {
+   "id": "Q913",
+   "rp": "rp:pontianus-i",
+   "loc": "n. 18"
+  },
+  {
+   "id": "Q1150",
+   "rp": "rp:antherus-i",
+   "loc": "n. 19"
+  },
+  {
+   "id": "Q737",
+   "rp": "rp:fabianus-i",
+   "loc": "n. 20"
+  },
+  {
+   "id": "Q974",
+   "rp": "rp:cornelius-i",
+   "loc": "n. 21"
+  },
+  {
+   "id": "Q2123",
+   "rp": "rp:lucius-i",
+   "loc": "n. 22"
+  },
+  {
+   "id": "Q4708",
+   "rp": "rp:stephanus-i",
+   "loc": "n. 23"
+  },
+  {
+   "id": "Q906",
+   "rp": "rp:xystus-ii",
+   "loc": "n. 24"
+  },
+  {
+   "id": "Q7476",
+   "rp": "rp:dionysius-i",
+   "loc": "n. 25"
+  },
+  {
+   "id": "Q7508",
+   "rp": "rp:felix-i",
+   "loc": "n. 26"
+  },
+  {
+   "id": "Q7236",
+   "rp": "rp:eutychianus-i",
+   "loc": "n. 27"
+  },
+  {
+   "id": "Q2806",
+   "rp": "rp:caius-i",
+   "loc": "n. 28"
+  },
+  {
+   "id": "Q1342",
+   "rp": "rp:marcellus-i",
+   "loc": "n. 30"
+  },
+  {
+   "id": "Q4987",
+   "rp": "rp:eusebius-i",
+   "loc": "n. 31"
+  },
+  {
+   "id": "Q1254",
+   "rp": "rp:miltiades-i",
+   "loc": "n. 32"
+  },
+  {
+   "id": "Q1066",
+   "rp": "rp:silvester-i",
+   "loc": "n. 33"
+  },
+  {
+   "id": "Q6255",
+   "rp": "rp:marcus-i",
+   "loc": "n. 34"
+  },
+  {
+   "id": "Q2606",
+   "rp": "rp:iulius-i",
+   "loc": "n. 35"
+  },
+  {
+   "id": "Q1060",
+   "rp": "rp:damasus-i",
+   "loc": "n. 37"
+  },
+  {
+   "id": "Q7068",
+   "rp": "rp:siricius-i",
+   "loc": "n. 38"
+  },
+  {
+   "id": "Q7416",
+   "rp": "rp:anastasius-i",
+   "loc": "n. 39"
+  },
+  {
+   "id": "Q2214",
+   "rp": "rp:innocentius-i",
+   "loc": "n. 40"
+  },
+  {
+   "id": "Q7481",
+   "rp": "rp:zosimus-i",
+   "loc": "n. 41"
+  },
+  {
+   "id": "Q5541",
+   "rp": "rp:bonifatius-i",
+   "loc": "n. 42"
+  },
+  {
+   "id": "Q4542",
+   "rp": "rp:caelestinus-i",
+   "loc": "n. 43"
+  },
+  {
+   "id": "Q5054",
+   "rp": "rp:xystus-iii",
+   "loc": "n. 44"
+  },
+  {
+   "id": "Q1043",
+   "rp": "rp:leo-i",
+   "loc": "n. 45"
+  },
+  {
+   "id": "Q2061",
+   "rp": "rp:hilarius-i",
+   "loc": "n. 46"
+  },
+  {
+   "id": "Q2192",
+   "rp": "rp:simplicius-i",
+   "loc": "n. 47"
+  },
+  {
+   "id": "Q2067",
+   "rp": "rp:felix-iii",
+   "loc": "n. 48"
+  },
+  {
+   "id": "Q6968",
+   "rp": "rp:gelasius-i",
+   "loc": "n. 49"
+  },
+  {
+   "id": "Q4395",
+   "rp": "rp:symmachus-i",
+   "loc": "n. 51"
+  },
+  {
+   "id": "Q4748",
+   "rp": "rp:hormisdas-i",
+   "loc": "n. 52"
+  },
+  {
+   "id": "Q833",
+   "rp": "rp:ioannes-i",
+   "loc": "n. 53"
+  },
+  {
+   "id": "Q6341",
+   "rp": "rp:felix-iv",
+   "loc": "n. 54"
+  },
+  {
+   "id": "Q2805",
+   "rp": "rp:agapitus-i",
+   "loc": "n. 57"
+  },
+  {
+   "id": "Q7181",
+   "rp": "rp:silverius-i",
+   "loc": "n. 58"
+  },
+  {
+   "id": "Q970",
+   "rp": "rp:gregorius-i",
+   "loc": "n. 64"
+  },
+  {
+   "id": "Q3044",
+   "rp": "rp:bonifatius-iv",
+   "loc": "n. 67"
+  },
+  {
+   "id": "Q6744",
+   "rp": "rp:adeodatus-i",
+   "loc": "n. 68"
+  },
+  {
+   "id": "Q794",
+   "rp": "rp:martinus-i",
+   "loc": "n. 74"
+  },
+  {
+   "id": "Q3442",
+   "rp": "rp:eugenius-i",
+   "loc": "n. 75"
+  },
+  {
+   "id": "Q1508",
+   "rp": "rp:vitalianus-i",
+   "loc": "n. 76"
+  },
+  {
+   "id": "Q1241",
+   "rp": "rp:agatho-i",
+   "loc": "n. 79"
+  },
+  {
+   "id": "Q3922",
+   "rp": "rp:leo-ii",
+   "loc": "n. 80"
+  },
+  {
+   "id": "Q3043",
+   "rp": "rp:benedictus-ii",
+   "loc": "n. 81"
+  },
+  {
+   "id": "Q5655",
+   "rp": "rp:sergius-i",
+   "loc": "n. 84"
+  },
+  {
+   "id": "Q1802",
+   "rp": "rp:gregorius-ii",
+   "loc": "n. 89"
+  },
+  {
+   "id": "Q7260",
+   "rp": "rp:gregorius-iii",
+   "loc": "n. 90"
+  },
+  {
+   "id": "Q2259",
+   "rp": "rp:zacharias-i",
+   "loc": "n. 91"
+  },
+  {
+   "id": "Q7562",
+   "rp": "rp:stephanus-ii",
+   "loc": "n. 92"
+  },
+  {
+   "id": "Q3849",
+   "rp": "rp:paulus-i",
+   "loc": "n. 93"
+  },
+  {
+   "id": "Q3637",
+   "rp": "rp:leo-iii",
+   "loc": "n. 96"
+  },
+  {
+   "id": "Q1803",
+   "rp": "rp:paschalis-i",
+   "loc": "n. 98"
+  },
+  {
+   "id": "Q4326",
+   "rp": "rp:leo-iv",
+   "loc": "n. 103"
+  },
+  {
+   "id": "Q6828",
+   "rp": "rp:nicolaus-i",
+   "loc": "n. 105"
+  },
+  {
+   "id": "Q4009",
+   "rp": "rp:hadrianus-iii",
+   "loc": "n. 109"
+  },
+  {
+   "id": "Q7564",
+   "rp": "rp:ioannes-xv",
+   "loc": "n. 137"
+  },
+  {
+   "id": "Q7560",
+   "rp": "rp:clemens-ii",
+   "loc": "n. 149"
+  },
+  {
+   "id": "Q2755",
+   "rp": "rp:leo-ix",
+   "loc": "n. 152"
+  },
+  {
+   "id": "Q838",
+   "rp": "rp:gregorius-vii",
+   "loc": "n. 157"
+  },
+  {
+   "id": "Q5832",
+   "rp": "rp:victor-iii",
+   "loc": "n. 158"
+  },
+  {
+   "id": "Q4615",
+   "rp": "rp:urbanus-ii",
+   "loc": "n. 159"
+  },
+  {
+   "id": "Q4007",
+   "rp": "rp:eugenius-iii",
+   "loc": "n. 167"
+  },
+  {
+   "id": "Q7554",
+   "rp": "rp:caelestinus-iii",
+   "loc": "n. 175"
+  },
+  {
+   "id": "Q7558",
+   "rp": "rp:innocentius-iii",
+   "loc": "n. 176"
+  },
+  {
+   "id": "Q7559",
+   "rp": "rp:honorius-iii",
+   "loc": "n. 177"
+  },
+  {
+   "id": "Q1247",
+   "rp": "rp:gregorius-x",
+   "loc": "n. 184"
+  },
+  {
+   "id": "Q3774",
+   "rp": "rp:innocentius-v",
+   "loc": "n. 185"
+  },
+  {
+   "id": "Q3203",
+   "rp": "rp:caelestinus-v",
+   "loc": "n. 192"
+  },
+  {
+   "id": "Q3987",
+   "rp": "rp:benedictus-xi",
+   "loc": "n. 194"
+  },
+  {
+   "id": "Q7421",
+   "rp": "rp:urbanus-v",
+   "loc": "n. 200"
+  },
+  {
+   "id": "Q7563",
+   "rp": "rp:callistus-iii",
+   "loc": "n. 209"
+  },
+  {
+   "id": "Q7565",
+   "rp": "rp:xystus-iv",
+   "loc": "n. 212"
+  },
+  {
+   "id": "Q802",
+   "rp": "rp:pius-v",
+   "loc": "n. 225"
+  },
+  {
+   "id": "Q7552",
+   "rp": "rp:paulus-v",
+   "loc": "n. 233"
+  },
+  {
+   "id": "Q7566",
+   "rp": "rp:urbanus-viii",
+   "loc": "n. 235"
+  },
+  {
+   "id": "Q7550",
+   "rp": "rp:clemens-x",
+   "loc": "n. 239"
+  },
+  {
+   "id": "Q4864",
+   "rp": "rp:innocentius-xi",
+   "loc": "n. 240"
+  },
+  {
+   "id": "Q7561",
+   "rp": "rp:alexander-viii",
+   "loc": "n. 241"
+  },
+  {
+   "id": "Q7569",
+   "rp": "rp:innocentius-xii",
+   "loc": "n. 242"
+  },
+  {
+   "id": "Q7553",
+   "rp": "rp:clemens-xi",
+   "loc": "n. 243"
+  },
+  {
+   "id": "Q7568",
+   "rp": "rp:innocentius-xiii",
+   "loc": "n. 244"
+  },
+  {
+   "id": "Q7551",
+   "rp": "rp:benedictus-xiii",
+   "loc": "n. 245"
+  },
+  {
+   "id": "Q7556",
+   "rp": "rp:clemens-xii",
+   "loc": "n. 246"
+  },
+  {
+   "id": "Q7567",
+   "rp": "rp:benedictus-xiv",
+   "loc": "n. 247"
+  },
+  {
+   "id": "Q7548",
+   "rp": "rp:clemens-xiii",
+   "loc": "n. 248"
+  },
+  {
+   "id": "Q7547",
+   "rp": "rp:pius-vi",
+   "loc": "n. 250"
+  },
+  {
+   "id": "Q7557",
+   "rp": "rp:pius-vii",
+   "loc": "n. 251"
+  },
+  {
+   "id": "Q7555",
+   "rp": "rp:leo-xii",
+   "loc": "n. 252"
+  },
+  {
+   "id": "Q7546",
+   "rp": "rp:gregorius-xvi",
+   "loc": "n. 254"
+  },
+  {
+   "id": "Q1756",
+   "rp": "rp:pius-ix",
+   "loc": "n. 255"
+  },
+  {
+   "id": "Q7543",
+   "rp": "rp:leo-xiii",
+   "loc": "n. 256"
+  },
+  {
+   "id": "Q919",
+   "rp": "rp:pius-x",
+   "loc": "n. 257"
+  },
+  {
+   "id": "Q7549",
+   "rp": "rp:benedictus-xv",
+   "loc": "n. 258"
+  },
+  {
+   "id": "Q7542",
+   "rp": "rp:pius-xi",
+   "loc": "n. 259"
+  },
+  {
+   "id": "Q7541",
+   "rp": "rp:pius-xii",
+   "loc": "n. 260"
+  },
+  {
+   "id": "Q995",
+   "rp": "rp:ioannes-xxiii",
+   "loc": "n. 261"
+  },
+  {
+   "id": "Q842",
+   "rp": "rp:paulus-vi",
+   "loc": "n. 262"
+  },
+  {
+   "id": "Q1004",
+   "rp": "rp:ioannes-paulus-ii",
+   "loc": "n. 264"
+  },
+  {
+   "id": "Q7545",
+   "rp": "rp:benedictus-xvi",
+   "loc": "n. 265"
+  },
+  {
+   "id": "Q7544",
+   "rp": "rp:franciscus-i",
+   "loc": "n. 266"
+  }
+ ]
+}

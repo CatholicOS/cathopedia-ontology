@@ -1,0 +1,1256 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q637",
+   "article": null,
+   "labels": {
+    "it": "mistero della vita di Maria",
+    "en": "mystery of the life of Mary",
+    "la": "mysterium vitae Mariae",
+    "es": "misterio de la vida de María",
+    "fr": "mystère de la vie de Marie",
+    "de": "Geheimnis des Lebens Marias",
+    "pt": "mistério da vida de Maria"
+   },
+   "descriptions": {
+    "it": "evento della vita della Vergine Maria che la Chiesa contempla e celebra nella liturgia, in unione al mistero di Cristo",
+    "en": "an event in the life of the Virgin Mary that the Church contemplates and celebrates in the liturgy, in union with the mystery of Christ",
+    "la": "eventus vitae Mariae Virginis quem Ecclesia in liturgia, cum mysterio Christi coniunctum, contemplatur et celebrat",
+    "es": "acontecimiento de la vida de la Virgen María que la Iglesia contempla y celebra en la liturgia, en unión con el misterio de Cristo",
+    "fr": "événement de la vie de la Vierge Marie que l’Église contemple et célèbre dans la liturgie, en union avec le mystère du Christ",
+    "de": "Ereignis im Leben der Jungfrau Maria, das die Kirche in der Liturgie in Verbindung mit dem Geheimnis Christi betrachtet und feiert",
+    "pt": "acontecimento da vida da Virgem Maria que a Igreja contempla e celebra na liturgia, em união com o mistério de Cristo"
+   }
+  },
+  {
+   "id": "Q638",
+   "article": "Apparizioni e altre manifestazioni mariane",
+   "labels": {
+    "it": "apparizione mariana",
+    "en": "Marian apparition",
+    "la": "apparitio Mariana",
+    "es": "aparición mariana",
+    "fr": "apparition mariale",
+    "de": "Marienerscheinung",
+    "pt": "aparição mariana"
+   },
+   "descriptions": {
+    "it": "evento in cui la Vergine Maria si è manifestata a una o più persone; la Chiesa può riconoscerne il culto, senza farne oggetto di fede",
+    "en": "an event in which the Virgin Mary showed herself to one or more persons; the Church may approve its cult without making it a matter of faith",
+    "la": "eventus quo Maria Virgo uni vel pluribus personis se manifestavit; Ecclesia cultum eius probare potest, non tamen ut rem fidei",
+    "es": "acontecimiento en que la Virgen María se manifestó a una o más personas; la Iglesia puede aprobar su culto sin hacerlo objeto de fe",
+    "fr": "événement où la Vierge Marie s’est manifestée à une ou plusieurs personnes ; l’Église peut en approuver le culte sans en faire un objet de foi",
+    "de": "Ereignis, in dem sich die Jungfrau Maria einer oder mehreren Personen gezeigt hat; die Kirche kann ihre Verehrung billigen, ohne sie zum Glaubensinhalt zu machen",
+    "pt": "acontecimento em que a Virgem Maria se manifestou a uma ou mais pessoas; a Igreja pode aprovar o seu culto sem o tornar objeto de fé"
+   }
+  },
+  {
+   "id": "Q639",
+   "article": "Basilica",
+   "labels": {
+    "it": "basilica",
+    "en": "basilica",
+    "la": "basilica",
+    "es": "basílica",
+    "fr": "basilique",
+    "de": "Basilika",
+    "pt": "basílica"
+   },
+   "descriptions": {
+    "it": "chiesa di particolare importanza per storia, culto o arte, a cui la Santa Sede ha dato questo titolo",
+    "en": "a church of particular importance for its history, worship or art, to which the Holy See has given this title",
+    "la": "ecclesia ob historiam, cultum vel artem praecipui momenti, cui Sancta Sedes hunc titulum dedit",
+    "es": "iglesia de particular importancia por su historia, culto o arte, a la que la Santa Sede ha dado este título",
+    "fr": "église d’une importance particulière pour son histoire, son culte ou son art, à laquelle le Saint-Siège a donné ce titre",
+    "de": "Kirche von besonderer Bedeutung durch Geschichte, Kult oder Kunst, der der Heilige Stuhl diesen Titel verliehen hat",
+    "pt": "igreja de particular importância pela sua história, culto ou arte, à qual a Santa Sé deu este título"
+   }
+  },
+  {
+   "id": "Q640",
+   "article": "San Michele arcangelo",
+   "labels": {
+    "it": "Michele arcangelo",
+    "en": "Michael the Archangel",
+    "la": "Michael archangelus",
+    "es": "Miguel arcángel",
+    "fr": "Michel archange",
+    "de": "Erzengel Michael",
+    "pt": "Miguel arcanjo"
+   },
+   "descriptions": {
+    "it": "arcangelo il cui nome significa «Chi è come Dio?»; protegge il popolo di Dio e guida le schiere celesti nella lotta contro il diavolo",
+    "en": "archangel whose name means “Who is like God?”; he protects the people of God and leads the heavenly hosts in the fight against the devil",
+    "la": "archangelus cuius nomen significat «Quis ut Deus?»; populum Dei tuetur et caelestes exercitus in pugna contra diabolum ducit",
+    "es": "arcángel cuyo nombre significa «¿Quién como Dios?»; protege al pueblo de Dios y guía las milicias celestiales en la lucha contra el diablo",
+    "fr": "archange dont le nom signifie « Qui est comme Dieu ? » ; il protège le peuple de Dieu et conduit les armées célestes dans le combat contre le diable",
+    "de": "Erzengel, dessen Name „Wer ist wie Gott?“ bedeutet; er schützt das Volk Gottes und führt die himmlischen Heerscharen im Kampf gegen den Teufel",
+    "pt": "arcanjo cujo nome significa «Quem como Deus?»; protege o povo de Deus e guia as milícias celestes na luta contra o diabo"
+   }
+  },
+  {
+   "id": "Q641",
+   "article": "San Gabriele arcangelo",
+   "labels": {
+    "it": "Gabriele arcangelo",
+    "en": "Gabriel the Archangel",
+    "la": "Gabriel archangelus",
+    "es": "Gabriel arcángel",
+    "fr": "Gabriel archange",
+    "de": "Erzengel Gabriel",
+    "pt": "Gabriel arcanjo"
+   },
+   "descriptions": {
+    "it": "arcangelo messaggero di Dio: spiega a Daniele il disegno di Dio e annuncia a Zaccaria la nascita di Giovanni e a Maria quella di Gesù",
+    "en": "archangel and messenger of God: he explains God’s plan to Daniel and announces the birth of John to Zechariah and that of Jesus to Mary",
+    "la": "archangelus nuntius Dei: Danieli consilium Dei explanat et Zachariae nativitatem Ioannis, Mariae nativitatem Iesu nuntiat",
+    "es": "arcángel mensajero de Dios: explica a Daniel el designio de Dios y anuncia a Zacarías el nacimiento de Juan y a María el de Jesús",
+    "fr": "archange messager de Dieu : il explique à Daniel le dessein de Dieu et annonce à Zacharie la naissance de Jean et à Marie celle de Jésus",
+    "de": "Erzengel und Bote Gottes: er erklärt Daniel den Plan Gottes und verkündet Zacharias die Geburt des Johannes und Maria die Geburt Jesu",
+    "pt": "arcanjo mensageiro de Deus: explica a Daniel o desígnio de Deus e anuncia a Zacarias o nascimento de João e a Maria o de Jesus"
+   }
+  },
+  {
+   "id": "Q642",
+   "article": "San Raffaele arcangelo",
+   "labels": {
+    "it": "Raffaele arcangelo",
+    "en": "Raphael the Archangel",
+    "la": "Raphael archangelus",
+    "es": "Rafael arcángel",
+    "fr": "Raphaël archange",
+    "de": "Erzengel Raphael",
+    "pt": "Rafael arcanjo"
+   },
+   "descriptions": {
+    "it": "arcangelo il cui nome significa «Dio ha guarito», uno dei sette angeli che stanno alla presenza del Signore; accompagna Tobia nel viaggio",
+    "en": "archangel whose name means “God has healed”, one of the seven angels who stand before the Lord; he accompanies Tobias on his journey",
+    "la": "archangelus cuius nomen significat «Deus sanavit», unus ex septem angelis qui coram Domino adstant; Tobiam in itinere comitatur",
+    "es": "arcángel cuyo nombre significa «Dios ha curado», uno de los siete ángeles que están en presencia del Señor; acompaña a Tobías en el viaje",
+    "fr": "archange dont le nom signifie « Dieu a guéri », l’un des sept anges qui se tiennent devant le Seigneur ; il accompagne Tobie dans son voyage",
+    "de": "Erzengel, dessen Name „Gott hat geheilt“ bedeutet, einer der sieben Engel, die vor dem Herrn stehen; er begleitet Tobias auf der Reise",
+    "pt": "arcanjo cujo nome significa «Deus curou», um dos sete anjos que estão na presença do Senhor; acompanha Tobias na viagem"
+   }
+  },
+  {
+   "id": "Q643",
+   "article": "Conversione di San Paolo",
+   "labels": {
+    "it": "conversione di Paolo",
+    "en": "conversion of Paul",
+    "la": "conversio Pauli",
+    "es": "conversión de Pablo",
+    "fr": "conversion de Paul",
+    "de": "Bekehrung des Paulus",
+    "pt": "conversão de Paulo"
+   },
+   "descriptions": {
+    "it": "incontro di Paolo con Cristo risorto sulla via di Damasco, per cui da persecutore dei cristiani divenne apostolo delle genti",
+    "en": "Paul’s encounter with the risen Christ on the road to Damascus, by which the persecutor of Christians became the apostle of the nations",
+    "la": "occursus Pauli cum Christo resuscitato in via Damasci, quo ex persecutore christianorum apostolus gentium factus est",
+    "es": "encuentro de Pablo con Cristo resucitado en el camino de Damasco, por el que de perseguidor de los cristianos se hizo apóstol de los gentiles",
+    "fr": "rencontre de Paul avec le Christ ressuscité sur le chemin de Damas, par laquelle le persécuteur des chrétiens devint l’apôtre des nations",
+    "de": "Begegnung des Paulus mit dem auferstandenen Christus vor Damaskus, durch die der Verfolger der Christen zum Apostel der Völker wurde",
+    "pt": "encontro de Paulo com Cristo ressuscitado no caminho de Damasco, pelo qual de perseguidor dos cristãos se tornou apóstolo dos gentios"
+   }
+  },
+  {
+   "id": "Q644",
+   "article": "Primato di Pietro",
+   "labels": {
+    "it": "primato di Pietro",
+    "en": "primacy of Peter",
+    "la": "primatus Petri",
+    "es": "primado de Pedro",
+    "fr": "primauté de Pierre",
+    "de": "Primat des Petrus",
+    "pt": "primado de Pedro"
+   },
+   "descriptions": {
+    "it": "missione affidata da Cristo a Pietro, roccia della Chiesa, e continuata dal vescovo di Roma, la cui cattedra presiede alla comunione universale della carità",
+    "en": "the mission Christ entrusted to Peter, the rock of the Church, continued by the Bishop of Rome, whose chair presides over the universal communion of charity",
+    "la": "munus a Christo Petro, petrae Ecclesiae, commissum et ab episcopo Romano continuatum, cuius cathedra universo caritatis coetui praesidet",
+    "es": "misión confiada por Cristo a Pedro, roca de la Iglesia, y continuada por el obispo de Roma, cuya cátedra preside la comunión universal de la caridad",
+    "fr": "mission confiée par le Christ à Pierre, pierre de l’Église, et continuée par l’évêque de Rome, dont la chaire préside à la communion universelle de la charité",
+    "de": "von Christus dem Petrus, dem Felsen der Kirche, anvertraute Sendung, fortgeführt vom Bischof von Rom, dessen Kathedra der universalen Gemeinschaft der Liebe vorsteht",
+    "pt": "missão confiada por Cristo a Pedro, rocha da Igreja, e continuada pelo bispo de Roma, cuja cátedra preside à comunhão universal da caridade"
+   }
+  },
+  {
+   "id": "Q645",
+   "article": null,
+   "labels": {
+    "it": "visita di Maria a Elisabetta",
+    "en": "visit of Mary to Elizabeth",
+    "la": "visitatio Mariae ad Elisabeth",
+    "es": "visita de María a Isabel",
+    "fr": "visite de Marie à Élisabeth",
+    "de": "Besuch Marias bei Elisabet",
+    "pt": "visita de Maria a Isabel"
+   },
+   "descriptions": {
+    "it": "Maria, incinta di Gesù, si reca in fretta da Elisabetta, che la accoglie come Madre del suo Signore; Giovanni sussulta nel grembo e Maria canta il Magnificat",
+    "en": "Mary, with child by Jesus, goes in haste to Elizabeth, who greets her as the Mother of her Lord; John leaps in the womb and Mary sings the Magnificat",
+    "la": "Maria, Iesum in utero ferens, cum festinatione ad Elisabeth pergit, quae eam ut Matrem Domini sui salutat; Ioannes in utero exsultat et Maria Magnificat canit",
+    "es": "María, encinta de Jesús, va deprisa a casa de Isabel, que la acoge como Madre de su Señor; Juan salta en el seno y María canta el Magníficat",
+    "fr": "Marie, enceinte de Jésus, se rend en hâte chez Élisabeth, qui l’accueille comme la Mère de son Seigneur ; Jean tressaille dans le sein et Marie chante le Magnificat",
+    "de": "Maria, die Jesus empfangen hat, eilt zu Elisabet, die sie als Mutter ihres Herrn begrüßt; Johannes hüpft im Mutterleib, und Maria singt das Magnificat",
+    "pt": "Maria, grávida de Jesus, vai apressadamente a casa de Isabel, que a acolhe como Mãe do seu Senhor; João estremece no seio e Maria canta o Magnificat"
+   }
+  },
+  {
+   "id": "Q646",
+   "article": null,
+   "labels": {
+    "it": "presentazione di Maria al Tempio",
+    "en": "presentation of Mary in the Temple",
+    "la": "praesentatio Mariae in Templo",
+    "es": "presentación de María en el Templo",
+    "fr": "présentation de Marie au Temple",
+    "de": "Darstellung Marias im Tempel",
+    "pt": "apresentação de Maria no Templo"
+   },
+   "descriptions": {
+    "it": "offerta di Maria bambina a Dio nel Tempio, narrata dal Protovangelo di Giacomo, apocrifo del II secolo: indica la sua totale appartenenza a Dio fin dall’infanzia",
+    "en": "the offering of the child Mary to God in the Temple, told in the Protoevangelium of James, a 2nd-century apocryphon: it shows she belonged wholly to God from childhood",
+    "la": "oblatio Mariae puellae Deo in Templo, a Protoevangelio Iacobi, apocrypho saeculi II, narrata: eam inde ab infantia totam Deo pertinere significat",
+    "es": "ofrenda de María niña a Dios en el Templo, narrada por el Protoevangelio de Santiago, apócrifo del siglo II: indica su total pertenencia a Dios desde la infancia",
+    "fr": "offrande de Marie enfant à Dieu au Temple, racontée par le Protévangile de Jacques, apocryphe du IIe siècle : elle montre son appartenance totale à Dieu dès l’enfance",
+    "de": "Weihe des Kindes Maria an Gott im Tempel, erzählt im Protevangelium des Jakobus, einer Apokryphe des 2. Jahrhunderts: sie zeigt ihre völlige Hingabe an Gott von Kindheit an",
+    "pt": "oferta de Maria menina a Deus no Templo, narrada pelo Protoevangelho de Tiago, apócrifo do século II: indica a sua total pertença a Deus desde a infância"
+   }
+  },
+  {
+   "id": "Q647",
+   "article": null,
+   "labels": {
+    "it": "Maria presso la croce",
+    "en": "Mary at the foot of the Cross",
+    "la": "Maria iuxta crucem",
+    "es": "María al pie de la cruz",
+    "fr": "Marie au pied de la croix",
+    "de": "Maria unter dem Kreuz",
+    "pt": "Maria junto à cruz"
+   },
+   "descriptions": {
+    "it": "la Madre di Gesù sta presso la croce del Figlio e partecipa al suo dolore; lì la sua maternità si estende a tutta l’umanità redenta",
+    "en": "the Mother of Jesus stands by the Cross of her Son and shares in his suffering; there her motherhood is extended to all redeemed humanity",
+    "la": "Mater Iesu iuxta crucem Filii stat eiusque doloris particeps fit; ibi maternitas eius ad universam humanitatem redemptam extenditur",
+    "es": "la Madre de Jesús está junto a la cruz de su Hijo y participa en su dolor; allí su maternidad se extiende a toda la humanidad redimida",
+    "fr": "la Mère de Jésus se tient près de la croix de son Fils et prend part à sa souffrance ; là sa maternité s’étend à toute l’humanité rachetée",
+    "de": "die Mutter Jesu steht beim Kreuz ihres Sohnes und hat Anteil an seinem Leiden; dort weitet sich ihre Mutterschaft auf die ganze erlöste Menschheit",
+    "pt": "a Mãe de Jesus está junto à cruz do seu Filho e participa na sua dor; ali a sua maternidade estende-se a toda a humanidade redimida"
+   }
+  },
+  {
+   "id": "Q648",
+   "article": null,
+   "labels": {
+    "it": "regalità di Maria",
+    "en": "queenship of Mary",
+    "la": "regalitas Mariae",
+    "es": "realeza de María",
+    "fr": "royauté de Marie",
+    "de": "Königtum Marias",
+    "pt": "realeza de Maria"
+   },
+   "descriptions": {
+    "it": "Maria, assunta in cielo, è esaltata dal Signore come Regina dell’universo e partecipa pienamente alla regalità di Cristo suo Figlio",
+    "en": "Mary, taken up into heaven, is exalted by the Lord as Queen over all things and shares fully in the kingship of Christ her Son",
+    "la": "Maria, in caelum assumpta, a Domino ut universorum Regina exaltatur et regalitatis Christi Filii sui plene particeps est",
+    "es": "María, asunta al cielo, es exaltada por el Señor como Reina del universo y participa plenamente en la realeza de Cristo su Hijo",
+    "fr": "Marie, élevée au ciel, est exaltée par le Seigneur comme Reine de l’univers et participe pleinement à la royauté du Christ son Fils",
+    "de": "Maria, in den Himmel aufgenommen, wird vom Herrn als Königin des Alls erhöht und hat vollen Anteil am Königtum Christi, ihres Sohnes",
+    "pt": "Maria, elevada ao céu, é exaltada pelo Senhor como Rainha do universo e participa plenamente da realeza de Cristo seu Filho"
+   }
+  },
+  {
+   "id": "Q649",
+   "article": null,
+   "labels": {
+    "it": "Madonna del Rosario",
+    "en": "Our Lady of the Rosary",
+    "la": "Beata Maria Virgo a Rosario",
+    "es": "Virgen del Rosario",
+    "fr": "Notre-Dame du Rosaire",
+    "de": "Unsere Liebe Frau vom Rosenkranz",
+    "pt": "Nossa Senhora do Rosário"
+   },
+   "descriptions": {
+    "it": "titolo con cui si invoca Maria, che accompagna i fedeli nella preghiera del Rosario; la memoria è legata alla vittoria di Lepanto (7 ottobre 1571)",
+    "en": "a title under which Mary is invoked as the one who accompanies the faithful in praying the Rosary; the memorial is linked to the victory of Lepanto (7 October 1571)",
+    "la": "titulus quo Maria invocatur, quae fideles in prece Rosarii comitatur; memoria cum victoria apud Naupactum (7 octobris 1571) coniungitur",
+    "es": "título con que se invoca a María, que acompaña a los fieles en la oración del Rosario; la memoria está ligada a la victoria de Lepanto (7 de octubre de 1571)",
+    "fr": "titre sous lequel on invoque Marie, qui accompagne les fidèles dans la prière du Rosaire ; la mémoire est liée à la victoire de Lépante (7 octobre 1571)",
+    "de": "Titel, unter dem Maria angerufen wird, die die Gläubigen im Rosenkranzgebet begleitet; der Gedenktag ist mit dem Sieg von Lepanto (7. Oktober 1571) verbunden",
+    "pt": "título com que se invoca Maria, que acompanha os fiéis na oração do Rosário; a memória está ligada à vitória de Lepanto (7 de outubro de 1571)"
+   }
+  },
+  {
+   "id": "Q650",
+   "article": null,
+   "labels": {
+    "it": "Madonna del Monte Carmelo",
+    "en": "Our Lady of Mount Carmel",
+    "la": "Beata Maria Virgo de Monte Carmelo",
+    "es": "Virgen del Carmen",
+    "fr": "Notre-Dame du Mont-Carmel",
+    "de": "Unsere Liebe Frau vom Berge Karmel",
+    "pt": "Nossa Senhora do Carmo"
+   },
+   "descriptions": {
+    "it": "titolo di Maria venerata dai contemplativi che nel XII secolo si ritirarono sul monte Carmelo, dove Elia lottò per l’unico Signore; da essi nacque l’Ordine carmelitano",
+    "en": "a title of Mary venerated by the contemplatives who withdrew in the 12th century to Mount Carmel, where Elijah fought for the one Lord; from them came the Carmelite Order",
+    "la": "titulus Mariae quam contemplativi venerati sunt qui saeculo XII in montem Carmelum, ubi Elias pro uno Domino certavit, secesserunt; ex eis Ordo Carmelitarum ortus est",
+    "es": "título de María venerada por los contemplativos que en el siglo XII se retiraron al monte Carmelo, donde Elías luchó por el único Señor; de ellos nació la Orden del Carmen",
+    "fr": "titre de Marie vénérée par les contemplatifs qui se retirèrent au XIIe siècle sur le mont Carmel, où Élie lutta pour le seul Seigneur ; d’eux naquit l’ordre du Carmel",
+    "de": "Titel Marias, verehrt von den Kontemplativen, die sich im 12. Jahrhundert auf den Berg Karmel zurückzogen, wo Elija für den einen Herrn kämpfte; aus ihnen ging der Karmelitenorden hervor",
+    "pt": "título de Maria venerada pelos contemplativos que no século XII se retiraram para o monte Carmelo, onde Elias lutou pelo único Senhor; deles nasceu a Ordem do Carmo"
+   }
+  },
+  {
+   "id": "Q651",
+   "article": null,
+   "labels": {
+    "it": "Madonna di Loreto",
+    "en": "Our Lady of Loreto",
+    "la": "Beata Maria Virgo Lauretana",
+    "es": "Virgen de Loreto",
+    "fr": "Notre-Dame de Lorette",
+    "de": "Unsere Liebe Frau von Loreto",
+    "pt": "Nossa Senhora do Loreto"
+   },
+   "descriptions": {
+    "it": "titolo di Maria legato alla Santa Casa venerata a Loreto, che la tradizione identifica con la casa di Nazaret in cui il Verbo si fece carne",
+    "en": "a title of Mary linked to the Holy House venerated at Loreto, which tradition identifies with the house of Nazareth where the Word became flesh",
+    "la": "titulus Mariae cum Sancta Domo Laureti venerata coniunctus, quam traditio cum domo Nazarethana, in qua Verbum caro factum est, identificat",
+    "es": "título de María ligado a la Santa Casa venerada en Loreto, que la tradición identifica con la casa de Nazaret en la que el Verbo se hizo carne",
+    "fr": "titre de Marie lié à la Sainte Maison vénérée à Lorette, que la tradition identifie à la maison de Nazareth où le Verbe s’est fait chair",
+    "de": "Titel Marias, verbunden mit dem in Loreto verehrten Heiligen Haus, das die Überlieferung mit dem Haus in Nazaret gleichsetzt, in dem das Wort Fleisch wurde",
+    "pt": "título de Maria ligado à Santa Casa venerada em Loreto, que a tradição identifica com a casa de Nazaré em que o Verbo se fez carne"
+   }
+  },
+  {
+   "id": "Q652",
+   "article": null,
+   "labels": {
+    "it": "nome di Maria",
+    "en": "name of Mary",
+    "la": "nomen Mariae",
+    "es": "nombre de María",
+    "fr": "nom de Marie",
+    "de": "Name Mariens",
+    "pt": "nome de Maria"
+   },
+   "descriptions": {
+    "it": "il nome della Vergine di Nazaret (Lc 1,27), che indica la sua identità e missione: l’Amata, «piena di grazia», immagine e primizia della Chiesa",
+    "en": "the name of the Virgin of Nazareth (Lk 1:27), which signifies her identity and mission: the Beloved, “full of grace”, image and first fruits of the Church",
+    "la": "nomen Virginis Nazarethanae (Lc 1,27), quod eius identitatem et munus significat: Dilecta, «gratia plena», imago et primitiae Ecclesiae",
+    "es": "el nombre de la Virgen de Nazaret (Lc 1,27), que indica su identidad y misión: la Amada, «llena de gracia», imagen y primicia de la Iglesia",
+    "fr": "le nom de la Vierge de Nazareth (Lc 1,27), qui indique son identité et sa mission : la Bien-Aimée, « pleine de grâce », image et prémices de l’Église",
+    "de": "der Name der Jungfrau von Nazaret (Lk 1,27), der ihre Identität und Sendung bezeichnet: die Geliebte, „voll der Gnade“, Bild und Erstling der Kirche",
+    "pt": "o nome da Virgem de Nazaré (Lc 1,27), que indica a sua identidade e missão: a Amada, «cheia de graça», imagem e primícia da Igreja"
+   }
+  },
+  {
+   "id": "Q653",
+   "article": null,
+   "labels": {
+    "it": "apparizioni di Lourdes",
+    "en": "apparitions of Lourdes",
+    "la": "apparitiones Lourdenses",
+    "es": "apariciones de Lourdes",
+    "fr": "apparitions de Lourdes",
+    "de": "Erscheinungen von Lourdes",
+    "pt": "aparições de Lourdes"
+   },
+   "descriptions": {
+    "it": "diciotto incontri di Bernadette Soubirous con la Vergine Maria nella grotta di Massabielle (11 febbraio – 16 luglio 1858), che si dichiarò «l’Immacolata Concezione»",
+    "en": "Bernadette Soubirous’s eighteen encounters with the Virgin Mary in the grotto of Massabielle (11 February – 16 July 1858), who called herself “the Immaculate Conception”",
+    "la": "duodeviginti occursus Bernadettae Soubirous cum Maria Virgine in specu Massabiellensi (11 februarii – 16 iulii 1858), quae se «Immaculatam Conceptionem» dixit",
+    "es": "dieciocho encuentros de Bernadette Soubirous con la Virgen María en la gruta de Massabielle (11 de febrero – 16 de julio de 1858), que se declaró «la Inmaculada Concepción»",
+    "fr": "dix-huit rencontres de Bernadette Soubirous avec la Vierge Marie dans la grotte de Massabielle (11 février – 16 juillet 1858), qui se dit « l’Immaculée Conception »",
+    "de": "achtzehn Begegnungen der Bernadette Soubirous mit der Jungfrau Maria in der Grotte von Massabielle (11. Februar – 16. Juli 1858), die sich „die Unbefleckte Empfängnis“ nannte",
+    "pt": "dezoito encontros de Bernadette Soubirous com a Virgem Maria na gruta de Massabielle (11 de fevereiro – 16 de julho de 1858), que se declarou «a Imaculada Conceição»"
+   }
+  },
+  {
+   "id": "Q654",
+   "article": "Nostra Signora di Fatima",
+   "labels": {
+    "it": "apparizioni di Fatima",
+    "en": "apparitions of Fatima",
+    "la": "apparitiones Fatimenses",
+    "es": "apariciones de Fátima",
+    "fr": "apparitions de Fatima",
+    "de": "Erscheinungen von Fátima",
+    "pt": "aparições de Fátima"
+   },
+   "descriptions": {
+    "it": "visioni della Vergine Maria avute da Lucia, Francesco e Giacinta alla Cova da Iria (13 maggio – 13 ottobre 1917), con l’appello alla preghiera, alla penitenza e al Rosario",
+    "en": "visions of the Virgin Mary seen by Lúcia, Francisco and Jacinta at the Cova da Iria (13 May – 13 October 1917), with the call to prayer, penance and the Rosary",
+    "la": "visiones Mariae Virginis a Lucia, Francisco et Hyacintha apud Covam da Iria habitae (13 maii – 13 octobris 1917), cum invitatione ad orationem, paenitentiam et Rosarium",
+    "es": "visiones de la Virgen María que tuvieron Lucía, Francisco y Jacinta en la Cova da Iria (13 de mayo – 13 de octubre de 1917), con la llamada a la oración, la penitencia y el Rosario",
+    "fr": "visions de la Vierge Marie reçues par Lúcia, Francisco et Jacinta à la Cova da Iria (13 mai – 13 octobre 1917), avec l’appel à la prière, à la pénitence et au Rosaire",
+    "de": "Erscheinungen der Jungfrau Maria vor Lúcia, Francisco und Jacinta in der Cova da Iria (13. Mai – 13. Oktober 1917), mit dem Aufruf zu Gebet, Buße und Rosenkranz",
+    "pt": "visões da Virgem Maria tidas por Lúcia, Francisco e Jacinta na Cova da Iria (13 de maio – 13 de outubro de 1917), com o apelo à oração, à penitência e ao Rosário"
+   }
+  },
+  {
+   "id": "Q655",
+   "article": null,
+   "labels": {
+    "it": "apparizioni di Guadalupe",
+    "en": "apparitions of Guadalupe",
+    "la": "apparitiones Guadalupenses",
+    "es": "apariciones de Guadalupe",
+    "fr": "apparitions de Guadalupe",
+    "de": "Erscheinungen von Guadalupe",
+    "pt": "aparições de Guadalupe"
+   },
+   "descriptions": {
+    "it": "apparizioni della Vergine Maria, «Madre del vero Dio», a Juan Diego sul colle del Tepeyac (dicembre 1531), che lasciò la sua immagine impressa sulla tilma",
+    "en": "apparitions of the Virgin Mary, “Mother of the true God”, to Juan Diego on the hill of Tepeyac (December 1531), who left her image imprinted on his tilma",
+    "la": "apparitiones Mariae Virginis, «Matris veri Dei», Ioanni Didaco in colle Tepeyac (mense decembri 1531), quae imaginem suam in tilma impressam reliquit",
+    "es": "apariciones de la Virgen María, «Madre del verdadero Dios», a Juan Diego en el cerro del Tepeyac (diciembre de 1531), que dejó su imagen impresa en la tilma",
+    "fr": "apparitions de la Vierge Marie, « Mère du vrai Dieu », à Juan Diego sur la colline du Tepeyac (décembre 1531), qui laissa son image imprimée sur la tilma",
+    "de": "Erscheinungen der Jungfrau Maria, „Mutter des wahren Gottes“, vor Juan Diego auf dem Hügel Tepeyac (Dezember 1531), die ihr Bild auf seiner Tilma hinterließ",
+    "pt": "aparições da Virgem Maria, «Mãe do verdadeiro Deus», a Juan Diego na colina do Tepeyac (dezembro de 1531), que deixou a sua imagem impressa na tilma"
+   }
+  },
+  {
+   "id": "Q656",
+   "article": "Arcibasilica del Santissimo Salvatore e dei Santi Giovanni Battista ed Evangelista in Laterano (Roma)",
+   "labels": {
+    "it": "basilica lateranense",
+    "en": "Lateran Basilica",
+    "la": "basilica Lateranensis",
+    "es": "basílica de Letrán",
+    "fr": "basilique du Latran",
+    "de": "Lateranbasilika",
+    "pt": "basílica de Latrão"
+   },
+   "descriptions": {
+    "it": "cattedrale del vescovo di Roma, costruita dall’imperatore Costantino, madre di tutte le chiese dell’Urbe e dell’Orbe",
+    "en": "the cathedral of the Bishop of Rome, built by the Emperor Constantine, mother of all the churches of the City and of the world",
+    "la": "ecclesia cathedralis episcopi Romani, a Constantino imperatore aedificata, omnium Urbis et Orbis ecclesiarum mater",
+    "es": "catedral del obispo de Roma, construida por el emperador Constantino, madre de todas las iglesias de la Urbe y del Orbe",
+    "fr": "cathédrale de l’évêque de Rome, bâtie par l’empereur Constantin, mère de toutes les églises de la Ville et du monde",
+    "de": "Kathedrale des Bischofs von Rom, von Kaiser Konstantin erbaut, Mutter aller Kirchen der Stadt und des Erdkreises",
+    "pt": "catedral do bispo de Roma, construída pelo imperador Constantino, mãe de todas as igrejas da Urbe e do Orbe"
+   }
+  },
+  {
+   "id": "Q657",
+   "article": "Basilica di Santa Maria Maggiore (Roma)",
+   "labels": {
+    "it": "basilica di Santa Maria Maggiore",
+    "en": "Basilica of Saint Mary Major",
+    "la": "basilica Sanctae Mariae Maioris",
+    "es": "basílica de Santa María la Mayor",
+    "fr": "basilique Sainte-Marie-Majeure",
+    "de": "Basilika Santa Maria Maggiore",
+    "pt": "basílica de Santa Maria Maior"
+   },
+   "descriptions": {
+    "it": "basilica sull’Esquilino a Roma, eretta da Sisto III (432-440) e dedicata a Maria Madre di Dio dopo il Concilio di Efeso; primo santuario mariano d’Occidente",
+    "en": "basilica on the Esquiline in Rome, built by Sixtus III (432–440) and dedicated to Mary, Mother of God, after the Council of Ephesus; the first Marian shrine of the West",
+    "la": "basilica in Esquilino Romae, a Sixto III (432-440) exstructa et post Concilium Ephesinum Mariae Dei Genetrici dedicata; primum sanctuarium Marianum Occidentis",
+    "es": "basílica del Esquilino en Roma, erigida por Sixto III (432-440) y dedicada a María Madre de Dios tras el Concilio de Éfeso; primer santuario mariano de Occidente",
+    "fr": "basilique de l’Esquilin à Rome, élevée par Sixte III (432-440) et dédiée à Marie Mère de Dieu après le concile d’Éphèse ; premier sanctuaire marial d’Occident",
+    "de": "Basilika auf dem Esquilin in Rom, von Sixtus III. (432–440) erbaut und nach dem Konzil von Ephesus Maria, der Mutter Gottes, geweiht; erstes Marienheiligtum des Westens",
+    "pt": "basílica do Esquilino em Roma, erigida por Sisto III (432-440) e dedicada a Maria Mãe de Deus depois do Concílio de Éfeso; primeiro santuário mariano do Ocidente"
+   }
+  },
+  {
+   "id": "Q658",
+   "article": "Basilica di San Pietro in Vaticano",
+   "labels": {
+    "it": "basilica di San Pietro in Vaticano",
+    "en": "Saint Peter’s Basilica",
+    "la": "basilica Sancti Petri in Vaticano",
+    "es": "basílica de San Pedro del Vaticano",
+    "fr": "basilique Saint-Pierre du Vatican",
+    "de": "Petersdom",
+    "pt": "basílica de São Pedro do Vaticano"
+   },
+   "descriptions": {
+    "it": "basilica eretta sul colle Vaticano sul luogo del martirio e della tomba di Pietro, dedicata il 18 novembre dopo la ricostruzione rinascimentale",
+    "en": "basilica built on the Vatican Hill over the place of Peter’s martyrdom and tomb, dedicated on 18 November after its Renaissance rebuilding",
+    "la": "basilica in colle Vaticano super locum martyrii et sepulcri Petri exstructa, post renovationem die 18 novembris dedicata",
+    "es": "basílica erigida en la colina vaticana sobre el lugar del martirio y de la tumba de Pedro, dedicada tras su reconstrucción renacentista, el 18 de noviembre",
+    "fr": "basilique élevée sur la colline du Vatican au lieu du martyre et du tombeau de Pierre, dédiée après sa reconstruction à la Renaissance, le 18 novembre",
+    "de": "Basilika auf dem Vatikanhügel über dem Ort des Martyriums und Grabes Petri, nach dem Neubau der Renaissance am 18. November geweiht",
+    "pt": "basílica erigida na colina vaticana sobre o lugar do martírio e do túmulo de Pedro, dedicada após a reconstrução renascentista, a 18 de novembro"
+   }
+  },
+  {
+   "id": "Q659",
+   "article": "Basilica di San Paolo fuori le Mura (Roma)",
+   "labels": {
+    "it": "basilica di San Paolo fuori le Mura",
+    "en": "Basilica of Saint Paul Outside the Walls",
+    "la": "basilica Sancti Pauli extra Muros",
+    "es": "basílica de San Pablo Extramuros",
+    "fr": "basilique Saint-Paul-hors-les-Murs",
+    "de": "Sankt Paul vor den Mauern",
+    "pt": "basílica de São Paulo Extramuros"
+   },
+   "descriptions": {
+    "it": "basilica di Roma sulla via Ostiense, eretta sul luogo del martirio e della tomba dell’apostolo Paolo",
+    "en": "basilica in Rome on the Via Ostiensis, built over the place of the martyrdom and tomb of the Apostle Paul",
+    "la": "basilica Romae in via Ostiensi, super locum martyrii et sepulcri Pauli apostoli exstructa",
+    "es": "basílica de Roma en la vía Ostiense, erigida sobre el lugar del martirio y de la tumba del apóstol Pablo",
+    "fr": "basilique de Rome sur la via Ostiense, élevée au lieu du martyre et du tombeau de l’apôtre Paul",
+    "de": "Basilika in Rom an der Via Ostiense über dem Ort des Martyriums und Grabes des Apostels Paulus",
+    "pt": "basílica de Roma na via Ostiense, erigida sobre o lugar do martírio e do túmulo do apóstolo Paulo"
+   }
+  },
+  {
+   "id": "Q660",
+   "article": "Santissimo Nome di Gesù",
+   "labels": {
+    "it": "Santissimo Nome di Gesù",
+    "en": "Most Holy Name of Jesus",
+    "la": "Sanctissimi Nominis Iesu",
+    "es": "Santísimo Nombre de Jesús",
+    "fr": "Saint Nom de Jésus",
+    "de": "Heiligster Name Jesu",
+    "pt": "Santíssimo Nome de Jesus"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 3 gennaio che onora il nome di Gesù, nel quale soltanto c’è salvezza",
+    "en": "optional memorial of 3 January that honours the name of Jesus, the only name by which we are saved",
+    "la": "memoria ad libitum diei 3 ianuarii qua nomen Iesu, in quo solo salus est, honoratur",
+    "es": "memoria libre del 3 de enero que honra el nombre de Jesús, el único en el que hay salvación",
+    "fr": "mémoire facultative du 3 janvier qui honore le nom de Jésus, le seul par lequel nous sommes sauvés",
+    "de": "nicht gebotener Gedenktag am 3. Januar, der den Namen Jesu ehrt, in dem allein das Heil ist",
+    "pt": "memória facultativa de 3 de janeiro que honra o nome de Jesus, o único em que há salvação"
+   },
+   "key": "NameJesus"
+  },
+  {
+   "id": "Q661",
+   "article": "Conversione di San Paolo Apostolo",
+   "labels": {
+    "it": "Conversione di San Paolo, apostolo",
+    "en": "Conversion of Saint Paul, Apostle",
+    "la": "In Conversione Sancti Pauli, Apostoli",
+    "es": "Conversión de San Pablo, apóstol",
+    "fr": "Conversion de saint Paul, apôtre",
+    "de": "Bekehrung des heiligen Apostels Paulus",
+    "pt": "Conversão de São Paulo, apóstolo"
+   },
+   "descriptions": {
+    "it": "festa del 25 gennaio che celebra la conversione dell’apostolo Paolo sulla via di Damasco",
+    "en": "feast of 25 January that celebrates the conversion of the Apostle Paul on the road to Damascus",
+    "la": "festum diei 25 ianuarii quo conversio Pauli apostoli in via Damasci celebratur",
+    "es": "fiesta del 25 de enero que celebra la conversión del apóstol Pablo en el camino de Damasco",
+    "fr": "fête du 25 janvier qui célèbre la conversion de l’apôtre Paul sur le chemin de Damas",
+    "de": "Fest am 25. Januar, das die Bekehrung des Apostels Paulus vor Damaskus feiert",
+    "pt": "festa de 25 de janeiro que celebra a conversão do apóstolo Paulo no caminho de Damasco"
+   },
+   "key": "ConversionStPaul"
+  },
+  {
+   "id": "Q662",
+   "article": "Nostra Signora di Lourdes",
+   "labels": {
+    "it": "Beata Maria Vergine di Lourdes",
+    "en": "Our Lady of Lourdes",
+    "la": "Beatae Mariae Virginis de Lourdes",
+    "es": "Nuestra Señora de Lourdes",
+    "fr": "Notre-Dame de Lourdes",
+    "de": "Unsere Liebe Frau in Lourdes",
+    "pt": "Nossa Senhora de Lourdes"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa dell’11 febbraio che ricorda le apparizioni della Vergine Maria a Bernadette Soubirous",
+    "en": "optional memorial of 11 February that recalls the apparitions of the Virgin Mary to Bernadette Soubirous",
+    "la": "memoria ad libitum diei 11 februarii qua apparitiones Mariae Virginis Bernadettae Soubirous factae recoluntur",
+    "es": "memoria libre del 11 de febrero que recuerda las apariciones de la Virgen María a Bernadette Soubirous",
+    "fr": "mémoire facultative du 11 février qui rappelle les apparitions de la Vierge Marie à Bernadette Soubirous",
+    "de": "nicht gebotener Gedenktag am 11. Februar, der an die Erscheinungen der Jungfrau Maria vor Bernadette Soubirous erinnert",
+    "pt": "memória facultativa de 11 de fevereiro que recorda as aparições da Virgem Maria a Bernadette Soubirous"
+   },
+   "key": "OurLadyOfLourdes"
+  },
+  {
+   "id": "Q663",
+   "article": "Cattedra di San Pietro Apostolo",
+   "labels": {
+    "it": "Cattedra di San Pietro, apostolo",
+    "en": "Chair of Saint Peter, Apostle",
+    "la": "In Cathedra Sancti Petri, Apostoli",
+    "es": "Cátedra de San Pedro, apóstol",
+    "fr": "Chaire de saint Pierre, apôtre",
+    "de": "Kathedra Petri",
+    "pt": "Cátedra de São Pedro, apóstolo"
+   },
+   "descriptions": {
+    "it": "festa del 22 febbraio che celebra la missione di Pietro, la cui cattedra presiede alla comunione universale della carità",
+    "en": "feast of 22 February that celebrates the mission of Peter, whose chair presides over the universal communion of charity",
+    "la": "festum diei 22 februarii quo munus Petri celebratur, cuius cathedra universo caritatis coetui praesidet",
+    "es": "fiesta del 22 de febrero que celebra la misión de Pedro, cuya cátedra preside la comunión universal de la caridad",
+    "fr": "fête du 22 février qui célèbre la mission de Pierre, dont la chaire préside à la communion universelle de la charité",
+    "de": "Fest am 22. Februar, das die Sendung des Petrus feiert, dessen Kathedra der universalen Gemeinschaft der Liebe vorsteht",
+    "pt": "festa de 22 de fevereiro que celebra a missão de Pedro, cuja cátedra preside à comunhão universal da caridade"
+   },
+   "key": "ChairStPeter"
+  },
+  {
+   "id": "Q664",
+   "article": null,
+   "labels": {
+    "it": "San Marco, evangelista",
+    "en": "Saint Mark, Evangelist",
+    "la": "Sancti Marci, evangelistae",
+    "es": "San Marcos, evangelista",
+    "fr": "Saint Marc, évangéliste",
+    "de": "Hl. Markus, Evangelist",
+    "pt": "São Marcos, evangelista"
+   },
+   "descriptions": {
+    "it": "festa del 25 aprile che celebra l’evangelista Marco",
+    "en": "feast of 25 April that celebrates Mark the Evangelist",
+    "la": "festum diei 25 aprilis quo Marcus evangelista celebratur",
+    "es": "fiesta del 25 de abril que celebra al evangelista Marcos",
+    "fr": "fête du 25 avril qui célèbre l’évangéliste Marc",
+    "de": "Fest am 25. April, das den Evangelisten Markus feiert",
+    "pt": "festa de 25 de abril que celebra o evangelista Marcos"
+   },
+   "key": "StMarkEvangelist"
+  },
+  {
+   "id": "Q665",
+   "article": null,
+   "labels": {
+    "it": "Santi Filippo e Giacomo, apostoli",
+    "en": "Saints Philip and James, Apostles",
+    "la": "Sanctorum Philippi et Iacobi, Apostolorum",
+    "es": "Santos Felipe y Santiago, apóstoles",
+    "fr": "Saints Philippe et Jacques, apôtres",
+    "de": "Hl. Philippus und hl. Jakobus, Apostel",
+    "pt": "Santos Filipe e Tiago, apóstolos"
+   },
+   "descriptions": {
+    "it": "festa del 3 maggio che celebra gli apostoli Filippo e Giacomo il Minore",
+    "en": "feast of 3 May that celebrates the Apostles Philip and James the Less",
+    "la": "festum diei 3 maii quo Philippus et Iacobus Minor apostoli celebrantur",
+    "es": "fiesta del 3 de mayo que celebra a los apóstoles Felipe y Santiago el Menor",
+    "fr": "fête du 3 mai qui célèbre les apôtres Philippe et Jacques le Mineur",
+    "de": "Fest am 3. Mai, das die Apostel Philippus und Jakobus den Jüngeren feiert",
+    "pt": "festa de 3 de maio que celebra os apóstolos Filipe e Tiago Menor"
+   },
+   "key": "StsPhilipJames"
+  },
+  {
+   "id": "Q666",
+   "article": null,
+   "labels": {
+    "it": "Beata Vergine Maria di Fatima",
+    "en": "Our Lady of Fatima",
+    "la": "Beatae Mariae Virginis de Fatima",
+    "es": "Nuestra Señora de Fátima",
+    "fr": "Notre-Dame de Fatima",
+    "de": "Unsere Liebe Frau von Fátima",
+    "pt": "Nossa Senhora de Fátima"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 13 maggio che ricorda le apparizioni della Vergine Maria ai tre pastorelli di Fatima",
+    "en": "optional memorial of 13 May that recalls the apparitions of the Virgin Mary to the three shepherd children of Fatima",
+    "la": "memoria ad libitum diei 13 maii qua apparitiones Mariae Virginis tribus pastorculis Fatimensibus factae recoluntur",
+    "es": "memoria libre del 13 de mayo que recuerda las apariciones de la Virgen María a los tres pastorcitos de Fátima",
+    "fr": "mémoire facultative du 13 mai qui rappelle les apparitions de la Vierge Marie aux trois petits bergers de Fatima",
+    "de": "nicht gebotener Gedenktag am 13. Mai, der an die Erscheinungen der Jungfrau Maria vor den drei Hirtenkindern von Fátima erinnert",
+    "pt": "memória facultativa de 13 de maio que recorda as aparições da Virgem Maria aos três pastorinhos de Fátima"
+   },
+   "key": "OurLadyOfFatima"
+  },
+  {
+   "id": "Q667",
+   "article": null,
+   "labels": {
+    "it": "San Mattia, apostolo",
+    "en": "Saint Matthias, Apostle",
+    "la": "Sancti Matthiae, Apostoli",
+    "es": "San Matías, apóstol",
+    "fr": "Saint Matthias, apôtre",
+    "de": "Hl. Matthias, Apostel",
+    "pt": "São Matias, apóstolo"
+   },
+   "descriptions": {
+    "it": "festa del 14 maggio che celebra l’apostolo Mattia, scelto al posto di Giuda",
+    "en": "feast of 14 May that celebrates the Apostle Matthias, chosen in place of Judas",
+    "la": "festum diei 14 maii quo Matthias apostolus, loco Iudae electus, celebratur",
+    "es": "fiesta del 14 de mayo que celebra al apóstol Matías, elegido en lugar de Judas",
+    "fr": "fête du 14 mai qui célèbre l’apôtre Matthias, choisi à la place de Judas",
+    "de": "Fest am 14. Mai, das den Apostel Matthias feiert, der an die Stelle des Judas gewählt wurde",
+    "pt": "festa de 14 de maio que celebra o apóstolo Matias, escolhido em lugar de Judas"
+   },
+   "key": "StMatthiasAp"
+  },
+  {
+   "id": "Q668",
+   "article": "Visitazione della Beata Vergine Maria",
+   "labels": {
+    "it": "Visitazione della Beata Vergine Maria",
+    "en": "Visitation of the Blessed Virgin Mary",
+    "la": "In Visitatione beatae Mariae Virginis",
+    "es": "Visitación de la Bienaventurada Virgen María",
+    "fr": "Visitation de la Vierge Marie",
+    "de": "Mariä Heimsuchung",
+    "pt": "Visitação da Bem-aventurada Virgem Maria"
+   },
+   "descriptions": {
+    "it": "festa del 31 maggio che celebra la visita di Maria a Elisabetta",
+    "en": "feast of 31 May that celebrates Mary’s visit to Elizabeth",
+    "la": "festum diei 31 maii quo visitatio Mariae ad Elisabeth celebratur",
+    "es": "fiesta del 31 de mayo que celebra la visita de María a Isabel",
+    "fr": "fête du 31 mai qui célèbre la visite de Marie à Élisabeth",
+    "de": "Fest am 31. Mai, das den Besuch Marias bei Elisabet feiert",
+    "pt": "festa de 31 de maio que celebra a visita de Maria a Isabel"
+   },
+   "key": "Visitation"
+  },
+  {
+   "id": "Q669",
+   "article": null,
+   "labels": {
+    "it": "San Barnaba, apostolo",
+    "en": "Saint Barnabas, Apostle",
+    "la": "Sancti Barnabae, Apostoli",
+    "es": "San Bernabé, apóstol",
+    "fr": "Saint Barnabé, apôtre",
+    "de": "Hl. Barnabas, Apostel",
+    "pt": "São Barnabé, apóstolo"
+   },
+   "descriptions": {
+    "it": "memoria dell’11 giugno che celebra Barnaba, compagno di Paolo nella missione",
+    "en": "memorial of 11 June that celebrates Barnabas, Paul’s companion in mission",
+    "la": "memoria diei 11 iunii qua Barnabas, Pauli in missione socius, celebratur",
+    "es": "memoria del 11 de junio que celebra a Bernabé, compañero de Pablo en la misión",
+    "fr": "mémoire du 11 juin qui célèbre Barnabé, compagnon de Paul dans la mission",
+    "de": "gebotener Gedenktag am 11. Juni, der Barnabas feiert, den Gefährten des Paulus in der Mission",
+    "pt": "memória de 11 de junho que celebra Barnabé, companheiro de Paulo na missão"
+   },
+   "key": "StBarnabasAp"
+  },
+  {
+   "id": "Q670",
+   "article": "Santi Apostoli Pietro e Paolo",
+   "labels": {
+    "it": "Santi Pietro e Paolo, apostoli",
+    "en": "Saints Peter and Paul, Apostles",
+    "la": "Sanctorum Petri et Pauli, Apostolorum",
+    "es": "Santos Pedro y Pablo, apóstoles",
+    "fr": "Saints Pierre et Paul, apôtres",
+    "de": "Hl. Petrus und hl. Paulus, Apostel",
+    "pt": "São Pedro e São Paulo, apóstolos"
+   },
+   "descriptions": {
+    "it": "solennità del 29 giugno che celebra gli apostoli Pietro e Paolo, martiri a Roma",
+    "en": "solemnity of 29 June that celebrates the Apostles Peter and Paul, martyred in Rome",
+    "la": "sollemnitas diei 29 iunii qua Petrus et Paulus apostoli, Romae martyres, celebrantur",
+    "es": "solemnidad del 29 de junio que celebra a los apóstoles Pedro y Pablo, mártires en Roma",
+    "fr": "solennité du 29 juin qui célèbre les apôtres Pierre et Paul, martyrs à Rome",
+    "de": "Hochfest am 29. Juni, das die Apostel Petrus und Paulus feiert, die in Rom das Martyrium erlitten",
+    "pt": "solenidade de 29 de junho que celebra os apóstolos Pedro e Paulo, mártires em Roma"
+   },
+   "key": "StsPeterPaulAp"
+  },
+  {
+   "id": "Q671",
+   "article": null,
+   "labels": {
+    "it": "San Tommaso, apostolo",
+    "en": "Saint Thomas, Apostle",
+    "la": "Sancti Thomae, Apostoli",
+    "es": "Santo Tomás, apóstol",
+    "fr": "Saint Thomas, apôtre",
+    "de": "Hl. Thomas, Apostel",
+    "pt": "São Tomé, apóstolo"
+   },
+   "descriptions": {
+    "it": "festa del 3 luglio che celebra l’apostolo Tommaso",
+    "en": "feast of 3 July that celebrates the Apostle Thomas",
+    "la": "festum diei 3 iulii quo Thomas apostolus celebratur",
+    "es": "fiesta del 3 de julio que celebra al apóstol Tomás",
+    "fr": "fête du 3 juillet qui célèbre l’apôtre Thomas",
+    "de": "Fest am 3. Juli, das den Apostel Thomas feiert",
+    "pt": "festa de 3 de julho que celebra o apóstolo Tomé"
+   },
+   "key": "StThomasAp"
+  },
+  {
+   "id": "Q672",
+   "article": "Beata Vergine Maria del Monte Carmelo",
+   "labels": {
+    "it": "Beata Maria Vergine del Monte Carmelo",
+    "en": "Our Lady of Mount Carmel",
+    "la": "Beatae Mariae Virginis de Monte Carmelo",
+    "es": "Nuestra Señora del Carmen",
+    "fr": "Notre-Dame du Mont-Carmel",
+    "de": "Unsere Liebe Frau auf dem Berge Karmel",
+    "pt": "Nossa Senhora do Carmo"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 16 luglio che onora Maria venerata dai contemplativi del monte Carmelo",
+    "en": "optional memorial of 16 July that honours Mary as venerated by the contemplatives of Mount Carmel",
+    "la": "memoria ad libitum diei 16 iulii qua Maria a contemplativis montis Carmeli culta honoratur",
+    "es": "memoria libre del 16 de julio que honra a María venerada por los contemplativos del monte Carmelo",
+    "fr": "mémoire facultative du 16 juillet qui honore Marie vénérée par les contemplatifs du mont Carmel",
+    "de": "nicht gebotener Gedenktag am 16. Juli, der Maria ehrt, wie die Kontemplativen vom Berg Karmel sie verehrten",
+    "pt": "memória facultativa de 16 de julho que honra Maria venerada pelos contemplativos do monte Carmelo"
+   },
+   "key": "OurLadyOfMountCarmel"
+  },
+  {
+   "id": "Q673",
+   "article": null,
+   "labels": {
+    "it": "San Giacomo, apostolo",
+    "en": "Saint James, Apostle",
+    "la": "Sancti Iacobi, Apostoli",
+    "es": "Santiago, apóstol",
+    "fr": "Saint Jacques, apôtre",
+    "de": "Hl. Jakobus, Apostel",
+    "pt": "São Tiago, apóstolo"
+   },
+   "descriptions": {
+    "it": "festa del 25 luglio che celebra l’apostolo Giacomo il Maggiore",
+    "en": "feast of 25 July that celebrates the Apostle James the Greater",
+    "la": "festum diei 25 iulii quo Iacobus Maior apostolus celebratur",
+    "es": "fiesta del 25 de julio que celebra al apóstol Santiago el Mayor",
+    "fr": "fête du 25 juillet qui célèbre l’apôtre Jacques le Majeur",
+    "de": "Fest am 25. Juli, das den Apostel Jakobus den Älteren feiert",
+    "pt": "festa de 25 de julho que celebra o apóstolo Tiago Maior"
+   },
+   "key": "StJamesAp"
+  },
+  {
+   "id": "Q674",
+   "article": null,
+   "labels": {
+    "it": "Dedicazione della Basilica di Santa Maria Maggiore",
+    "en": "Dedication of the Basilica of Saint Mary Major",
+    "la": "In Dedicatione basilicae Sanctae Mariae",
+    "es": "Dedicación de la Basílica de Santa María la Mayor",
+    "fr": "Dédicace de la basilique Sainte-Marie-Majeure",
+    "de": "Weihetag der Basilika Santa Maria Maggiore",
+    "pt": "Dedicação da Basílica de Santa Maria Maior"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 5 agosto che ricorda la dedicazione della basilica di Santa Maria Maggiore a Roma",
+    "en": "optional memorial of 5 August that recalls the dedication of the Basilica of Saint Mary Major in Rome",
+    "la": "memoria ad libitum diei 5 augusti qua dedicatio basilicae Sanctae Mariae Maioris Romae recolitur",
+    "es": "memoria libre del 5 de agosto que recuerda la dedicación de la basílica de Santa María la Mayor en Roma",
+    "fr": "mémoire facultative du 5 août qui rappelle la dédicace de la basilique Sainte-Marie-Majeure à Rome",
+    "de": "nicht gebotener Gedenktag am 5. August, der an die Weihe der Basilika Santa Maria Maggiore in Rom erinnert",
+    "pt": "memória facultativa de 5 de agosto que recorda a dedicação da basílica de Santa Maria Maior em Roma"
+   },
+   "key": "DedicationStMaryMajor"
+  },
+  {
+   "id": "Q675",
+   "article": "Beata Vergine Maria Regina",
+   "labels": {
+    "it": "Beata Maria Vergine Regina",
+    "en": "Queenship of the Blessed Virgin Mary",
+    "la": "Beatae Mariae Virginis Reginae",
+    "es": "Bienaventurada Virgen María, Reina",
+    "fr": "Vierge Marie Reine",
+    "de": "Maria Königin",
+    "pt": "Virgem Santa Maria, Rainha"
+   },
+   "descriptions": {
+    "it": "memoria del 22 agosto che celebra Maria, Regina partecipe della regalità di Cristo",
+    "en": "memorial of 22 August that celebrates Mary as Queen, sharing in the kingship of Christ",
+    "la": "memoria diei 22 augusti qua Maria Regina, regalitatis Christi particeps, celebratur",
+    "es": "memoria del 22 de agosto que celebra a María, Reina partícipe de la realeza de Cristo",
+    "fr": "mémoire du 22 août qui célèbre Marie, Reine participant à la royauté du Christ",
+    "de": "gebotener Gedenktag am 22. August, der Maria als Königin feiert, die am Königtum Christi teilhat",
+    "pt": "memória de 22 de agosto que celebra Maria, Rainha participante da realeza de Cristo"
+   },
+   "key": "QueenshipMary"
+  },
+  {
+   "id": "Q676",
+   "article": null,
+   "labels": {
+    "it": "San Bartolomeo, apostolo",
+    "en": "Saint Bartholomew, Apostle",
+    "la": "Sancti Bartholomaei, Apostoli",
+    "es": "San Bartolomé, apóstol",
+    "fr": "Saint Barthélemy, apôtre",
+    "de": "Hl. Bartholomäus, Apostel",
+    "pt": "São Bartolomeu, apóstolo"
+   },
+   "descriptions": {
+    "it": "festa del 24 agosto che celebra l’apostolo Bartolomeo",
+    "en": "feast of 24 August that celebrates the Apostle Bartholomew",
+    "la": "festum diei 24 augusti quo Bartholomaeus apostolus celebratur",
+    "es": "fiesta del 24 de agosto que celebra al apóstol Bartolomé",
+    "fr": "fête du 24 août qui célèbre l’apôtre Barthélemy",
+    "de": "Fest am 24. August, das den Apostel Bartholomäus feiert",
+    "pt": "festa de 24 de agosto que celebra o apóstolo Bartolomeu"
+   },
+   "key": "StBartholomewAp"
+  },
+  {
+   "id": "Q677",
+   "article": "Santissimo Nome della Beata Vergine Maria",
+   "labels": {
+    "it": "Santissimo Nome di Maria",
+    "en": "Most Holy Name of Mary",
+    "la": "Sanctissimi Nominis Mariae",
+    "es": "Santísimo Nombre de María",
+    "fr": "Saint Nom de Marie",
+    "de": "Mariä Namen",
+    "pt": "Santíssimo Nome de Maria"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 12 settembre che onora il nome di Maria",
+    "en": "optional memorial of 12 September that honours the name of Mary",
+    "la": "memoria ad libitum diei 12 septembris qua nomen Mariae honoratur",
+    "es": "memoria libre del 12 de septiembre que honra el nombre de María",
+    "fr": "mémoire facultative du 12 septembre qui honore le nom de Marie",
+    "de": "nicht gebotener Gedenktag am 12. September, der den Namen Marias ehrt",
+    "pt": "memória facultativa de 12 de setembro que honra o nome de Maria"
+   },
+   "key": "HolyNameMary"
+  },
+  {
+   "id": "Q678",
+   "article": "Beata Maria Vergine Addolorata",
+   "labels": {
+    "it": "Beata Vergine Maria Addolorata",
+    "en": "Our Lady of Sorrows",
+    "la": "Beatae Mariae Virginis Perdolentis",
+    "es": "Nuestra Señora de los Dolores",
+    "fr": "Notre-Dame des Douleurs",
+    "de": "Gedächtnis der Schmerzen Mariens",
+    "pt": "Nossa Senhora das Dores"
+   },
+   "descriptions": {
+    "it": "memoria del 15 settembre che contempla Maria presso la croce del Figlio",
+    "en": "memorial of 15 September that contemplates Mary at the foot of her Son’s Cross",
+    "la": "memoria diei 15 septembris qua Maria iuxta crucem Filii contemplatur",
+    "es": "memoria del 15 de septiembre que contempla a María al pie de la cruz de su Hijo",
+    "fr": "mémoire du 15 septembre qui contemple Marie au pied de la croix de son Fils",
+    "de": "gebotener Gedenktag am 15. September, der Maria unter dem Kreuz ihres Sohnes betrachtet",
+    "pt": "memória de 15 de setembro que contempla Maria junto à cruz do seu Filho"
+   },
+   "key": "OurLadyOfSorrows"
+  },
+  {
+   "id": "Q679",
+   "article": null,
+   "labels": {
+    "it": "San Matteo, apostolo ed evangelista",
+    "en": "Saint Matthew, Apostle and Evangelist",
+    "la": "Sancti Matthaei, Apostoli et Evangelistae",
+    "es": "San Mateo, apóstol y evangelista",
+    "fr": "Saint Matthieu, apôtre et évangéliste",
+    "de": "Hl. Matthäus, Apostel und Evangelist",
+    "pt": "São Mateus, apóstolo e evangelista"
+   },
+   "descriptions": {
+    "it": "festa del 21 settembre che celebra Matteo, apostolo ed evangelista",
+    "en": "feast of 21 September that celebrates Matthew, Apostle and Evangelist",
+    "la": "festum diei 21 septembris quo Matthaeus, apostolus et evangelista, celebratur",
+    "es": "fiesta del 21 de septiembre que celebra a Mateo, apóstol y evangelista",
+    "fr": "fête du 21 septembre qui célèbre Matthieu, apôtre et évangéliste",
+    "de": "Fest am 21. September, das Matthäus feiert, Apostel und Evangelist",
+    "pt": "festa de 21 de setembro que celebra Mateus, apóstolo e evangelista"
+   },
+   "key": "StMatthewEvangelist"
+  },
+  {
+   "id": "Q680",
+   "article": null,
+   "labels": {
+    "it": "Santi Michele, Gabriele e Raffaele, arcangeli",
+    "en": "Saints Michael, Gabriel and Raphael, Archangels",
+    "la": "Sanctorum Michaelis, Gabrielis et Raphaelis, Archangelorum",
+    "es": "Santos Miguel, Gabriel y Rafael, arcángeles",
+    "fr": "Saints Michel, Gabriel et Raphaël, archanges",
+    "de": "Hl. Michael, hl. Gabriel und hl. Raphael, Erzengel",
+    "pt": "São Miguel, São Gabriel e São Rafael, arcanjos"
+   },
+   "descriptions": {
+    "it": "festa del 29 settembre che celebra gli arcangeli Michele, Gabriele e Raffaele",
+    "en": "feast of 29 September that celebrates the Archangels Michael, Gabriel and Raphael",
+    "la": "festum diei 29 septembris quo archangeli Michael, Gabriel et Raphael celebrantur",
+    "es": "fiesta del 29 de septiembre que celebra a los arcángeles Miguel, Gabriel y Rafael",
+    "fr": "fête du 29 septembre qui célèbre les archanges Michel, Gabriel et Raphaël",
+    "de": "Fest am 29. September, das die Erzengel Michael, Gabriel und Raphael feiert",
+    "pt": "festa de 29 de setembro que celebra os arcanjos Miguel, Gabriel e Rafael"
+   },
+   "key": "StsArchangels"
+  },
+  {
+   "id": "Q681",
+   "article": null,
+   "labels": {
+    "it": "Santi Angeli custodi",
+    "en": "Holy Guardian Angels",
+    "la": "Sanctorum Angelorum Custodum",
+    "es": "Santos Ángeles Custodios",
+    "fr": "Saints Anges gardiens",
+    "de": "Heilige Schutzengel",
+    "pt": "Santos Anjos da Guarda"
+   },
+   "descriptions": {
+    "it": "memoria del 2 ottobre che celebra gli angeli che Dio ha dato a protezione di ogni uomo",
+    "en": "memorial of 2 October that celebrates the angels whom God has given to protect every human being",
+    "la": "memoria diei 2 octobris qua angeli celebrantur quos Deus unicuique homini custodes dedit",
+    "es": "memoria del 2 de octubre que celebra a los ángeles que Dios ha dado para proteger a cada hombre",
+    "fr": "mémoire du 2 octobre qui célèbre les anges que Dieu a donnés pour protéger chaque homme",
+    "de": "gebotener Gedenktag am 2. Oktober, der die Engel feiert, die Gott jedem Menschen zum Schutz gegeben hat",
+    "pt": "memória de 2 de outubro que celebra os anjos que Deus deu para proteger cada homem"
+   },
+   "key": "GuardianAngels"
+  },
+  {
+   "id": "Q682",
+   "article": "Madonna del Rosario",
+   "labels": {
+    "it": "Beata Maria Vergine del Rosario",
+    "en": "Our Lady of the Rosary",
+    "la": "Beatae Mariae Virginis a Rosario",
+    "es": "Nuestra Señora del Rosario",
+    "fr": "Notre-Dame du Rosaire",
+    "de": "Unsere Liebe Frau vom Rosenkranz",
+    "pt": "Nossa Senhora do Rosário"
+   },
+   "descriptions": {
+    "it": "memoria del 7 ottobre che onora Maria, che accompagna i fedeli nella preghiera del Rosario",
+    "en": "memorial of 7 October that honours Mary, who accompanies the faithful in praying the Rosary",
+    "la": "memoria diei 7 octobris qua Maria honoratur, quae fideles in prece Rosarii comitatur",
+    "es": "memoria del 7 de octubre que honra a María, que acompaña a los fieles en la oración del Rosario",
+    "fr": "mémoire du 7 octobre qui honore Marie, qui accompagne les fidèles dans la prière du Rosaire",
+    "de": "gebotener Gedenktag am 7. Oktober, der Maria ehrt, die die Gläubigen im Rosenkranzgebet begleitet",
+    "pt": "memória de 7 de outubro que honra Maria, que acompanha os fiéis na oração do Rosário"
+   },
+   "key": "OurLadyOfTheRosary"
+  },
+  {
+   "id": "Q683",
+   "article": null,
+   "labels": {
+    "it": "San Luca, evangelista",
+    "en": "Saint Luke, Evangelist",
+    "la": "Sancti Lucae, Evangelistae",
+    "es": "San Lucas, evangelista",
+    "fr": "Saint Luc, évangéliste",
+    "de": "Hl. Lukas, Evangelist",
+    "pt": "São Lucas, evangelista"
+   },
+   "descriptions": {
+    "it": "festa del 18 ottobre che celebra l’evangelista Luca",
+    "en": "feast of 18 October that celebrates Luke the Evangelist",
+    "la": "festum diei 18 octobris quo Lucas evangelista celebratur",
+    "es": "fiesta del 18 de octubre que celebra al evangelista Lucas",
+    "fr": "fête du 18 octobre qui célèbre l’évangéliste Luc",
+    "de": "Fest am 18. Oktober, das den Evangelisten Lukas feiert",
+    "pt": "festa de 18 de outubro que celebra o evangelista Lucas"
+   },
+   "key": "StLukeEvangelist"
+  },
+  {
+   "id": "Q684",
+   "article": null,
+   "labels": {
+    "it": "Santi Simone e Giuda, apostoli",
+    "en": "Saints Simon and Jude, Apostles",
+    "la": "Sanctorum Simonis et Iudae, Apostolorum",
+    "es": "Santos Simón y Judas, apóstoles",
+    "fr": "Saints Simon et Jude, apôtres",
+    "de": "Hl. Simon und hl. Judas, Apostel",
+    "pt": "São Simão e São Judas, apóstolos"
+   },
+   "descriptions": {
+    "it": "festa del 28 ottobre che celebra gli apostoli Simone e Giuda Taddeo",
+    "en": "feast of 28 October that celebrates the Apostles Simon and Jude Thaddeus",
+    "la": "festum diei 28 octobris quo Simon et Iudas Thaddaeus apostoli celebrantur",
+    "es": "fiesta del 28 de octubre que celebra a los apóstoles Simón y Judas Tadeo",
+    "fr": "fête du 28 octobre qui célèbre les apôtres Simon et Jude Thaddée",
+    "de": "Fest am 28. Oktober, das die Apostel Simon und Judas Thaddäus feiert",
+    "pt": "festa de 28 de outubro que celebra os apóstolos Simão e Judas Tadeu"
+   },
+   "key": "StSimonStJudeAp"
+  },
+  {
+   "id": "Q685",
+   "article": "Dedicazione della Basilica Lateranense",
+   "labels": {
+    "it": "Dedicazione della Basilica Lateranense",
+    "en": "Dedication of the Lateran Basilica",
+    "la": "In Dedicatione basilicae Lateranensis",
+    "es": "Dedicación de la Basílica de Letrán",
+    "fr": "Dédicace de la basilique du Latran",
+    "de": "Weihetag der Lateranbasilika",
+    "pt": "Dedicação da Basílica de Latrão"
+   },
+   "descriptions": {
+    "it": "festa del Signore del 9 novembre che celebra la dedicazione della cattedrale di Roma, madre di tutte le chiese",
+    "en": "feast of the Lord of 9 November that celebrates the dedication of the cathedral of Rome, mother of all churches",
+    "la": "festum Domini diei 9 novembris quo dedicatio ecclesiae cathedralis Romanae, omnium ecclesiarum matris, celebratur",
+    "es": "fiesta del Señor del 9 de noviembre que celebra la dedicación de la catedral de Roma, madre de todas las iglesias",
+    "fr": "fête du Seigneur du 9 novembre qui célèbre la dédicace de la cathédrale de Rome, mère de toutes les églises",
+    "de": "Fest des Herrn am 9. November, das die Weihe der Kathedrale von Rom feiert, der Mutter aller Kirchen",
+    "pt": "festa do Senhor de 9 de novembro que celebra a dedicação da catedral de Roma, mãe de todas as igrejas"
+   },
+   "key": "DedicationLateran"
+  },
+  {
+   "id": "Q686",
+   "article": "Dedicazione delle basiliche dei Santi Pietro e Paolo Apostoli",
+   "labels": {
+    "it": "Dedicazione delle Basiliche dei Santi Pietro e Paolo, apostoli",
+    "en": "Dedication of the Basilicas of Saints Peter and Paul, Apostles",
+    "la": "In Dedicatione basilicarum Sanctorum Petri et Pauli, Apostolorum",
+    "es": "Dedicación de las Basílicas de los Santos Pedro y Pablo, apóstoles",
+    "fr": "Dédicace des basiliques de saint Pierre et saint Paul, apôtres",
+    "de": "Weihetag der Basiliken St. Peter und St. Paul",
+    "pt": "Dedicação das Basílicas de São Pedro e São Paulo, apóstolos"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 18 novembre che ricorda la dedicazione delle basiliche erette sulle tombe di Pietro e di Paolo",
+    "en": "optional memorial of 18 November that recalls the dedication of the basilicas built over the tombs of Peter and Paul",
+    "la": "memoria ad libitum diei 18 novembris qua dedicatio basilicarum super sepulcra Petri et Pauli exstructarum recolitur",
+    "es": "memoria libre del 18 de noviembre que recuerda la dedicación de las basílicas erigidas sobre las tumbas de Pedro y Pablo",
+    "fr": "mémoire facultative du 18 novembre qui rappelle la dédicace des basiliques élevées sur les tombeaux de Pierre et de Paul",
+    "de": "nicht gebotener Gedenktag am 18. November, der an die Weihe der über den Gräbern von Petrus und Paulus erbauten Basiliken erinnert",
+    "pt": "memória facultativa de 18 de novembro que recorda a dedicação das basílicas erigidas sobre os túmulos de Pedro e Paulo"
+   },
+   "key": "DedicationStsPeterPaul"
+  },
+  {
+   "id": "Q687",
+   "article": "Presentazione della Beata Vergine Maria",
+   "labels": {
+    "it": "Presentazione della Beata Vergine Maria",
+    "en": "Presentation of the Blessed Virgin Mary",
+    "la": "In Praesentatione beatae Mariae Virginis",
+    "es": "Presentación de la Bienaventurada Virgen María",
+    "fr": "Présentation de la Vierge Marie",
+    "de": "Gedenktag Unserer Lieben Frau in Jerusalem",
+    "pt": "Apresentação da Bem-aventurada Virgem Maria"
+   },
+   "descriptions": {
+    "it": "memoria del 21 novembre che ricorda l’offerta di Maria bambina a Dio nel Tempio",
+    "en": "memorial of 21 November that recalls the offering of the child Mary to God in the Temple",
+    "la": "memoria diei 21 novembris qua oblatio Mariae puellae Deo in Templo recolitur",
+    "es": "memoria del 21 de noviembre que recuerda la ofrenda de María niña a Dios en el Templo",
+    "fr": "mémoire du 21 novembre qui rappelle l’offrande de Marie enfant à Dieu au Temple",
+    "de": "gebotener Gedenktag am 21. November, der an die Weihe des Kindes Maria an Gott im Tempel erinnert",
+    "pt": "memória de 21 de novembro que recorda a oferta de Maria menina a Deus no Templo"
+   },
+   "key": "PresentationMary"
+  },
+  {
+   "id": "Q688",
+   "article": null,
+   "labels": {
+    "it": "Sant’Andrea, apostolo",
+    "en": "Saint Andrew, Apostle",
+    "la": "Sancti Andreae, Apostoli",
+    "es": "San Andrés, apóstol",
+    "fr": "Saint André, apôtre",
+    "de": "Hl. Andreas, Apostel",
+    "pt": "Santo André, apóstolo"
+   },
+   "descriptions": {
+    "it": "festa del 30 novembre che celebra l’apostolo Andrea, fratello di Pietro",
+    "en": "feast of 30 November that celebrates the Apostle Andrew, brother of Peter",
+    "la": "festum diei 30 novembris quo Andreas apostolus, frater Petri, celebratur",
+    "es": "fiesta del 30 de noviembre que celebra al apóstol Andrés, hermano de Pedro",
+    "fr": "fête du 30 novembre qui célèbre l’apôtre André, frère de Pierre",
+    "de": "Fest am 30. November, das den Apostel Andreas feiert, den Bruder des Petrus",
+    "pt": "festa de 30 de novembro que celebra o apóstolo André, irmão de Pedro"
+   },
+   "key": "StAndrewAp"
+  },
+  {
+   "id": "Q689",
+   "article": "Beata Vergine Maria di Loreto",
+   "labels": {
+    "it": "Beata Maria Vergine di Loreto",
+    "en": "Our Lady of Loreto",
+    "la": "Beatae Mariae Virginis de Loreto",
+    "es": "Nuestra Señora de Loreto",
+    "fr": "Notre-Dame de Lorette",
+    "de": "Unsere Liebe Frau von Loreto",
+    "pt": "Nossa Senhora do Loreto"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 10 dicembre che onora Maria nella Santa Casa di Loreto, memoria dell’Incarnazione",
+    "en": "optional memorial of 10 December that honours Mary in the Holy House of Loreto, a memorial of the Incarnation",
+    "la": "memoria ad libitum diei 10 decembris qua Maria in Sancta Domo Lauretana, memoria Incarnationis, honoratur",
+    "es": "memoria libre del 10 de diciembre que honra a María en la Santa Casa de Loreto, memoria de la Encarnación",
+    "fr": "mémoire facultative du 10 décembre qui honore Marie dans la Sainte Maison de Lorette, mémoire de l’Incarnation",
+    "de": "nicht gebotener Gedenktag am 10. Dezember, der Maria im Heiligen Haus von Loreto ehrt, dem Gedächtnis der Menschwerdung",
+    "pt": "memória facultativa de 10 de dezembro que honra Maria na Santa Casa do Loreto, memória da Encarnação"
+   },
+   "key": "OurLadyOfLoreto"
+  },
+  {
+   "id": "Q690",
+   "article": "Nostra Signora di Guadalupe",
+   "labels": {
+    "it": "Beata Vergine Maria di Guadalupe",
+    "en": "Our Lady of Guadalupe",
+    "la": "Beatae Mariae Virginis de Guadalupe",
+    "es": "Nuestra Señora de Guadalupe",
+    "fr": "Notre-Dame de Guadalupe",
+    "de": "Unsere Liebe Frau von Guadalupe",
+    "pt": "Nossa Senhora de Guadalupe"
+   },
+   "descriptions": {
+    "it": "memoria facoltativa del 12 dicembre che ricorda le apparizioni della Vergine Maria a Juan Diego sul Tepeyac",
+    "en": "optional memorial of 12 December that recalls the apparitions of the Virgin Mary to Juan Diego on Tepeyac",
+    "la": "memoria ad libitum diei 12 decembris qua apparitiones Mariae Virginis Ioanni Didaco in Tepeyac factae recoluntur",
+    "es": "memoria libre del 12 de diciembre que recuerda las apariciones de la Virgen María a Juan Diego en el Tepeyac",
+    "fr": "mémoire facultative du 12 décembre qui rappelle les apparitions de la Vierge Marie à Juan Diego sur le Tepeyac",
+    "de": "nicht gebotener Gedenktag am 12. Dezember, der an die Erscheinungen der Jungfrau Maria vor Juan Diego auf dem Tepeyac erinnert",
+    "pt": "memória facultativa de 12 de dezembro que recorda as aparições da Virgem Maria a Juan Diego no Tepeyac"
+   },
+   "key": "OurLadyOfGuadalupe"
+  },
+  {
+   "id": "Q691",
+   "article": null,
+   "labels": {
+    "it": "San Giovanni, apostolo ed evangelista",
+    "en": "Saint John, Apostle and Evangelist",
+    "la": "Sancti Ioannis, Apostoli et Evangelistae",
+    "es": "San Juan, apóstol y evangelista",
+    "fr": "Saint Jean, apôtre et évangéliste",
+    "de": "Hl. Johannes, Apostel und Evangelist",
+    "pt": "São João, apóstolo e evangelista"
+   },
+   "descriptions": {
+    "it": "festa del 27 dicembre che celebra Giovanni, apostolo ed evangelista",
+    "en": "feast of 27 December that celebrates John, Apostle and Evangelist",
+    "la": "festum diei 27 decembris quo Ioannes, apostolus et evangelista, celebratur",
+    "es": "fiesta del 27 de diciembre que celebra a Juan, apóstol y evangelista",
+    "fr": "fête du 27 décembre qui célèbre Jean, apôtre et évangéliste",
+    "de": "Fest am 27. Dezember, das Johannes feiert, Apostel und Evangelist",
+    "pt": "festa de 27 de dezembro que celebra João, apóstolo e evangelista"
+   },
+   "key": "StJohnEvangelist"
+  }
+ ]
+}

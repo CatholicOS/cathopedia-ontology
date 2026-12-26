@@ -1,0 +1,50 @@
+Q1097	P24	Q461	stated	Q19|1124		
+Q1097	P24	Q113	stated	Q635|p. X		
+Q1098	P24	Q113	stated	Q635|p. X		
+Q1099	P24	Q113	stated	Q635|p. X		
+Q1100	P24	Q461	stated	Q635|p. IX		
+Q1097	P64	Q1098	stated	Q533|n. 2 ; Q533|n. 397 ; Q19|1124		
+Q1098	P64	Q1097	stated	Q533|n. 2 ; Q533|n. 397 ; Q19|1124		
+Q1093	P65	Q1097	stated	Q635|p. X		
+Q1093	P65	Q1098	stated	Q635|p. X		
+Q1093	P65	Q1099	stated	Q635|p. X		
+Q1094	P65	Q1097	stated	Q533|n. 10		
+Q1101	P1	Q464	stated	Q19|1203		
+Q1094	P66	Q1101	stated	Q533|n. 399		
+Q1102	P2	Q1093	stated	Q1095|p. 7		
+Q1103	P2	Q1093	stated	Q1095|p. 7		
+Q1106	P1	Q1105	stated	Q635|Prot. n. 551/19		
+Q1107	P1	Q1105	stated	Q1096|p. 9		
+Q1108	P1	Q85	stated	Q1095|p. 11		
+Q1109	P1	Q85	stated	Q1095|p. 5		
+Q1110	P1	Q85	stated	Q1095|p. 6		
+Q1111	P1	Q85	stated	Q1095|p. 7		
+Q1112	P1	Q1102	stated	Q1095|p. 5		
+Q1112	P40	Q1094	stated	Q1095|p. 5		
+Q1112	P47	Q1108	stated	Q1095|p. 5		
+Q1112	P47	Q1109	stated	Q1095|p. 5		
+Q1112	P67	Q842	stated	Q1095|p. 5		
+Q1113	P1	Q1102	stated	Q1095|verso del frontespizio		
+Q1113	P40	Q1094	stated	Q1095|verso del frontespizio		
+Q1113	P69	Q1112	stated	Q1095|verso del frontespizio		
+Q1114	P1	Q1102	stated	Q1095|p. 6		
+Q1114	P40	Q1094	stated	Q1095|p. 6		
+Q1114	P47	Q1110	stated	Q1095|p. 6		
+Q1114	P67	Q842	stated	Q1095|p. 6		
+Q1095	P1	Q1102	stated	Q1095|p. 7		
+Q1095	P47	Q1111	stated	Q1095|p. 7		
+Q1095	P67	Q1004	stated	Q1095|p. 7		
+Q1115	P1	Q1102	stated	Q635|p. VII		
+Q1115	P40	Q1094	stated	Q635|p. VII		
+Q1115	P69	Q1095	stated	Q635|p. VII		
+Q635	P1	Q1103	stated	Q635|Prot. n. 551/19		
+Q635	P67	Q1106	stated	Q635|Prot. n. 39/19		
+Q635	P68	Q1104	stated	Q635|Prot. n. 39/19		
+Q635	P70	Q1095	stated	Q635|p. VII		
+Q635	P70	Q1115	stated	Q635|p. VII		
+Q635	P48	2021-04-04	stated	Q635|Prot. n. 551/19		
+Q1096	P1	Q1103	stated	Q1096|p. 9		
+Q1096	P67	Q1107	stated	Q1096|p. 9		
+Q1096	P68	Q1104	stated	Q1096|p. 8		
+Q1096	P70	Q1095	stated	Q1096|p. 8		
+Q1096	P48	2011-11-27	stated	Q1096|p. 9		

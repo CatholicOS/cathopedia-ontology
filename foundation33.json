@@ -1,0 +1,69 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q634",
+   "article": "Divina Misericordia",
+   "labels": {
+    "it": "Divina Misericordia",
+    "en": "Divine Mercy",
+    "la": "Divina Misericordia",
+    "es": "Divina Misericordia",
+    "fr": "Divine Miséricorde",
+    "de": "Göttliche Barmherzigkeit",
+    "pt": "Divina Misericórdia"
+   },
+   "descriptions": {
+    "it": "la misericordia di Dio rivelata in Gesù Cristo, onorata nella devozione diffusa da santa Faustina Kowalska; dà il nome alla II domenica di Pasqua",
+    "en": "the mercy of God revealed in Jesus Christ, honoured in the devotion spread by Saint Faustina Kowalska; it gives its name to the Second Sunday of Easter",
+    "la": "misericordia Dei in Iesu Christo revelata, in devotione a sancta Faustina Kowalska propagata culta; dominicae II Paschae nomen dat",
+    "es": "la misericordia de Dios revelada en Jesucristo, honrada en la devoción difundida por santa Faustina Kowalska; da nombre al II domingo de Pascua",
+    "fr": "la miséricorde de Dieu révélée en Jésus-Christ, honorée dans la dévotion répandue par sainte Faustine Kowalska ; elle donne son nom au 2e dimanche de Pâques",
+    "de": "die in Jesus Christus offenbarte Barmherzigkeit Gottes, verehrt in der von der heiligen Faustyna Kowalska verbreiteten Andacht; sie gibt dem 2. Sonntag der Osterzeit den Namen",
+    "pt": "a misericórdia de Deus revelada em Jesus Cristo, honrada na devoção difundida por santa Faustina Kowalska; dá o nome ao II domingo da Páscoa"
+   }
+  },
+  {
+   "id": "Q635",
+   "article": null,
+   "labels": {
+    "it": "Messale Romano",
+    "en": "Roman Missal",
+    "la": "Missale Romanum",
+    "es": "Misal Romano",
+    "fr": "Missel romain",
+    "de": "Römisches Messbuch",
+    "pt": "Missal Romano"
+   },
+   "descriptions": {
+    "it": "libro liturgico del rito romano per la celebrazione della Messa, nella terza edizione tipica (2002); edizione italiana 2020",
+    "en": "the liturgical book of the Roman Rite for the celebration of Mass, in the third typical edition (2002); Italian edition 2020",
+    "la": "liber liturgicus ritus Romani ad Missam celebrandam, in editione typica tertia (2002); editio Italica 2020",
+    "es": "libro litúrgico del rito romano para la celebración de la Misa, en la tercera edición típica (2002); edición italiana 2020",
+    "fr": "livre liturgique du rite romain pour la célébration de la messe, dans la troisième édition typique (2002) ; édition italienne 2020",
+    "de": "liturgisches Buch des römischen Ritus für die Feier der Messe, in der dritten typischen Ausgabe (2002); italienische Ausgabe 2020",
+    "pt": "livro litúrgico do rito romano para a celebração da Missa, na terceira edição típica (2002); edição italiana 2020"
+   }
+  }
+ ],
+ "relabel": {
+  "Q593": {
+   "it": "II domenica di Pasqua o della Divina Misericordia",
+   "en": "Second Sunday of Easter (or of Divine Mercy)",
+   "la": "Dominica II Paschae seu de divina misericordia",
+   "es": "II domingo de Pascua o de la Divina Misericordia",
+   "fr": "2e dimanche de Pâques ou de la Divine Miséricorde",
+   "de": "2. Sonntag der Osterzeit – Sonntag der göttlichen Barmherzigkeit",
+   "pt": "II domingo da Páscoa ou da Divina Misericórdia"
+  }
+ }
+}

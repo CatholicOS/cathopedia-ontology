@@ -1,0 +1,228 @@
+Q781	P1	Q32	stated	Q635|p. 539		
+Q781	P3	s:Q312057				
+Q782	P1	Q32	stated	Q635|p. 539		
+Q782	P1	Q692	stated	Q534|7 marzo		
+Q782	P3	s:Q12871157				
+Q783	P1	Q32	stated	Q635|p. 539		
+Q783	P1	Q692	stated	Q534|7 marzo		
+Q783	P3	s:Q11697793				
+Q784	P1	Q32	stated	Q635|p. 540		
+Q784	P1	Q725	stated	Q534|8 marzo		
+Q784	P3	s:Q320171				
+Q785	P1	Q32	stated	Q635|p. 541		
+Q785	P1	Q725	stated	Q534|9 marzo		
+Q785	P3	s:Q239129				
+Q786	P1	Q32	stated	Q635|p. 541		
+Q786	P1	Q719	stated	Q534|17 marzo		
+Q786	P3	s:Q165479				
+Q787	P1	Q32	stated	Q635|p. 542		
+Q787	P1	Q719	stated	Q534|18 marzo		
+Q787	P1	Q723	stated	Q534|18 marzo		
+Q787	P3	s:Q298654				
+Q788	P1	Q32	stated	Q635|p. 544		
+Q788	P1	Q719	stated	Q534|23 marzo		
+Q788	P3	s:Q467993				
+Q789	P1	Q32	stated	Q635|p. 547		
+Q789	P1	Q728	stated	Q534|2 aprile		
+Q789	P3	s:Q315640				
+Q790	P1	Q32	stated	Q635|p. 547		
+Q790	P1	Q719	stated	Q534|4 aprile		
+Q790	P1	Q723	stated	Q534|4 aprile		
+Q790	P3	s:Q166876				
+Q791	P1	Q32	stated	Q635|p. 548		
+Q791	P1	Q720	stated	Q534|5 aprile		
+Q791	P3	s:Q317131				
+Q792	P1	Q32	stated	Q635|p. 548		
+Q792	P1	Q720	stated	Q534|7 aprile		
+Q792	P3	s:Q312758				
+Q793	P1	Q32	stated	Q635|p. 549		
+Q793	P1	Q719	stated	Q534|11 aprile		
+Q793	P1	Q692	stated	Q534|11 aprile		
+Q793	P3	s:Q351635				
+Q794	P1	Q32	stated	Q635|p. 549		
+Q794	P1	Q722	stated	Q534|13 aprile		
+Q794	P1	Q692	stated	Q534|13 aprile		
+Q794	P3	s:Q172390				
+Q795	P1	Q32	stated	Q635|p. 550		
+Q795	P1	Q719	stated	Q534|21 aprile		
+Q795	P1	Q723	stated	Q534|21 aprile		
+Q795	P3	s:Q43939				
+Q796	P1	Q32	stated	Q635|p. 550		
+Q796	P1	Q692	stated	Q534|23 aprile		
+Q796	P3	s:Q48438				
+Q797	P1	Q32	stated	Q635|p. 551		
+Q797	P1	Q719	stated	Q534|23 aprile		
+Q797	P1	Q692	stated	Q534|23 aprile		
+Q797	P3	s:Q243427				
+Q798	P1	Q32	stated	Q635|p. 551		
+Q798	P1	Q720	stated	Q534|24 aprile		
+Q798	P1	Q692	stated	Q534|24 aprile		
+Q798	P3	s:Q470613				
+Q799	P1	Q32	stated	Q635|p. 553		
+Q799	P1	Q720	stated	Q534|28 aprile		
+Q799	P1	Q692	stated	Q534|28 aprile		
+Q799	P3	s:Q380651				
+Q800	P1	Q32	stated	Q635|p. 553		
+Q800	P1	Q720	stated	Q534|28 aprile		
+Q800	P3	s:Q88927				
+Q801	P1	Q32	stated	Q635|p. 554		
+Q801	P1	Q724	stated	Q534|29 aprile		
+Q801	P1	Q723	stated	Q534|29 aprile		
+Q801	P3	s:Q229190				
+Q802	P1	Q32	stated	Q635|p. 555		
+Q802	P1	Q722	stated	Q534|30 aprile		
+Q802	P3	s:Q131945				
+Q803	P1	Q514				
+Q803	P57	Q521	derived	Q534|4 marzo		
+Q803	P39	Q532				
+Q803	P58	Q781	derived	Q534|4 marzo		
+Q803	P59	s:StCasimir				
+Q803	P60	s:12	derived	Q511|n. 59 ; Q534|4 marzo		
+Q803	P61	Q536	stated	Q533|n. 346 a		
+Q804	P1	Q514				
+Q804	P57	Q520	stated	Q534|7 marzo		
+Q804	P39	Q532				
+Q804	P58	Q782	derived	Q534|7 marzo		
+Q804	P58	Q783	derived	Q534|7 marzo		
+Q804	P59	s:StsPerpetuaFelicity				
+Q804	P60	s:10	derived	Q511|n. 59 ; Q534|7 marzo		
+Q804	P61	Q537	stated	Q533|n. 346 b		
+Q805	P1	Q514				
+Q805	P57	Q521	derived	Q534|8 marzo		
+Q805	P39	Q532				
+Q805	P58	Q784	derived	Q534|8 marzo		
+Q805	P59	s:StJohnGod				
+Q805	P60	s:12	derived	Q511|n. 59 ; Q534|8 marzo		
+Q805	P61	Q536	stated	Q533|n. 346 a		
+Q806	P1	Q514				
+Q806	P57	Q521	derived	Q534|9 marzo		
+Q806	P39	Q532				
+Q806	P58	Q785	derived	Q534|9 marzo		
+Q806	P59	s:StFrancesRome				
+Q806	P60	s:12	derived	Q511|n. 59 ; Q534|9 marzo		
+Q806	P61	Q536	stated	Q533|n. 346 a		
+Q807	P1	Q514				
+Q807	P57	Q521	derived	Q534|17 marzo		
+Q807	P39	Q527	derived	Q511|n. 28		
+Q807	P39	Q532				
+Q807	P58	Q786	derived	Q534|17 marzo		
+Q807	P59	s:StPatrick				
+Q807	P60	s:12	derived	Q511|n. 59 ; Q534|17 marzo		
+Q807	P61	Q536	stated	Q533|n. 346 a		
+Q808	P1	Q514				
+Q808	P57	Q521	derived	Q534|18 marzo		
+Q808	P39	Q527	derived	Q511|n. 28		
+Q808	P39	Q532				
+Q808	P58	Q787	derived	Q534|18 marzo		
+Q808	P59	s:StCyrilJerusalem				
+Q808	P60	s:12	derived	Q511|n. 59 ; Q534|18 marzo		
+Q808	P61	Q536	stated	Q533|n. 346 a		
+Q809	P1	Q514				
+Q809	P57	Q521	derived	Q534|23 marzo		
+Q809	P39	Q532				
+Q809	P58	Q788	derived	Q534|23 marzo		
+Q809	P59	s:StTuribius				
+Q809	P60	s:12	derived	Q511|n. 59 ; Q534|23 marzo		
+Q809	P61	Q536	stated	Q533|n. 346 a		
+Q810	P1	Q514				
+Q810	P57	Q521	derived	Q534|2 aprile		
+Q810	P39	Q532				
+Q810	P58	Q789	derived	Q534|2 aprile		
+Q810	P59	s:StFrancisPaola				
+Q810	P60	s:12	derived	Q511|n. 59 ; Q534|2 aprile		
+Q810	P61	Q536	stated	Q533|n. 346 a		
+Q811	P1	Q514				
+Q811	P57	Q521	derived	Q534|4 aprile		
+Q811	P39	Q532				
+Q811	P58	Q790	derived	Q534|4 aprile		
+Q811	P59	s:StIsidore				
+Q811	P60	s:12	derived	Q511|n. 59 ; Q534|4 aprile		
+Q811	P61	Q536	stated	Q533|n. 346 a		
+Q812	P1	Q514				
+Q812	P57	Q521	derived	Q534|5 aprile		
+Q812	P39	Q532				
+Q812	P58	Q791	derived	Q534|5 aprile		
+Q812	P59	s:StVincentFerrer				
+Q812	P60	s:12	derived	Q511|n. 59 ; Q534|5 aprile		
+Q812	P61	Q536	stated	Q533|n. 346 a		
+Q813	P1	Q514				
+Q813	P57	Q520	stated	Q534|7 aprile		
+Q813	P39	Q532				
+Q813	P58	Q792	derived	Q534|7 aprile		
+Q813	P59	s:StJohnBaptistDeLaSalle				
+Q813	P60	s:10	derived	Q511|n. 59 ; Q534|7 aprile		
+Q813	P61	Q536	stated	Q533|n. 346 a		
+Q814	P1	Q514				
+Q814	P57	Q520	stated	Q534|11 aprile		
+Q814	P39	Q532				
+Q814	P58	Q793	derived	Q534|11 aprile		
+Q814	P59	s:StStanislaus				
+Q814	P60	s:10	derived	Q511|n. 59 ; Q534|11 aprile		
+Q814	P61	Q537	stated	Q533|n. 346 b		
+Q815	P1	Q514				
+Q815	P57	Q521	derived	Q534|13 aprile		
+Q815	P39	Q532				
+Q815	P58	Q794	derived	Q534|13 aprile		
+Q815	P59	s:StMartinPope				
+Q815	P60	s:12	derived	Q511|n. 59 ; Q534|13 aprile		
+Q815	P61	Q537	stated	Q533|n. 346 b		
+Q816	P1	Q514				
+Q816	P57	Q521	derived	Q534|21 aprile		
+Q816	P39	Q532				
+Q816	P58	Q795	derived	Q534|21 aprile		
+Q816	P59	s:StAnselm				
+Q816	P60	s:12	derived	Q511|n. 59 ; Q534|21 aprile		
+Q816	P61	Q536	stated	Q533|n. 346 a		
+Q817	P1	Q514				
+Q817	P57	Q521	derived	Q534|23 aprile		
+Q817	P39	Q532				
+Q817	P58	Q796	derived	Q534|23 aprile		
+Q817	P59	s:StGeorge				
+Q817	P60	s:12	derived	Q511|n. 59 ; Q534|23 aprile		
+Q817	P61	Q537	stated	Q533|n. 346 b		
+Q818	P1	Q514				
+Q818	P57	Q521	derived	Q534|23 aprile		
+Q818	P39	Q532				
+Q818	P58	Q797	derived	Q534|23 aprile		
+Q818	P59	s:StAdalbert				
+Q818	P60	s:12	derived	Q511|n. 59 ; Q534|23 aprile		
+Q818	P61	Q537	stated	Q533|n. 346 b		
+Q819	P1	Q514				
+Q819	P57	Q521	derived	Q534|24 aprile		
+Q819	P39	Q532				
+Q819	P58	Q798	derived	Q534|24 aprile		
+Q819	P59	s:StFidelisSigmaringen				
+Q819	P60	s:12	derived	Q511|n. 59 ; Q534|24 aprile		
+Q819	P61	Q537	stated	Q533|n. 346 b		
+Q820	P1	Q514				
+Q820	P57	Q521	derived	Q534|28 aprile		
+Q820	P39	Q529	derived	Q511|n. 22		
+Q820	P39	Q532				
+Q820	P58	Q799	derived	Q534|28 aprile		
+Q820	P59	s:StPeterChanel				
+Q820	P60	s:12	derived	Q511|n. 59 ; Q534|28 aprile		
+Q820	P61	Q537	stated	Q533|n. 346 b		
+Q821	P1	Q514				
+Q821	P57	Q521	derived	Q534|28 aprile		
+Q821	P39	Q529	derived	Q511|n. 22		
+Q821	P39	Q532				
+Q821	P58	Q800	derived	Q534|28 aprile		
+Q821	P59	s:StLouisGrignionMontfort				
+Q821	P60	s:12	derived	Q511|n. 59 ; Q534|28 aprile		
+Q821	P61	Q536	stated	Q533|n. 346 a		
+Q822	P1	Q514				
+Q822	P57	Q520	stated	Q534|29 aprile		
+Q822	P39	Q529	derived	Q511|n. 22		
+Q822	P39	Q532				
+Q822	P58	Q801	derived	Q534|29 aprile		
+Q822	P59	s:StCatherineSiena				
+Q822	P60	s:10	derived	Q511|n. 59 ; Q534|29 aprile		
+Q822	P61	Q536	stated	Q533|n. 346 a		
+Q823	P1	Q514				
+Q823	P57	Q521	derived	Q534|30 aprile		
+Q823	P39	Q529	derived	Q511|n. 22		
+Q823	P39	Q532				
+Q823	P58	Q802	derived	Q534|30 aprile		
+Q823	P59	s:StPiusV				
+Q823	P60	s:12	derived	Q511|n. 59 ; Q534|30 aprile		
+Q823	P61	Q536	stated	Q533|n. 346 a		

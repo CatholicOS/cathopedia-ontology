@@ -1,0 +1,601 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [],
+ "items": [
+  {
+   "id": "Q353",
+   "article": "Angelo",
+   "head": "CCC 330",
+   "labels": {
+    "it": "angelo",
+    "en": "angel",
+    "la": "angelus",
+    "es": "ángel",
+    "fr": "ange",
+    "de": "Engel",
+    "pt": "anjo"
+   },
+   "descriptions": {
+    "it": "creatura puramente spirituale, dotata di intelligenza e di volontà, personale e immortale, servitore e messaggero di Dio",
+    "en": "purely spiritual creature, endowed with intelligence and will, personal and immortal, servant and messenger of God",
+    "la": "creatura mere spiritualis, intellectu et voluntate praedita, personalis et immortalis, Dei minister et nuntius",
+    "es": "criatura puramente espiritual, dotada de inteligencia y voluntad, personal e inmortal, servidor y mensajero de Dios",
+    "fr": "créature purement spirituelle, douée d’intelligence et de volonté, personnelle et immortelle, serviteur et messager de Dieu",
+    "de": "rein geistiges Geschöpf mit Verstand und Willen, personal und unsterblich, Diener und Bote Gottes",
+    "pt": "criatura puramente espiritual, dotada de inteligência e vontade, pessoal e imortal, servidor e mensageiro de Deus"
+   }
+  },
+  {
+   "id": "Q354",
+   "article": "Angelo custode",
+   "head": "CCC 336",
+   "labels": {
+    "it": "angelo custode",
+    "en": "guardian angel",
+    "la": "angelus custos",
+    "es": "ángel custodio",
+    "fr": "ange gardien",
+    "de": "Schutzengel",
+    "pt": "anjo da guarda"
+   },
+   "descriptions": {
+    "it": "angelo che accompagna ogni fedele come protettore e pastore, per condurlo alla vita",
+    "en": "angel who stands beside each believer as protector and shepherd, leading him to life",
+    "la": "angelus qui unicuique fideli adstat ut protector et pastor, eum ad vitam ducens",
+    "es": "ángel que acompaña a cada fiel como protector y pastor, para conducirlo a la vida",
+    "fr": "ange qui se tient auprès de chaque fidèle comme protecteur et pasteur pour le conduire à la vie",
+    "de": "Engel, der jedem Gläubigen als Beschützer und Hirte zur Seite steht, um ihn zum Leben zu führen",
+    "pt": "anjo que acompanha cada fiel como protetor e pastor, para o conduzir à vida"
+   }
+  },
+  {
+   "id": "Q355",
+   "article": "Serafino",
+   "head": "Summa I, q. 108, a. 6",
+   "labels": {
+    "it": "serafino",
+    "en": "seraph",
+    "la": "seraphim",
+    "es": "serafín",
+    "fr": "séraphin",
+    "de": "Seraph",
+    "pt": "serafim"
+   },
+   "descriptions": {
+    "it": "angelo del primo ordine della gerarchia più alta, secondo la dottrina dei cori angelici",
+    "en": "angel of the first order of the highest hierarchy, according to the doctrine of the angelic choirs",
+    "la": "angelus primi ordinis supremae hierarchiae, secundum doctrinam de choris angelorum",
+    "es": "ángel del primer orden de la jerarquía más alta, según la doctrina de los coros angélicos",
+    "fr": "ange du premier ordre de la plus haute hiérarchie, selon la doctrine des chœurs angéliques",
+    "de": "Engel der ersten Ordnung der höchsten Hierarchie nach der Lehre von den Engelchören",
+    "pt": "anjo da primeira ordem da hierarquia mais alta, segundo a doutrina dos coros angélicos"
+   }
+  },
+  {
+   "id": "Q356",
+   "article": "Diavolo",
+   "head": "CCC 391-395",
+   "labels": {
+    "it": "diavolo",
+    "en": "devil",
+    "la": "diabolus",
+    "es": "diablo",
+    "fr": "diable",
+    "de": "Teufel",
+    "pt": "diabo"
+   },
+   "descriptions": {
+    "it": "angelo creato buono da Dio e decaduto per sua libera scelta, chiamato anche Satana, avversario di Dio e dell’uomo",
+    "en": "angel created good by God who fell by his own free choice, also called Satan, adversary of God and of man",
+    "la": "angelus a Deo bonus creatus, qui libera sua electione cecidit, Satanas quoque dictus, Dei et hominis adversarius",
+    "es": "ángel creado bueno por Dios y caído por su libre elección, llamado también Satanás, adversario de Dios y del hombre",
+    "fr": "ange créé bon par Dieu et déchu par son libre choix, appelé aussi Satan, adversaire de Dieu et de l’homme",
+    "de": "von Gott gut geschaffener Engel, der durch seine freie Wahl gefallen ist, auch Satan genannt, Widersacher Gottes und des Menschen",
+    "pt": "anjo criado bom por Deus e decaído por sua livre escolha, chamado também Satanás, adversário de Deus e do homem"
+   }
+  },
+  {
+   "id": "Q357",
+   "article": "Vizi capitali",
+   "head": "CCC 1866",
+   "labels": {
+    "it": "vizio capitale",
+    "en": "capital sin",
+    "la": "vitium capitale",
+    "es": "vicio capital",
+    "fr": "péché capital",
+    "de": "Hauptsünde",
+    "pt": "vício capital"
+   },
+   "descriptions": {
+    "it": "vizio detto «capitale» perché genera altri peccati e altri vizi",
+    "en": "vice called “capital” because it engenders other sins and other vices",
+    "la": "vitium «capitale» dictum quia alia peccata aliaque vitia gignit",
+    "es": "vicio llamado «capital» porque engendra otros pecados y otros vicios",
+    "fr": "vice appelé « capital » parce qu’il engendre d’autres péchés et d’autres vices",
+    "de": "Laster, das „Haupt“-Sünde heißt, weil es andere Sünden und andere Laster hervorbringt",
+    "pt": "vício chamado «capital» porque gera outros pecados e outros vícios"
+   }
+  },
+  {
+   "id": "Q358",
+   "article": "Superbia",
+   "head": "CCC 1866",
+   "labels": {
+    "it": "superbia",
+    "en": "pride",
+    "la": "superbia",
+    "es": "soberbia",
+    "fr": "orgueil",
+    "de": "Hochmut",
+    "pt": "soberba"
+   },
+   "descriptions": {
+    "it": "vizio capitale: amore disordinato della propria eccellenza",
+    "en": "capital sin: disordered love of one’s own excellence",
+    "la": "vitium capitale: inordinatus amor propriae excellentiae",
+    "es": "vicio capital: amor desordenado de la propia excelencia",
+    "fr": "péché capital : amour désordonné de sa propre excellence",
+    "de": "Hauptsünde: ungeordnete Liebe zur eigenen Vorzüglichkeit",
+    "pt": "vício capital: amor desordenado da própria excelência"
+   }
+  },
+  {
+   "id": "Q359",
+   "article": "Avarizia",
+   "head": "CCC 1866",
+   "labels": {
+    "it": "avarizia",
+    "en": "avarice",
+    "la": "avaritia",
+    "es": "avaricia",
+    "fr": "avarice",
+    "de": "Habgier",
+    "pt": "avareza"
+   },
+   "descriptions": {
+    "it": "vizio capitale: attaccamento smodato alle ricchezze",
+    "en": "capital sin: immoderate attachment to riches",
+    "la": "vitium capitale: immoderatus divitiarum amor",
+    "es": "vicio capital: apego desmedido a las riquezas",
+    "fr": "péché capital : attachement démesuré aux richesses",
+    "de": "Hauptsünde: maßlose Anhänglichkeit an den Reichtum",
+    "pt": "vício capital: apego desmedido às riquezas"
+   }
+  },
+  {
+   "id": "Q360",
+   "article": "Invidia",
+   "head": "CCC 1866",
+   "labels": {
+    "it": "invidia",
+    "en": "envy",
+    "la": "invidia",
+    "es": "envidia",
+    "fr": "envie",
+    "de": "Neid",
+    "pt": "inveja"
+   },
+   "descriptions": {
+    "it": "vizio capitale: tristezza per il bene altrui e desiderio smodato di appropriarsene",
+    "en": "capital sin: sadness at another’s good and immoderate desire to have it for oneself",
+    "la": "vitium capitale: tristitia de alieno bono et immoderata eius cupiditas",
+    "es": "vicio capital: tristeza por el bien ajeno y deseo desmedido de apropiárselo",
+    "fr": "péché capital : tristesse devant le bien d’autrui et désir démesuré de se l’approprier",
+    "de": "Hauptsünde: Traurigkeit über das Gut eines anderen und maßloses Verlangen, es sich anzueignen",
+    "pt": "vício capital: tristeza pelo bem alheio e desejo desmedido de dele se apropriar"
+   }
+  },
+  {
+   "id": "Q361",
+   "article": "Ira",
+   "head": "CCC 1866",
+   "labels": {
+    "it": "ira",
+    "en": "wrath",
+    "la": "ira",
+    "es": "ira",
+    "fr": "colère",
+    "de": "Zorn",
+    "pt": "ira"
+   },
+   "descriptions": {
+    "it": "vizio capitale: desiderio disordinato di vendetta",
+    "en": "capital sin: disordered desire for revenge",
+    "la": "vitium capitale: inordinatus vindictae appetitus",
+    "es": "vicio capital: deseo desordenado de venganza",
+    "fr": "péché capital : désir désordonné de vengeance",
+    "de": "Hauptsünde: ungeordnetes Verlangen nach Rache",
+    "pt": "vício capital: desejo desordenado de vingança"
+   }
+  },
+  {
+   "id": "Q362",
+   "article": "Lussuria",
+   "head": "CCC 1866",
+   "labels": {
+    "it": "lussuria",
+    "en": "lust",
+    "la": "luxuria",
+    "es": "lujuria",
+    "fr": "luxure",
+    "de": "Wollust",
+    "pt": "luxúria"
+   },
+   "descriptions": {
+    "it": "vizio capitale: desiderio o godimento disordinato del piacere venereo",
+    "en": "capital sin: disordered desire for or enjoyment of sexual pleasure",
+    "la": "vitium capitale: inordinatus appetitus vel fruitio delectationis venereae",
+    "es": "vicio capital: deseo o goce desordenado del placer venéreo",
+    "fr": "péché capital : désir ou jouissance désordonnés du plaisir vénérien",
+    "de": "Hauptsünde: ungeordnetes Verlangen nach geschlechtlicher Lust oder ungeordneter Genuss daran",
+    "pt": "vício capital: desejo ou gozo desordenado do prazer venéreo"
+   }
+  },
+  {
+   "id": "Q363",
+   "article": "Gola",
+   "head": "CCC 1866",
+   "labels": {
+    "it": "gola",
+    "en": "gluttony",
+    "la": "gula",
+    "es": "gula",
+    "fr": "gourmandise",
+    "de": "Völlerei",
+    "pt": "gula"
+   },
+   "descriptions": {
+    "it": "vizio capitale: appetito disordinato del cibo e delle bevande",
+    "en": "capital sin: disordered appetite for food and drink",
+    "la": "vitium capitale: inordinatus cibi et potus appetitus",
+    "es": "vicio capital: apetito desordenado de comida y bebida",
+    "fr": "péché capital : appétit désordonné de nourriture et de boisson",
+    "de": "Hauptsünde: ungeordnetes Verlangen nach Speise und Trank",
+    "pt": "vício capital: apetite desordenado de comida e bebida"
+   }
+  },
+  {
+   "id": "Q364",
+   "article": "Accidia",
+   "head": "CCC 1866",
+   "labels": {
+    "it": "accidia",
+    "en": "sloth",
+    "la": "acedia",
+    "es": "acedia",
+    "fr": "acédie",
+    "de": "Trägheit",
+    "pt": "acídia"
+   },
+   "descriptions": {
+    "it": "vizio capitale: pigrizia spirituale che giunge a rifiutare la gioia che viene da Dio",
+    "en": "capital sin: spiritual sloth that goes so far as to refuse the joy that comes from God",
+    "la": "vitium capitale: pigritia spiritualis quae gaudium a Deo veniens respuit",
+    "es": "vicio capital: pereza espiritual que llega a rechazar el gozo que viene de Dios",
+    "fr": "péché capital : paresse spirituelle qui va jusqu’à refuser la joie qui vient de Dieu",
+    "de": "Hauptsünde: geistliche Trägheit, die so weit geht, die Freude, die von Gott kommt, zurückzuweisen",
+    "pt": "vício capital: preguiça espiritual que chega a recusar a alegria que vem de Deus"
+   }
+  },
+  {
+   "id": "Q365",
+   "article": "Ira santa",
+   "head": "no source",
+   "labels": {
+    "it": "ira santa",
+    "en": "holy anger",
+    "la": "ira sancta",
+    "es": "ira santa",
+    "fr": "sainte colère",
+    "de": "heiliger Zorn",
+    "pt": "ira santa"
+   },
+   "descriptions": {
+    "it": "sdegno ragionevole contro il peccato e l’ingiustizia, che ne esige la giusta riparazione; distinto dal vizio capitale dell’ira",
+    "en": "reasonable indignation against sin and injustice that demands its just reparation; distinct from the capital sin of wrath",
+    "la": "indignatio rationabilis contra peccatum et iniustitiam, quae iustam eius reparationem exigit; a vitio capitali irae distincta",
+    "es": "indignación razonable contra el pecado y la injusticia, que exige su justa reparación; distinta del vicio capital de la ira",
+    "fr": "indignation raisonnable contre le péché et l’injustice, qui en exige la juste réparation ; distincte du péché capital de colère",
+    "de": "vernünftige Entrüstung über Sünde und Ungerechtigkeit, die gerechte Wiedergutmachung verlangt; vom Hauptlaster des Zorns unterschieden",
+    "pt": "indignação razoável contra o pecado e a injustiça, que exige a sua justa reparação; distinta do vício capital da ira"
+   }
+  },
+  {
+   "id": "Q366",
+   "article": "Bestemmia contro lo Spirito Santo",
+   "head": "CCC 1864",
+   "labels": {
+    "it": "bestemmia contro lo Spirito Santo",
+    "en": "blasphemy against the Holy Spirit",
+    "la": "blasphemia in Spiritum Sanctum",
+    "es": "blasfemia contra el Espíritu Santo",
+    "fr": "blasphème contre l’Esprit Saint",
+    "de": "Lästerung des Heiligen Geistes",
+    "pt": "blasfémia contra o Espírito Santo"
+   },
+   "descriptions": {
+    "it": "peccato di chi rifiuta deliberatamente la misericordia di Dio e il perdono offerto dallo Spirito Santo",
+    "en": "sin of one who deliberately refuses God’s mercy and the forgiveness offered by the Holy Spirit",
+    "la": "peccatum eius qui misericordiam Dei et veniam a Spiritu Sancto oblatam deliberate respuit",
+    "es": "pecado de quien rechaza deliberadamente la misericordia de Dios y el perdón ofrecido por el Espíritu Santo",
+    "fr": "péché de celui qui refuse délibérément la miséricorde de Dieu et le pardon offert par l’Esprit Saint",
+    "de": "Sünde dessen, der Gottes Erbarmen und die vom Heiligen Geist angebotene Vergebung bewusst zurückweist",
+    "pt": "pecado de quem recusa deliberadamente a misericórdia de Deus e o perdão oferecido pelo Espírito Santo"
+   }
+  },
+  {
+   "id": "Q367",
+   "article": "Peccati contro lo Spirito Santo",
+   "head": "Summa II-II, q. 14, a. 2",
+   "labels": {
+    "it": "peccati contro lo Spirito Santo",
+    "en": "sins against the Holy Spirit",
+    "la": "peccata in Spiritum Sanctum",
+    "es": "pecados contra el Espíritu Santo",
+    "fr": "péchés contre l’Esprit Saint",
+    "de": "Sünden gegen den Heiligen Geist",
+    "pt": "pecados contra o Espírito Santo"
+   },
+   "descriptions": {
+    "it": "peccati che respingono ciò che trattiene l’uomo dal peccato: disperazione, presunzione, impenitenza, ostinazione, impugnazione della verità conosciuta, invidia della grazia altrui",
+    "en": "sins that reject what holds man back from sin: despair, presumption, impenitence, obstinacy, resisting the known truth, envy of another’s grace",
+    "la": "peccata quae ea respuunt quibus homo a peccato retrahitur: desperatio, praesumptio, impoenitentia, obstinatio, impugnatio veritatis agnitae, invidentia fraternae gratiae",
+    "es": "pecados que rechazan lo que aparta al hombre del pecado: desesperación, presunción, impenitencia, obstinación, impugnación de la verdad conocida, envidia de la gracia ajena",
+    "fr": "péchés qui rejettent ce qui retient l’homme du péché : désespoir, présomption, impénitence, obstination, refus de la vérité connue, envie de la grâce d’autrui",
+    "de": "Sünden, die zurückweisen, was den Menschen von der Sünde abhält: Verzweiflung, Vermessenheit, Unbußfertigkeit, Verstocktheit, Bekämpfung der erkannten Wahrheit, Neid auf die Gnade des Nächsten",
+    "pt": "pecados que rejeitam aquilo que afasta o homem do pecado: desespero, presunção, impenitência, obstinação, impugnação da verdade conhecida, inveja da graça alheia"
+   }
+  },
+  {
+   "id": "Q368",
+   "article": "Materia grave",
+   "head": "CCC 1857-1858",
+   "labels": {
+    "it": "materia grave",
+    "en": "grave matter",
+    "la": "materia gravis",
+    "es": "materia grave",
+    "fr": "matière grave",
+    "de": "schwerwiegende Materie",
+    "pt": "matéria grave"
+   },
+   "descriptions": {
+    "it": "oggetto grave di un atto, precisato dai dieci comandamenti, che è una delle tre condizioni del peccato mortale",
+    "en": "grave object of an act, specified by the Ten Commandments, one of the three conditions of mortal sin",
+    "la": "obiectum grave actus, decem praeceptis definitum, quod est una ex tribus condicionibus peccati mortalis",
+    "es": "objeto grave de un acto, precisado por los diez mandamientos, que es una de las tres condiciones del pecado mortal",
+    "fr": "objet grave d’un acte, précisé par les dix commandements, qui est l’une des trois conditions du péché mortel",
+    "de": "schwerwiegender Gegenstand einer Handlung, durch die Zehn Gebote näher bestimmt, eine der drei Bedingungen der Todsünde",
+    "pt": "objeto grave de um ato, precisado pelos dez mandamentos, que é uma das três condições do pecado mortal"
+   }
+  },
+  {
+   "id": "Q369",
+   "article": "Pentimento",
+   "head": "CCC 1451",
+   "labels": {
+    "it": "pentimento",
+    "en": "contrition",
+    "la": "contritio",
+    "es": "contrición",
+    "fr": "contrition",
+    "de": "Reue",
+    "pt": "contrição"
+   },
+   "descriptions": {
+    "it": "dolore dell’animo e riprovazione del peccato commesso, accompagnati dal proposito di non peccare più; primo degli atti del penitente",
+    "en": "sorrow of the soul and detestation for the sin committed, together with the resolution not to sin again; first of the penitent’s acts",
+    "la": "animi dolor ac detestatio de peccato commisso, cum proposito non peccandi de cetero; primus paenitentis actus",
+    "es": "dolor del alma y detestación del pecado cometido, con el propósito de no volver a pecar; primero de los actos del penitente",
+    "fr": "douleur de l’âme et détestation du péché commis, avec la résolution de ne plus pécher ; premier des actes du pénitent",
+    "de": "Schmerz der Seele und Abscheu über die begangene Sünde mit dem Vorsatz, nicht mehr zu sündigen; erster der Akte des Pönitenten",
+    "pt": "dor da alma e detestação do pecado cometido, com o propósito de não voltar a pecar; primeiro dos atos do penitente"
+   }
+  },
+  {
+   "id": "Q370",
+   "article": "Sobrietà",
+   "head": "CCC 1809; 1838",
+   "labels": {
+    "it": "sobrietà",
+    "en": "sobriety",
+    "la": "sobrietas",
+    "es": "sobriedad",
+    "fr": "sobriété",
+    "de": "Nüchternheit",
+    "pt": "sobriedade"
+   },
+   "descriptions": {
+    "it": "virtù che custodisce la misura nell’uso dei beni creati e la padronanza dei desideri; nel Nuovo Testamento, un nome della temperanza",
+    "en": "virtue that keeps measure in the use of created goods and mastery over desires; in the New Testament, a name for temperance",
+    "la": "virtus quae mensuram in usu bonorum creatorum et dominium desideriorum servat; in Novo Testamento, nomen temperantiae",
+    "es": "virtud que guarda la medida en el uso de los bienes creados y el dominio de los deseos; en el Nuevo Testamento, un nombre de la templanza",
+    "fr": "vertu qui garde la mesure dans l’usage des biens créés et la maîtrise des désirs ; dans le Nouveau Testament, un nom de la tempérance",
+    "de": "Tugend, die im Gebrauch der geschaffenen Güter das Maß und die Herrschaft über die Begierden wahrt; im Neuen Testament ein Name der Mäßigung",
+    "pt": "virtude que guarda a medida no uso dos bens criados e o domínio dos desejos; no Novo Testamento, um nome da temperança"
+   }
+  },
+  {
+   "id": "Q371",
+   "article": "Timore di Dio",
+   "head": "CCC 1831",
+   "labels": {
+    "it": "timore di Dio",
+    "en": "fear of the Lord",
+    "la": "timor Domini",
+    "es": "temor de Dios",
+    "fr": "crainte de Dieu",
+    "de": "Gottesfurcht",
+    "pt": "temor de Deus"
+   },
+   "descriptions": {
+    "it": "dono dello Spirito Santo, ultimo dei sette: riverenza filiale verso Dio, distinta dalla paura",
+    "en": "gift of the Holy Spirit, the last of the seven: filial reverence toward God, distinct from fear of harm",
+    "la": "donum Spiritus Sancti, ultimum e septem: reverentia filialis erga Deum, a metu distincta",
+    "es": "don del Espíritu Santo, último de los siete: reverencia filial hacia Dios, distinta del miedo",
+    "fr": "don de l’Esprit Saint, le dernier des sept : révérence filiale envers Dieu, distincte de la peur",
+    "de": "Gabe des Heiligen Geistes, die letzte der sieben: kindliche Ehrfurcht vor Gott, von der Angst unterschieden",
+    "pt": "dom do Espírito Santo, o último dos sete: reverência filial para com Deus, distinta do medo"
+   }
+  },
+  {
+   "id": "Q372",
+   "article": "Odio",
+   "head": "CCC 2302-2303",
+   "labels": {
+    "it": "odio",
+    "en": "hatred",
+    "la": "odium",
+    "es": "odio",
+    "fr": "haine",
+    "de": "Hass",
+    "pt": "ódio"
+   },
+   "descriptions": {
+    "it": "sentimento deliberato che desidera il male del prossimo; contrario alla carità",
+    "en": "deliberate feeling that wishes evil to one’s neighbour; contrary to charity",
+    "la": "affectus deliberatus qui malum proximo optat; caritati contrarius",
+    "es": "sentimiento deliberado que desea el mal del prójimo; contrario a la caridad",
+    "fr": "sentiment délibéré qui souhaite du mal au prochain ; contraire à la charité",
+    "de": "bewusstes Gefühl, das dem Nächsten Böses wünscht; der Liebe entgegengesetzt",
+    "pt": "sentimento deliberado que deseja o mal do próximo; contrário à caridade"
+   }
+  },
+  {
+   "id": "Q373",
+   "article": "Legittima difesa",
+   "head": "CCC 2263-2265",
+   "labels": {
+    "it": "legittima difesa",
+    "en": "legitimate defence",
+    "la": "legitima defensio",
+    "es": "legítima defensa",
+    "fr": "légitime défense",
+    "de": "Notwehr",
+    "pt": "legítima defesa"
+   },
+   "descriptions": {
+    "it": "difesa di sé o di altri da un ingiusto aggressore, che non è un’eccezione al divieto di uccidere l’innocente",
+    "en": "defence of oneself or others against an unjust aggressor, which is not an exception to the prohibition against killing the innocent",
+    "la": "defensio sui vel aliorum contra iniustum aggressorem, quae non est exceptio a prohibitione innocentem occidendi",
+    "es": "defensa de sí mismo o de otros frente a un injusto agresor, que no es una excepción a la prohibición de matar al inocente",
+    "fr": "défense de soi-même ou d’autrui contre un injuste agresseur, qui n’est pas une exception à l’interdiction de tuer l’innocent",
+    "de": "Verteidigung seiner selbst oder anderer gegen einen ungerechten Angreifer, die keine Ausnahme vom Verbot ist, einen Unschuldigen zu töten",
+    "pt": "defesa de si mesmo ou de outros contra um injusto agressor, que não é uma exceção à proibição de matar o inocente"
+   }
+  },
+  {
+   "id": "Q374",
+   "article": "Giuramento",
+   "head": "CCC 2150-2155",
+   "labels": {
+    "it": "giuramento",
+    "en": "oath",
+    "la": "iusiurandum",
+    "es": "juramento",
+    "fr": "serment",
+    "de": "Eid",
+    "pt": "juramento"
+   },
+   "descriptions": {
+    "it": "atto con cui si prende Dio come testimone di ciò che si afferma, invocando la veracità divina a garanzia della propria",
+    "en": "act of taking God as witness to what one affirms, invoking the divine truthfulness as a pledge of one’s own",
+    "la": "actus quo Deus testis eius quod affirmatur adhibetur, divina veracitate in pignus propriae invocata",
+    "es": "acto por el que se toma a Dios como testigo de lo que se afirma, invocando la veracidad divina como garantía de la propia",
+    "fr": "acte par lequel on prend Dieu à témoin de ce que l’on affirme, en invoquant la véracité divine comme garantie de la sienne",
+    "de": "Akt, durch den man Gott zum Zeugen dessen anruft, was man bekräftigt, und die göttliche Wahrhaftigkeit als Bürgschaft für die eigene anruft",
+    "pt": "ato pelo qual se toma Deus como testemunha do que se afirma, invocando a veracidade divina como garantia da própria"
+   }
+  },
+  {
+   "id": "Q375",
+   "article": "Precetto festivo",
+   "head": "CCC 2180-2185",
+   "labels": {
+    "it": "precetto festivo",
+    "en": "Sunday obligation",
+    "la": "praeceptum festivum",
+    "es": "precepto dominical",
+    "fr": "précepte dominical",
+    "de": "Sonntagspflicht",
+    "pt": "preceito dominical"
+   },
+   "descriptions": {
+    "it": "precetto della Chiesa che obbliga i fedeli a partecipare alla Messa la domenica e le altre feste di precetto e ad astenersi da lavori che impediscono il culto dovuto a Dio",
+    "en": "precept of the Church obliging the faithful to take part in Mass on Sundays and other holy days of obligation and to refrain from work that hinders the worship owed to God",
+    "la": "praeceptum Ecclesiae quo fideles tenentur diebus dominicis aliisque festis de praecepto Missae participare et ab operibus abstinere quae cultum Deo debitum impediunt",
+    "es": "precepto de la Iglesia que obliga a los fieles a participar en la Misa los domingos y demás fiestas de precepto y a abstenerse de trabajos que impiden el culto debido a Dios",
+    "fr": "précepte de l’Église qui oblige les fidèles à participer à la messe le dimanche et les autres fêtes d’obligation et à s’abstenir des travaux qui empêchent le culte dû à Dieu",
+    "de": "Gebot der Kirche, das die Gläubigen verpflichtet, an Sonntagen und den anderen gebotenen Feiertagen an der Messe teilzunehmen und sich der Arbeiten zu enthalten, die die Gott geschuldete Verehrung hindern",
+    "pt": "preceito da Igreja que obriga os fiéis a participar na Missa aos domingos e nas outras festas de preceito e a abster-se de trabalhos que impedem o culto devido a Deus"
+   }
+  },
+  {
+   "id": "Q376",
+   "article": null,
+   "cat": "Categoria:Vizi capitali",
+   "labels": {
+    "it": "Categoria:Vizi capitali",
+    "en": "Categoria:Vizi capitali",
+    "la": "Categoria:Vizi capitali",
+    "es": "Categoria:Vizi capitali",
+    "fr": "Categoria:Vizi capitali",
+    "de": "Categoria:Vizi capitali",
+    "pt": "Categoria:Vizi capitali"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P54",
+    [
+     "Q357"
+    ]
+   ]
+  },
+  {
+   "id": "Q377",
+   "article": null,
+   "cat": "Categoria:Angeli",
+   "labels": {
+    "it": "Categoria:Angeli",
+    "en": "Categoria:Angeli",
+    "la": "Categoria:Angeli",
+    "es": "Categoria:Angeli",
+    "fr": "Categoria:Angeli",
+    "de": "Categoria:Angeli",
+    "pt": "Categoria:Angeli"
+   },
+   "descriptions": {
+    "it": "categoria di Cathopedia",
+    "en": "Cathopedia category",
+    "la": "categoria Cathopediae",
+    "es": "categoría de Cathopedia",
+    "fr": "catégorie de Cathopedia",
+    "de": "Cathopedia-Kategorie",
+    "pt": "categoria da Cathopedia"
+   },
+   "stmt": [
+    "P54",
+    [
+     "Q353"
+    ]
+   ]
+  }
+ ]
+}

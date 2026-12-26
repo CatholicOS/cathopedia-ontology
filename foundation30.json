@@ -1,0 +1,609 @@
+{
+ "languages": [
+  "it",
+  "en",
+  "la",
+  "es",
+  "fr",
+  "de",
+  "pt"
+ ],
+ "properties": [
+  {
+   "id": "P57",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "grado liturgico",
+    "en": "liturgical rank",
+    "la": "gradus liturgicus",
+    "es": "grado litúrgico",
+    "fr": "degré liturgique",
+    "de": "liturgischer Rang",
+    "pt": "grau litúrgico"
+   },
+   "descriptions": {
+    "it": "grado della celebrazione secondo le Norme generali sull’anno liturgico: solennità, festa, memoria o feria",
+    "en": "the rank of a celebration according to the Universal Norms on the Liturgical Year: solemnity, feast, memorial or weekday",
+    "la": "gradus celebrationis secundum Normas universales de anno liturgico: sollemnitas, festum, memoria vel feria",
+    "es": "grado de la celebración según las Normas universales sobre el año litúrgico: solemnidad, fiesta, memoria o feria",
+    "fr": "degré de la célébration selon les Normes universelles de l’année liturgique : solennité, fête, mémoire ou férie",
+    "de": "Rang einer Feier nach der Grundordnung des Kirchenjahres: Hochfest, Fest, Gedenktag oder Wochentag",
+    "pt": "grau da celebração segundo as Normas universais do ano litúrgico: solenidade, festa, memória ou féria"
+   }
+  },
+  {
+   "id": "P58",
+   "datatype": "wikibase-item",
+   "labels": {
+    "it": "celebra",
+    "en": "celebrates",
+    "la": "celebrat",
+    "es": "celebra",
+    "fr": "célèbre",
+    "de": "feiert",
+    "pt": "celebra"
+   },
+   "descriptions": {
+    "it": "il mistero, l’evento, la verità di fede o la persona di cui la celebrazione liturgica fa memoria e che onora",
+    "en": "the mystery, event, truth of faith or person that the liturgical celebration commemorates and honours",
+    "la": "mysterium, eventus, veritas fidei vel persona quam celebratio liturgica recolit et honorat",
+    "es": "el misterio, acontecimiento, verdad de fe o persona que la celebración litúrgica conmemora y honra",
+    "fr": "le mystère, l’événement, la vérité de foi ou la personne que la célébration liturgique commémore et honore",
+    "de": "das Geheimnis, Ereignis, die Glaubenswahrheit oder die Person, deren die liturgische Feier gedenkt und die sie ehrt",
+    "pt": "o mistério, acontecimento, verdade de fé ou pessoa que a celebração litúrgica comemora e honra"
+   }
+  },
+  {
+   "id": "P59",
+   "datatype": "external-id",
+   "labels": {
+    "it": "chiave LitCal",
+    "en": "LitCal event key",
+    "la": "clavis LitCal",
+    "es": "clave LitCal",
+    "fr": "clé LitCal",
+    "de": "LitCal-Schlüssel",
+    "pt": "chave LitCal"
+   },
+   "descriptions": {
+    "it": "identificativo della celebrazione nella Liturgical Calendar API (event_key), che ne calcola la data per ogni anno e calendario",
+    "en": "the identifier of the celebration in the Liturgical Calendar API (event_key), which computes its date for every year and calendar",
+    "la": "signum celebrationis in Liturgical Calendar API (event_key), quae eius diem pro quolibet anno et calendario computat",
+    "es": "identificador de la celebración en la Liturgical Calendar API (event_key), que calcula su fecha para cada año y calendario",
+    "fr": "identifiant de la célébration dans la Liturgical Calendar API (event_key), qui en calcule la date pour chaque année et calendrier",
+    "de": "Kennung der Feier in der Liturgical Calendar API (event_key), die ihr Datum für jedes Jahr und jeden Kalender berechnet",
+    "pt": "identificador da celebração na Liturgical Calendar API (event_key), que calcula a sua data para cada ano e calendário"
+   }
+  },
+  {
+   "id": "P60",
+   "datatype": "string",
+   "labels": {
+    "it": "precedenza",
+    "en": "precedence",
+    "la": "praecedentia",
+    "es": "precedencia",
+    "fr": "préséance",
+    "de": "Rangordnung",
+    "pt": "precedência"
+   },
+   "descriptions": {
+    "it": "numero d’ordine (da 1 a 13) del giorno liturgico nella Tabella dei giorni liturgici delle Norme generali (n. 59)",
+    "en": "the ordinal number (1 to 13) of the liturgical day in the Table of Liturgical Days of the Universal Norms (no. 59)",
+    "la": "numerus ordinis (ab 1 ad 13) diei liturgici in Tabula dierum liturgicorum Normarum universalium (n. 59)",
+    "es": "número de orden (del 1 al 13) del día litúrgico en la Tabla de los días litúrgicos de las Normas universales (n. 59)",
+    "fr": "numéro d’ordre (de 1 à 13) du jour liturgique dans le Tableau des jours liturgiques des Normes universelles (n° 59)",
+    "de": "Ordnungszahl (1 bis 13) des liturgischen Tages in der Tabelle der liturgischen Tage der Grundordnung (Nr. 59)",
+    "pt": "número de ordem (de 1 a 13) do dia litúrgico na Tabela dos dias litúrgicos das Normas universais (n. 59)"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "Q511",
+   "article": null,
+   "head": "UNLY",
+   "labels": {
+    "it": "Norme generali per l’ordinamento dell’anno liturgico e del calendario",
+    "en": "Universal Norms on the Liturgical Year and the Calendar",
+    "la": "Normae universales de anno liturgico et de calendario",
+    "es": "Normas universales sobre el año litúrgico y el calendario",
+    "fr": "Normes universelles de l’année liturgique et du calendrier",
+    "de": "Grundordnung des Kirchenjahres und des Kalenders",
+    "pt": "Normas universais do ano litúrgico e do calendário"
+   },
+   "descriptions": {
+    "it": "norme sui giorni, i tempi e il calendario dell’anno liturgico del rito romano, approvate da Paolo VI con il motu proprio Mysterii Paschalis, 1969",
+    "en": "norms on the days, seasons and calendar of the liturgical year of the Roman Rite, approved by Paul VI with the motu proprio Mysterii Paschalis, 1969",
+    "la": "normae de diebus, temporibus et calendario anni liturgici ritus Romani, a Paulo VI motu proprio Mysterii Paschalis approbatae, 1969",
+    "es": "normas sobre los días, los tiempos y el calendario del año litúrgico del rito romano, aprobadas por Pablo VI con el motu proprio Mysterii Paschalis, 1969",
+    "fr": "normes sur les jours, les temps et le calendrier de l’année liturgique du rite romain, approuvées par Paul VI par le motu proprio Mysterii Paschalis, 1969",
+    "de": "Bestimmungen über die Tage, Zeiten und den Kalender des Kirchenjahres im römischen Ritus, von Paul VI. mit dem Motu proprio Mysterii Paschalis approbiert, 1969",
+    "pt": "normas sobre os dias, os tempos e o calendário do ano litúrgico do rito romano, aprovadas por Paulo VI com o motu proprio Mysterii Paschalis, 1969"
+   }
+  },
+  {
+   "id": "Q512",
+   "article": "Mysterii Paschalis",
+   "head": "motu proprio, 14 Feb 1969",
+   "labels": {
+    "it": "Mysterii Paschalis",
+    "en": "Mysterii Paschalis",
+    "la": "Mysterii Paschalis",
+    "es": "Mysterii Paschalis",
+    "fr": "Mysterii Paschalis",
+    "de": "Mysterii Paschalis",
+    "pt": "Mysterii Paschalis"
+   },
+   "descriptions": {
+    "it": "lettera apostolica in forma di motu proprio di papa Paolo VI che approva le Norme generali sull’anno liturgico e il nuovo Calendario romano generale, 1969",
+    "en": "apostolic letter motu proprio of Pope Paul VI approving the Universal Norms on the Liturgical Year and the new General Roman Calendar, 1969",
+    "la": "litterae apostolicae motu proprio datae Pauli VI quibus Normae universales de anno liturgico et novum Calendarium Romanum generale approbantur, 1969",
+    "es": "carta apostólica en forma de motu proprio del papa Pablo VI que aprueba las Normas universales sobre el año litúrgico y el nuevo Calendario romano general, 1969",
+    "fr": "lettre apostolique en forme de motu proprio du pape Paul VI approuvant les Normes universelles de l’année liturgique et le nouveau Calendrier romain général, 1969",
+    "de": "Apostolisches Schreiben Motu proprio von Papst Paul VI., das die Grundordnung des Kirchenjahres und den neuen Römischen Generalkalender approbiert, 1969",
+    "pt": "carta apostólica em forma de motu proprio do papa Paulo VI que aprova as Normas universais do ano litúrgico e o novo Calendário romano geral, 1969"
+   }
+  },
+  {
+   "id": "Q513",
+   "article": "Sacrosanctum Concilium",
+   "head": "SC",
+   "labels": {
+    "it": "Sacrosanctum Concilium",
+    "en": "Sacrosanctum Concilium",
+    "la": "Sacrosanctum Concilium",
+    "es": "Sacrosanctum Concilium",
+    "fr": "Sacrosanctum Concilium",
+    "de": "Sacrosanctum Concilium",
+    "pt": "Sacrosanctum Concilium"
+   },
+   "descriptions": {
+    "it": "costituzione del Concilio Vaticano II sulla sacra liturgia, 1963",
+    "en": "constitution of the Second Vatican Council on the sacred liturgy, 1963",
+    "la": "constitutio Concilii Vaticani II de sacra liturgia, 1963",
+    "es": "constitución del Concilio Vaticano II sobre la sagrada liturgia, 1963",
+    "fr": "constitution du concile Vatican II sur la sainte liturgie, 1963",
+    "de": "Konstitution des Zweiten Vatikanischen Konzils über die heilige Liturgie, 1963",
+    "pt": "constituição do Concílio Vaticano II sobre a sagrada liturgia, 1963"
+   }
+  },
+  {
+   "id": "Q514",
+   "article": null,
+   "head": "UNLY 3-16",
+   "labels": {
+    "it": "giorno liturgico",
+    "en": "liturgical day",
+    "la": "dies liturgicus",
+    "es": "día litúrgico",
+    "fr": "jour liturgique",
+    "de": "liturgischer Tag",
+    "pt": "dia litúrgico"
+   },
+   "descriptions": {
+    "it": "giorno santificato dalle celebrazioni liturgiche, soprattutto dal sacrificio eucaristico e dall’ufficio divino; va da mezzanotte a mezzanotte",
+    "en": "a day sanctified by liturgical celebrations, above all by the Eucharistic Sacrifice and the Divine Office; it runs from midnight to midnight",
+    "la": "dies celebrationibus liturgicis sanctificatus, praesertim Sacrificio eucharistico et Officio divino; a media nocte ad mediam noctem decurrit",
+    "es": "día santificado por las celebraciones litúrgicas, sobre todo por el sacrificio eucarístico y el oficio divino; va de medianoche a medianoche",
+    "fr": "jour sanctifié par les célébrations liturgiques, surtout par le sacrifice eucharistique et l’office divin ; il va de minuit à minuit",
+    "de": "durch liturgische Feiern geheiligter Tag, vor allem durch das eucharistische Opfer und das Stundengebet; er reicht von Mitternacht bis Mitternacht",
+    "pt": "dia santificado pelas celebrações litúrgicas, sobretudo pelo sacrifício eucarístico e pelo ofício divino; vai da meia-noite à meia-noite"
+   }
+  },
+  {
+   "id": "Q515",
+   "article": null,
+   "head": "UNLY 10",
+   "labels": {
+    "it": "grado della celebrazione",
+    "en": "rank of celebration",
+    "la": "gradus celebrationis",
+    "es": "grado de la celebración",
+    "fr": "degré de célébration",
+    "de": "Rang der Feier",
+    "pt": "grau da celebração"
+   },
+   "descriptions": {
+    "it": "importanza attribuita a una celebrazione dell’anno liturgico, che la distingue come solennità, festa o memoria",
+    "en": "the importance assigned to a celebration of the liturgical year, distinguishing it as solemnity, feast or memorial",
+    "la": "momentum celebrationi anni liturgici attributum, quo ut sollemnitas, festum vel memoria distinguitur",
+    "es": "importancia atribuida a una celebración del año litúrgico, que la distingue como solemnidad, fiesta o memoria",
+    "fr": "importance attribuée à une célébration de l’année liturgique, qui la distingue comme solennité, fête ou mémoire",
+    "de": "die einer Feier des Kirchenjahres beigemessene Bedeutung, die sie als Hochfest, Fest oder Gedenktag unterscheidet",
+    "pt": "importância atribuída a uma celebração do ano litúrgico, que a distingue como solenidade, festa ou memória"
+   }
+  },
+  {
+   "id": "Q516",
+   "article": "Solennità",
+   "head": "UNLY 11",
+   "labels": {
+    "it": "solennità",
+    "en": "solemnity",
+    "la": "sollemnitas",
+    "es": "solemnidad",
+    "fr": "solennité",
+    "de": "Hochfest",
+    "pt": "solenidade"
+   },
+   "descriptions": {
+    "it": "grado più alto delle celebrazioni: comincia con i primi Vespri del giorno precedente e alcune hanno una propria Messa vigiliare",
+    "en": "the highest rank of celebration: it begins with First Vespers on the preceding day, and some have their own Vigil Mass",
+    "la": "summus gradus celebrationum: a I Vesperis diei praecedentis incipit, et nonnullae propriam Missam in vigilia habent",
+    "es": "grado más alto de las celebraciones: comienza con las primeras Vísperas del día anterior y algunas tienen su propia Misa de la vigilia",
+    "fr": "degré le plus élevé des célébrations : elle commence aux premières Vêpres de la veille, et certaines ont leur propre messe de la vigile",
+    "de": "höchster Rang der Feiern: es beginnt mit der ersten Vesper am Vortag, und manche haben eine eigene Vorabendmesse",
+    "pt": "grau mais alto das celebrações: começa com as primeiras Vésperas do dia anterior e algumas têm Missa própria da vigília"
+   }
+  },
+  {
+   "id": "Q517",
+   "article": "Festa (liturgia)",
+   "head": "UNLY 13",
+   "labels": {
+    "it": "festa",
+    "en": "feast",
+    "la": "festum",
+    "es": "fiesta",
+    "fr": "fête",
+    "de": "Fest",
+    "pt": "festa"
+   },
+   "descriptions": {
+    "it": "celebrazione di grado intermedio, compiuta entro i limiti del giorno naturale e quindi senza primi Vespri",
+    "en": "a celebration of middle rank, kept within the limits of the natural day and therefore without First Vespers",
+    "la": "celebratio gradus medii, intra limites diei naturalis peracta ideoque sine I Vesperis",
+    "es": "celebración de grado intermedio, que se celebra dentro de los límites del día natural y por tanto sin primeras Vísperas",
+    "fr": "célébration de rang intermédiaire, célébrée dans les limites du jour naturel et donc sans premières Vêpres",
+    "de": "Feier mittleren Ranges, innerhalb der Grenzen des natürlichen Tages begangen und daher ohne erste Vesper",
+    "pt": "celebração de grau intermédio, celebrada dentro dos limites do dia natural e por isso sem primeiras Vésperas"
+   }
+  },
+  {
+   "id": "Q518",
+   "article": null,
+   "head": "UNLY 13, 59",
+   "labels": {
+    "it": "festa del Signore",
+    "en": "feast of the Lord",
+    "la": "festum Domini",
+    "es": "fiesta del Señor",
+    "fr": "fête du Seigneur",
+    "de": "Herrenfest",
+    "pt": "festa do Senhor"
+   },
+   "descriptions": {
+    "it": "festa che celebra un mistero di Cristo; precede le domeniche del tempo ordinario e del tempo di Natale e, se vi cade, ne prende il posto con i primi Vespri",
+    "en": "a feast celebrating a mystery of Christ; it ranks above the Sundays of Ordinary Time and Christmas Time and, falling on one, replaces it with First Vespers",
+    "la": "festum mysterium Christi celebrans; dominicas temporis per annum et temporis Nativitatis praecedit et, si in eas incidit, cum I Vesperis eas supplet",
+    "es": "fiesta que celebra un misterio de Cristo; precede a los domingos del tiempo ordinario y de Navidad y, si cae en domingo, lo sustituye con primeras Vísperas",
+    "fr": "fête célébrant un mystère du Christ ; elle passe avant les dimanches du temps ordinaire et du temps de Noël et, si elle y tombe, les remplace avec premières Vêpres",
+    "de": "Fest eines Christusgeheimnisses; es geht den Sonntagen im Jahreskreis und in der Weihnachtszeit vor und ersetzt sie, wenn es auf sie fällt, mit erster Vesper",
+    "pt": "festa que celebra um mistério de Cristo; precede os domingos do tempo comum e do Natal e, se cair num deles, substitui-o com primeiras Vésperas"
+   }
+  },
+  {
+   "id": "Q519",
+   "article": "Memoria (liturgia)",
+   "head": "UNLY 14",
+   "labels": {
+    "it": "memoria",
+    "en": "memorial",
+    "la": "memoria",
+    "es": "memoria",
+    "fr": "mémoire",
+    "de": "Gedenktag",
+    "pt": "memória"
+   },
+   "descriptions": {
+    "it": "celebrazione di grado minore, per lo più di un santo, inserita nella celebrazione della feria; può essere obbligatoria o facoltativa",
+    "en": "a celebration of lesser rank, mostly of a saint, integrated into the celebration of the weekday; it is either obligatory or optional",
+    "la": "celebratio gradus minoris, plerumque Sancti, celebrationi feriae inserta; est vel obligatoria vel ad libitum",
+    "es": "celebración de grado menor, sobre todo de un santo, integrada en la celebración de la feria; puede ser obligatoria o libre",
+    "fr": "célébration de rang mineur, le plus souvent d’un saint, intégrée à la célébration de la férie ; elle est obligatoire ou facultative",
+    "de": "Feier geringeren Ranges, meist eines Heiligen, in die Feier des Wochentags eingefügt; sie ist geboten oder nicht geboten",
+    "pt": "celebração de grau menor, sobretudo de um santo, integrada na celebração da féria; pode ser obrigatória ou facultativa"
+   }
+  },
+  {
+   "id": "Q520",
+   "article": null,
+   "head": "UNLY 14",
+   "labels": {
+    "it": "memoria obbligatoria",
+    "en": "obligatory memorial",
+    "la": "memoria obligatoria",
+    "es": "memoria obligatoria",
+    "fr": "mémoire obligatoire",
+    "de": "gebotener Gedenktag",
+    "pt": "memória obrigatória"
+   },
+   "descriptions": {
+    "it": "memoria da celebrare in tutta la Chiesa; nelle ferie di Quaresima può essere celebrata solo come facoltativa",
+    "en": "a memorial to be celebrated throughout the Church; on the weekdays of Lent it may be celebrated only as optional",
+    "la": "memoria in universa Ecclesia celebranda; in feriis Quadragesimae nonnisi ad libitum celebrari potest",
+    "es": "memoria que se celebra en toda la Iglesia; en las ferias de Cuaresma solo puede celebrarse como libre",
+    "fr": "mémoire à célébrer dans toute l’Église ; aux féries de Carême elle ne peut être célébrée que comme facultative",
+    "de": "Gedenktag, der in der ganzen Kirche zu begehen ist; an den Wochentagen der Fastenzeit darf er nur als nicht gebotener gefeiert werden",
+    "pt": "memória a celebrar em toda a Igreja; nas férias da Quaresma só pode ser celebrada como facultativa"
+   }
+  },
+  {
+   "id": "Q521",
+   "article": null,
+   "head": "UNLY 14",
+   "labels": {
+    "it": "memoria facoltativa",
+    "en": "optional memorial",
+    "la": "memoria ad libitum",
+    "es": "memoria libre",
+    "fr": "mémoire facultative",
+    "de": "nicht gebotener Gedenktag",
+    "pt": "memória facultativa"
+   },
+   "descriptions": {
+    "it": "memoria che si può celebrare o omettere; se nello stesso giorno ve ne sono più d’una, se ne celebra una sola",
+    "en": "a memorial that may be celebrated or omitted; if several fall on the same day, only one may be celebrated",
+    "la": "memoria quae celebrari vel omitti potest; si plures in eundem diem incidunt, una tantum celebratur",
+    "es": "memoria que se puede celebrar u omitir; si coinciden varias el mismo día, se celebra solo una",
+    "fr": "mémoire que l’on peut célébrer ou omettre ; si plusieurs tombent le même jour, une seule peut être célébrée",
+    "de": "Gedenktag, der begangen oder ausgelassen werden kann; fallen mehrere auf denselben Tag, wird nur einer gefeiert",
+    "pt": "memória que se pode celebrar ou omitir; se coincidirem várias no mesmo dia, celebra-se apenas uma"
+   }
+  },
+  {
+   "id": "Q522",
+   "article": "Feria",
+   "head": "UNLY 16",
+   "labels": {
+    "it": "feria",
+    "en": "weekday",
+    "la": "feria",
+    "es": "feria",
+    "fr": "férie",
+    "de": "Wochentag",
+    "pt": "féria"
+   },
+   "descriptions": {
+    "it": "giorno della settimana che segue la domenica; alcune ferie, come il Mercoledì delle Ceneri e quelle della Settimana Santa, precedono ogni altra celebrazione",
+    "en": "a day of the week following Sunday; some weekdays, such as Ash Wednesday and those of Holy Week, take precedence over all other celebrations",
+    "la": "dies hebdomadae dominicam sequens; nonnullae feriae, ut Feria IV Cinerum et feriae Hebdomadae sanctae, omnibus aliis celebrationibus praecedunt",
+    "es": "día de la semana que sigue al domingo; algunas ferias, como el Miércoles de Ceniza y las de Semana Santa, preceden a cualquier otra celebración",
+    "fr": "jour de la semaine qui suit le dimanche ; certaines féries, comme le mercredi des Cendres et celles de la Semaine sainte, l’emportent sur toute autre célébration",
+    "de": "Tag der Woche nach dem Sonntag; manche Wochentage, wie der Aschermittwoch und die der Karwoche, gehen allen anderen Feiern vor",
+    "pt": "dia da semana que segue o domingo; algumas férias, como a Quarta-feira de Cinzas e as da Semana Santa, precedem qualquer outra celebração"
+   }
+  },
+  {
+   "id": "Q523",
+   "article": "Domenica",
+   "head": "UNLY 4-7; CCC 2174-2188",
+   "labels": {
+    "it": "domenica",
+    "en": "Sunday",
+    "la": "dominica",
+    "es": "domingo",
+    "fr": "dimanche",
+    "de": "Sonntag",
+    "pt": "domingo"
+   },
+   "descriptions": {
+    "it": "giorno del Signore, primo della settimana, in cui la Chiesa celebra il mistero pasquale per tradizione apostolica; festa primordiale",
+    "en": "the Lord’s Day, the first day of the week, on which the Church celebrates the Paschal Mystery by apostolic tradition; the primordial feast day",
+    "la": "dies Domini, prima hebdomadae, qua Ecclesia ex traditione apostolica mysterium paschale celebrat; primordialis dies festus",
+    "es": "día del Señor, primero de la semana, en que la Iglesia celebra el misterio pascual por tradición apostólica; fiesta primordial",
+    "fr": "jour du Seigneur, premier de la semaine, où l’Église célèbre le mystère pascal selon la tradition apostolique ; fête primordiale",
+    "de": "Tag des Herrn, erster Tag der Woche, an dem die Kirche nach apostolischer Überlieferung das Pascha-Mysterium feiert; der Ur-Feiertag",
+    "pt": "dia do Senhor, primeiro da semana, em que a Igreja celebra o mistério pascal por tradição apostólica; festa primordial"
+   }
+  },
+  {
+   "id": "Q524",
+   "article": null,
+   "head": "UNLY 17-44",
+   "labels": {
+    "it": "tempo liturgico",
+    "en": "liturgical season",
+    "la": "tempus liturgicum",
+    "es": "tiempo litúrgico",
+    "fr": "temps liturgique",
+    "de": "geprägte Zeit",
+    "pt": "tempo litúrgico"
+   },
+   "descriptions": {
+    "it": "periodo dell’anno liturgico con un carattere proprio, come l’Avvento o la Quaresima, o il tempo ordinario, in cui si onora il mistero di Cristo nella sua pienezza",
+    "en": "a period of the liturgical year with its own character, such as Advent or Lent, or Ordinary Time, in which the mystery of Christ is honoured in its fullness",
+    "la": "spatium anni liturgici proprio charactere praeditum, ut Adventus vel Quadragesima, aut tempus per annum, quo mysterium Christi in sua plenitudine recolitur",
+    "es": "período del año litúrgico con un carácter propio, como el Adviento o la Cuaresma, o el tiempo ordinario, en que se honra el misterio de Cristo en su plenitud",
+    "fr": "période de l’année liturgique ayant son caractère propre, comme l’Avent ou le Carême, ou le temps ordinaire, où l’on honore le mystère du Christ dans sa plénitude",
+    "de": "Abschnitt des Kirchenjahres mit eigenem Charakter, wie Advent oder Fastenzeit, oder die Zeit im Jahreskreis, in der das Christusgeheimnis in seiner Fülle gefeiert wird",
+    "pt": "período do ano litúrgico com caráter próprio, como o Advento ou a Quaresma, ou o tempo comum, em que se honra o mistério de Cristo na sua plenitude"
+   }
+  },
+  {
+   "id": "Q525",
+   "article": "Avvento",
+   "head": "UNLY 39-42",
+   "labels": {
+    "it": "Avvento",
+    "en": "Advent",
+    "la": "Adventus",
+    "es": "Adviento",
+    "fr": "Avent",
+    "de": "Advent",
+    "pt": "Advento"
+   },
+   "descriptions": {
+    "it": "tempo di preparazione al Natale, memoria della prima venuta del Figlio di Dio, e insieme di attesa della sua seconda venuta alla fine dei tempi",
+    "en": "the time of preparation for Christmas, remembering the first coming of the Son of God, and of looking forward to his Second Coming at the end of time",
+    "la": "tempus praeparationis ad Nativitatem, quo primus Filii Dei adventus recolitur, simulque exspectationis secundi eius adventus in fine temporum",
+    "es": "tiempo de preparación a la Navidad, memoria de la primera venida del Hijo de Dios, y a la vez de espera de su segunda venida al final de los tiempos",
+    "fr": "temps de préparation à Noël, mémoire de la première venue du Fils de Dieu, et en même temps d’attente de son second avènement à la fin des temps",
+    "de": "Zeit der Vorbereitung auf Weihnachten, Gedächtnis des ersten Kommens des Gottessohnes und zugleich Erwartung seiner Wiederkunft am Ende der Zeiten",
+    "pt": "tempo de preparação para o Natal, memória da primeira vinda do Filho de Deus, e ao mesmo tempo de espera da sua segunda vinda no fim dos tempos"
+   }
+  },
+  {
+   "id": "Q526",
+   "article": "Tempo di Natale",
+   "head": "UNLY 32-38",
+   "labels": {
+    "it": "tempo di Natale",
+    "en": "Christmas Time",
+    "la": "tempus Nativitatis",
+    "es": "tiempo de Navidad",
+    "fr": "temps de Noël",
+    "de": "Weihnachtszeit",
+    "pt": "tempo do Natal"
+   },
+   "descriptions": {
+    "it": "tempo che celebra la Natività del Signore e le sue prime manifestazioni, dai primi Vespri di Natale alla domenica dopo l’Epifania",
+    "en": "the season celebrating the Nativity of the Lord and his first manifestations, from First Vespers of Christmas to the Sunday after Epiphany",
+    "la": "tempus quo Nativitas Domini et primae eius manifestationes celebrantur, a I Vesperis Nativitatis usque ad dominicam post Epiphaniam",
+    "es": "tiempo que celebra la Natividad del Señor y sus primeras manifestaciones, desde las primeras Vísperas de Navidad hasta el domingo después de Epifanía",
+    "fr": "temps qui célèbre la Nativité du Seigneur et ses premières manifestations, des premières Vêpres de Noël au dimanche après l’Épiphanie",
+    "de": "Zeit, die die Geburt des Herrn und seine ersten Offenbarungen feiert, von der ersten Vesper von Weihnachten bis zum Sonntag nach Erscheinung des Herrn",
+    "pt": "tempo que celebra a Natividade do Senhor e as suas primeiras manifestações, desde as primeiras Vésperas do Natal até ao domingo depois da Epifania"
+   }
+  },
+  {
+   "id": "Q527",
+   "article": "Quaresima",
+   "head": "UNLY 27-31",
+   "labels": {
+    "it": "Quaresima",
+    "en": "Lent",
+    "la": "Quadragesima",
+    "es": "Cuaresma",
+    "fr": "Carême",
+    "de": "Fastenzeit",
+    "pt": "Quaresma"
+   },
+   "descriptions": {
+    "it": "quaranta giorni di preparazione alla Pasqua, dal Mercoledì delle Ceneri alla Messa nella Cena del Signore: per i catecumeni l’iniziazione, per i fedeli il ricordo del Battesimo e la penitenza",
+    "en": "the forty days of preparation for Easter, from Ash Wednesday to the Mass of the Lord’s Supper: initiation for catechumens, remembrance of Baptism and penance for the faithful",
+    "la": "quadraginta dies praeparationis ad Pascha, a Feria IV Cinerum usque ad Missam in Cena Domini: catechumenis initiatio, fidelibus memoria Baptismi et paenitentia",
+    "es": "cuarenta días de preparación a la Pascua, del Miércoles de Ceniza a la Misa de la Cena del Señor: iniciación de los catecúmenos, recuerdo del Bautismo y penitencia de los fieles",
+    "fr": "quarante jours de préparation à Pâques, du mercredi des Cendres à la messe en mémoire de la Cène : initiation des catéchumènes, mémoire du Baptême et pénitence des fidèles",
+    "de": "vierzig Tage der Vorbereitung auf Ostern, vom Aschermittwoch bis zur Messe vom Letzten Abendmahl: Eingliederung der Katechumenen, Tauferinnerung und Buße der Gläubigen",
+    "pt": "quarenta dias de preparação para a Páscoa, da Quarta-feira de Cinzas à Missa da Ceia do Senhor: iniciação dos catecúmenos, memória do Batismo e penitência dos fiéis"
+   }
+  },
+  {
+   "id": "Q528",
+   "article": null,
+   "head": "UNLY 18-21",
+   "labels": {
+    "it": "Triduo pasquale",
+    "en": "Paschal Triduum",
+    "la": "Triduum paschale",
+    "es": "Triduo pascual",
+    "fr": "Triduum pascal",
+    "de": "Österliches Triduum",
+    "pt": "Tríduo pascal"
+   },
+   "descriptions": {
+    "it": "vertice dell’anno liturgico: dalla Messa nella Cena del Signore ai Vespri della domenica di Risurrezione, con al centro la Veglia pasquale",
+    "en": "the high point of the liturgical year: from the evening Mass of the Lord’s Supper to Vespers of the Sunday of the Resurrection, centred on the Easter Vigil",
+    "la": "culmen anni liturgici: a Missa vespertina in Cena Domini usque ad Vesperas dominicae Resurrectionis, Vigilia paschali in centro",
+    "es": "cumbre del año litúrgico: desde la Misa vespertina de la Cena del Señor hasta las Vísperas del domingo de Resurrección, con su centro en la Vigilia pascual",
+    "fr": "sommet de l’année liturgique : de la messe du soir en mémoire de la Cène aux Vêpres du dimanche de la Résurrection, avec en son centre la Vigile pascale",
+    "de": "Höhepunkt des Kirchenjahres: von der Abendmahlsmesse bis zur Vesper des Ostersonntags, mit der Osternacht als Mitte",
+    "pt": "ápice do ano litúrgico: da Missa vespertina da Ceia do Senhor às Vésperas do domingo da Ressurreição, com a Vigília pascal no centro"
+   }
+  },
+  {
+   "id": "Q529",
+   "article": "Tempo di Pasqua",
+   "head": "UNLY 22-26",
+   "labels": {
+    "it": "tempo di Pasqua",
+    "en": "Easter Time",
+    "la": "tempus paschale",
+    "es": "tiempo de Pascua",
+    "fr": "temps pascal",
+    "de": "Osterzeit",
+    "pt": "tempo pascal"
+   },
+   "descriptions": {
+    "it": "i cinquanta giorni dalla domenica di Risurrezione a Pentecoste, celebrati nella gioia come un solo giorno di festa, una «grande domenica»",
+    "en": "the fifty days from the Sunday of the Resurrection to Pentecost, celebrated in joy as one feast day, one ‘great Sunday’",
+    "la": "quinquaginta dies a dominica Resurrectionis ad Pentecosten, in laetitia ut unus dies festus, immo ut «magna dominica», celebrati",
+    "es": "los cincuenta días del domingo de Resurrección a Pentecostés, celebrados con alegría como un solo día de fiesta, un «gran domingo»",
+    "fr": "les cinquante jours du dimanche de la Résurrection à la Pentecôte, célébrés dans la joie comme un seul jour de fête, un « grand dimanche »",
+    "de": "die fünfzig Tage vom Ostersonntag bis Pfingsten, in Freude als ein einziger Festtag gefeiert, als ein „großer Sonntag“",
+    "pt": "os cinquenta dias do domingo da Ressurreição ao Pentecostes, celebrados com alegria como um só dia de festa, um «grande domingo»"
+   }
+  },
+  {
+   "id": "Q530",
+   "article": "Tempo Ordinario",
+   "head": "UNLY 43-44",
+   "labels": {
+    "it": "tempo ordinario",
+    "en": "Ordinary Time",
+    "la": "tempus per annum",
+    "es": "tiempo ordinario",
+    "fr": "temps ordinaire",
+    "de": "Zeit im Jahreskreis",
+    "pt": "tempo comum"
+   },
+   "descriptions": {
+    "it": "il periodo dell’anno, fuori dei tempi che hanno un carattere proprio, in cui si celebra il mistero di Cristo nella sua pienezza, specialmente nelle domeniche",
+    "en": "the part of the year, outside the seasons with their own character, in which the mystery of Christ is celebrated in its fullness, especially on Sundays",
+    "la": "pars anni, extra tempora quae proprium characterem habent, qua mysterium Christi in sua plenitudine celebratur, praesertim dominicis diebus",
+    "es": "el período del año, fuera de los tiempos que tienen un carácter propio, en que se celebra el misterio de Cristo en su plenitud, especialmente los domingos",
+    "fr": "la période de l’année, en dehors des temps qui ont leur caractère propre, où l’on célèbre le mystère du Christ dans sa plénitude, surtout le dimanche",
+    "de": "der Teil des Jahres außerhalb der geprägten Zeiten, in dem das Christusgeheimnis in seiner Fülle gefeiert wird, besonders an den Sonntagen",
+    "pt": "o período do ano, fora dos tempos que têm caráter próprio, em que se celebra o mistério de Cristo na sua plenitude, especialmente aos domingos"
+   }
+  },
+  {
+   "id": "Q531",
+   "article": null,
+   "head": "Mysterii Paschalis",
+   "labels": {
+    "it": "proprio del tempo",
+    "en": "Proper of Time",
+    "la": "proprium de tempore",
+    "es": "propio del tiempo",
+    "fr": "propre du temps",
+    "de": "Proprium de tempore",
+    "pt": "próprio do tempo"
+   },
+   "descriptions": {
+    "it": "parte dell’anno liturgico che celebra i misteri di Cristo nei tempi e nelle domeniche (temporale)",
+    "en": "the part of the liturgical year that celebrates the mysteries of Christ in its seasons and Sundays (temporale)",
+    "la": "pars anni liturgici quae mysteria Christi per tempora et dominicas celebrat (temporale)",
+    "es": "parte del año litúrgico que celebra los misterios de Cristo en los tiempos y domingos (temporal)",
+    "fr": "partie de l’année liturgique qui célèbre les mystères du Christ dans ses temps et ses dimanches (temporal)",
+    "de": "Teil des Kirchenjahres, der die Geheimnisse Christi in den Zeiten und Sonntagen feiert (Temporale)",
+    "pt": "parte do ano litúrgico que celebra os mistérios de Cristo nos tempos e domingos (temporal)"
+   }
+  },
+  {
+   "id": "Q532",
+   "article": null,
+   "head": "Mysterii Paschalis",
+   "labels": {
+    "it": "proprio dei santi",
+    "en": "Proper of Saints",
+    "la": "proprium de sanctis",
+    "es": "propio de los santos",
+    "fr": "propre des saints",
+    "de": "Proprium de sanctis",
+    "pt": "próprio dos santos"
+   },
+   "descriptions": {
+    "it": "parte dell’anno liturgico che celebra, in date fisse, la Vergine Maria, i santi e alcuni misteri del Signore (santorale)",
+    "en": "the part of the liturgical year that celebrates, on fixed dates, the Virgin Mary, the saints and some mysteries of the Lord (sanctorale)",
+    "la": "pars anni liturgici quae statis diebus beatam Mariam Virginem, Sanctos et quaedam mysteria Domini celebrat (sanctorale)",
+    "es": "parte del año litúrgico que celebra, en fechas fijas, a la Virgen María, a los santos y algunos misterios del Señor (santoral)",
+    "fr": "partie de l’année liturgique qui célèbre, à dates fixes, la Vierge Marie, les saints et certains mystères du Seigneur (sanctoral)",
+    "de": "Teil des Kirchenjahres, der an festen Daten die Jungfrau Maria, die Heiligen und einige Herrengeheimnisse feiert (Sanctorale)",
+    "pt": "parte do ano litúrgico que celebra, em datas fixas, a Virgem Maria, os santos e alguns mistérios do Senhor (santoral)"
+   }
+  }
+ ]
+}

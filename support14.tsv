@@ -1,0 +1,22 @@
+Q249	P52	Q227	stated	Q20|I, q. 1, a. 5, ad 2 ; Q261|77	it nel senso di un apporto indispensabile e nobile, non di una servile sottomissione	
+Q251	P1	Q250	stated	Q240|Norme applicative, art. 55		
+Q254	P1	Q250	stated	Q240|Norme applicative, art. 55		
+Q255	P1	Q250	stated	Q240|Norme applicative, art. 55		
+Q256	P1	Q250	stated	Q240|Norme applicative, art. 55		
+Q257	P1	Q250	stated	Q240|Norme applicative, art. 55		
+Q258	P1	Q250	stated	Q240|Norme applicative, art. 55		
+Q259	P1	Q250	stated	Q240|Norme applicative, art. 55		
+Q252	P1	Q250	derived	Q20|I, q. 1, a. 1, ad 2		
+Q252	P39	Q251	stated	Q240|Norme applicative, art. 55		
+Q251	P39	Q249				
+Q254	P39	Q249				
+Q255	P39	Q249				
+Q256	P39	Q249				
+Q258	P39	Q249				
+Q259	P39	Q249				
+Q260	P39	Q249				
+Q257	P39	Q256				
+Q253	P1	Q250				
+Q253	P39	Q252				
+Q260	P1	Q250				
+Q261	P1	Q85				

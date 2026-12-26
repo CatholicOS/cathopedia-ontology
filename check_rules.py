@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Consistency rules of rules.json. `check_rules.py` reads the whole live repository (read only); exit 1 when a rule is broken."""
+import json,os,sys
+HERE=os.path.dirname(os.path.abspath(__file__)); R=json.load(open(HERE+"/rules.json",encoding="utf-8"))
+def vals(e,p):
+    o=[]
+    for c in e.get("claims",{}).get(p,[]):
+        if c.get("rank")=="deprecated": continue
+        v=c["mainsnak"].get("datavalue",{}).get("value"); o.append(v.get("id") if isinstance(v,dict) and "id" in v else (v if isinstance(v,str) else json.dumps(v) if v is not None else c["mainsnak"]["snaktype"]))
+    return o
+def check(E):
+    """E: {id: entity}; returns the broken rules. Transitive over P2."""
+    bad=[]; up={k:vals(e,"P2") for k,e in E.items()}
+    def anc(x):
+        s=set(); st=[x]
+        while st:
+            y=st.pop()
+            for z in up.get(y,[]):
+                if z not in s: s.add(z); st.append(z)
+        return s
+    for k,e in E.items():
+        p1=vals(e,"P1"); classes=set(p1).union(*[anc(c) for c in p1])
+        for c in R["closed_classes"]:
+            if c["class"] in classes and k not in c["members"]: bad.append(f"{k}: instance of {c['class']} {c['name']}, which is closed to {', '.join(c['members'])}")
+        for x in up[k]:
+            if x in R["no_subclass_of"]: bad.append(f"{k}: subclass of {x} is forbidden")
+        if len(p1)!=len(set(p1)): bad.append(f"{k}: the same class twice")
+        if k in anc(k): bad.append(f"{k}: subclass of itself")
+        for w in R["closed_parts"]:
+            if w["whole"] in vals(e,"P39") and k not in w["members"]: bad.append(f"{k}: parts of {w['name']} ({w['whole']}) are closed")
+        for q in R["class_requires"]:
+            if classes&set(q["classes"]) and not vals(e,q["property"]): bad.append(f"{k}: class {sorted(classes&set(q['classes']))} requires {q['property']}")
+        for q in R["property_requires_class"]:
+            for p in q["properties"]:
+                if vals(e,p) and not classes&set(q["classes"]): bad.append(f"{k}: {p} requires an instance of {', '.join(q['classes'])}")
+        for q in R["property_requires_property"]:
+            if vals(e,q["property"]) and not vals(e,q["requires"]): bad.append(f"{k}: {q['property']} requires {q['requires']}")
+        for q in R["property_excludes_class"]:
+            if vals(e,q["property"]) and q["class"] in classes: bad.append(f"{k}: {q['property']} excludes instance of {q['class']}")
+        only=R["only_properties"].get(k)
+        if only is not None:
+            for p in e.get("claims",{}):
+                if p not in only: bad.append(f"{k}: property {p} is not allowed (only {', '.join(only)})")
+                elif only[p] and set(vals(e,p))-set(only[p]): bad.append(f"{k}: {p} may only have {only[p]}")
+        for f in R["forbidden"]:
+            if k not in f["items"]: continue
+            for p in ([f["property"]] if isinstance(f["property"],str) else f["property"]):
+                v=set(vals(e,p)); v=v-set(f["allowed"]) if "allowed" in f else v&set(f["not"]) if "not" in f else v
+                if p=="P1" and "not" in f: v|=classes&set(f["not"])
+                if v: bad.append(f"{k}: {p} {sorted(v)}: {f['why']}")
+        for p,s in R["property_subjects"].items():
+            if vals(e,p) and k not in s: bad.append(f"{k}: {p} may be used only on {', '.join(s)}")
+        for p,s in R["property_values"].items():
+            if set(vals(e,p))-set(s): bad.append(f"{k}: {p} may have only {', '.join(s)}")
+        for p,x in R["exact_values"].get(k,{}).items():
+            if set(vals(e,p))-set(x): bad.append(f"{k}: {p} may be only {x}")
+            elif p in ("P9","P10","P11") and set(vals(e,p))!=set(x): bad.append(f"{k}: {p} must be {x}")
+        for p,q in R.get("qualifiers",{}).items():
+            if vals(e,p): bad.append(f"{k}: {p} is a qualifier only (of {', '.join(q['of'])})")
+            for sp,sts in e.get("claims",{}).items():
+                for st in sts:
+                    if st.get("rank")=="deprecated": continue
+                    qv=[x.get("datavalue",{}).get("value",{}).get("id",x["snaktype"]) for x in st.get("qualifiers",{}).get(p,[])]
+                    if qv and sp not in q["of"]: bad.append(f"{k}: {p} qualifies only {', '.join(q['of'])}, not {sp}")
+                    elif sp in q["of"]:
+                        if set(qv)-set(q["values"]): bad.append(f"{k}: {p} on {sp} may be only {', '.join(q['values'])}, not {sorted(set(qv)-set(q['values']))}")
+                        if q.get("exactly_one") and len(qv)!=1: bad.append(f"{k}: each {sp} needs exactly one {p} ({len(qv)} on {vals({'claims':{sp:[st]}},sp)})")
+    for p,n in R["max_subjects"].items():
+        if sum(bool(vals(e,p)) for e in E.values())>n: bad.append(f"{p}: more than {n} items have it")
+    for c in R["closed_classes"]:
+        have={k for k,e in E.items() if c["class"] in vals(e,"P1")}
+        if c["complete"] and have!=set(c["members"]): bad.append(f"{c['class']} {c['name']}: members are {sorted(have)}, not {c['members']}")
+    return bad
+def load(api):
+    E={}; ids=[]; k={}
+    for ns in (120,122):
+        k={}
+        while True:
+            r=api.call(action="query",list="allpages",apnamespace=ns,apfilterredir="nonredirects",aplimit="max",**k); ids+=[t["title"].split(":")[-1] for t in r["query"]["allpages"]]
+            if "continue" not in r: break
+            k={"apcontinue":r["continue"]["apcontinue"]}
+    for i in range(0,len(ids),50): E.update(api.call(action="wbgetentities",ids="|".join(ids[i:i+50]),props="claims")["entities"])
+    return E
+def overlay(E,qid,data):
+    """E with the claims of a wbeditentity call applied to qid ('NEW' for a new entity)."""
+    import copy
+    e=copy.deepcopy(E.get(qid,{"claims":{}})); cl=e.get("claims") or {}; 
+    if isinstance(cl,list): cl={}
+    add=data.get("claims",[]); add=[c for x in add.values() for c in x] if isinstance(add,dict) else add
+    for c in add:
+        if "id" in c:
+            for p in list(cl):
+                cl[p]=[x for x in cl[p] if x.get("id")!=c["id"]]
+                if not cl[p]: del cl[p]
+        if "remove" in c: continue
+        cl.setdefault(c["mainsnak"]["property"],[]).append(c)
+    e["claims"]=cl; return {**E,qid:e}
+if __name__=="__main__":
+    from create_foundation import Api
+    E=load(Api()); b=check(E); print(len(E),"entities;",len(b),"rules broken"); [print("BROKEN",x) for x in b]
+    for c in R["closed_classes"]:
+        if not c["complete"]: print("open until complete:",c["name"],len(c["members"]),"of",c["size"])
+    sys.exit(bool(b))
