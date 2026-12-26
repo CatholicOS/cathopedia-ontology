@@ -59,7 +59,7 @@ assert sum(len(G[k]) for k, _, _ in FAM) == len(Q)
 
 def bar(k, t, d):
     n_ = len(G[k]); a = sum(bool(art(i)) for i in G[k])
-    return f'<li><div><h3><a href=#c-{k}>{t}</a></h3><p>{d}</p></div><div class=m><b>{f(n_)}</b><span class=t><i style="width:{100*a/n_:.1f}%"></i></span><small>{f(a)} {tr('con voce su Cathopedia', 'with a Cathopedia article')}</small></div></li>'
+    return f'<li><div><h3><a href=#c-{k}>{t}</a></h3><p>{d}</p></div><div class=m><b>{f(n_)}</b><span class=t><i style="width:{100*a/n_:.1f}%"></i></span><small>{f(a)} {tr("con voce su Cathopedia", "with a Cathopedia article")}</small></div></li>'
 
 SRC = [(tr('Martirologio Romano, 2004', 'Roman Martyrology, 2004'), {'Q962'}, tr('Il giorno e l’elogio di ogni persona, il nome latino, lo stato di santo o beato nel 2004.', 'The day and eulogy of each person, the Latin name, the status of saint or blessed in 2004.')),
  (tr('Martirologio Romano, edizione italiana della CEI', 'Roman Martyrology, Italian edition of the CEI'), {'Q7944'}, tr('I nomi italiani, religiosi e secolari, delle persone commemorate.', 'The Italian names, religious and secular, of the persons commemorated.')),
