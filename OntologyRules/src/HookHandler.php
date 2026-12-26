@@ -73,27 +73,33 @@ class HookHandler implements EditFilterMergedContentHook {
 	}
 
 	/**
-	 * Up to $max entities whose pages link to the entity $id: Wikibase records a link for every item used as a value.
-	 * @return string[]
+	 * The entities among the first $max pages that link to the entity $id (Wikibase records a link for every entity used
+	 * as a value), the rows read for them, and whether there are no more links than those.
+	 * @return array{ids:string[],rows:int,complete:bool}
 	 */
 	public function linksTo( string $id, int $max ): array {
 		$eid = $this->entityId( $id );
 		$title = $eid ? WikibaseRepo::getEntityTitleStoreLookup()->getTitleForId( $eid ) : null;
 		if ( !$title ) {
-			return [];
+			return [ 'ids' => [], 'rows' => 0, 'complete' => true ];
 		}
 		$ids = WikibaseRepo::getEntityIdLookup();
-		$out = [];
 		$cache = MediaWikiServices::getInstance()->getBacklinkCacheFactory()->getBacklinkCache( $title );
 		// the factory keeps its last cache, and a cache keeps its full results: a script saving several entities would read
-		// stale links. A start ID bypasses those results, so this always reads the database, at most $max rows.
-		foreach ( $cache->getLinkPages( 'pagelinks', 1, false, $max ) as $page ) {
+		// stale links. A start ID bypasses those results, so this always reads the database. One row more than $max tells
+		// whether there are more.
+		$out = [];
+		$rows = 0;
+		foreach ( $cache->getLinkPages( 'pagelinks', 1, false, max( 0, $max ) + 1 ) as $page ) {
+			if ( ++$rows > $max ) {
+				return [ 'ids' => $out, 'rows' => $max, 'complete' => false ];
+			}
 			$eid = $ids->getEntityIdForTitle( Title::newFromPageIdentity( $page ) );
 			if ( $eid ) {
 				$out[] = $eid->getSerialization();
 			}
 		}
-		return $out;
+		return [ 'ids' => $out, 'rows' => $rows, 'complete' => true ];
 	}
 
 	/** The current statements of an entity (item or property), as RuleChecker takes them; null if there is no such entity. */

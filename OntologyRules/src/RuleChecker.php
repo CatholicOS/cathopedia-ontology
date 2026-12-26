@@ -83,14 +83,16 @@ class RuleChecker {
 	}
 
 	/**
-	 * When an edit changes the P2 of $id, the items whose classes it reaches (its instances, and the instances and
-	 * subclasses of its subclasses) may break rules that the edit itself does not. This rechecks them with the P2 of $id
-	 * before and after the edit, and returns what the edit newly breaks in them.
-	 * @param callable $linksTo (string $id, int $max) => string[]: up to $max entities that link to $id (candidates; any order)
+	 * When an edit changes the P2 of $id, the entities whose classes it reaches (its instances and subclasses, and theirs,
+	 * all the way down) may break rules that the edit itself does not: only an entity's own classes matter to the rules,
+	 * so these are all it can affect. This rechecks them with the P2 of $id before and after the edit, and returns what
+	 * the edit newly breaks in them. If they cannot all be found within $limit backlink rows, the edit is refused.
+	 * @param callable $linksTo (string $id, int $max) => array{ids:string[],rows:int,complete:bool}: the entities among the
+	 *   first $max pages that link to $id, how many rows were read for them (pages that are not entities included), and
+	 *   whether those were all the links there are
 	 * @param callable $statementsOf string $id => statements, as check() takes them; null if there is no such entity
 	 * @param callable $superclasses string $id => string[]: P2 values as they are before the edit
-	 * @param int $limit how many linking entities may be loaded, dependents or not; beyond that the edit is refused,
-	 *   as it cannot be checked in one save
+	 * @param int $limit how many backlink rows may be read in all, across every class reached
 	 * @return string[]
 	 */
 	public function dependentViolations( string $id, array $oldP2, array $newP2, callable $linksTo, callable $statementsOf,
@@ -103,21 +105,30 @@ class RuleChecker {
 		}
 		$before = static fn ( string $x ): array => $x === $id ? $oldP2 : $superclasses( $x );
 		$after = static fn ( string $x ): array => $x === $id ? $newP2 : $superclasses( $x );
+		$tooMany = [ "$id: this change of P2 reaches more than $limit links, too many to check in one save" ];
 		$out = [];
-		$seen = [ $id => true ];
+		// an entity can link to a class before it turns out to be its instance or subclass, and can be reached through
+		// several classes: its statements are loaded once, and checking it and walking its subclasses are kept apart
+		$loaded = [];
+		$checked = [];
+		$queued = [ $id => true ];
 		$queue = [ $id ];
-		$n = 0;
+		$rows = 0;
 		while ( $queue ) {
 			$c = array_shift( $queue );
-			foreach ( $linksTo( $c, $limit - $n + 1 ) as $y ) {
-				if ( isset( $seen[$y] ) ) {
+			$r = $linksTo( $c, $limit - $rows );
+			$rows += $r['rows'];
+			if ( !$r['complete'] || $rows > $limit ) {
+				return $tooMany;
+			}
+			foreach ( $r['ids'] as $y ) {
+				if ( $y === $id ) {
 					continue;
 				}
-				$seen[$y] = true;
-				if ( ++$n > $limit ) {
-					return [ "$id: this change of P2 reaches more than $limit items, too many to check in one save" ];
+				if ( !array_key_exists( $y, $loaded ) ) {
+					$loaded[$y] = $statementsOf( $y );
 				}
-				$st = $statementsOf( $y );
+				$st = $loaded[$y];
 				if ( $st === null ) {
 					continue;
 				}
@@ -126,10 +137,14 @@ class RuleChecker {
 				if ( !in_array( $c, $p1, true ) && !in_array( $c, $p2, true ) ) {
 					continue;
 				}
-				if ( in_array( $c, $p2, true ) ) {
+				if ( !isset( $checked[$y] ) ) {
+					$checked[$y] = true;
+					$out = array_merge( $out, self::newViolations( $this->violations( $y, $st, $after ), $this->violations( $y, $st, $before ) ) );
+				}
+				if ( in_array( $c, $p2, true ) && !isset( $queued[$y] ) ) {
+					$queued[$y] = true;
 					$queue[] = $y;
 				}
-				$out = array_merge( $out, self::newViolations( $this->violations( $y, $st, $after ), $this->violations( $y, $st, $before ) ) );
 			}
 		}
 		return array_values( array_unique( $out ) );

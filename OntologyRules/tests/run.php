@@ -85,41 +85,66 @@ $q33 = static fn ( array $p1 ) => [ 'P1' => array_map( $st, $p1 ) ];
 $nv33 = static fn ( array $after, array $before ) => RuleChecker::newViolations( $c->violations( 'Q33', $after, $sup ), $c->violations( 'Q33', $before, $sup ) );
 if ( $b = $nv33( $q33( [ 'Q32' ] ), $q33( [ 'Q32', 'Q6' ] ) ) ) { $fail( "WRONG partial repair of a forbidden class: $b[0]" ); }
 if ( !$nv33( $q33( [ 'Q32', 'Q6' ] ), $q33( [ 'Q32' ] ) ) ) { $fail( 'MISSED a second forbidden class' ); }
-// dependents: removing a class's P2 must not leave its instances breaking a rule (CodeRabbit's example, invented IDs)
-$G = [ 'Q9000' => [ 'P2' => [ $st( 'Q194' ) ] ], 'Q9001' => [ 'P1' => [ $st( 'Q9000' ) ], 'P48' => [ $st( 'Q5' ) ] ],
-	'Q9002' => [ 'P2' => [ $st( 'Q9000' ) ] ], 'Q9003' => [ 'P1' => [ $st( 'Q9002' ) ], 'P48' => [ $st( 'Q5' ) ] ] ];
-$links = static function ( string $x ) use ( $G ): array {
-	return array_keys( array_filter( $G, static fn ( $st ) => in_array( $x, array_column( array_merge( ...array_values( $st ) ), 'v' ), true ) ) );
+// dependents: removing a class's P2 must not leave its instances breaking a rule (invented IDs Q9000 and up). $dep edits
+// Q9000's P2 from Q194 to $newP2 in graph $g; its lookup honours $max, lists the entities linking to a class in the
+// graph's order, and puts $junk[class] rows of pages that are not entities first.
+$dep = static function ( array $g, int $limit = 2000, array $newP2 = [], array $junk = [], ?array &$asked = null ) use ( $c, $live ): array {
+	$links = static function ( string $x, int $max ) use ( $g, $junk, &$asked ): array {
+		$asked[] = $max;
+		$all = array_merge( array_fill( 0, $junk[$x] ?? 0, null ), array_keys( array_filter( $g,
+			static fn ( $e ) => in_array( $x, array_column( array_merge( ...array_values( $e ) ), 'v' ), true ) ) ) );
+		$got = array_slice( $all, 0, max( 0, $max ) );
+		return [ 'ids' => array_values( array_filter( $got ) ), 'rows' => count( $got ), 'complete' => count( $all ) <= $max ];
+	};
+	$of = static fn ( string $x ) => $g[$x] ?? $live[$x] ?? null;
+	$sup = static fn ( string $x ): array => array_column( ( $g[$x] ?? $live[$x] ?? [] )['P2'] ?? [], 'v' );
+	return $c->dependentViolations( 'Q9000', [ 'Q194' ], $newP2, $links, $of, $sup, $limit );
 };
-$of = static fn ( string $x ) => $G[$x] ?? $live[$x] ?? null;
+$tooMany = static fn ( int $n ) => [ "Q9000: this change of P2 reaches more than $n links, too many to check in one save" ];
+$about = static fn ( array $d, string $x ) => (bool)array_filter( $d, static fn ( $m ) => str_starts_with( $m, "$x:" ) );
+$E = [ 'Q9000' => [ 'P2' => [ $st( 'Q194' ) ] ] ];
+$G = $E + [ 'Q9001' => [ 'P1' => [ $st( 'Q9000' ) ], 'P48' => [ $st( 'Q5' ) ] ],
+	'Q9002' => [ 'P2' => [ $st( 'Q9000' ) ] ], 'Q9003' => [ 'P1' => [ $st( 'Q9002' ) ], 'P48' => [ $st( 'Q5' ) ] ] ];
 $gsup = static fn ( string $x ): array => array_column( ( $G[$x] ?? $live[$x] ?? [] )['P2'] ?? [], 'v' );
 if ( $b = $c->check( 'Q9001', $G['Q9001'], $gsup ) ) { $fail( "WRONG instance of a subclass of Q194 with P48: $b[0]" ); }
-$d = $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links, $of, $gsup );
-if ( count( $d ) !== 2 ) { $fail( 'MISSED dependents of a removed P2: ' . json_encode( $d ) ); }
-if ( $b = $c->dependentViolations( 'Q9000', [ 'Q194' ], [ 'Q194', 'Q81' ], $links, $of, $gsup ) ) {
-	if ( array_filter( $b, static fn ( $m ) => str_contains( $m, 'P48' ) ) ) { $fail( "WRONG P48 after adding a P2: $b[0]" ); }
-}
-if ( $c->dependentViolations( 'Q9000', [ 'Q194' ], [ 'Q194' ], $links, $of, $gsup ) ) { $fail( 'WRONG dependents when P2 is unchanged' ); }
-$d = $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links, $of, $gsup, 1 );
-if ( $d !== [ 'Q9000: this change of P2 reaches more than 1 items, too many to check in one save' ] ) { $fail( 'MISSED the limit on dependents: ' . json_encode( $d ) ); }
-// a dependent that stays valid: the limit alone refuses the edit
-$G2 = [ 'Q9000' => [ 'P2' => [ $st( 'Q194' ) ] ], 'Q9002' => [ 'P2' => [ $st( 'Q9000' ) ] ], 'Q9004' => [ 'P2' => [ $st( 'Q9000' ) ] ] ];
-$links2 = static fn ( string $x ): array => array_keys( array_filter( $G2, static fn ( $e ) => in_array( $x, array_column( $e['P2'] ?? [], 'v' ), true ) ) );
-$of2 = static fn ( string $x ) => $G2[$x] ?? $live[$x] ?? null;
-$gsup2 = static fn ( string $x ): array => array_column( ( $G2[$x] ?? $live[$x] ?? [] )['P2'] ?? [], 'v' );
-if ( $d = $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links2, $of2, $gsup2 ) ) { $fail( 'WRONG valid dependents: ' . json_encode( $d ) ); }
-if ( count( $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links2, $of2, $gsup2, 1 ) ) !== 1 ) { $fail( 'MISSED the limit with valid dependents' ); }
-// entities that only use the class as a value are not dependents, but loading them counts toward the limit; the lookup is told the most it may return
-$G3 = $G2 + [ 'Q9005' => [ 'P48' => [ $st( 'Q9000' ) ] ] ];
+$d = $dep( $G );
+if ( count( $d ) !== 2 || !$about( $d, 'Q9001' ) || !$about( $d, 'Q9003' ) ) { $fail( 'MISSED dependents of a removed P2: ' . json_encode( $d ) ); }
+if ( array_filter( $dep( $G, 2000, [ 'Q194', 'Q81' ] ), static fn ( $m ) => str_contains( $m, 'P48' ) ) ) { $fail( 'WRONG P48 after adding a P2' ); }
+if ( $d = $dep( $G, 2000, [ 'Q194' ] ) ) { $fail( 'WRONG dependents when P2 is unchanged: ' . json_encode( $d ) ); }
+if ( ( $d = $dep( $G, 1 ) ) !== $tooMany( 1 ) ) { $fail( 'MISSED the limit on dependents: ' . json_encode( $d ) ); }
+// dependents that stay valid: only the limit refuses; the lookup is asked for what is left of the budget
+$G2 = $E + [ 'Q9002' => [ 'P2' => [ $st( 'Q9000' ) ] ], 'Q9004' => [ 'P2' => [ $st( 'Q9000' ) ] ] ];
 $asked = [];
-$links3 = static function ( string $x, int $max ) use ( $G3, &$asked ): array {
-	$asked[] = $max;
-	return array_keys( array_filter( $G3, static fn ( $e ) => in_array( $x, array_column( array_merge( ...array_values( $e ) ), 'v' ), true ) ) );
-};
-$of3 = static fn ( string $x ) => $G3[$x] ?? $live[$x] ?? null;
-if ( $d = $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links3, $of3, $gsup2, 3 ) ) { $fail( 'WRONG valid dependents with a non-dependent linker: ' . json_encode( $d ) ); }
-if ( ( $asked[0] ?? null ) !== 4 ) { $fail( 'WRONG most links asked for: ' . json_encode( $asked ) ); }
-if ( count( $c->dependentViolations( 'Q9000', [ 'Q194' ], [], $links3, $of3, $gsup2, 2 ) ) !== 1 ) { $fail( 'MISSED a non-dependent linker counting toward the limit' ); }
+if ( $d = $dep( $G2, 2000, [], [], $asked ) ) { $fail( 'WRONG valid dependents: ' . json_encode( $d ) ); }
+if ( $asked !== [ 2000, 1998, 1998 ] ) { $fail( 'WRONG budget asked for: ' . json_encode( $asked ) ); }
+if ( $dep( $G2, 1 ) !== $tooMany( 1 ) ) { $fail( 'MISSED the limit with valid dependents' ); }
+// an entity that only uses the class as a value is no dependent, but its row counts
+$G3 = $G2 + [ 'Q9005' => [ 'P48' => [ $st( 'Q9000' ) ] ] ];
+if ( $d = $dep( $G3, 3 ) ) { $fail( 'WRONG valid dependents with a non-dependent linker: ' . json_encode( $d ) ); }
+if ( $dep( $G3, 2 ) !== $tooMany( 2 ) ) { $fail( 'MISSED a non-dependent linker counting toward the limit' ); }
+// pages that are not entities, ahead of an invalid dependent, count too: a full page of them is no complete scan
+if ( $dep( $G, 5, [], [ 'Q9000' => 5 ] ) !== $tooMany( 5 ) ) { $fail( 'MISSED non-entity rows filling the budget' ); }
+if ( count( $dep( $G, 2000, [], [ 'Q9000' => 5 ] ) ) !== 2 ) { $fail( 'MISSED dependents after non-entity rows' ); }
+// an entity met again is not checked again, but it still takes a row: Q9003 is a subclass of Q9000 and of Q9002, and
+// Q9004 an invalid instance of Q9002 listed after it. Every limit must find Q9004 or refuse.
+$G4 = $E + [ 'Q9002' => [ 'P2' => [ $st( 'Q9000' ) ] ], 'Q9003' => [ 'P2' => [ $st( 'Q9000' ), $st( 'Q9002' ) ] ],
+	'Q9004' => [ 'P1' => [ $st( 'Q9002' ) ], 'P48' => [ $st( 'Q5' ) ] ] ];
+for ( $lim = 0; $lim <= 6; $lim++ ) {
+	$d = $dep( $G4, $lim );
+	if ( $d !== $tooMany( $lim ) && !$about( $d, 'Q9004' ) ) { $fail( "MISSED Q9004 behind a seen row, limit $lim: " . json_encode( $d ) ); }
+}
+if ( !$about( $dep( $G4 ), 'Q9004' ) ) { $fail( 'MISSED Q9004 behind a seen row' ); }
+$asked = [];
+$dep( $G4, 2000, [], [], $asked );
+if ( $asked !== [ 2000, 1998, 1996 ] ) { $fail( 'WRONG rows counted with seen entities: ' . json_encode( $asked ) ); }
+// first met as a mere linker, later as an instance: Q9001 uses Q9000 as a value before it is found as an instance of Q9002
+$G5 = $E + [ 'Q9001' => [ 'P1' => [ $st( 'Q9002' ) ], 'P48' => [ $st( 'Q9000' ) ] ], 'Q9002' => [ 'P2' => [ $st( 'Q9000' ) ] ] ];
+if ( !$about( $dep( $G5 ), 'Q9001' ) ) { $fail( 'MISSED an instance first met as a linker' ); }
+// first met as an instance, later as a subclass: Q9010 is an instance of Q9000 and a subclass of Q9011, itself a subclass of
+// Q9000; Q9012, an instance of Q9010, must be checked
+$G6 = $E + [ 'Q9010' => [ 'P1' => [ $st( 'Q9000' ) ], 'P2' => [ $st( 'Q9011' ) ] ], 'Q9011' => [ 'P2' => [ $st( 'Q9000' ) ] ],
+	'Q9012' => [ 'P1' => [ $st( 'Q9010' ) ], 'P48' => [ $st( 'Q5' ) ] ] ];
+if ( !$about( $dep( $G6 ), 'Q9012' ) ) { $fail( 'MISSED the instances of a subclass first met as an instance' ); }
 // removals
 $x = $live['Q54']; unset( $x['P1'] );
 if ( !$c->check( 'Q54', $x, $sup ) ) { $fail( 'MISSED removal' ); }
