@@ -5,7 +5,8 @@ namespace OntologyRules;
  * Checks one entity's statements against rules.json, as check_rules.py does for the whole repository.
  * No MediaWiki dependency.
  *
- * Statements are given as property ID => list of [ 'v' => value, 'q' => [ qualifier property ID => values ] ],
+ * Statements are given as property ID => list of [ 'v' => value, 'q' => [ qualifier property ID => values ], 'id' => the
+ * statement's GUID, if it has one ],
  * deprecated statements left out. A value is an entity ID, a string, or the snak type ('somevalue', 'novalue').
  *
  * Classes are transitive over P2 (subclass of), as in check_rules.py: a rule on a class also applies to the instances
@@ -49,7 +50,7 @@ class RuleChecker {
 				foreach ( $s['qualifiers'] ?? [] as $qp => $snaks ) {
 					$q[$qp] = array_map( $value, $snaks );
 				}
-				$out[$p][] = [ 'v' => $value( $s['mainsnak'] ), 'q' => $q ];
+				$out[$p][] = [ 'v' => $value( $s['mainsnak'] ), 'q' => $q, 'id' => $s['id'] ?? null ];
 			}
 		}
 		return $out;
@@ -107,7 +108,7 @@ class RuleChecker {
 		$after = static fn ( string $x ): array => $x === $id ? $newP2 : $superclasses( $x );
 		// a dependent's classes change only by the ancestors that $id gains or loses, and the rules look at classes only
 		// through the classes they name: if none of those is gained or lost, no dependent can change, and nothing need
-		// be looked up. A cycle through $id is the edit's own violation, found by check() on $id.
+		// be looked up.
 		$ancestors = static function ( callable $up ) use ( $id ): array {
 			$seen = [];
 			$stack = [ $id ];
@@ -123,7 +124,10 @@ class RuleChecker {
 		};
 		$a0 = $ancestors( $before );
 		$a1 = $ancestors( $after );
-		if ( !array_intersect( array_merge( array_diff( $a0, $a1 ), array_diff( $a1, $a0 ) ), $this->ruleClasses() ) ) {
+		// a dependent comes into a cycle only through $id, so a cycle after the edit is always scanned
+		if ( !in_array( $id, $a1, true )
+			&& !array_intersect( array_merge( array_diff( $a0, $a1 ), array_diff( $a1, $a0 ) ), $this->ruleClasses() )
+		) {
 			return [];
 		}
 		$tooMany = [ "$id: this change of P2 reaches more than $limit links, too many to check in one save" ];
@@ -340,7 +344,9 @@ class RuleChecker {
 				$add( "$name: $p is a qualifier only (of " . implode( ', ', $q['of'] ) . ')' );
 			}
 			foreach ( $statements as $sp => $list ) {
-				foreach ( $list as $s ) {
+				foreach ( $list as $i => $s ) {
+					// statements with the same value are told apart by their ID (by their place, if they have none)
+					$sid = $s['id'] ?? "{$s['v']}#$i";
 					$qv = $s['q'][$p] ?? [];
 					if ( $qv && !in_array( $sp, $q['of'], true ) ) {
 						$add( "$name: $p qualifies only " . implode( ', ', $q['of'] ) . ", not $sp" );
@@ -348,11 +354,11 @@ class RuleChecker {
 						$wrong = array_values( array_unique( array_diff( $qv, $q['values'] ) ) );
 						if ( $wrong ) {
 							$add( "$name: $p on $sp may be only " . implode( ', ', $q['values'] ) . ', not ' . implode( ', ', $wrong ),
-								"$name: $p values on $sp {$s['v']}", $wrong );
+								"$name: $p values on $sp $sid", $wrong );
 						}
 						if ( !empty( $q['exactly_one'] ) && count( $qv ) !== 1 ) {
 							$add( "$name: each $sp needs exactly one $p (" . count( $qv ) . " on {$s['v']})",
-								"$name: one $p on $sp {$s['v']}", [], count( $qv ) - 1 );
+								"$name: one $p on $sp $sid", [], count( $qv ) - 1 );
 						}
 					}
 				}

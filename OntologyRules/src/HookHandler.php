@@ -131,7 +131,7 @@ class HookHandler implements EditFilterMergedContentHook {
 
 	/**
 	 * The entity's statements, deprecated ones left out, in the form RuleChecker::check() takes.
-	 * @return array<string,list<array{v:string,q:array<string,string[]>}>>
+	 * @return array<string,list<array{v:string,q:array<string,string[]>,id:?string}>>
 	 */
 	private function statements( EntityDocument $entity ): array {
 		$out = [];
@@ -146,7 +146,8 @@ class HookHandler implements EditFilterMergedContentHook {
 			foreach ( $s->getQualifiers() as $qs ) {
 				$q[$qs->getPropertyId()->getSerialization()][] = $this->value( $qs );
 			}
-			$out[$s->getMainSnak()->getPropertyId()->getSerialization()][] = [ 'v' => $this->value( $s->getMainSnak() ), 'q' => $q ];
+			$out[$s->getMainSnak()->getPropertyId()->getSerialization()][] = [ 'v' => $this->value( $s->getMainSnak() ), 'q' => $q,
+				'id' => $s->getGuid() ];
 		}
 		return $out;
 	}

@@ -88,7 +88,7 @@ if ( !$nv33( $q33( [ 'Q32', 'Q6' ] ), $q33( [ 'Q32' ] ) ) ) { $fail( 'MISSED a s
 // dependents: removing a class's P2 must not leave its instances breaking a rule (invented IDs Q9000 and up). $dep edits
 // Q9000's P2 from Q194 to $newP2 in graph $g; its lookup honours $max, lists the entities linking to a class in the
 // graph's order, and puts $junk[class] rows of pages that are not entities first.
-$dep = static function ( array $g, int $limit = 2000, array $newP2 = [], array $junk = [], ?array &$asked = null ) use ( $c, $live ): array {
+$dep = static function ( array $g, int $limit = 2000, array $newP2 = [], array $junk = [], ?array &$asked = null, array $oldP2 = [ 'Q194' ] ) use ( $c, $live ): array {
 	$links = static function ( string $x, int $max ) use ( $g, $junk, &$asked ): array {
 		$asked[] = $max;
 		$all = array_merge( array_fill( 0, $junk[$x] ?? 0, null ), array_keys( array_filter( $g,
@@ -98,7 +98,7 @@ $dep = static function ( array $g, int $limit = 2000, array $newP2 = [], array $
 	};
 	$of = static fn ( string $x ) => $g[$x] ?? $live[$x] ?? null;
 	$sup = static fn ( string $x ): array => array_column( ( $g[$x] ?? $live[$x] ?? [] )['P2'] ?? [], 'v' );
-	return $c->dependentViolations( 'Q9000', [ 'Q194' ], $newP2, $links, $of, $sup, $limit );
+	return $c->dependentViolations( 'Q9000', $oldP2, $newP2, $links, $of, $sup, $limit );
 };
 $tooMany = static fn ( int $n ) => [ "Q9000: this change of P2 reaches more than $n links, too many to check in one save" ];
 $about = static fn ( array $d, string $x ) => (bool)array_filter( $d, static fn ( $m ) => str_starts_with( $m, "$x:" ) );
@@ -153,6 +153,19 @@ if ( $d = $c->dependentViolations( 'Q7536', [], [ 'Q9020' ], $noLinks, $liveOf, 
 // the dependent cases above gain or lose Q194, which a rule names, so they are scanned; and the rule classes are collected
 $ruled = ( new ReflectionMethod( $c, 'ruleClasses' ) )->invoke( $c );
 if ( !in_array( 'Q32', $ruled, true ) || !in_array( 'Q87', $ruled, true ) ) { $fail( 'MISSED rule classes: ' . json_encode( $ruled ) ); }
+// widening a cycle that is already there: Q9000 is its own subclass, Q9001 a subclass of Q9000; making Q9001 a superclass of
+// Q9000 too puts Q9001 in a cycle, though no class a rule names is gained
+$G7 = [ 'Q9000' => [ 'P2' => [ $st( 'Q9000' ) ] ], 'Q9001' => [ 'P2' => [ $st( 'Q9000' ) ] ] ];
+$asked = [];
+if ( !$about( $dep( $G7, 2000, [ 'Q9000', 'Q9001' ], [], $asked, [ 'Q9000' ] ), 'Q9001' ) ) { $fail( 'MISSED a dependent brought into a cycle' ); }
+// statements with the same value: each is its own, for the qualifier count and for wrong qualifier values
+$p76 = static fn ( array ...$qs ) => [ 'P1' => [ $st( 'Q32' ) ], 'P76' => array_map(
+	static fn ( $q, $i ) => [ 'v' => 'a/b', 'q' => [ 'P77' => $q ], 'id' => "Q1-$i" ], $qs, array_keys( $qs ) ) ];
+if ( !$nv( $p76( [ 'Q7942', 'Q7943' ], [ 'Q7942', 'Q7943' ] ), $p76( [ 'Q7942', 'Q7943' ], [ 'Q7942' ] ) ) ) { $fail( 'MISSED a second P77 on a repeated P76' ); }
+if ( !$nv( $p76( [ 'Q7942', 'Q5' ], [ 'Q7942', 'Q5' ] ), $p76( [ 'Q7942', 'Q5' ], [ 'Q7942' ] ) ) ) { $fail( 'MISSED a wrong P77 on a repeated P76' ); }
+if ( $b = $nv( $p76( [ 'Q7942' ], [ 'Q7942' ] ), $p76( [ 'Q7942', 'Q7943' ], [ 'Q7942' ] ) ) ) { $fail( "WRONG repair of a repeated P76: $b[0]" ); }
+// statement IDs come from the entity's JSON
+if ( ( RuleChecker::statementsFromJson( [ 'P5' => [ [ 'id' => 'Q1$x', 'mainsnak' => [ 'snaktype' => 'novalue' ] ] ] ] )['P5'][0]['id'] ?? null ) !== 'Q1$x' ) { $fail( 'MISSED the statement ID from JSON' ); }
 // removals
 $x = $live['Q54']; unset( $x['P1'] );
 if ( !$c->check( 'Q54', $x, $sup ) ) { $fail( 'MISSED removal' ); }
