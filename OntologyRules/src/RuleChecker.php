@@ -253,7 +253,7 @@ class RuleChecker {
 			$add( "$name: subclass of $x is forbidden" );
 		}
 		if ( count( $p1 ) !== count( array_unique( $p1 ) ) ) {
-			$add( "$name: the same class twice" );
+			$add( "$name: the same class twice", null, array_keys( array_filter( array_count_values( $p1 ), static fn ( $k ) => $k > 1 ) ) );
 		}
 		if ( $id !== '' && in_array( $id, $anc( $id ), true ) ) {
 			$add( "$name: subclass of itself" );
@@ -272,27 +272,27 @@ class RuleChecker {
 		foreach ( $this->rules['property_requires_class'] as $r ) {
 			foreach ( $r['properties'] as $p ) {
 				if ( $get( $p ) && !$has( $classes, $r['classes'] ) ) {
-					$add( "$name: $p requires an instance of " . implode( ', ', $r['classes'] ) );
+					$add( "$name: $p requires an instance of " . implode( ', ', $r['classes'] ), null, $get( $p ) );
 				}
 			}
 		}
 		foreach ( $this->rules['property_requires_property'] as $r ) {
 			if ( $get( $r['property'] ) && !$get( $r['requires'] ) ) {
-				$add( "$name: {$r['property']} requires {$r['requires']}" );
+				$add( "$name: {$r['property']} requires {$r['requires']}", null, $get( $r['property'] ) );
 			}
 		}
 		foreach ( $this->rules['property_excludes_class'] as $r ) {
 			if ( $get( $r['property'] ) && in_array( $r['class'], $classes, true ) ) {
-				$add( "$name: {$r['property']} excludes instance of {$r['class']}" );
+				$add( "$name: {$r['property']} excludes instance of {$r['class']}", null, $get( $r['property'] ) );
 			}
 		}
 		$only = $this->rules['only_properties'][$id] ?? null;
 		if ( $only !== null ) {
 			foreach ( array_keys( $statements ) as $p ) {
 				if ( !array_key_exists( $p, $only ) ) {
-					$add( "$name: property $p is not allowed (only " . implode( ', ', array_keys( $only ) ) . ')' );
-				} elseif ( $only[$p] && array_diff( $get( $p ), $only[$p] ) ) {
-					$add( "$name: $p may only have " . implode( ', ', $only[$p] ) );
+					$add( "$name: property $p is not allowed (only " . implode( ', ', array_keys( $only ) ) . ')', null, $get( $p ) );
+				} elseif ( $only[$p] && ( $wrong = array_diff( $get( $p ), $only[$p] ) ) ) {
+					$add( "$name: $p may only have " . implode( ', ', $only[$p] ), null, $wrong );
 				}
 			}
 		}
@@ -319,12 +319,12 @@ class RuleChecker {
 		}
 		foreach ( $this->rules['property_subjects'] as $p => $s ) {
 			if ( $get( $p ) && !in_array( $id, $s, true ) ) {
-				$add( "$name: $p may be used only on " . implode( ', ', $s ) );
+				$add( "$name: $p may be used only on " . implode( ', ', $s ), null, $get( $p ) );
 			}
 		}
 		foreach ( $this->rules['property_values'] as $p => $s ) {
-			if ( array_diff( $get( $p ), $s ) ) {
-				$add( "$name: $p may have only " . implode( ', ', $s ) );
+			if ( $wrong = array_diff( $get( $p ), $s ) ) {
+				$add( "$name: $p may have only " . implode( ', ', $s ), null, $wrong );
 			}
 		}
 		foreach ( $this->rules['exact_values'][$id] ?? [] as $p => $s ) {
@@ -341,7 +341,7 @@ class RuleChecker {
 		}
 		foreach ( $this->rules['qualifiers'] as $p => $q ) {
 			if ( $get( $p ) ) {
-				$add( "$name: $p is a qualifier only (of " . implode( ', ', $q['of'] ) . ')' );
+				$add( "$name: $p is a qualifier only (of " . implode( ', ', $q['of'] ) . ')', null, $get( $p ) );
 			}
 			foreach ( $statements as $sp => $list ) {
 				foreach ( $list as $i => $s ) {
@@ -349,7 +349,7 @@ class RuleChecker {
 					$sid = $s['id'] ?? "{$s['v']}#$i";
 					$qv = $s['q'][$p] ?? [];
 					if ( $qv && !in_array( $sp, $q['of'], true ) ) {
-						$add( "$name: $p qualifies only " . implode( ', ', $q['of'] ) . ", not $sp" );
+						$add( "$name: $p qualifies only " . implode( ', ', $q['of'] ) . ", not $sp", "$name: $p qualifies $sp $sid", $qv );
 					} elseif ( in_array( $sp, $q['of'], true ) ) {
 						$wrong = array_values( array_unique( array_diff( $qv, $q['values'] ) ) );
 						if ( $wrong ) {

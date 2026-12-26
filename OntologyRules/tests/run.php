@@ -164,6 +164,22 @@ $p76 = static fn ( array ...$qs ) => [ 'P1' => [ $st( 'Q32' ) ], 'P76' => array_
 if ( !$nv( $p76( [ 'Q7942', 'Q7943' ], [ 'Q7942', 'Q7943' ] ), $p76( [ 'Q7942', 'Q7943' ], [ 'Q7942' ] ) ) ) { $fail( 'MISSED a second P77 on a repeated P76' ); }
 if ( !$nv( $p76( [ 'Q7942', 'Q5' ], [ 'Q7942', 'Q5' ] ), $p76( [ 'Q7942', 'Q5' ], [ 'Q7942' ] ) ) ) { $fail( 'MISSED a wrong P77 on a repeated P76' ); }
 if ( $b = $nv( $p76( [ 'Q7942' ], [ 'Q7942' ] ), $p76( [ 'Q7942', 'Q7943' ], [ 'Q7942' ] ) ) ) { $fail( "WRONG repair of a repeated P76: $b[0]" ); }
+// a violation already there may not grow: one more wrong value, or one more misplaced statement, is new
+$grows = static function ( string $id, array $before, array $after, string $what ) use ( $c, $sup, $fail ): void {
+	$nvx = static fn ( array $x, array $y ) => RuleChecker::newViolations( $c->violations( $id, $x, $sup ), $c->violations( $id, $y, $sup ) );
+	if ( !$nvx( $after, $before ) ) { $fail( "MISSED a growing violation: $what" ); }
+	if ( $b = $nvx( $before, $before ) ) { $fail( "WRONG unchanged violation: $what: $b[0]" ); }
+};
+$person = [ 'P1' => [ $st( 'Q32' ) ] ];
+$p71 = static fn ( array ...$qs ) => $person + [ 'P71' => array_map( static fn ( $q, $i ) => [ 'v' => "x$i", 'q' => $q, 'id' => "Q1-$i" ], $qs, array_keys( $qs ) ) ];
+$grows( 'Q1', $p71( [ 'P77' => [ 'Q7942' ] ], [] ), $p71( [ 'P77' => [ 'Q7942' ] ], [ 'P77' => [ 'Q7943' ] ] ), 'P77 on a second P71' );
+$grows( 'Q1', $person + [ 'P77' => [ $st( 'Q7942' ) ] ], $person + [ 'P77' => [ $st( 'Q7942' ), $st( 'Q7943' ) ] ], 'P77 as a second statement' );
+$grows( 'Q2', array_merge( $live['Q2'], [ 'P5' => [ $st( 'Q5' ) ] ] ), array_merge( $live['Q2'], [ 'P5' => [ $st( 'Q5' ), $st( 'Q6' ) ] ] ), 'a second wrong P5 value' );
+$grows( '', [ 'P44' => [ $st( 'Q93' ) ] ], [ 'P44' => [ $st( 'Q93' ), $st( 'Q94' ) ] ], 'a second P44 where it may not be used' );
+$grows( 'Q109', array_merge( $live['Q109'], [ 'P41' => [ $st( 'Q5' ) ] ] ), array_merge( $live['Q109'], [ 'P41' => [ $st( 'Q5' ), $st( 'Q6' ) ] ] ), 'a second wrong P41 on Q109' );
+$grows( '', [ 'P49' => [ $st( 'a' ) ] ], [ 'P49' => [ $st( 'a' ), $st( 'b' ) ] ], 'a second P49 without P48' );
+$grows( '', [ 'P43' => [ $st( 'a' ) ], 'P1' => [ $st( 'Q81' ) ] ], [ 'P43' => [ $st( 'a' ), $st( 'b' ) ], 'P1' => [ $st( 'Q81' ) ] ], 'a second P43 on a sacrament' );
+$grows( '', [ 'P1' => [ $st( 'Q5' ), $st( 'Q5' ) ] ], [ 'P1' => [ $st( 'Q5' ), $st( 'Q5' ), $st( 'Q6' ), $st( 'Q6' ) ] ], 'a second class twice' );
 // statement IDs come from the entity's JSON
 if ( ( RuleChecker::statementsFromJson( [ 'P5' => [ [ 'id' => 'Q1$x', 'mainsnak' => [ 'snaktype' => 'novalue' ] ] ] ] )['P5'][0]['id'] ?? null ) !== 'Q1$x' ) { $fail( 'MISSED the statement ID from JSON' ); }
 // removals
