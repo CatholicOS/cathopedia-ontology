@@ -158,28 +158,35 @@ if ( !in_array( 'Q32', $ruled, true ) || !in_array( 'Q87', $ruled, true ) ) { $f
 $G7 = [ 'Q9000' => [ 'P2' => [ $st( 'Q9000' ) ] ], 'Q9001' => [ 'P2' => [ $st( 'Q9000' ) ] ] ];
 $asked = [];
 if ( !$about( $dep( $G7, 2000, [ 'Q9000', 'Q9001' ], [], $asked, [ 'Q9000' ] ), 'Q9001' ) ) { $fail( 'MISSED a dependent brought into a cycle' ); }
-// statements with the same value: each is its own, for the qualifier count and for wrong qualifier values
+// statements with the same value: each is its own, for the qualifier count and for wrong qualifier values. $says: some
+// message among $res contains $part
+$says = static fn ( array $res, string $part ): bool => (bool)array_filter( $res, static fn ( $m ) => str_contains( $m, $part ) );
 $p76 = static fn ( array ...$qs ) => [ 'P1' => [ $st( 'Q32' ) ], 'P76' => array_map(
 	static fn ( $q, $i ) => [ 'v' => 'a/b', 'q' => [ 'P77' => $q ], 'id' => "Q1-$i" ], $qs, array_keys( $qs ) ) ];
-if ( !$nv( $p76( [ 'Q7942', 'Q7943' ], [ 'Q7942', 'Q7943' ] ), $p76( [ 'Q7942', 'Q7943' ], [ 'Q7942' ] ) ) ) { $fail( 'MISSED a second P77 on a repeated P76' ); }
-if ( !$nv( $p76( [ 'Q7942', 'Q5' ], [ 'Q7942', 'Q5' ] ), $p76( [ 'Q7942', 'Q5' ], [ 'Q7942' ] ) ) ) { $fail( 'MISSED a wrong P77 on a repeated P76' ); }
+if ( !$says( $nv( $p76( [ 'Q7942', 'Q7943' ], [ 'Q7942', 'Q7943' ] ), $p76( [ 'Q7942', 'Q7943' ], [ 'Q7942' ] ) ), 'needs exactly one P77' ) ) { $fail( 'MISSED a second P77 on a repeated P76' ); }
+if ( !$says( $nv( $p76( [ 'Q5' ], [ 'Q5' ] ), $p76( [ 'Q5' ], [ 'Q7942' ] ) ), 'P77 on P76 may be only' ) ) { $fail( 'MISSED a wrong P77 on a repeated P76' ); }
 if ( $b = $nv( $p76( [ 'Q7942' ], [ 'Q7942' ] ), $p76( [ 'Q7942', 'Q7943' ], [ 'Q7942' ] ) ) ) { $fail( "WRONG repair of a repeated P76: $b[0]" ); }
-// a violation already there may not grow: one more wrong value, or one more misplaced statement, is new
-$grows = static function ( string $id, array $before, array $after, string $what ) use ( $c, $sup, $fail ): void {
+// a violation already there may not grow: one more wrong value, or one more misplaced statement, is new, and refused by the
+// rule named in $rule (another rule's refusal would hide a gap); the unchanged violation, and a smaller one, pass
+$grows = static function ( string $id, array $before, array $after, string $rule, string $what, ?array $smaller = null ) use ( $c, $sup, $fail, $says ): void {
 	$nvx = static fn ( array $x, array $y ) => RuleChecker::newViolations( $c->violations( $id, $x, $sup ), $c->violations( $id, $y, $sup ) );
-	if ( !$nvx( $after, $before ) ) { $fail( "MISSED a growing violation: $what" ); }
+	if ( !$says( $nvx( $after, $before ), $rule ) ) { $fail( "MISSED a growing violation: $what" ); }
 	if ( $b = $nvx( $before, $before ) ) { $fail( "WRONG unchanged violation: $what: $b[0]" ); }
+	if ( $smaller !== null && ( $b = $nvx( $smaller, $before ) ) ) { $fail( "WRONG smaller violation: $what: $b[0]" ); }
 };
 $person = [ 'P1' => [ $st( 'Q32' ) ] ];
-$p71 = static fn ( array ...$qs ) => $person + [ 'P71' => array_map( static fn ( $q, $i ) => [ 'v' => "x$i", 'q' => $q, 'id' => "Q1-$i" ], $qs, array_keys( $qs ) ) ];
-$grows( 'Q1', $p71( [ 'P77' => [ 'Q7942' ] ], [] ), $p71( [ 'P77' => [ 'Q7942' ] ], [ 'P77' => [ 'Q7943' ] ] ), 'P77 on a second P71' );
-$grows( 'Q1', $person + [ 'P77' => [ $st( 'Q7942' ) ] ], $person + [ 'P77' => [ $st( 'Q7942' ), $st( 'Q7943' ) ] ], 'P77 as a second statement' );
-$grows( 'Q2', array_merge( $live['Q2'], [ 'P5' => [ $st( 'Q5' ) ] ] ), array_merge( $live['Q2'], [ 'P5' => [ $st( 'Q5' ), $st( 'Q6' ) ] ] ), 'a second wrong P5 value' );
-$grows( '', [ 'P44' => [ $st( 'Q93' ) ] ], [ 'P44' => [ $st( 'Q93' ), $st( 'Q94' ) ] ], 'a second P44 where it may not be used' );
-$grows( 'Q109', array_merge( $live['Q109'], [ 'P41' => [ $st( 'Q5' ) ] ] ), array_merge( $live['Q109'], [ 'P41' => [ $st( 'Q5' ), $st( 'Q6' ) ] ] ), 'a second wrong P41 on Q109' );
-$grows( '', [ 'P49' => [ $st( 'a' ) ] ], [ 'P49' => [ $st( 'a' ), $st( 'b' ) ] ], 'a second P49 without P48' );
-$grows( '', [ 'P43' => [ $st( 'a' ) ], 'P1' => [ $st( 'Q81' ) ] ], [ 'P43' => [ $st( 'a' ), $st( 'b' ) ], 'P1' => [ $st( 'Q81' ) ] ], 'a second P43 on a sacrament' );
-$grows( '', [ 'P1' => [ $st( 'Q5' ), $st( 'Q5' ) ] ], [ 'P1' => [ $st( 'Q5' ), $st( 'Q5' ), $st( 'Q6' ), $st( 'Q6' ) ] ], 'a second class twice' );
+$p71 = static fn ( array ...$qs ) => $person + [ 'P71' => array_map( static fn ( $q, $i ) => [ 'v' => 'x', 'q' => $q, 'id' => "Q1-$i" ], $qs, array_keys( $qs ) ) ];
+$grows( 'Q1', $p71( [ 'P77' => [ 'Q7942' ] ], [] ), $p71( [ 'P77' => [ 'Q7942' ] ], [ 'P77' => [ 'Q7942' ] ] ), 'P77 qualifies only', 'P77 on a second P71' );
+$grows( 'Q1', $person + [ 'P77' => [ $st( 'Q7942' ) ] ], $person + [ 'P77' => [ $st( 'Q7942' ), $st( 'Q7943' ) ] ], 'P77 is a qualifier only', 'P77 as a second statement' );
+$grows( 'Q2', array_merge( $live['Q2'], [ 'P5' => [ $st( 'Q5' ) ] ] ), array_merge( $live['Q2'], [ 'P5' => [ $st( 'Q5' ), $st( 'Q6' ) ] ] ), 'P5 may have only', 'a second wrong P5 value' );
+$grows( '', [ 'P44' => [ $st( 'Q93' ) ] ], [ 'P44' => [ $st( 'Q93' ), $st( 'Q94' ) ] ], 'P44 may be used only on', 'a second P44 where it may not be used' );
+$grows( 'Q109', array_merge( $live['Q109'], [ 'P41' => [ $st( 'Q5' ) ] ] ), array_merge( $live['Q109'], [ 'P41' => [ $st( 'Q5' ), $st( 'Q6' ) ] ] ), 'P41 may only have', 'a second wrong P41 on Q109' );
+$grows( '', [ 'P49' => [ $st( 'a' ) ] ], [ 'P49' => [ $st( 'a' ), $st( 'b' ) ] ], 'P49 requires P48', 'a second P49 without P48' );
+$grows( '', [ 'P43' => [ $st( 'a' ) ], 'P1' => [ $st( 'Q81' ) ] ], [ 'P43' => [ $st( 'a' ), $st( 'b' ) ], 'P1' => [ $st( 'Q81' ) ] ], 'P43 excludes instance of', 'a second P43 on a sacrament' );
+$p1 = static fn ( string ...$cs ) => [ 'P1' => array_map( $st, $cs ) ];
+$grows( '', $p1( 'Q5', 'Q5' ), $p1( 'Q5', 'Q5', 'Q6', 'Q6' ), 'the same class twice (Q6', 'a second class twice' );
+$grows( '', $p1( 'Q5', 'Q5' ), $p1( 'Q5', 'Q5', 'Q5' ), 'the same class twice (Q5', 'a class a third time' );
+$grows( '', $p1( 'Q5', 'Q5', 'Q5', 'Q6', 'Q6' ), $p1( 'Q5', 'Q5', 'Q6', 'Q6', 'Q6' ), 'the same class twice (Q6', 'one class fewer, another more', $p1( 'Q5', 'Q5', 'Q6', 'Q6' ) );
 // statement IDs come from the entity's JSON
 if ( ( RuleChecker::statementsFromJson( [ 'P5' => [ [ 'id' => 'Q1$x', 'mainsnak' => [ 'snaktype' => 'novalue' ] ] ] ] )['P5'][0]['id'] ?? null ) !== 'Q1$x' ) { $fail( 'MISSED the statement ID from JSON' ); }
 // removals

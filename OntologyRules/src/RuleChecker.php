@@ -252,8 +252,11 @@ class RuleChecker {
 		foreach ( array_intersect( $get( 'P2' ), $this->rules['no_subclass_of'] ) as $x ) {
 			$add( "$name: subclass of $x is forbidden" );
 		}
-		if ( count( $p1 ) !== count( array_unique( $p1 ) ) ) {
-			$add( "$name: the same class twice", null, array_keys( array_filter( array_count_values( $p1 ), static fn ( $k ) => $k > 1 ) ) );
+		// each class given more than once is its own violation, counted, so that one class's repair cannot hide another's growth
+		foreach ( array_count_values( $p1 ) as $x => $k ) {
+			if ( $k > 1 ) {
+				$add( "$name: the same class twice ($x, $k times)", "$name: class $x more than once", [], $k - 1 );
+			}
 		}
 		if ( $id !== '' && in_array( $id, $anc( $id ), true ) ) {
 			$add( "$name: subclass of itself" );
