@@ -13,8 +13,8 @@ This script then keeps P76 in step with crmedr, on every item:
   ways: a value is removed where crmedr only mentions the item's person in that eulogy and those sources no longer
   give it, and added where they give it and it is missing, so a person moved back to commemorated gets it again.
 Deprecated statements are never planned from or edited. One that stands where crmedr wants a current statement stops
-the run for reconciliation. P76 IDs this script adds are logged ("added Q ID"), and every later run stops if one of
-them is no longer wanted.
+the run for reconciliation. P76 IDs this script adds are logged ("added Q ID", next to the script, written before each
+edit is sent), and every later run stops if one of them is on its item but no longer wanted.
 A P76 value crmedr no longer gives is reported, never removed. The property and the two items are created first,
 if absent (found by their Italian labels and descriptions). Dry run unless --apply. Resumable. Each item is read
 again just before its edit and planned afresh: if that plan differs from the checked one, the script stops; the edit
@@ -22,7 +22,7 @@ carries the revision read (baserevid), so a change made in between makes it fail
 checked once, on everything overlaid on the live repository; only payloads that passed are sent.
 
 Usage: create_person_roles.py [--apply] [path/to/crmedr]"""
-import collections, hashlib, json, sys, time
+import collections, hashlib, json, os, sys, time
 from pathlib import Path
 import check_rules as C
 from create_foundation import Api
@@ -196,7 +196,7 @@ for q, m in removed: print("  P71 removed:", q, E[q].get("labels", {}).get("it",
 for q, i in stale[:20]: print("  stale:", q, i)
 for q, i in unlinked[:20]: print("  COMMEMORATED, BUT CRMEDR GIVES NO P71 FOR ITS EULOGY:", q, i)
 if blocked: sys.exit(f"STOPPED: deprecated statements where crmedr wants current ones; reconcile them first: {blocked[:10]}")
-LOG = Path("create_person_roles.log")  # "added Q P76-ID" lines: what earlier runs added, checked again by every run
+LOG = Path(__file__).resolve().with_name("create_person_roles.log")  # "added Q P76-ID" lines: what earlier runs added, checked again by every run
 prior = {tuple(l.split()[1:3]) for l in (LOG.read_text(encoding="utf-8").splitlines() if LOG.exists() else []) if l.startswith("added ")}
 gone = sorted(prior & set(stale))
 if gone: sys.exit(f"STOPPED: person IDs an earlier run added are no longer wanted; reconcile them first: {gone[:10]}")
@@ -256,11 +256,13 @@ payloads, *_ = plan(role_q)
 new_ids = added(payloads)
 for n, (q, d) in enumerate(payloads.items(), 1):  # each item read again just before its edit; the edit is bound to that revision
     fresh = api.call(action="wbgetentities", ids=q, props="info|claims")["entities"][q]
-    if plan_item(q, fresh, role_q, collections.Counter(), [], []) != d:
-        sys.exit(f"STOPPED at {q}: it changed since it was read; run again ({n - 1} of {len(payloads)} done)")
+    blocked_now = []
+    if plan_item(q, fresh, role_q, collections.Counter(), [], [], None, blocked_now) != d or blocked_now:
+        sys.exit(f"STOPPED at {q}: it changed since it was read; run again ({n - 1} of {len(payloads)} done) {blocked_now[:3]}")
+    log.write("".join(f"added {x} {i}\n" for x, i in sorted(added({q: d})))); log.flush(); os.fsync(log.fileno())  # intent, before the edit
     send(action="wbeditentity", id=q, baserevid=fresh["lastrevid"], data=json.dumps(d, ensure_ascii=False),
          summary="Roman Martyrology: role of the person in the eulogy (crmedr)")
-    log.write(f"{q} {len(d['claims'])}\n" + "".join(f"added {x} {i}\n" for x, i in sorted(added({q: d})))); log.flush()
+    log.write(f"{q} {len(d['claims'])}\n"); log.flush()
     if n % 500 == 0: print(n, "of", len(payloads), flush=True)
     time.sleep(0.3)
 time.sleep(3)
