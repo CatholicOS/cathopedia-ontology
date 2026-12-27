@@ -148,6 +148,7 @@ def plan(rq):
                 claims.append(new_id_st(i, WHERE_Q[where_of[i]], rq[role])); report[f"new P76: {role}"] += 1
         for st in e.get("claims", {}).get("P71", []):
             mrid = st["mainsnak"].get("datavalue", {}).get("value")
+            if not isinstance(mrid, str): continue  # somevalue / novalue: nothing to match
             only_mentioned = any(i.startswith(mrid + "/") for q in p3 for i in mentioned.get(q, ()))
             if only_mentioned and not any(mrid in p71_wanted.get(q, ()) for q in p3):
                 claims.append({"id": st["id"], "remove": ""}); removed.append((qid, mrid)); report["P71 removed"] += 1
