@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Creates the seven January companions that had no Wikidata item until 2026-12-26 (created there on the curator's
 request, recorded in crmedr data/person_items.json): Melanippus of Nicaea, Blessed Victoire Gusteau, the three boys
-martyred with Babylas, and John and Arcadius, sons of Xenophon and Maria. Each item has the shape of its companions'
+martyred with Babylas, and John and Arcadius, sons of Xenophon and Maria; and Victor of Corinth (31 January), identified on
+2026-12-27 with an existing Wikidata item. Each item has the shape of its companions'
 items (create_martyrology_persons2.py, then the eulogy and status scripts): labels, the formulaic descriptions
 («Martirologio Romano, 18 gennaio»), P1 Q32 stated (ref Q962|day), P3, P71 (the eulogy) and P72 (the status in the
 2004 Martyrology, P32 2004, stated, ref Q962|day; preferred, as the current status: see fix_status_rank.py). P76 is left to create_person_ids.py, which finds them by P3.
@@ -30,6 +31,8 @@ PERSONS = [
     ("Q143123630", {"it": "Epolono di Antiochia", "en": "Epolonus of Antioch", "la": "Epolonus"}, 24, "mr:0124-babylas-antiochiae", SAINT),
     ("Q143123638", {"it": "Giovanni", "en": "John", "la": "Ioannes"}, 26, "mr:0126-xenophon-et-maria", SAINT),
     ("Q143123647", {"it": "Arcadio", "en": "Arcadius", "la": "Arcadius"}, 26, "mr:0126-xenophon-et-maria", SAINT),
+    # identified 2026-12-27 with an existing item (Orthodox feast 10 March Julian), as his companions Q1568-Q1573
+    ("Q111345207", {"it": "Vittore di Corinto", "en": "Victor of Corinth", "la": "Victor"}, 31, "mr:0131-victorinus-et-socii", SAINT),
 ]
 
 def item(q): return {"type": "wikibase-entityid", "value": {"entity-type": "item", "id": q}}
