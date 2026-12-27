@@ -9,8 +9,12 @@ This script then keeps P76 in step with crmedr, on every item:
 - mentioned persons: one P76 per eulogy that names the item's P3 (data/person_items.json), with P77 as for the
   commemorated (text or footnote);
 - each P76 statement carries P77 and the role crmedr gives its ID; a wrong role is corrected;
-- a P71 value is removed where crmedr only mentions the item's person in that eulogy: enter_p71.py's sources
-  (persons_commemorated.json, eulogy_items.json) no longer give it.
+- P71 follows enter_p71.py's sources (persons_commemorated.json, eulogy_items.json, current registry IDs) both
+  ways: a value is removed where crmedr only mentions the item's person in that eulogy and those sources no longer
+  give it, and added where they give it and it is missing, so a person moved back to commemorated gets it again.
+Deprecated statements are never planned from or edited. One that stands where crmedr wants a current statement stops
+the run for reconciliation. P76 IDs this script adds are logged ("added Q ID"), and every later run stops if one of
+them is no longer wanted.
 A P76 value crmedr no longer gives is reported, never removed. The property and the two items are created first,
 if absent (found by their Italian labels and descriptions). Dry run unless --apply. Resumable. Each item is read
 again just before its edit and planned afresh: if that plan differs from the checked one, the script stops; the edit
@@ -97,11 +101,12 @@ for mrid, ps in persons.items():
         q = it.get("wikidata") if it.get("status") in ("auto", "reviewed") else None
         if q:
             (commemorated[(mrid, q)] if role_of[p["id"]] == "commemorated" else mentioned[q]).add(p["id"])
+cur = {x["id"] for x in json.loads((CRMEDR / "data/martyrology_ids.json").read_text(encoding="utf-8"))["entries"] if not x.get("deprecated")}
 p71_wanted = collections.defaultdict(set)  # Wikidata item -> eulogies, exactly as enter_p71.py gives P71
 for q, eus in json.loads((CRMEDR / "data/persons_commemorated.json").read_text(encoding="utf-8"))["items"].items():
-    p71_wanted[q].update(eus)
+    p71_wanted[q].update(e for e in eus if e in cur)
 for eu, v in eulogy_items["items"].items():
-    if v.get("wikidata") and v.get("status") in ("auto", "reviewed"): p71_wanted[v["wikidata"]].add(eu)
+    if v.get("wikidata") and v.get("status") in ("auto", "reviewed") and eu in cur: p71_wanted[v["wikidata"]].add(eu)
 
 api = Api()
 E = C.load(api)
@@ -126,58 +131,85 @@ for k, v in role_q.items():  # the placeholders are the IDs rules.json names: th
 print(f"{ROLE_PID}: {'to create' if make_prop else 'exists'}; value items:", {k: v or "to create" for k, v in role_q.items()})
 tmp_q = {k: v or ROLES[k]["placeholder"] for k, v in role_q.items()}
 
-def plan_item(qid, e, rq, report, stale, removed, unlinked=None):
-    """The wbeditentity claims that bring one item in step with crmedr (None: nothing to do)."""
-    p3 = vals(e, "P3"); p71 = vals(e, "P71")
+def sv(st): return st["mainsnak"].get("datavalue", {}).get("value")
+def p71_st(m): return {"mainsnak": {"snaktype": "value", "property": "P71", "datavalue": {"type": "string", "value": m}}, "type": "statement", "rank": "normal"}
+def plan_item(qid, e, rq, report, stale, removed, unlinked=None, blocked=None):
+    """The wbeditentity claims that bring one item in step with crmedr (None: nothing to do).
+    Deprecated statements are never planned from or edited; one that stands where crmedr wants a current
+    statement goes in `blocked`, for an operator to reconcile."""
+    cl = e.get("claims") or {}
+    p3 = vals(e, "P3")
+    blocked = [] if blocked is None else blocked
+    claims = []
+    # P71, both ways, from enter_p71.py's sources: removed where the person is only mentioned, added where crmedr gives it
+    wanted71 = {m for q in p3 for m in p71_wanted.get(q, ())}
+    p71 = set()
+    for st in cl.get("P71", []):
+        m = sv(st)
+        if not isinstance(m, str) or st.get("rank") == "deprecated": continue  # somevalue / novalue / deprecated: left alone
+        only_mentioned = any(i.startswith(m + "/") for q in p3 for i in mentioned.get(q, ()))
+        if only_mentioned and m not in wanted71:
+            claims.append({"id": st["id"], "remove": ""}); removed.append((qid, m)); report["P71 removed"] += 1
+        else:
+            p71.add(m)
+    deprecated71 = {sv(st) for st in cl.get("P71", []) if st.get("rank") == "deprecated"}
+    for m in sorted(wanted71 - p71):
+        if m in deprecated71: blocked.append((qid, f"P71 {m} is deprecated, but crmedr gives it")); continue
+        claims.append(p71_st(m)); p71.add(m); report["P71 added"] += 1
     want = {}
-    for mrid in p71:
-        ids = {i for q in p3 for i in commemorated.get((mrid, q), ())}
+    for m in p71:
+        ids = {i for q in p3 for i in commemorated.get((m, q), ())}
         if len(ids) == 1: want.update({i: "commemorated" for i in ids})
         elif len(ids) > 1: report["ambiguous commemoration (left alone)"] += 1
     for q in p3:
         for i in mentioned.get(q, ()): want[i] = "mentioned"
-    claims = []
-    have = {}
-    for st in e.get("claims", {}).get(ID_PID, []):
-        i = st["mainsnak"].get("datavalue", {}).get("value"); have[i] = st
-        role = want.get(i) or (role_of.get(i) if i in role_of else None)
+    have = set()
+    for st in cl.get(ID_PID, []):
+        i = sv(st)
+        if not isinstance(i, str): continue
+        have.add(i)
+        if st.get("rank") == "deprecated":
+            if i in want: blocked.append((qid, f"P76 {i} is deprecated, but crmedr gives it"))
+            continue
         if i not in want: stale.append((qid, i)); report["stale P76 (reported)"] += 1
-        if role is None: continue
-        if role == "commemorated" and unlinked is not None and not any(i.startswith(m + "/") for m in p71):
-            unlinked.append((qid, i))  # commemorated, but its eulogy is not in P71: enter_p71.py restores it
-        if qual_ids(st, ROLE_PID) != [rq[role]]:
+        role = want.get(i) or role_of.get(i)
+        stored = qual_ids(st, ROLE_PID)
+        held = role or ("commemorated" if stored == [rq["commemorated"]] else None)  # a stale P76 keeps its stored role
+        if held == "commemorated" and unlinked is not None and not any(i.startswith(m + "/") for m in p71):
+            unlinked.append((qid, i))  # commemorated, but crmedr gives no P71 for its eulogy
+        if role and stored != [rq[role]]:
             claims.append(with_role(st, rq[role])); report[f"role set: {role}"] += 1
     for i, role in sorted(want.items()):
         if i not in have:
             claims.append(new_id_st(i, WHERE_Q[where_of[i]], rq[role])); report[f"new P76: {role}"] += 1
-    for st in e.get("claims", {}).get("P71", []):
-        mrid = st["mainsnak"].get("datavalue", {}).get("value")
-        if not isinstance(mrid, str) or st.get("rank") == "deprecated": continue  # somevalue / novalue / deprecated: left alone
-        only_mentioned = any(i.startswith(mrid + "/") for q in p3 for i in mentioned.get(q, ()))
-        if only_mentioned and not any(mrid in p71_wanted.get(q, ()) for q in p3):
-            claims.append({"id": st["id"], "remove": ""}); removed.append((qid, mrid)); report["P71 removed"] += 1
     return {"claims": claims} if claims else None
 def plan(rq):
     """Per item, the wbeditentity claims that bring it in step with crmedr."""
-    out, report, stale, removed, unlinked = {}, collections.Counter(), [], [], []
+    out, report, stale, removed, unlinked, blocked = {}, collections.Counter(), [], [], [], []
     for qid, e in E.items():
-        if qid[0] == "Q" and (d := plan_item(qid, e, rq, report, stale, removed, unlinked)): out[qid] = d
-    return out, report, stale, removed, unlinked
+        if qid[0] == "Q" and (d := plan_item(qid, e, rq, report, stale, removed, unlinked, blocked)): out[qid] = d
+    return out, report, stale, removed, unlinked, blocked
 
-payloads, report, stale, removed, unlinked = plan(tmp_q)
+payloads, report, stale, removed, unlinked, blocked = plan(tmp_q)
 print(f"items to edit: {len(payloads)}; {dict(report)}")
 for q, m in removed: print("  P71 removed:", q, E[q].get("labels", {}).get("it", {}).get("value"), m)
 for q, i in stale[:20]: print("  stale:", q, i)
-for q, i in unlinked[:20]: print("  COMMEMORATED WITHOUT P71 (run enter_p71.py):", q, i)
+for q, i in unlinked[:20]: print("  COMMEMORATED, BUT CRMEDR GIVES NO P71 FOR ITS EULOGY:", q, i)
+if blocked: sys.exit(f"STOPPED: deprecated statements where crmedr wants current ones; reconcile them first: {blocked[:10]}")
+LOG = Path("create_person_roles.log")  # "added Q P76-ID" lines: what earlier runs added, checked again by every run
+prior = {tuple(l.split()[1:3]) for l in (LOG.read_text(encoding="utf-8").splitlines() if LOG.exists() else []) if l.startswith("added ")}
+gone = sorted(prior & set(stale))
+if gone: sys.exit(f"STOPPED: person IDs an earlier run added are no longer wanted; reconcile them first: {gone[:10]}")
 dup = [i for i, c in collections.Counter(c["mainsnak"]["datavalue"]["value"] for d in payloads.values() for c in d["claims"]
-                                         if "mainsnak" in c and "id" not in c).items() if c > 1]
+                                         if "mainsnak" in c and "id" not in c and c["mainsnak"]["property"] == ID_PID).items() if c > 1]
 if dup: sys.exit(f"STOPPED: person IDs that would go on two items: {dup[:10]}")
 def owners(E):
     o = collections.defaultdict(set)
     for q, e in E.items():
         for i in vals(e, ID_PID): o[i].add(q)
     return o
-def added(payloads): return {(q, c["mainsnak"]["datavalue"]["value"]) for q, d in payloads.items() for c in d["claims"] if "mainsnak" in c and "id" not in c}
+def added(payloads): return {(q, c["mainsnak"]["datavalue"]["value"]) for q, d in payloads.items() for c in d["claims"]
+                             if "mainsnak" in c and "id" not in c and c["mainsnak"]["property"] == ID_PID}
 taken = [(q, i, sorted(owners(E)[i])) for q, i in sorted(added(payloads)) if owners(E)[i] - {q}]
 if taken: sys.exit(f"STOPPED: person IDs already on another item; reconcile them first: {taken[:10]}")
 base = set(C.check(E)); X = E
@@ -206,7 +238,7 @@ def send(**k):
             if attempt == 5 or not any(s in str(err) for s in ("failed-save", "timed out", "Connection", "unreachable", "502", "503", "504")):
                 raise
             time.sleep(10 * (attempt + 1))
-log = open("create_person_roles.log", "a", encoding="utf-8")
+log = open(LOG, "a", encoding="utf-8")
 if make_prop:
     got = send(action="wbeditentity", new="property", data=json.dumps({"labels": lv(ROLE_PROP["labels"]), "descriptions": lv(ROLE_PROP["descriptions"]),
                "datatype": "wikibase-item"}, ensure_ascii=False), summary="Role of a person in a Roman Martyrology eulogy")["entity"]["id"]
@@ -228,15 +260,16 @@ for n, (q, d) in enumerate(payloads.items(), 1):  # each item read again just be
         sys.exit(f"STOPPED at {q}: it changed since it was read; run again ({n - 1} of {len(payloads)} done)")
     send(action="wbeditentity", id=q, baserevid=fresh["lastrevid"], data=json.dumps(d, ensure_ascii=False),
          summary="Roman Martyrology: role of the person in the eulogy (crmedr)")
-    log.write(f"{q} {len(d['claims'])}\n"); log.flush()
+    log.write(f"{q} {len(d['claims'])}\n" + "".join(f"added {x} {i}\n" for x, i in sorted(added({q: d})))); log.flush()
     if n % 500 == 0: print(n, "of", len(payloads), flush=True)
     time.sleep(0.3)
 time.sleep(3)
 E = C.load(api); b = C.check(E)
-left, _, stale_now, _, unlinked = plan(role_q)
+left, _, stale_now, _, unlinked, blocked = plan(role_q)
 print(f"read back: {len(left)} items still to edit"); [print("  LEFT", q, d) for q, d in list(left.items())[:10]]
-obsolete = sorted(new_ids & set(stale_now)); [print("  ADDED, NO LONGER WANTED", q, i) for q, i in obsolete]
-[print("  COMMEMORATED WITHOUT P71 (run enter_p71.py)", q, i) for q, i in unlinked[:10]]
+obsolete = sorted((new_ids | prior) & set(stale_now)); [print("  ADDED, NO LONGER WANTED", q, i) for q, i in obsolete]
+[print("  COMMEMORATED, BUT CRMEDR GIVES NO P71 FOR ITS EULOGY", q, i) for q, i in unlinked[:10]]
+[print("  DEPRECATED WHERE CRMEDR WANTS A CURRENT STATEMENT", q, x) for q, x in blocked[:10]]
 shared = {i: sorted(o) for i, o in owners(E).items() if len(o) > 1}; [print("  ON SEVERAL ITEMS", i, o) for i, o in list(shared.items())[:10]]
 print(len(E), "entities;", len(b), "rules broken"); [print("BROKEN", x) for x in b[:20]]
-if left or b or obsolete or shared or unlinked: sys.exit(1)
+if left or b or obsolete or shared or unlinked or blocked: sys.exit(1)
