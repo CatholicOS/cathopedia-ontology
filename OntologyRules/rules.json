@@ -489,6 +489,17 @@
    ],
    "exactly_one": true,
    "why": "citato in: where the eulogy names the person (its text or its footnote)"
+  },
+  "P82": {
+   "of": [
+    "P76"
+   ],
+   "values": [
+    "Q7955",
+    "Q7956"
+   ],
+   "exactly_one": true,
+   "why": "ruolo nell'elogio: whether the eulogy commemorates the person or only mentions them"
   }
  }
 }

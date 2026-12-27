@@ -69,10 +69,16 @@ if ( $b = $c->check( '', [ 'P1' => [ $st( 'QP' ) ], 'P78' => [ $st( 'x' ) ] ], $
 if ( !$c->check( 'QS', [ 'P2' => [ $st( 'QT' ) ] ], static fn ( $id ) => $id === 'QT' ? [ 'QS' ] : [] ) ) { $fail( 'MISSED subclass cycle through another class' ); }
 // qualifiers: P77 qualifies each P76 exactly once, with Q7942 or Q7943
 $p76 = static fn ( array $q ) => [ 'P1' => [ $st( 'Q32' ) ], 'P76' => [ $st( 'a/b', $q ) ] ];
-if ( $b = $c->check( '', $p76( [ 'P77' => [ 'Q7942' ] ] ), $sup ) ) { $fail( "WRONG P77 text: $b[0]" ); }
+if ( $b = $c->check( '', $p76( [ 'P77' => [ 'Q7942' ], 'P82' => [ 'Q7955' ] ] ), $sup ) ) { $fail( "WRONG P77 text: $b[0]" ); }
 foreach ( [ 'none' => [], 'two' => [ 'P77' => [ 'Q7942', 'Q7943' ] ], 'wrong value' => [ 'P77' => [ 'Q5' ] ] ] as $k => $q ) {
-	if ( !$c->check( '', $p76( $q ), $sup ) ) { $fail( "MISSED P77 $k" ); }
+	if ( !$c->check( '', $p76( $q + [ 'P82' => [ 'Q7955' ] ] ), $sup ) ) { $fail( "MISSED P77 $k" ); }
 }
+// P82 «ruolo nell'elogio»: each P76 has exactly one role, commemorated (Q7955) or mentioned (Q7956)
+if ( $b = $c->check( '', $p76( [ 'P77' => [ 'Q7943' ], 'P82' => [ 'Q7956' ] ] ), $sup ) ) { $fail( "WRONG P82 mentioned: $b[0]" ); }
+foreach ( [ 'none' => [], 'two' => [ 'Q7955', 'Q7956' ], 'wrong value' => [ 'Q7942' ] ] as $k => $r ) {
+	if ( !$c->check( '', $p76( [ 'P77' => [ 'Q7942' ] ] + ( $r ? [ 'P82' => $r ] : [] ) ), $sup ) ) { $fail( "MISSED P82 $k" ); }
+}
+if ( !$c->check( '', [ 'P71' => [ $st( 'mr:x', [ 'P82' => [ 'Q7955' ] ] ) ] ], $sup ) ) { $fail( 'MISSED P82 on P71' ); }
 if ( !$c->check( '', [ 'P71' => [ $st( 'mr:x', [ 'P77' => [ 'Q7942' ] ] ) ] ], $sup ) ) { $fail( 'MISSED P77 on P71' ); }
 // repairs: an edit may fix part of what was already broken, but not break more
 $q76 = static fn ( array $q ) => [ 'P1' => [ $st( 'Q32' ) ], 'P76' => [ $st( 'a/b', [ 'P77' => $q ] ) ] ];

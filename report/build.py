@@ -31,7 +31,7 @@ POPE = next(i for i in Q if L(i) == 'Romano Pontefice')
 G = {k: list(v) for k, v in fam.items()}
 G['mart'], G['papi'], G['gruppi'] = [], [], []
 EXTRA = {**{x: 'persone' for x in S('7533-7538,7596,7787,7945,7946')}, **{x: 'fonti' for x in S('7539,7540,7789,7790,7941,7944,7947')},
-         **{x: 'maria' for x in S('7570-7578')}, 7786: 'uomo', 7788: 'chiesa', 7942: 'mod', 7943: 'mod'}
+         **{x: 'maria' for x in S('7570-7578')}, 7786: 'uomo', 7788: 'chiesa', 7942: 'mod', 7943: 'mod', 7955: 'mod', 7956: 'mod'}
 for i in mart:
     p1 = ids(i, 'P1')
     if n(i) in EXTRA: k = EXTRA[n(i)]
@@ -87,7 +87,7 @@ RATIO = round(sv[0][0] / sv[1][0])
 
 PG = [(tr('Modello generale', 'General model'), S('1-4,24,28,29,39,40,45,55,56,64,74')), (tr('Dio, le Persone divine, la creazione', 'God, the divine Persons, creation'), S('5-23,33-36,41')),
       (tr('Vita di Cristo ed eventi', 'Life of Christ and events'), S('25-27,30-32,38')), (tr('Chiesa, sacramenti, dottrina', 'Church, sacraments, doctrine'), S('37,42-44,52,62,75')),
-      (tr('Santi, papi e persone del Martirologio', 'Saints, popes and persons of the Martyrology'), S('71-73,76-81')), (tr('Diritto e documenti', 'Law and documents'), S('46-51,67,68')),
+      (tr('Santi, papi e persone del Martirologio', 'Saints, popes and persons of the Martyrology'), S('71-73,76-82')), (tr('Diritto e documenti', 'Law and documents'), S('46-51,67,68')),
       (tr('Celebrazioni e libri liturgici', 'Celebrations and liturgical books'), S('57-61,63,65,66,69,70')), (tr('Categorie', 'Categories'), S('53,54'))]
 assert sorted(x for _, s in PG for x in s) == [n(i) for i in P], set(n(i) for i in P) ^ {x for _, s in PG for x in s}
 props = ''.join(f'<details><summary>{t} <span>{len(s)}</span></summary><ul class=cat>' + ''.join(f'<li>{q("P%d" % x)} <small>P{x}</small> {e(desc("P%d" % x))}</li>' for x in sorted(s)) + '</ul></details>' for t, s in PG)
@@ -130,6 +130,7 @@ exr = sorted(((yr(s), [y['datavalue']['value'] for r in s.get('references', []) 
 assert exr[0][1][0].startswith('88 (1996)') and exr[2][1][0].startswith('104 (2012)'), exr
 cnt = lambda p: sum(p_ == p for _, p_, _ in ST); ppl = lambda *ps: len({i for i, p_, _ in ST if p_ in ps})
 P77 = Counter(L(val(x)['id']) for _, p_, s in ST if p_ == 'P76' for x in s.get('qualifiers', {}).get('P77', []))
+P82 = Counter(L(val(x)['id']) for _, p_, s in ST if p_ == 'P76' for x in s.get('qualifiers', {}).get('P82', []))
 mn = lambda i, p, l: next(val(s)['text'] for s in cl(i)[p] if val(s)['language'] == l)
 cer = next(i for i in Q if L(i) == 'Paola Elisabetta Cerioli')
 assert (mn(cer, 'P78', 'it'), mn(cer, 'P79', 'it')) == ('Paola Elisabetta', 'Costanza Cerioli')
@@ -145,7 +146,7 @@ V = dict(DATE=datetime.date.today().strftime('%-d %B %Y'), NITEMS=f(len(Q)), NPR
     NP72=f(sum(map(len, P72.values()))), NP72P=f(len(P72)), NSANTI=f(cur['santo'] + cur['santo canonizzato']), NCANON=f(cur['santo canonizzato']),
     NBEATI=f(cur['beato']), NHIST=f(len(hist)), NRAISED=f(NRAISED), NBULL=f(srcs({'Q7941'})),
     EXB1=exs[0][1][0], EXB2=exs[1][1][0], EXC=exs[2][1][0], EXCP=LB(EXPOPE) if EN else re.sub(r'^(.*) papa$', r'papa \1', exs[2][2][0]), EXQ=ex,
-    NP71=f(cnt('P71')), NP76=f(cnt('P76')), NP76P=f(ppl('P76')), NTEXT=f(P77["testo dell'elogio"]), NNOTE=f(P77["nota dell'elogio"]),
+    NP71=f(cnt('P71')), NP76=f(cnt('P76')), NP76P=f(ppl('P76')), NTEXT=f(P77["testo dell'elogio"]), NNOTE=f(P77["nota dell'elogio"]), NCOMM=f(P82['persona commemorata']), NMENT=f(P82['persona menzionata']),
     NNAMEP=f(ppl('P78', 'P79')), NNAMEV=f(cnt('P78') + cnt('P79')), NP80=f(cnt('P80')), NP80P=f(ppl('P80')), CER=cer,
     NHUM=f(sum('Q32' in ids(i, 'P1') for i in Q)), NCUR=f(len(G['mart']) + len(G['gruppi'])), NPRE=f(len(pre)),
     BARS=''.join(bar(*x) for x in FAM), SRC=src, RATIO=str(RATIO), PROPS=props, CAT=cat, CAND=cl_, NCAND=f(len(C)), NOART=''.join(row(i) for i in na),
