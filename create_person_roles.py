@@ -12,7 +12,9 @@ This script then keeps P76 in step with crmedr, on every item:
 - a P71 value is removed where crmedr only mentions the item's person in that eulogy: enter_p71.py's sources
   (persons_commemorated.json, eulogy_items.json) no longer give it.
 A P76 value crmedr no longer gives is reported, never removed. The property and the two items are created first,
-if absent (found by their Italian labels and descriptions). Dry run unless --apply. Resumable. The rules are
+if absent (found by their Italian labels and descriptions). Dry run unless --apply. Resumable. Each item is read
+again just before its edit and planned afresh: if that plan differs from the checked one, the script stops; the edit
+carries the revision read (baserevid), so a change made in between makes it fail instead of being overwritten. The rules are
 checked once, on everything overlaid on the live repository; only payloads that passed are sent.
 
 Usage: create_person_roles.py [--apply] [path/to/crmedr]"""
@@ -117,42 +119,45 @@ else:
     make_prop = True
 role_q = {k: find_item(v["labels"], v["descriptions"]) for k, v in ROLES.items()}
 for k, v in role_q.items():  # the placeholders are the IDs rules.json names: they must be free, or be these items
+    if v and v != ROLES[k]["placeholder"]: sys.exit(f"STOPPED: {k} is {v}, but rules.json names {ROLES[k]['placeholder']}; reconcile them first")
     if not v and it_label(ROLES[k]["placeholder"]) is not None: sys.exit(f"STOPPED: {ROLES[k]['placeholder']} is taken; update rules.json")
 print(f"{ROLE_PID}: {'to create' if make_prop else 'exists'}; value items:", {k: v or "to create" for k, v in role_q.items()})
 tmp_q = {k: v or ROLES[k]["placeholder"] for k, v in role_q.items()}
 
+def plan_item(qid, e, rq, report, stale, removed):
+    """The wbeditentity claims that bring one item in step with crmedr (None: nothing to do)."""
+    p3 = vals(e, "P3"); p71 = vals(e, "P71")
+    want = {}
+    for mrid in p71:
+        ids = {i for q in p3 for i in commemorated.get((mrid, q), ())}
+        if len(ids) == 1: want.update({i: "commemorated" for i in ids})
+        elif len(ids) > 1: report["ambiguous commemoration (left alone)"] += 1
+    for q in p3:
+        for i in mentioned.get(q, ()): want[i] = "mentioned"
+    claims = []
+    have = {}
+    for st in e.get("claims", {}).get(ID_PID, []):
+        i = st["mainsnak"].get("datavalue", {}).get("value"); have[i] = st
+        role = want.get(i) or (role_of.get(i) if i in role_of else None)
+        if i not in want: stale.append((qid, i)); report["stale P76 (reported)"] += 1
+        if role is None: continue
+        if qual_ids(st, ROLE_PID) != [rq[role]]:
+            claims.append(with_role(st, rq[role])); report[f"role set: {role}"] += 1
+    for i, role in sorted(want.items()):
+        if i not in have:
+            claims.append(new_id_st(i, WHERE_Q[where_of[i]], rq[role])); report[f"new P76: {role}"] += 1
+    for st in e.get("claims", {}).get("P71", []):
+        mrid = st["mainsnak"].get("datavalue", {}).get("value")
+        if not isinstance(mrid, str): continue  # somevalue / novalue: nothing to match
+        only_mentioned = any(i.startswith(mrid + "/") for q in p3 for i in mentioned.get(q, ()))
+        if only_mentioned and not any(mrid in p71_wanted.get(q, ()) for q in p3):
+            claims.append({"id": st["id"], "remove": ""}); removed.append((qid, mrid)); report["P71 removed"] += 1
+    return {"claims": claims} if claims else None
 def plan(rq):
     """Per item, the wbeditentity claims that bring it in step with crmedr."""
     out, report, stale, removed = {}, collections.Counter(), [], []
     for qid, e in E.items():
-        if qid[0] != "Q": continue
-        p3 = vals(e, "P3"); p71 = vals(e, "P71")
-        want = {}
-        for mrid in p71:
-            ids = {i for q in p3 for i in commemorated.get((mrid, q), ())}
-            if len(ids) == 1: want.update({i: "commemorated" for i in ids})
-            elif len(ids) > 1: report["ambiguous commemoration (left alone)"] += 1
-        for q in p3:
-            for i in mentioned.get(q, ()): want[i] = "mentioned"
-        claims = []
-        have = {}
-        for st in e.get("claims", {}).get(ID_PID, []):
-            i = st["mainsnak"].get("datavalue", {}).get("value"); have[i] = st
-            role = want.get(i) or (role_of.get(i) if i in role_of else None)
-            if i not in want: stale.append((qid, i)); report["stale P76 (reported)"] += 1
-            if role is None: continue
-            if qual_ids(st, ROLE_PID) != [rq[role]]:
-                claims.append(with_role(st, rq[role])); report[f"role set: {role}"] += 1
-        for i, role in sorted(want.items()):
-            if i not in have:
-                claims.append(new_id_st(i, WHERE_Q[where_of[i]], rq[role])); report[f"new P76: {role}"] += 1
-        for st in e.get("claims", {}).get("P71", []):
-            mrid = st["mainsnak"].get("datavalue", {}).get("value")
-            if not isinstance(mrid, str): continue  # somevalue / novalue: nothing to match
-            only_mentioned = any(i.startswith(mrid + "/") for q in p3 for i in mentioned.get(q, ()))
-            if only_mentioned and not any(mrid in p71_wanted.get(q, ()) for q in p3):
-                claims.append({"id": st["id"], "remove": ""}); removed.append((qid, mrid)); report["P71 removed"] += 1
-        if claims: out[qid] = {"claims": claims}
+        if qid[0] == "Q" and (d := plan_item(qid, e, rq, report, stale, removed)): out[qid] = d
     return out, report, stale, removed
 
 payloads, report, stale, removed = plan(tmp_q)
@@ -203,13 +208,21 @@ for k, v in ROLES.items():
 if role_q != {k: v["placeholder"] for k, v in ROLES.items()}:
     sys.exit(f"STOPPED before any statement: the value items are {role_q}; rules.json names Q7955 and Q7956")
 payloads, *_ = plan(role_q)
-for n, (q, d) in enumerate(payloads.items(), 1):
-    send(action="wbeditentity", id=q, data=json.dumps(d, ensure_ascii=False), summary="Roman Martyrology: role of the person in the eulogy (crmedr)")
-    log.write(f"{q} {len(d['claims'])}\n"); log.flush()
-    if n % 500 == 0: print(n, "of", len(payloads), flush=True)
-    time.sleep(0.3)
+qs = list(payloads)
+for b0 in range(0, len(qs), 50):  # each item read again just before its edit; the edit is bound to that revision
+    fresh = api.call(action="wbgetentities", ids="|".join(qs[b0:b0 + 50]), props="info|claims")["entities"]
+    for n, q in enumerate(qs[b0:b0 + 50], b0 + 1):
+        d = payloads[q]
+        if plan_item(q, fresh[q], role_q, collections.Counter(), [], []) != d:
+            sys.exit(f"STOPPED at {q}: it changed since it was read; run again ({n - 1} of {len(qs)} done)")
+        send(action="wbeditentity", id=q, baserevid=fresh[q]["lastrevid"], data=json.dumps(d, ensure_ascii=False),
+             summary="Roman Martyrology: role of the person in the eulogy (crmedr)")
+        log.write(f"{q} {len(d['claims'])}\n"); log.flush()
+        if n % 500 == 0: print(n, "of", len(payloads), flush=True)
+        time.sleep(0.3)
 time.sleep(3)
 E = C.load(api); b = C.check(E)
 left, *_ = plan(role_q)
 print(f"read back: {len(left)} items still to edit"); [print("  LEFT", q, d) for q, d in list(left.items())[:10]]
 print(len(E), "entities;", len(b), "rules broken"); [print("BROKEN", x) for x in b[:20]]
+if left or b: sys.exit(1)
