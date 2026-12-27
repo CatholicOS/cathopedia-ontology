@@ -5,7 +5,7 @@ martyred with Babylas, and John and Arcadius, sons of Xenophon and Maria; and Vi
 2026-12-27 with an existing Wikidata item. Each item has the shape of its companions'
 items (create_martyrology_persons2.py, then the eulogy and status scripts): labels, the formulaic descriptions
 («Martirologio Romano, 18 gennaio»), P1 Q32 stated (ref Q962|day), P3, P71 (the eulogy) and P72 (the status in the
-2004 Martyrology, P32 2004, stated, ref Q962|day; preferred, as the current status: see fix_status_rank.py). P76 is left to create_person_ids.py, which finds them by P3.
+2004 Martyrology, P32 2004, stated, ref Q962|day; preferred, as the current status: see fix_status_rank.py). P76 is left to create_person_roles.py, which finds them by P3 and gives each its role.
 Dry run unless --apply. Resumable: a person whose Wikidata ID is already some item's P3 is skipped. The rules are
 checked once, on every new item overlaid on the live repository; only payloads that passed are sent.
 
