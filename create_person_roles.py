@@ -126,7 +126,7 @@ for k, v in role_q.items():  # the placeholders are the IDs rules.json names: th
 print(f"{ROLE_PID}: {'to create' if make_prop else 'exists'}; value items:", {k: v or "to create" for k, v in role_q.items()})
 tmp_q = {k: v or ROLES[k]["placeholder"] for k, v in role_q.items()}
 
-def plan_item(qid, e, rq, report, stale, removed):
+def plan_item(qid, e, rq, report, stale, removed, unlinked=None):
     """The wbeditentity claims that bring one item in step with crmedr (None: nothing to do)."""
     p3 = vals(e, "P3"); p71 = vals(e, "P71")
     want = {}
@@ -143,6 +143,8 @@ def plan_item(qid, e, rq, report, stale, removed):
         role = want.get(i) or (role_of.get(i) if i in role_of else None)
         if i not in want: stale.append((qid, i)); report["stale P76 (reported)"] += 1
         if role is None: continue
+        if role == "commemorated" and unlinked is not None and not any(i.startswith(m + "/") for m in p71):
+            unlinked.append((qid, i))  # commemorated, but its eulogy is not in P71: enter_p71.py restores it
         if qual_ids(st, ROLE_PID) != [rq[role]]:
             claims.append(with_role(st, rq[role])); report[f"role set: {role}"] += 1
     for i, role in sorted(want.items()):
@@ -157,15 +159,16 @@ def plan_item(qid, e, rq, report, stale, removed):
     return {"claims": claims} if claims else None
 def plan(rq):
     """Per item, the wbeditentity claims that bring it in step with crmedr."""
-    out, report, stale, removed = {}, collections.Counter(), [], []
+    out, report, stale, removed, unlinked = {}, collections.Counter(), [], [], []
     for qid, e in E.items():
-        if qid[0] == "Q" and (d := plan_item(qid, e, rq, report, stale, removed)): out[qid] = d
-    return out, report, stale, removed
+        if qid[0] == "Q" and (d := plan_item(qid, e, rq, report, stale, removed, unlinked)): out[qid] = d
+    return out, report, stale, removed, unlinked
 
-payloads, report, stale, removed = plan(tmp_q)
+payloads, report, stale, removed, unlinked = plan(tmp_q)
 print(f"items to edit: {len(payloads)}; {dict(report)}")
 for q, m in removed: print("  P71 removed:", q, E[q].get("labels", {}).get("it", {}).get("value"), m)
 for q, i in stale[:20]: print("  stale:", q, i)
+for q, i in unlinked[:20]: print("  COMMEMORATED WITHOUT P71 (run enter_p71.py):", q, i)
 dup = [i for i, c in collections.Counter(c["mainsnak"]["datavalue"]["value"] for d in payloads.values() for c in d["claims"]
                                          if "mainsnak" in c and "id" not in c).items() if c > 1]
 if dup: sys.exit(f"STOPPED: person IDs that would go on two items: {dup[:10]}")
@@ -230,9 +233,10 @@ for n, (q, d) in enumerate(payloads.items(), 1):  # each item read again just be
     time.sleep(0.3)
 time.sleep(3)
 E = C.load(api); b = C.check(E)
-left, _, stale_now, _ = plan(role_q)
+left, _, stale_now, _, unlinked = plan(role_q)
 print(f"read back: {len(left)} items still to edit"); [print("  LEFT", q, d) for q, d in list(left.items())[:10]]
 obsolete = sorted(new_ids & set(stale_now)); [print("  ADDED, NO LONGER WANTED", q, i) for q, i in obsolete]
+[print("  COMMEMORATED WITHOUT P71 (run enter_p71.py)", q, i) for q, i in unlinked[:10]]
 shared = {i: sorted(o) for i, o in owners(E).items() if len(o) > 1}; [print("  ON SEVERAL ITEMS", i, o) for i, o in list(shared.items())[:10]]
 print(len(E), "entities;", len(b), "rules broken"); [print("BROKEN", x) for x in b[:20]]
-if left or b or obsolete or shared: sys.exit(1)
+if left or b or obsolete or shared or unlinked: sys.exit(1)

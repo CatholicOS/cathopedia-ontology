@@ -130,8 +130,9 @@ exr = sorted(((yr(s), [y['datavalue']['value'] for r in s.get('references', []) 
 assert exr[0][1][0].startswith('88 (1996)') and exr[2][1][0].startswith('104 (2012)'), exr
 cnt = lambda p: sum(p_ == p for _, p_, _ in ST); ppl = lambda *ps: len({i for i, p_, _ in ST if p_ in ps})
 P77 = Counter(L(val(x)['id']) for _, p_, s in ST if p_ == 'P76' for x in s.get('qualifiers', {}).get('P77', []))
-P82 = Counter(tuple(val(x)['id'] for x in s.get('qualifiers', {}).get('P82', [])) for _, p_, s in ST if p_ == 'P76')
-assert set(P82) <= {('Q7955',), ('Q7956',)}, {k: c for k, c in P82.items() if k not in {('Q7955',), ('Q7956',)}}  # every P76: exactly one role
+P76C = [s for _, p_, s in ST if p_ == 'P76' and s.get('rank') != 'deprecated']  # current P76, as the rules count them
+P82 = Counter(tuple(val(x)['id'] for x in s.get('qualifiers', {}).get('P82', [])) for s in P76C)
+assert set(P82) <= {('Q7955',), ('Q7956',)}, {k: c for k, c in P82.items() if k not in {('Q7955',), ('Q7956',)}}  # every current P76: exactly one role
 mn = lambda i, p, l: next(val(s)['text'] for s in cl(i)[p] if val(s)['language'] == l)
 cer = next(i for i in Q if L(i) == 'Paola Elisabetta Cerioli')
 assert (mn(cer, 'P78', 'it'), mn(cer, 'P79', 'it')) == ('Paola Elisabetta', 'Costanza Cerioli')
@@ -147,7 +148,7 @@ V = dict(DATE=datetime.date.today().strftime('%-d %B %Y'), NITEMS=f(len(Q)), NPR
     NP72=f(sum(map(len, P72.values()))), NP72P=f(len(P72)), NSANTI=f(cur['santo'] + cur['santo canonizzato']), NCANON=f(cur['santo canonizzato']),
     NBEATI=f(cur['beato']), NHIST=f(len(hist)), NRAISED=f(NRAISED), NBULL=f(srcs({'Q7941'})),
     EXB1=exs[0][1][0], EXB2=exs[1][1][0], EXC=exs[2][1][0], EXCP=LB(EXPOPE) if EN else re.sub(r'^(.*) papa$', r'papa \1', exs[2][2][0]), EXQ=ex,
-    NP71=f(cnt('P71')), NP76=f(cnt('P76')), NP76P=f(ppl('P76')), NTEXT=f(P77["testo dell'elogio"]), NNOTE=f(P77["nota dell'elogio"]), NCOMM=f(P82[('Q7955',)]), NMENT=f(P82[('Q7956',)]),
+    NP71=f(cnt('P71')), NP76=f(len(P76C)), NP76P=f(ppl('P76')), NTEXT=f(P77["testo dell'elogio"]), NNOTE=f(P77["nota dell'elogio"]), NCOMM=f(P82[('Q7955',)]), NMENT=f(P82[('Q7956',)]),
     NNAMEP=f(ppl('P78', 'P79')), NNAMEV=f(cnt('P78') + cnt('P79')), NP80=f(cnt('P80')), NP80P=f(ppl('P80')), CER=cer,
     NHUM=f(sum('Q32' in ids(i, 'P1') for i in Q)), NCUR=f(len(G['mart']) + len(G['gruppi'])), NPRE=f(len(pre)),
     BARS=''.join(bar(*x) for x in FAM), SRC=src, RATIO=str(RATIO), PROPS=props, CAT=cat, CAND=cl_, NCAND=f(len(C)), NOART=''.join(row(i) for i in na),
