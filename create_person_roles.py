@@ -68,7 +68,8 @@ ROLES = {
 def lv(d): return {l: {"language": l, "value": d[l]} for l in L}
 def item_dv(q): return {"type": "wikibase-entityid", "value": {"entity-type": "item", "numeric-id": int(q[1:]), "id": q}}
 def item_snak(p, q): return {"snaktype": "value", "property": p, "datavalue": item_dv(q)}
-def vals(e, p): return [c["mainsnak"]["datavalue"]["value"] for c in (e.get("claims") or {}).get(p, []) if "datavalue" in c["mainsnak"]]
+def vals(e, p): return [c["mainsnak"]["datavalue"]["value"] for c in (e.get("claims") or {}).get(p, [])
+                        if "datavalue" in c["mainsnak"] and c.get("rank") != "deprecated"]
 def qual_ids(st, p): return [x.get("datavalue", {}).get("value", {}).get("id") for x in st.get("qualifiers", {}).get(p, [])]
 def with_role(st, role_q):
     """The statement with exactly one role qualifier; every other qualifier kept as it is."""
@@ -109,6 +110,7 @@ def find_item(labels, desc):
             if r.get("label") == labels["it"] and r.get("description") == desc["it"]]
     if len(hits) > 1: sys.exit(f"STOPPED: {labels['it']!r} is on several items {hits}")
     return hits[0] if hits else None
+def exists(eid): return "missing" not in api.call(action="wbgetentities", ids=eid, props="info")["entities"].get(eid, {"missing": ""})
 def it_label(eid):
     e = api.call(action="wbgetentities", ids=eid, props="labels")["entities"].get(eid, {})
     return None if "missing" in e else e.get("labels", {}).get("it", {}).get("value")
@@ -120,7 +122,7 @@ else:
 role_q = {k: find_item(v["labels"], v["descriptions"]) for k, v in ROLES.items()}
 for k, v in role_q.items():  # the placeholders are the IDs rules.json names: they must be free, or be these items
     if v and v != ROLES[k]["placeholder"]: sys.exit(f"STOPPED: {k} is {v}, but rules.json names {ROLES[k]['placeholder']}; reconcile them first")
-    if not v and it_label(ROLES[k]["placeholder"]) is not None: sys.exit(f"STOPPED: {ROLES[k]['placeholder']} is taken; update rules.json")
+    if not v and exists(ROLES[k]["placeholder"]): sys.exit(f"STOPPED: {ROLES[k]['placeholder']} is taken; update rules.json")
 print(f"{ROLE_PID}: {'to create' if make_prop else 'exists'}; value items:", {k: v or "to create" for k, v in role_q.items()})
 tmp_q = {k: v or ROLES[k]["placeholder"] for k, v in role_q.items()}
 
@@ -148,7 +150,7 @@ def plan_item(qid, e, rq, report, stale, removed):
             claims.append(new_id_st(i, WHERE_Q[where_of[i]], rq[role])); report[f"new P76: {role}"] += 1
     for st in e.get("claims", {}).get("P71", []):
         mrid = st["mainsnak"].get("datavalue", {}).get("value")
-        if not isinstance(mrid, str): continue  # somevalue / novalue: nothing to match
+        if not isinstance(mrid, str) or st.get("rank") == "deprecated": continue  # somevalue / novalue / deprecated: left alone
         only_mentioned = any(i.startswith(mrid + "/") for q in p3 for i in mentioned.get(q, ()))
         if only_mentioned and not any(mrid in p71_wanted.get(q, ()) for q in p3):
             claims.append({"id": st["id"], "remove": ""}); removed.append((qid, mrid)); report["P71 removed"] += 1
@@ -167,6 +169,14 @@ for q, i in stale[:20]: print("  stale:", q, i)
 dup = [i for i, c in collections.Counter(c["mainsnak"]["datavalue"]["value"] for d in payloads.values() for c in d["claims"]
                                          if "mainsnak" in c and "id" not in c).items() if c > 1]
 if dup: sys.exit(f"STOPPED: person IDs that would go on two items: {dup[:10]}")
+def owners(E):
+    o = collections.defaultdict(set)
+    for q, e in E.items():
+        for i in vals(e, ID_PID): o[i].add(q)
+    return o
+def added(payloads): return {(q, c["mainsnak"]["datavalue"]["value"]) for q, d in payloads.items() for c in d["claims"] if "mainsnak" in c and "id" not in c}
+taken = [(q, i, sorted(owners(E)[i])) for q, i in sorted(added(payloads)) if owners(E)[i] - {q}]
+if taken: sys.exit(f"STOPPED: person IDs already on another item; reconcile them first: {taken[:10]}")
 base = set(C.check(E)); X = E
 if make_prop: X = C.overlay(X, ROLE_PID, {"claims": []})
 for k, v in role_q.items():
@@ -208,21 +218,21 @@ for k, v in ROLES.items():
 if role_q != {k: v["placeholder"] for k, v in ROLES.items()}:
     sys.exit(f"STOPPED before any statement: the value items are {role_q}; rules.json names Q7955 and Q7956")
 payloads, *_ = plan(role_q)
-qs = list(payloads)
-for b0 in range(0, len(qs), 50):  # each item read again just before its edit; the edit is bound to that revision
-    fresh = api.call(action="wbgetentities", ids="|".join(qs[b0:b0 + 50]), props="info|claims")["entities"]
-    for n, q in enumerate(qs[b0:b0 + 50], b0 + 1):
-        d = payloads[q]
-        if plan_item(q, fresh[q], role_q, collections.Counter(), [], []) != d:
-            sys.exit(f"STOPPED at {q}: it changed since it was read; run again ({n - 1} of {len(qs)} done)")
-        send(action="wbeditentity", id=q, baserevid=fresh[q]["lastrevid"], data=json.dumps(d, ensure_ascii=False),
-             summary="Roman Martyrology: role of the person in the eulogy (crmedr)")
-        log.write(f"{q} {len(d['claims'])}\n"); log.flush()
-        if n % 500 == 0: print(n, "of", len(payloads), flush=True)
-        time.sleep(0.3)
+new_ids = added(payloads)
+for n, (q, d) in enumerate(payloads.items(), 1):  # each item read again just before its edit; the edit is bound to that revision
+    fresh = api.call(action="wbgetentities", ids=q, props="info|claims")["entities"][q]
+    if plan_item(q, fresh, role_q, collections.Counter(), [], []) != d:
+        sys.exit(f"STOPPED at {q}: it changed since it was read; run again ({n - 1} of {len(payloads)} done)")
+    send(action="wbeditentity", id=q, baserevid=fresh["lastrevid"], data=json.dumps(d, ensure_ascii=False),
+         summary="Roman Martyrology: role of the person in the eulogy (crmedr)")
+    log.write(f"{q} {len(d['claims'])}\n"); log.flush()
+    if n % 500 == 0: print(n, "of", len(payloads), flush=True)
+    time.sleep(0.3)
 time.sleep(3)
 E = C.load(api); b = C.check(E)
-left, *_ = plan(role_q)
+left, _, stale_now, _ = plan(role_q)
 print(f"read back: {len(left)} items still to edit"); [print("  LEFT", q, d) for q, d in list(left.items())[:10]]
+obsolete = sorted(new_ids & set(stale_now)); [print("  ADDED, NO LONGER WANTED", q, i) for q, i in obsolete]
+shared = {i: sorted(o) for i, o in owners(E).items() if len(o) > 1}; [print("  ON SEVERAL ITEMS", i, o) for i, o in list(shared.items())[:10]]
 print(len(E), "entities;", len(b), "rules broken"); [print("BROKEN", x) for x in b[:20]]
-if left or b: sys.exit(1)
+if left or b or obsolete or shared: sys.exit(1)
