@@ -11,8 +11,12 @@ Dry run unless --apply. Resumable: a P76 value already on an item is not sent ag
 the item (a person renamed or renumbered) is reported as stale, never removed. The rules are checked once,
 on everything overlaid on the live repository; only payloads that passed are sent.
 
-Usage: create_person_ids.py [--apply] [path/to/crmedr]"""
+Usage: create_person_ids.py [--apply] [path/to/crmedr]
+
+Replaced on 2026-12-27 by create_person_roles.py, which also writes the role qualifier (P82) that every P76 now needs, and
+the P76 of mentioned persons. Kept for the record of how P76, P77 and their values were made."""
 import collections, hashlib, json, sys, time
+sys.exit("Replaced by create_person_roles.py: every P76 now needs its role (P82).")
 from pathlib import Path
 import check_rules as C
 from create_foundation import Api

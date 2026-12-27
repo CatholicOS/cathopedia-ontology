@@ -3,11 +3,12 @@
 crmedr's persons_commemorated.json (never a eulogy that only mentions the person) and eulogy_items.json (groups, feasts,
 dedications, translations; auto or reviewed).
 Values are current (not deprecated) registry IDs, e.g. mr:0301-david. Only adds missing values; never removes.
+Usage: enter_p71.py [--apply] [path/to/crmedr], the same checkout create_person_roles.py reads.
 Dry run unless --apply. Rules checked once for everything; only payloads that passed are sent. Resumable."""
 import json, sys, time, hashlib, os, collections
 import check_rules as C
 from create_foundation import Api
-CR = os.path.expanduser("~/development/CatholicOS_org/crmedr/data/")
+CR = os.path.join(next((a for a in sys.argv[1:] if not a.startswith("--")), os.path.expanduser("~/development/CatholicOS_org/crmedr")), "data", "")
 ents = json.load(open(CR + "martyrology_ids.json", encoding="utf-8"))["entries"]
 cur = {e["id"] for e in ents if not e.get("deprecated")}
 want = collections.defaultdict(set)
