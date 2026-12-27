@@ -235,7 +235,8 @@ def send(**k):
         try:
             return api.call(True, token=tok, bot=1, **{"assert": "bot"}, **k)
         except (SystemExit, OSError) as err:
-            if attempt == 5 or not any(s in str(err) for s in ("failed-save", "timed out", "Connection", "unreachable", "502", "503", "504")):
+            if attempt == 5 or "new" in k or not any(  # a create is never resent: its outcome is unknown
+               s in str(err) for s in ("failed-save", "timed out", "Connection", "unreachable", "502", "503", "504")):
                 raise
             time.sleep(10 * (attempt + 1))
 log = open(LOG, "a", encoding="utf-8")
@@ -273,5 +274,6 @@ obsolete = sorted((new_ids | prior) & set(stale_now)); [print("  ADDED, NO LONGE
 [print("  COMMEMORATED, BUT CRMEDR GIVES NO P71 FOR ITS EULOGY", q, i) for q, i in unlinked[:10]]
 [print("  DEPRECATED WHERE CRMEDR WANTS A CURRENT STATEMENT", q, x) for q, x in blocked[:10]]
 shared = {i: sorted(o) for i, o in owners(E).items() if len(o) > 1}; [print("  ON SEVERAL ITEMS", i, o) for i, o in list(shared.items())[:10]]
+twice = [(q, i) for q, e in E.items() for i, c in collections.Counter(vals(e, ID_PID)).items() if c > 1]; [print("  TWICE ON ONE ITEM", q, i) for q, i in twice[:10]]
 print(len(E), "entities;", len(b), "rules broken"); [print("BROKEN", x) for x in b[:20]]
-if left or b or obsolete or shared or unlinked or blocked: sys.exit(1)
+if left or b or obsolete or shared or twice or unlinked or blocked: sys.exit(1)
