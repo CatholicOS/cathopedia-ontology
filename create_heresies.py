@@ -12,8 +12,9 @@ Pneumatomachianism are P56 «distinto da» each other (derivato: canon 1 of Cons
 
 Items are found by Italian label and description before any create, so a rerun creates nothing twice. Creates are
 never retried. The consistency rules are checked on the whole result before the first write, and by Api.guard on each
-write. Dry run unless --apply. Article links are a separate step (link_heresies.py)."""
-import hashlib, json, sys, time
+write, against the live repository at that moment. The read-back compares every P1, P42 and P56 with the plan:
+value, evidence (P29) and references. Dry run unless --apply. Article links are a separate step (link_heresies.py)."""
+import json, sys, time
 from pathlib import Path
 import check_rules as C
 from create_foundation import Api
@@ -224,14 +225,11 @@ n = sum(len(H[k][3]) + 1 for k in H if not q[k])
 print(f"items to create: {sum(1 for v in q.values() if not v)}; statements on new heresies: {n}; P56 to add: {len(todo_distinct(q, E))}; rules: everything passes")
 if "--apply" not in sys.argv: sys.exit("Dry run: nothing written.")
 
-ok = set(); guard = api.guard
-api.guard = lambda k: None if k.get("action") == "wbeditentity" and hashlib.sha256(k["data"].encode()).hexdigest() in ok else guard(k)
-tok = api.login()
+tok = api.login()  # every write still goes through Api.guard, which checks it against the live repository as it is then
 def log(line):
     with open(LOG, "a", encoding="utf-8") as f:
         f.write(time.strftime("%Y-%m-%dT%H:%M:%S ") + line + "\n"); f.flush(); __import__("os").fsync(f.fileno())
 def send(**k):
-    ok.add(hashlib.sha256(k["data"].encode()).hexdigest())
     return api.call(True, token=tok, bot=1, **{"assert": "bot"}, **k)  # never retried: a lost create must not repeat
 for k in list(COUNCILS) + list(H):
     if q[k]: continue
@@ -248,12 +246,20 @@ for a, b in todo_distinct(q, E):
          summary="Distinct from: canon 1 of Constantinople I joins the two groups (DB 85, Greek)")
 time.sleep(3)
 F = api.call(action="wbgetentities", ids="|".join(q.values()), props="labels|claims")["entities"]
+def shape(c):
+    """a statement as value, P29 and references (each a set of property-value pairs), to compare with the plan"""
+    def v(sn):
+        x = sn.get("datavalue", {}).get("value"); return x.get("id") if isinstance(x, dict) else x
+    return (v(c["mainsnak"]), tuple(sorted(v(sn) for sn in c.get("qualifiers", {}).get("P29", []))),
+            frozenset(frozenset((p, v(sn)) for p, sns in r["snaks"].items() for sn in sns) for r in c.get("references", [])))
+def planned(d, p): return {shape(c) for c in d["claims"] if c["mainsnak"]["property"] == p}
+def live(e, p): return {shape(c) for c in e["claims"].get(p, []) if c.get("rank") != "deprecated"}
 wrong = []
-for k in H:
-    want = {q.get(c, c) for c, *_ in H[k][3]}
-    got = {c["mainsnak"]["datavalue"]["value"]["id"] for c in F[q[k]]["claims"].get("P42", [])}
-    if got != want or "Q150" not in {c["mainsnak"]["datavalue"]["value"]["id"] for c in F[q[k]]["claims"].get("P1", [])}: wrong.append(k)
+for k in H:  # each P1 and P42 as planned: value, evidence (P29) and references
+    d = heresy_payload(k, q)
+    for p in ("P1", "P42"):
+        if not planned(d, p) <= live(F[q[k]], p): wrong.append(f"{k} {p}")
 for a, b in DISTINCT:
-    if q[b] not in {c["mainsnak"]["datavalue"]["value"]["id"] for c in F[q[a]]["claims"].get("P56", [])}: wrong.append(f"P56 {a}")
+    if not planned(distinct_payload(a, b, q), "P56") <= live(F[q[a]], "P56"): wrong.append(f"P56 {a}")
 print("read back:", "all correct" if not wrong else f"WRONG {wrong}"); print(json.dumps(q))
 if wrong: sys.exit(1)
