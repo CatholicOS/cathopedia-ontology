@@ -30,15 +30,19 @@ POPE = next(i for i in Q if L(i) == 'Romano Pontefice')
 # groups for the report: the families of fam.py, the people of the Martyrology, the popes, the groups of saints
 G = {k: list(v) for k, v in fam.items()}
 G['mart'], G['papi'], G['gruppi'] = [], [], []
-EXTRA = {**{x: 'persone' for x in S('7533-7538,7596,7787,7945,7946')}, **{x: 'fonti' for x in S('7539,7540,7789,7790,7941,7944,7947,7958,7959')}, **{x: 'eresie' for x in S('7960-7971')},
+EXTRA = {**{x: 'persone' for x in S('7533-7538,7596,7787,7945,7946')}, **{x: 'fonti' for x in S('7539,7540,7789,7790,7941,7944,7947,7958,7959,7972-7985')}, **{x: 'eresie' for x in S('7960-7971')},
          **{x: 'maria' for x in S('7570-7578')}, 7786: 'uomo', 7788: 'chiesa', 7942: 'mod', 7943: 'mod', 7955: 'mod', 7956: 'mod'}
 # the ranges above are the IDs the creation scripts were given; each must still be there, of its class
-for xs, c in [(S('7958,7959'), 'Q83'), (S('7960-7971'), 'Q150')]:
+for xs, c in [(S('7958,7959'), 'Q83'), (S('7960-7971'), 'Q150'), (S('7974-7985'), 'Q84')]:
     active = lambda i: [val(x).get('id') for x in cl(i).get('P1', []) if x.get('rank') != 'deprecated']
     wrong = [x for x in xs if f'Q{x}' not in E or c not in active(f'Q{x}')]
     assert not wrong, f"not instances of {c}: {wrong}"
+assert [E[i]['labels']['it']['value'] for i in ('Q7972', 'Q7973')] == ['Geschichte der Kirche in ideengeschichtlicher Betrachtung', 'Historia de la Iglesia en la perspectiva de la historia del pensamiento']
 # and the catalogue is complete, not cut short by an interrupted run: its last writes, the two P56 distinctions
 assert {('Q7962', 'Q7963'), ('Q7963', 'Q7962')} <= {(i, v) for i in ('Q7962', 'Q7963') for v in ids(i, 'P56')}, 'P56 of Q7962/Q7963 missing'
+cur = lambda i, p: [val(x).get('id') for x in cl(i).get(p, []) if x.get('rank') != 'deprecated']  # current statements only, as the rules read them
+councils = [i for i in Q if 'Q84' in cur(i, 'P1')]  # the 21, each with the popes it sat under (create_councils.py's last kind of write)
+assert len(councils) == 21 and all(cur(i, 'P30') for i in councils), [i for i in councils if not cur(i, 'P30')]
 for i in mart:
     p1 = ids(i, 'P1')
     if n(i) in EXTRA: k = EXTRA[n(i)]
@@ -84,6 +88,7 @@ SRC = [(tr('Martirologio Romano, 2004', 'Roman Martyrology, 2004'), {'Q962'}, tr
  (tr('Concili, documenti pontifici, codici canonici', 'Councils, papal documents, canonical codes'), {'Q23', 'Q24', 'Q25', 'Q26', 'Q27', 'Q28', 'Q30', 'Q7958', 'Q7959', 'Q34', 'Q76', 'Q77', 'Q156', 'Q157', 'Q158', 'Q159', 'Q160', 'Q187', 'Q190', 'Q197', 'Q198', 'Q202', 'Q203', 'Q240', 'Q261', 'Q427', 'Q512', 'Q60'}, tr('Da Efeso a Dei Verbum e Lumen gentium; Veritatis gaudium per le discipline; i Codici del 1917, 1983 e delle Chiese orientali.', 'From Ephesus to Dei Verbum and Lumen gentium; Veritatis gaudium for the disciplines; the Codes of 1917, 1983 and of the Eastern Churches.')),
  (tr('Summa Theologiae', 'Summa Theologiae'), {'Q20'}, tr('Relazioni e nozioni divine, linguaggio analogico, virtù.', 'Divine relations and notions, analogical language, virtues.')),
  (tr('Denzinger, Enchiridion symbolorum', 'Denzinger, Enchiridion symbolorum'), {'Q21', 'Q22'}, tr('Indicato accanto al concilio o al documento, con il numero DB o DS.', 'Given beside the council or document, with the DB or DS number.')),
+ (tr('Joseph Lortz, Storia della Chiesa (edizione spagnola)', 'Joseph Lortz, History of the Church (Spanish edition)'), {'Q7973'}, tr('Il papa sotto cui si tenne un concilio, quando Denzinger non lo indica; citata per volume e paragrafo.', 'The pope under whom a council sat, where Denzinger does not give him; cited by volume and section.')),
  (tr('Hạnh các Thánh Tử đạo Việt Nam', 'Hạnh các Thánh Tử đạo Việt Nam'), {'Q7947'}, tr('Le vite dei martiri del Vietnam della Conferenza episcopale vietnamita: le cariche civili di alcuni di loro.', 'The lives of the martyrs of Vietnam by the Vietnamese Bishops’ Conference: the civil offices of some of them.'))]
 used = set().union(*(refd(s) for _, _, s in ST)); listed = set().union(*[s for _, s, _ in SRC])
 assert used <= listed, used - listed
@@ -93,7 +98,7 @@ src = ''.join(f'<li><div><h3>{t}</h3><p>{d}</p></div><div class=m><b>{f(c)}</b><
 RATIO = round(sv[0][0] / sv[1][0])
 
 PG = [(tr('Modello generale', 'General model'), S('1-4,24,28,29,39,40,45,55,56,64,74')), (tr('Dio, le Persone divine, la creazione', 'God, the divine Persons, creation'), S('5-23,33-36,41')),
-      (tr('Vita di Cristo ed eventi', 'Life of Christ and events'), S('25-27,30-32,38')), (tr('Chiesa, sacramenti, dottrina', 'Church, sacraments, doctrine'), S('37,42-44,52,62,75')),
+      (tr('Vita di Cristo ed eventi', 'Life of Christ and events'), S('25-27,30-32,38')), (tr('Chiesa, sacramenti, dottrina', 'Church, sacraments, doctrine'), S('37,42-44,52,62,75,83')),
       (tr('Santi, papi e persone del Martirologio', 'Saints, popes and persons of the Martyrology'), S('71-73,76-82')), (tr('Diritto e documenti', 'Law and documents'), S('46-51,67,68')),
       (tr('Celebrazioni e libri liturgici', 'Celebrations and liturgical books'), S('57-61,63,65,66,69,70')), (tr('Categorie', 'Categories'), S('53,54'))]
 assert sorted(x for _, s in PG for x in s) == [n(i) for i in P], set(n(i) for i in P) ^ {x for _, s in PG for x in s}
