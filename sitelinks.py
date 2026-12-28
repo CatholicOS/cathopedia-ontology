@@ -12,12 +12,13 @@ link_articles.py and the other early link scripts keep their own code.
 - A pair already linked is not written again, but its article is rendered fresh too (a link from an earlier run may
   never have been checked); if that fails, the run stops and names it, without undoing a link it did not set.
 - Both writes carry the item's revision as just checked (baserevid), so a concurrent edit makes them fail instead of
-  being overwritten or removed. If a link write's answer is lost, the live item decides whether it went in; if the link has not appeared
-  after a minute, the outcome is reported as unknown, and a rerun verifies any link that appears later.
+  being overwritten or removed. If a link write's answer is lost, the live item decides whether it went in; if no read shows the link within
+  about a minute (a failed read counts as unknown, not as absence), the outcome is reported as unknown, and a rerun verifies any link that appears later.
 - After each link, the article is fetched again and rendered fresh (so an edit made to it meanwhile is what is
   checked); if it fails, or the render cannot be done (a timeout, an
   interruption), the link is taken out, but only if it is still the one this run set, so the item returns to what it
-  was before (no link). --one stops after the first pair processed."""
+  was before (no link); "UNDONE" is printed only once a read confirms it, and a read or write that fails along the
+  way is reported as UNKNOWN, naming the item, for a rerun to check. --one stops after the first pair processed."""
 import json, sys, time, urllib.parse, urllib.request
 from create_foundation import Api
 
@@ -62,6 +63,44 @@ def verified(q, t):
         return False, f"render not checked: {e!r}"
 
 
+def read(api, q):
+    """state(), or None when the read itself fails (a timeout, an API error): an unknown, never evidence of absence"""
+    try:
+        return state(api, q)
+    except (Exception, SystemExit):
+        return None
+
+
+def live_link(api, q, t, waits=(4, 15, 45)):
+    """True as soon as a read shows the link; False if no read did within the waits (some reads may have failed)"""
+    for wait in waits:
+        time.sleep(wait)
+        r = read(api, q)
+        if r and r[1] == t: return True
+    return False
+
+
+def undo(api, tok, q, t, why):
+    """Take out the link this run set, guarded by the revision just read; every exit names the item and what is known."""
+    r = read(api, q)
+    if r is None:
+        sys.exit(f"UNKNOWN: {q} {t} ({why}); the item could not be read, so the link may still be set: a rerun checks it")
+    if r[1] != t:
+        sys.exit(f"STOPPED: {q} {t} ({why}); its link has changed since, so it was left as it is")
+    try:
+        api.call(True, action="wbsetsitelink", id=q, linksite=SITE, baserevid=r[2], token=tok, bot=1,
+                 summary="Link taken out: the article does not render", **B)
+    except SystemExit as e:  # refused (an edit conflict among others): nothing removed
+        sys.exit(f"UNKNOWN: {q} {t} ({why}); taking the link out was refused ({e}): a rerun checks it")
+    except (Exception, KeyboardInterrupt) as e:  # no answer: confirm before saying it was undone
+        pass
+    for wait in (0, 4, 15):
+        time.sleep(wait)
+        r = read(api, q)
+        if r and r[1] is None: sys.exit(f"UNDONE: {q} {t} ({why})")
+    sys.exit(f"UNKNOWN: {q} {t} ({why}); the link could not be confirmed as taken out: a rerun checks it")
+
+
 def linked_to(api, t):
     r = api.call(action="wbgetentities", sites=SITE, titles=t, props="info")["entities"]
     return next((k for k in r if not k.startswith("-")), None)
@@ -102,12 +141,9 @@ def run(links):
         except SystemExit:  # the API refused it (an edit conflict among others): nothing of this pair was written
             raise
         except (Exception, KeyboardInterrupt) as e:  # no answer: the write may still commit, so the live item decides
-            for wait in (4, 15, 45):
-                time.sleep(wait)
-                if state(api, q)[1] == t: break
-            else:
-                sys.exit(f"UNKNOWN: {q} {t}: the link write got no answer ({e!r}) and is not live after a minute; it may "
-                         "still appear: a rerun verifies it (or links it) and names it if its article does not render")
+            if not live_link(api, q, t):
+                sys.exit(f"UNKNOWN: {q} {t}: the link write got no answer ({e!r}) and has not been seen live; it may still "
+                         "appear: a rerun verifies it (or links it) and names it if its article does not render")
             print(q, t, f"the link write got no answer ({e!r}) but is live; checking it")
         try:  # the wait, the fetch and the render, all under recovery: the link must not stay unchecked
             time.sleep(4)
@@ -116,10 +152,6 @@ def run(links):
             good, why = False, f"interrupted: {e!r}"
         print(t, "| before", n0, "| linked:", "verified" if good else why)
         if not good:
-            _, now, rev2 = state(api, q)
-            if now == t:  # only the link this run set, so the item goes back to having none; baserevid as above
-                api.call(True, action="wbsetsitelink", id=q, linksite=SITE, baserevid=rev2, token=tok, bot=1, summary="Link taken out: the article does not render", **B)
-                sys.exit(f"UNDONE: {q} {t} ({why})")
-            sys.exit(f"STOPPED: {q} {t} ({why}); its link has changed since, so it was left as it is")
+            undo(api, tok, q, t, why)
         if "--one" in sys.argv: break
     print("DONE")
