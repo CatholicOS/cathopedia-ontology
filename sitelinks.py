@@ -82,7 +82,10 @@ def live_link(api, q, t, waits=(4, 15, 45)):
 
 def undo(api, tok, q, t, why):
     """Take out the link this run set, guarded by the revision just read; every exit names the item and what is known."""
-    r = read(api, q)
+    try:
+        r = read(api, q)
+    except KeyboardInterrupt:
+        r = None
     if r is None:
         sys.exit(f"UNKNOWN: {q} {t} ({why}); the item could not be read, so the link may still be set: a rerun checks it")
     if r[1] != t:
@@ -94,10 +97,13 @@ def undo(api, tok, q, t, why):
         sys.exit(f"UNKNOWN: {q} {t} ({why}); taking the link out was refused ({e}): a rerun checks it")
     except (Exception, KeyboardInterrupt) as e:  # no answer: confirm before saying it was undone
         pass
-    for wait in (0, 4, 15):
-        time.sleep(wait)
-        r = read(api, q)
-        if r and r[1] is None: sys.exit(f"UNDONE: {q} {t} ({why})")
+    try:
+        for wait in (0, 4, 15):
+            time.sleep(wait)
+            r = read(api, q)
+            if r and r[1] is None: sys.exit(f"UNDONE: {q} {t} ({why})")
+    except KeyboardInterrupt:  # interrupted while confirming: what is live is unknown
+        pass
     sys.exit(f"UNKNOWN: {q} {t} ({why}); the link could not be confirmed as taken out: a rerun checks it")
 
 
@@ -141,7 +147,11 @@ def run(links):
         except SystemExit:  # the API refused it (an edit conflict among others): nothing of this pair was written
             raise
         except (Exception, KeyboardInterrupt) as e:  # no answer: the write may still commit, so the live item decides
-            if not live_link(api, q, t):
+            try:
+                seen = live_link(api, q, t)
+            except KeyboardInterrupt:  # interrupted while polling: still unknown
+                seen = False
+            if not seen:
                 sys.exit(f"UNKNOWN: {q} {t}: the link write got no answer ({e!r}) and has not been seen live; it may still "
                          "appear: a rerun verifies it (or links it) and names it if its article does not render")
             print(q, t, f"the link write got no answer ({e!r}) but is live; checking it")

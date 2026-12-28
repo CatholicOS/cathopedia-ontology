@@ -38,6 +38,10 @@ for xs, c in [(S('7958,7959'), 'Q83'), (S('7960-7971'), 'Q150'), (S('7974-7985')
     wrong = [x for x in xs if f'Q{x}' not in E or c not in active(f'Q{x}')]
     assert not wrong, f"not instances of {c}: {wrong}"
 assert [E[i]['labels']['it']['value'] for i in ('Q7972', 'Q7973')] == ['Geschichte der Kirche in ideengeschichtlicher Betrachtung', 'Historia de la Iglesia en la perspectiva de la historia del pensamiento']
+# and the catalogue is complete, not cut short by an interrupted run: its last writes, the two P56 distinctions
+assert {('Q7962', 'Q7963'), ('Q7963', 'Q7962')} <= {(i, v) for i in ('Q7962', 'Q7963') for v in ids(i, 'P56')}, 'P56 of Q7962/Q7963 missing'
+councils = [i for i in Q if 'Q84' in ids(i, 'P1')]  # the 21, each with the popes it sat under (create_councils.py's last kind of write)
+assert len(councils) == 21 and all(ids(i, 'P30') for i in councils), [i for i in councils if not ids(i, 'P30')]
 for i in mart:
     p1 = ids(i, 'P1')
     if n(i) in EXTRA: k = EXTRA[n(i)]
