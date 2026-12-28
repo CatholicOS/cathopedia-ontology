@@ -30,7 +30,7 @@ POPE = next(i for i in Q if L(i) == 'Romano Pontefice')
 # groups for the report: the families of fam.py, the people of the Martyrology, the popes, the groups of saints
 G = {k: list(v) for k, v in fam.items()}
 G['mart'], G['papi'], G['gruppi'] = [], [], []
-EXTRA = {**{x: 'persone' for x in S('7533-7538,7596,7787,7945,7946')}, **{x: 'fonti' for x in S('7539,7540,7789,7790,7941,7944,7947,7958,7959')}, **{x: 'eresie' for x in S('7960-7971')},
+EXTRA = {**{x: 'persone' for x in S('7533-7538,7596,7787,7945,7946')}, **{x: 'fonti' for x in S('7539,7540,7789,7790,7941,7944,7947,7958,7959,7972-7985')}, **{x: 'eresie' for x in S('7960-7971')},
          **{x: 'maria' for x in S('7570-7578')}, 7786: 'uomo', 7788: 'chiesa', 7942: 'mod', 7943: 'mod', 7955: 'mod', 7956: 'mod'}
 for i in mart:
     p1 = ids(i, 'P1')
@@ -77,6 +77,7 @@ SRC = [(tr('Martirologio Romano, 2004', 'Roman Martyrology, 2004'), {'Q962'}, tr
  (tr('Concili, documenti pontifici, codici canonici', 'Councils, papal documents, canonical codes'), {'Q23', 'Q24', 'Q25', 'Q26', 'Q27', 'Q28', 'Q30', 'Q7958', 'Q7959', 'Q34', 'Q76', 'Q77', 'Q156', 'Q157', 'Q158', 'Q159', 'Q160', 'Q187', 'Q190', 'Q197', 'Q198', 'Q202', 'Q203', 'Q240', 'Q261', 'Q427', 'Q512', 'Q60'}, tr('Da Efeso a Dei Verbum e Lumen gentium; Veritatis gaudium per le discipline; i Codici del 1917, 1983 e delle Chiese orientali.', 'From Ephesus to Dei Verbum and Lumen gentium; Veritatis gaudium for the disciplines; the Codes of 1917, 1983 and of the Eastern Churches.')),
  (tr('Summa Theologiae', 'Summa Theologiae'), {'Q20'}, tr('Relazioni e nozioni divine, linguaggio analogico, virtù.', 'Divine relations and notions, analogical language, virtues.')),
  (tr('Denzinger, Enchiridion symbolorum', 'Denzinger, Enchiridion symbolorum'), {'Q21', 'Q22'}, tr('Indicato accanto al concilio o al documento, con il numero DB o DS.', 'Given beside the council or document, with the DB or DS number.')),
+ (tr('Joseph Lortz, Storia della Chiesa (edizione spagnola)', 'Joseph Lortz, History of the Church (Spanish edition)'), {'Q7973'}, tr('Il papa sotto cui si tenne un concilio, quando Denzinger non lo indica; citata per volume e paragrafo.', 'The pope under whom a council sat, where Denzinger does not give him; cited by volume and section.')),
  (tr('Hạnh các Thánh Tử đạo Việt Nam', 'Hạnh các Thánh Tử đạo Việt Nam'), {'Q7947'}, tr('Le vite dei martiri del Vietnam della Conferenza episcopale vietnamita: le cariche civili di alcuni di loro.', 'The lives of the martyrs of Vietnam by the Vietnamese Bishops’ Conference: the civil offices of some of them.'))]
 used = set().union(*(refd(s) for _, _, s in ST)); listed = set().union(*[s for _, s, _ in SRC])
 assert used <= listed, used - listed
@@ -86,7 +87,7 @@ src = ''.join(f'<li><div><h3>{t}</h3><p>{d}</p></div><div class=m><b>{f(c)}</b><
 RATIO = round(sv[0][0] / sv[1][0])
 
 PG = [(tr('Modello generale', 'General model'), S('1-4,24,28,29,39,40,45,55,56,64,74')), (tr('Dio, le Persone divine, la creazione', 'God, the divine Persons, creation'), S('5-23,33-36,41')),
-      (tr('Vita di Cristo ed eventi', 'Life of Christ and events'), S('25-27,30-32,38')), (tr('Chiesa, sacramenti, dottrina', 'Church, sacraments, doctrine'), S('37,42-44,52,62,75')),
+      (tr('Vita di Cristo ed eventi', 'Life of Christ and events'), S('25-27,30-32,38')), (tr('Chiesa, sacramenti, dottrina', 'Church, sacraments, doctrine'), S('37,42-44,52,62,75,83')),
       (tr('Santi, papi e persone del Martirologio', 'Saints, popes and persons of the Martyrology'), S('71-73,76-82')), (tr('Diritto e documenti', 'Law and documents'), S('46-51,67,68')),
       (tr('Celebrazioni e libri liturgici', 'Celebrations and liturgical books'), S('57-61,63,65,66,69,70')), (tr('Categorie', 'Categories'), S('53,54'))]
 assert sorted(x for _, s in PG for x in s) == [n(i) for i in P], set(n(i) for i in P) ^ {x for _, s in PG for x in s}

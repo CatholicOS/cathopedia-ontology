@@ -119,6 +119,35 @@
    ],
    "size": 3,
    "complete": true
+  },
+  {
+   "class": "Q84",
+   "name": "ecumenical council",
+   "members": [
+    "Q23",
+    "Q24",
+    "Q25",
+    "Q26",
+    "Q27",
+    "Q156",
+    "Q7974",
+    "Q7975",
+    "Q7976",
+    "Q7977",
+    "Q7978",
+    "Q28",
+    "Q7979",
+    "Q29",
+    "Q7980",
+    "Q7981",
+    "Q30",
+    "Q7982",
+    "Q7983",
+    "Q7984",
+    "Q7985"
+   ],
+   "size": 21,
+   "complete": true
   }
  ],
  "only_properties": {
@@ -403,6 +432,12 @@
     "Q151"
    ],
    "property": "P42"
+  },
+  {
+   "classes": [
+    "Q84"
+   ],
+   "property": "P83"
   }
  ],
  "property_excludes_class": [
@@ -469,6 +504,14 @@
    ],
    "classes": [
     "Q32"
+   ]
+  },
+  {
+   "properties": [
+    "P83"
+   ],
+   "classes": [
+    "Q84"
    ]
   }
  ],
