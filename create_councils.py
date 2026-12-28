@@ -116,13 +116,19 @@ def p30(pope, src, loc):
             "references": [{"snaks": {"P4": [isnak("P4", src)], "P28": [ssnak("P28", loc)]}, "snaks-order": ["P4", "P28"]}]}
 
 api = Api(); E = C.load(api)
+def search(text, kind="item"):
+    """every page of wbsearchentities, so an existing exact match is never missed"""
+    out, k = [], {}
+    while True:
+        r = api.call(action="wbsearchentities", search=text, language="it", type=kind, limit=50, **k)
+        out += r["search"]
+        if "search-continue" not in r: return out
+        k = {"continue": r["search-continue"]}
 def find(labels, d):
-    hits = [r["id"] for r in api.call(action="wbsearchentities", search=labels["it"], language="it", type="item", limit=50)["search"]
-            if r.get("label") == labels["it"] and r.get("description") == d]
+    hits = [r["id"] for r in search(labels["it"]) if r.get("label") == labels["it"] and r.get("description") == d]
     if len(hits) > 1: sys.exit(f"STOPPED: {labels['it']!r} matches {hits}")
     return hits[0] if hits else None
-pid = next((r["id"] for r in api.call(action="wbsearchentities", search=PROP["labels"]["it"], language="it", type="property", limit=10)["search"]
-            if r.get("label") == PROP["labels"]["it"]), None)
+pid = next((r["id"] for r in search(PROP["labels"]["it"], "property") if r.get("label") == PROP["labels"]["it"]), None)
 q = {k: find(v["labels"], v["descriptions"]["it"]) for k, v in SOURCES.items()}
 q.update({k: find(dict(zip(L, v[0])), desc(v[1])["it"]) for k, v in NEW.items()})
 print("P83:", pid or "to create", "| found:", {k: v for k, v in q.items() if v} or "none", "| to create:", [k for k, v in q.items() if not v])

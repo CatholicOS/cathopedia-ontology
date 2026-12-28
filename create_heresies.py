@@ -13,7 +13,7 @@ Pneumatomachianism are P56 «distinto da» each other (derivato: canon 1 of Cons
 Items are found by Italian label and description before any create, so a rerun creates nothing twice. Creates are
 never retried. The consistency rules are checked on the whole result before the first write, and by Api.guard on each
 write, against the live repository at that moment. The read-back compares every P1, P42 and P56 with the plan:
-value, evidence (P29) and references. Dry run unless --apply. Article links are a separate step (link_heresies.py)."""
+value, evidence (P29) and references. Dry run unless --apply; --verify runs only the read-back. Article links are a separate step (link_heresies.py)."""
 import json, sys, time
 from pathlib import Path
 import check_rules as C
@@ -197,9 +197,16 @@ def distinct_payload(a, b, q):
     return {"claims": [st("P56", q[b], DER, refs(CONST1, "DB 85, testo greco", None))]}
 
 api = Api(); E = C.load(api)
+def search(text, kind="item"):
+    """every page of wbsearchentities, so an existing exact match is never missed"""
+    out, k = [], {}
+    while True:
+        r = api.call(action="wbsearchentities", search=text, language="it", type=kind, limit=50, **k)
+        out += r["search"]
+        if "search-continue" not in r: return out
+        k = {"continue": r["search-continue"]}
 def find(labels, desc):
-    hits = [r["id"] for r in api.call(action="wbsearchentities", search=labels["it"], language="it", type="item", limit=50)["search"]
-            if r.get("label") == labels["it"] and r.get("description") == desc]
+    hits = [r["id"] for r in search(labels["it"]) if r.get("label") == labels["it"] and r.get("description") == desc]
     if len(hits) > 1: sys.exit(f"STOPPED: {labels['it']!r} matches {hits}")
     return hits[0] if hits else None
 q = {k: find(v["labels"], v["descriptions"]["it"]) for k, v in COUNCILS.items()}
@@ -223,13 +230,15 @@ base = set(C.check(E)); bad = [x for x in C.check(X) if x not in base]
 if bad: sys.exit("refused by the consistency rules: " + "; ".join(bad[:10]))
 n = sum(len(H[k][3]) + 1 for k in H if not q[k])
 print(f"items to create: {sum(1 for v in q.values() if not v)}; statements on new heresies: {n}; P56 to add: {len(todo_distinct(q, E))}; rules: everything passes")
-if "--apply" not in sys.argv: sys.exit("Dry run: nothing written.")
+VERIFY = "--verify" in sys.argv  # read back only: any write that would still be needed stops the run
+if "--apply" not in sys.argv and not VERIFY: sys.exit("Dry run: nothing written.")
 
-tok = api.login()  # every write still goes through Api.guard, which checks it against the live repository as it is then
+tok = None if VERIFY else api.login()  # every write still goes through Api.guard, which checks it against the live repository as it is then
 def log(line):
     with open(LOG, "a", encoding="utf-8") as f:
         f.write(time.strftime("%Y-%m-%dT%H:%M:%S ") + line + "\n"); f.flush(); __import__("os").fsync(f.fileno())
 def send(**k):
+    if VERIFY: sys.exit(f"--verify: a write is still needed ({k.get('summary')}); nothing written")
     return api.call(True, token=tok, bot=1, **{"assert": "bot"}, **k)  # never retried: a lost create must not repeat
 for k in list(COUNCILS) + list(H):
     if q[k]: continue
@@ -257,8 +266,8 @@ def live(e, p): return {shape(c) for c in e["claims"].get(p, []) if c.get("rank"
 wrong = []
 for k in H:  # each P1 and P42 as planned: value, evidence (P29) and references
     d = heresy_payload(k, q)
-    for p in ("P1", "P42"):
-        if not planned(d, p) <= live(F[q[k]], p): wrong.append(f"{k} {p}")
+    if not planned(d, "P1") <= live(F[q[k]], "P1"): wrong.append(f"{k} P1")
+    if planned(d, "P42") != live(F[q[k]], "P42"): wrong.append(f"{k} P42")  # exactly the planned condemnations
 for a, b in DISTINCT:
     if not planned(distinct_payload(a, b, q), "P56") <= live(F[q[a]], "P56"): wrong.append(f"P56 {a}")
 print("read back:", "all correct" if not wrong else f"WRONG {wrong}"); print(json.dumps(q))
