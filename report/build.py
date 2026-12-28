@@ -37,6 +37,8 @@ for xs, c in [(S('7958,7959'), 'Q83'), (S('7960-7971'), 'Q150')]:
     active = lambda i: [val(x).get('id') for x in cl(i).get('P1', []) if x.get('rank') != 'deprecated']
     wrong = [x for x in xs if f'Q{x}' not in E or c not in active(f'Q{x}')]
     assert not wrong, f"not instances of {c}: {wrong}"
+# and the catalogue is complete, not cut short by an interrupted run: its last writes, the two P56 distinctions
+assert {('Q7962', 'Q7963'), ('Q7963', 'Q7962')} <= {(i, v) for i in ('Q7962', 'Q7963') for v in ids(i, 'P56')}, 'P56 of Q7962/Q7963 missing'
 for i in mart:
     p1 = ids(i, 'P1')
     if n(i) in EXTRA: k = EXTRA[n(i)]
