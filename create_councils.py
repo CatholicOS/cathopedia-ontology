@@ -16,9 +16,9 @@ Items are found by Italian label and description, and the property by its Italia
 twice; creates are never retried. A statement already on an item (same property and value) is not sent again. The
 rules are checked on the whole result before the first write, and by Api.guard on each write, against the live
 repository at that moment. The read-back requires every planned statement to be live exactly as planned: value, evidence
-(P29) and references, none missing and none extra. Dry run unless --apply; --verify runs only the read-back.
+(P29) and references, none missing, none extra and none twice. Dry run unless --apply; --verify runs only the read-back.
 Article links are a separate step (link_councils.py); the closed class of the 21 goes into rules.json after this run."""
-import json, sys, time
+import collections, json, sys, time
 from pathlib import Path
 import check_rules as C
 from create_foundation import Api
@@ -125,7 +125,10 @@ def search(text, kind="item"):
         if "search-continue" not in r: return out
         k = {"continue": r["search-continue"]}
 def find(labels, d):
-    hits = [r["id"] for r in search(labels["it"]) if r.get("label") == labels["it"] and r.get("description") == d]
+    for wait in (0, 5, 15):  # an item created by a run whose answer was lost may take a moment to reach the search
+        time.sleep(wait)
+        hits = [r["id"] for r in search(labels["it"]) if r.get("label") == labels["it"] and r.get("description") == d]
+        if hits or "--apply" not in sys.argv: break
     if len(hits) > 1: sys.exit(f"STOPPED: {labels['it']!r} matches {hits}")
     return hits[0] if hits else None
 pid = next((r["id"] for r in search(PROP["labels"]["it"], "property") if r.get("label") == PROP["labels"]["it"]), None)
@@ -232,17 +235,17 @@ def shape(c):
         x = sn.get("datavalue", {}).get("value"); return x.get("id") if isinstance(x, dict) else x
     return (v(c["mainsnak"]), tuple(sorted(v(sn) for sn in c.get("qualifiers", {}).get("P29", []))),
             frozenset(frozenset((p, v(sn)) for p, sns in r["snaks"].items() for sn in sns) for r in c.get("references", [])))
-def live(e, p): return {shape(c) for c in e["claims"].get(p, []) if c.get("rank") != "deprecated"}
+def live(e, p): return collections.Counter(shape(c) for c in e["claims"].get(p, []) if c.get("rank") != "deprecated")  # duplicates count
 wrong = []
 for k in list(NEW) + list(OLD):  # each statement as planned: value, evidence (P29) and references
     e = F[q.get(k, k)]
     w, oec = (NEW[k][3], NEW[k][4]) if k in NEW else OLD[k]
     want = [ist("P1", "Q84"), sst(pid, oec)] + ([sst("P3", w)] if w else []) + [p30(p, DB if s_ == "DB" else q["edition"], loc) for p, s_, loc in P30[k]]
     for p in {c["mainsnak"]["property"] for c in want}:  # exactly the planned statements: none missing, none extra
-        if {shape(c) for c in want if c["mainsnak"]["property"] == p} != live(e, p): wrong.append(f"{k} {p}")
+        if collections.Counter(shape(c) for c in want if c["mainsnak"]["property"] == p) != live(e, p): wrong.append(f"{k} {p}")
 if F["Q30"]["descriptions"]["it"]["value"] != Q30_DESC["it"] or "P3" in F["Q30"]["claims"]: wrong.append("Q30")
-if live(F[q["edition"]], "P40") != {shape(ist("P40", q["work"]))}: wrong.append("edition P40")
-if live(F["Q79"], "P3") != {shape(sst("P3", Q79_P3))}: wrong.append("Q79 P3")
+if live(F[q["edition"]], "P40") != collections.Counter([shape(ist("P40", q["work"]))]): wrong.append("edition P40")
+if live(F["Q79"], "P3") != collections.Counter([shape(sst("P3", Q79_P3))]): wrong.append("Q79 P3")
 print("read back:", "all correct" if not wrong else f"WRONG {wrong}")
 print(json.dumps({"property": pid, **q}))
 if wrong: sys.exit(1)
