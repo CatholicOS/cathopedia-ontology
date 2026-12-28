@@ -15,8 +15,8 @@
 Items are found by Italian label and description, and the property by its Italian label, so a rerun creates nothing
 twice; creates are never retried. A statement already on an item (same property and value) is not sent again. The
 rules are checked on the whole result before the first write, and by Api.guard on each write, against the live
-repository at that moment. The read-back compares every planned statement with the live one: value, evidence (P29)
-and references. Dry run unless --apply; --verify runs only the read-back.
+repository at that moment. The read-back requires every planned statement to be live exactly as planned: value, evidence
+(P29) and references, none missing and none extra. Dry run unless --apply; --verify runs only the read-back.
 Article links are a separate step (link_councils.py); the closed class of the 21 goes into rules.json after this run."""
 import json, sys, time
 from pathlib import Path
@@ -238,10 +238,11 @@ for k in list(NEW) + list(OLD):  # each statement as planned: value, evidence (P
     e = F[q.get(k, k)]
     w, oec = (NEW[k][3], NEW[k][4]) if k in NEW else OLD[k]
     want = [ist("P1", "Q84"), sst(pid, oec)] + ([sst("P3", w)] if w else []) + [p30(p, DB if s_ == "DB" else q["edition"], loc) for p, s_, loc in P30[k]]
-    if any(shape(c) not in live(e, c["mainsnak"]["property"]) for c in want): wrong.append(k)
+    for p in {c["mainsnak"]["property"] for c in want}:  # exactly the planned statements: none missing, none extra
+        if {shape(c) for c in want if c["mainsnak"]["property"] == p} != live(e, p): wrong.append(f"{k} {p}")
 if F["Q30"]["descriptions"]["it"]["value"] != Q30_DESC["it"] or "P3" in F["Q30"]["claims"]: wrong.append("Q30")
-if not has(F["Q79"], "P3", Q79_P3): wrong.append("Q79")
-if not has(F[q["edition"]], "P40", q["work"]): wrong.append("edition")
+if live(F[q["edition"]], "P40") != {shape(ist("P40", q["work"]))}: wrong.append("edition P40")
+if live(F["Q79"], "P3") != {shape(sst("P3", Q79_P3))}: wrong.append("Q79 P3")
 print("read back:", "all correct" if not wrong else f"WRONG {wrong}")
 print(json.dumps({"property": pid, **q}))
 if wrong: sys.exit(1)
