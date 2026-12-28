@@ -13,8 +13,9 @@ Pneumatomachianism are P56 «distinto da» each other (derivato: canon 1 of Cons
 Items are found by Italian label and description before any create, so a rerun creates nothing twice. Creates are
 never retried. The consistency rules are checked on the whole result before the first write, and by Api.guard on each
 write, against the live repository at that moment. The read-back requires every P1, P42 and P56, and the two councils'
-P1, to be exactly as planned: value, evidence (P29) and references, none missing and none extra. Dry run unless --apply; --verify runs only the read-back. Article links are a separate step (link_heresies.py)."""
-import json, sys, time
+P1, to be exactly as planned: value, evidence (P29) and references, none missing, none extra and
+none twice; P56 is checked on all twelve doctrines. Dry run unless --apply; --verify runs only the read-back. Article links are a separate step (link_heresies.py)."""
+import collections, json, sys, time
 from pathlib import Path
 import check_rules as C
 from create_foundation import Api
@@ -206,7 +207,10 @@ def search(text, kind="item"):
         if "search-continue" not in r: return out
         k = {"continue": r["search-continue"]}
 def find(labels, desc):
-    hits = [r["id"] for r in search(labels["it"]) if r.get("label") == labels["it"] and r.get("description") == desc]
+    for wait in (0, 5, 15):  # an item created by a run whose answer was lost may take a moment to reach the search
+        time.sleep(wait)
+        hits = [r["id"] for r in search(labels["it"]) if r.get("label") == labels["it"] and r.get("description") == desc]
+        if hits or "--apply" not in sys.argv: break
     if len(hits) > 1: sys.exit(f"STOPPED: {labels['it']!r} matches {hits}")
     return hits[0] if hits else None
 q = {k: find(v["labels"], v["descriptions"]["it"]) for k, v in COUNCILS.items()}
@@ -249,7 +253,9 @@ for k in list(COUNCILS) + list(H):
     log(f"created {k} {q[k]}"); print("created", q[k], (COUNCILS.get(k) or {"labels": H[k][0]})["labels"]["it"]); time.sleep(1)
 time.sleep(2); E = C.load(api)
 for a, b in todo_distinct(q, E):
-    e = api.call(action="wbgetentities", ids=q[a], props="info")["entities"][q[a]]
+    e = api.call(action="wbgetentities", ids=q[a], props="info|claims")["entities"][q[a]]
+    if q[b] in C.vals(e, "P56"):  # already on the very revision the edit would be based on
+        continue
     log(f"adding P56 {q[a]} -> {q[b]}")
     send(action="wbeditentity", id=q[a], baserevid=e["lastrevid"], data=json.dumps(distinct_payload(a, b, q), ensure_ascii=False),
          summary="Distinct from: canon 1 of Constantinople I joins the two groups (DB 85, Greek)")
@@ -261,8 +267,8 @@ def shape(c):
         x = sn.get("datavalue", {}).get("value"); return x.get("id") if isinstance(x, dict) else x
     return (v(c["mainsnak"]), tuple(sorted(v(sn) for sn in c.get("qualifiers", {}).get("P29", []))),
             frozenset(frozenset((p, v(sn)) for p, sns in r["snaks"].items() for sn in sns) for r in c.get("references", [])))
-def planned(d, p): return {shape(c) for c in d["claims"] if c["mainsnak"]["property"] == p}
-def live(e, p): return {shape(c) for c in e["claims"].get(p, []) if c.get("rank") != "deprecated"}
+def planned(d, p): return collections.Counter(shape(c) for c in d["claims"] if c["mainsnak"]["property"] == p)
+def live(e, p): return collections.Counter(shape(c) for c in e["claims"].get(p, []) if c.get("rank") != "deprecated")  # duplicates count
 wrong = []
 for k in H:  # each P1 and P42 as planned: value, evidence (P29) and references
     d = heresy_payload(k, q)
@@ -270,7 +276,8 @@ for k in H:  # each P1 and P42 as planned: value, evidence (P29) and references
         if planned(d, p) != live(F[q[k]], p): wrong.append(f"{k} {p}")
 for k in COUNCILS:  # the two councils' class as well
     if planned(council_payload(k), "P1") != live(F[q[k]], "P1"): wrong.append(f"{k} P1")
-for a, b in DISTINCT:
-    if planned(distinct_payload(a, b, q), "P56") != live(F[q[a]], "P56"): wrong.append(f"P56 {a}")
+for k in H:  # P56 on all twelve: the planned distinctions, and none elsewhere
+    want = sum((planned(distinct_payload(a, b, q), "P56") for a, b in DISTINCT if a == k), collections.Counter())
+    if want != live(F[q[k]], "P56"): wrong.append(f"P56 {k}")
 print("read back:", "all correct" if not wrong else f"WRONG {wrong}"); print(json.dumps(q))
 if wrong: sys.exit(1)
