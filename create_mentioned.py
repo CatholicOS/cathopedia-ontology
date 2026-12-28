@@ -106,8 +106,9 @@ have = p3map(E)
 want = sorted((w for w in eulogies if w not in have or w in KNOWN), key=lambda w: int(w[1:]))  # what may still need a write
 # what the read-back checks: those, and every target of an earlier run, from the tracked cohort file, written before
 # any write; so a resumed run, or --verify in a fresh checkout, still checks them all
-if VERIFY and not COHORT.exists(): sys.exit(f"STOPPED: {COHORT.name} is missing; --verify cannot know what to check")
-saved = json.loads(COHORT.read_text(encoding="utf-8")) if COHORT.exists() else {"wikidata": [], "local": []}
+# the file is tracked: a missing one is never an empty cohort, or an --apply would rewrite it without earlier targets
+if not COHORT.exists(): sys.exit(f"STOPPED: {COHORT.name} is missing; restore it from Git (the read-back cannot know what to check)")
+saved = json.loads(COHORT.read_text(encoding="utf-8"))
 gone = [w for w in saved["wikidata"] if w not in eulogies]
 if gone: sys.exit(f"STOPPED: crmedr no longer links a mentioned person to {gone[:10]}; reconcile the cohort file")
 cohort = sorted(set(want) | set(saved["wikidata"]), key=lambda w: int(w[1:]))
