@@ -12,8 +12,10 @@ link_articles.py and the other early link scripts keep their own code.
 - A pair already linked is not written again, but its article is rendered fresh too (a link from an earlier run may
   never have been checked); if that fails, the run stops and names it, without undoing a link it did not set.
 - Both writes carry the item's revision as just checked (baserevid), so a concurrent edit makes them fail instead of
-  being overwritten or removed. If a link write's answer is lost, the live item decides whether it went in.
-- After each link, the article is rendered fresh; if it fails, or the render cannot be done (a timeout, an
+  being overwritten or removed. If a link write's answer is lost, the live item decides whether it went in; if the link has not appeared
+  after a minute, the outcome is reported as unknown, and a rerun verifies any link that appears later.
+- After each link, the article is fetched again and rendered fresh (so an edit made to it meanwhile is what is
+  checked); if it fails, or the render cannot be done (a timeout, an
   interruption), the link is taken out, but only if it is still the one this run set, so the item returns to what it
   was before (no link). --one stops after the first pair processed."""
 import json, sys, time, urllib.parse, urllib.request
@@ -49,10 +51,11 @@ def state(api, q):
     return e.get("labels", {}).get("it", {}).get("value"), e.get("sitelinks", {}).get(SITE, {}).get("title"), e["lastrevid"]
 
 
-def verified(q, t, text):
-    """(True, "") if the fresh render works and reads item q; else (False, why); never raises"""
+def verified(q, t):
+    """(True, "") if the article, fetched now, renders fresh and reads item q; else (False, why). Never raises: a fetch
+    that fails, a timeout or an interruption is a failed check."""
     try:
-        ok, n, x = fresh(t, text)
+        ok, n, x = fresh(t, source(t))
         if ok and not x.get("wikibase_error") and x.get("item") == q: return True, ""
         return False, f"render: {ok} {n} {x}"
     except (Exception, KeyboardInterrupt) as e:
@@ -80,7 +83,7 @@ def run(links):
         (done if have_link == t else todo).append((q, t, rev))
     # a link already in place (from an earlier run, perhaps one interrupted before its check) is verified too
     for q, t, _ in done:
-        good, why = verified(q, t, source(t))
+        good, why = verified(q, t)
         print(q, t, "already linked:", "verified" if good else why)
         if not good:
             sys.exit(f"STOPPED: {q} {t} is linked but does not render ({why}); this run did not set it, so check it by hand")
@@ -89,18 +92,28 @@ def run(links):
         sys.exit(0 if not todo else "Dry run: nothing written.")
     tok = api.login()
     for q, t, rev in todo:
-        text = source(t); ok0, n0, _ = fresh(t, text)
+        try:
+            ok0, n0, _ = fresh(t, source(t))
+        except Exception as e:
+            sys.exit(f"STOPPED: {t}: not fetched or rendered before linking ({e!r}); nothing written for it")
         if not ok0: sys.exit(f"{t}: fails even before linking: {n0}")
         try:  # baserevid: an edit made since the check is an edit conflict, never overwritten
             api.call(True, action="wbsetsitelink", id=q, linksite=SITE, linktitle=t, baserevid=rev, token=tok, bot=1, summary="Link to the article", **B)
         except SystemExit:  # the API refused it (an edit conflict among others): nothing of this pair was written
             raise
-        except (Exception, KeyboardInterrupt) as e:  # the answer was lost: what is live decides
-            if state(api, q)[1] != t:
-                sys.exit(f"STOPPED: {q} {t}: the link write got no answer ({e!r}) and is not live")
+        except (Exception, KeyboardInterrupt) as e:  # no answer: the write may still commit, so the live item decides
+            for wait in (4, 15, 45):
+                time.sleep(wait)
+                if state(api, q)[1] == t: break
+            else:
+                sys.exit(f"UNKNOWN: {q} {t}: the link write got no answer ({e!r}) and is not live after a minute; it may "
+                         "still appear: a rerun verifies it (or links it) and names it if its article does not render")
             print(q, t, f"the link write got no answer ({e!r}) but is live; checking it")
-        time.sleep(4)
-        good, why = verified(q, t, text)
+        try:  # the wait, the fetch and the render, all under recovery: the link must not stay unchecked
+            time.sleep(4)
+            good, why = verified(q, t)
+        except KeyboardInterrupt as e:
+            good, why = False, f"interrupted: {e!r}"
         print(t, "| before", n0, "| linked:", "verified" if good else why)
         if not good:
             _, now, rev2 = state(api, q)
