@@ -14,9 +14,11 @@
 
 Items are found by Italian label and description, and the property by its Italian label, so a rerun creates nothing
 twice; creates are never retried. A statement already on an item (same property and value) is not sent again. The
-rules are checked on the whole result before the first write, and by Api.guard on each write. Dry run unless --apply.
+rules are checked on the whole result before the first write, and by Api.guard on each write, against the live
+repository at that moment. The read-back compares every planned statement with the live one: value, evidence (P29)
+and references. Dry run unless --apply; --verify runs only the read-back.
 Article links are a separate step (link_councils.py); the closed class of the 21 goes into rules.json after this run."""
-import hashlib, json, sys, time
+import json, sys, time
 from pathlib import Path
 import check_rules as C
 from create_foundation import Api
@@ -178,16 +180,15 @@ print(f"to create: property {0 if pid else 1}, items {sum(1 for v in q.values() 
       f"{sum(1 for d in todo.values() if d)} ({sum(len(d.get('claims', [])) for d in todo.values())} statements); rules: everything passes")
 for k, d in todo.items():
     if d: print(" ", k, [c["mainsnak"]["property"] for c in d.get("claims", [])], "+ descriptions" if "descriptions" in d else "")
-if "--apply" not in sys.argv: sys.exit("Dry run: nothing written.")
+VERIFY = "--verify" in sys.argv  # read back only: any write that would still be needed stops the run
+if "--apply" not in sys.argv and not VERIFY: sys.exit("Dry run: nothing written.")
 
-ok = set(); guard = api.guard
-api.guard = lambda k: None if k.get("action") == "wbeditentity" and hashlib.sha256(k["data"].encode()).hexdigest() in ok else guard(k)
-tok = api.login()
+tok = None if VERIFY else api.login()  # every write still goes through Api.guard, which checks it against the live repository as it is then
 def log(line):
     with open(LOG, "a", encoding="utf-8") as f:
         f.write(time.strftime("%Y-%m-%dT%H:%M:%S ") + line + "\n"); f.flush(); __import__("os").fsync(f.fileno())
 def send(**k):
-    ok.add(hashlib.sha256(k["data"].encode()).hexdigest())
+    if VERIFY: sys.exit(f"--verify: a write is still needed ({k.get('summary')}); nothing written")
     return api.call(True, token=tok, bot=1, **{"assert": "bot"}, **k)  # never retried: a lost create must not repeat
 if not pid:
     log("creating P83")
@@ -219,13 +220,19 @@ for k in list(OLD) + ["Q79"]:
 time.sleep(3)
 allq = [q[k] for k in NEW] + list(OLD)
 F = api.call(action="wbgetentities", ids="|".join(allq + ["Q79", q["edition"]]), props="descriptions|claims")["entities"]
+def shape(c):
+    """a statement as value, P29 and references (each a set of property-value pairs), to compare with the plan"""
+    def v(sn):
+        x = sn.get("datavalue", {}).get("value"); return x.get("id") if isinstance(x, dict) else x
+    return (v(c["mainsnak"]), tuple(sorted(v(sn) for sn in c.get("qualifiers", {}).get("P29", []))),
+            frozenset(frozenset((p, v(sn)) for p, sns in r["snaks"].items() for sn in sns) for r in c.get("references", [])))
+def live(e, p): return {shape(c) for c in e["claims"].get(p, []) if c.get("rank") != "deprecated"}
 wrong = []
-for k in list(NEW) + list(OLD):
+for k in list(NEW) + list(OLD):  # each statement as planned: value, evidence (P29) and references
     e = F[q.get(k, k)]
     w, oec = (NEW[k][3], NEW[k][4]) if k in NEW else OLD[k]
-    if ("Q84" not in {c["mainsnak"]["datavalue"]["value"]["id"] for c in e["claims"].get("P1", [])}
-        or (w and not has(e, "P3", w)) or not has(e, pid, oec) or any(not has(e, "P30", p) for p, *_ in P30[k])):
-        wrong.append(k)
+    want = [ist("P1", "Q84"), sst(pid, oec)] + ([sst("P3", w)] if w else []) + [p30(p, DB if s_ == "DB" else q["edition"], loc) for p, s_, loc in P30[k]]
+    if any(shape(c) not in live(e, c["mainsnak"]["property"]) for c in want): wrong.append(k)
 if F["Q30"]["descriptions"]["it"]["value"] != Q30_DESC["it"] or "P3" in F["Q30"]["claims"]: wrong.append("Q30")
 if not has(F["Q79"], "P3", Q79_P3): wrong.append("Q79")
 if not has(F[q["edition"]], "P40", q["work"]): wrong.append("edition")
