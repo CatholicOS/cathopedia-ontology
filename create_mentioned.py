@@ -20,7 +20,8 @@ repository, must pass the rules, and only payloads that passed are sent. Resumab
 already some item's P3 is skipped. Creates are never retried after an answer is lost: the run then looks for the
 item by its P3 among recent creations, and stops if it is not there. Dry run unless --apply; --verify reads back only:
 each item, pending or created by an earlier run (create_mentioned.log), must carry exactly the planned labels,
-descriptions, P1 and P3, at their planned rank.
+descriptions, P1 and P3, at their planned rank. Labels and descriptions are compared with Wikidata as it is now: on
+an item an earlier run created, a difference is reported for review (Wikidata may have changed since), not an error.
 
 Usage: create_mentioned.py [--apply | --verify] [path/to/crmedr]"""
 import collections, hashlib, json, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
@@ -229,7 +230,7 @@ if APPLY:
         log(f"created {got} {w}"); print(f"{n}/{len(jobs)} created {got} {w}"); time.sleep(0.75)
 
 # read back: every planned item, exactly as planned
-time.sleep(3); E = C.load(api); have = p3map(E); wrong = []
+time.sleep(3); E = C.load(api); have = p3map(E); wrong, drift = [], []
 qs = [have.get(w) for w in cohort]
 if None in qs: wrong.append(("missing", [w for w in cohort if w not in have]))
 F = {}
@@ -245,8 +246,11 @@ for w in cohort:
         if [shape(c) for c in e["claims"].get("P3", []) if c.get("rank") != "deprecated"] != [shape(p3(w))]: wrong.append(("P3", q))
         continue
     pl = payload(w)
-    if {l: v["value"] for l, v in e.get("labels", {}).items()} != {l: v["value"] for l, v in pl["labels"].items()}: wrong.append(("labels", q))
-    if {l: v["value"] for l, v in e.get("descriptions", {}).items()} != {l: v["value"] for l, v in pl["descriptions"].items()}: wrong.append(("descriptions", q))
+    # texts come from Wikidata as it is now: a difference on an item an earlier run created may be a later Wikidata edit
+    # (reported, for review); on an item this run created it is an error
+    for kind in ("labels", "descriptions"):
+        if {l: v["value"] for l, v in e.get(kind, {}).items()} != {l: v["value"] for l, v in pl[kind].items()}:
+            (wrong if w in new else drift).append((kind, q, w))
     for p in ("P1", "P3"):
         if sorted(shape(c) for c in e["claims"].get(p, [])) != sorted(shape(c) for c in pl["claims"] if c["mainsnak"]["property"] == p): wrong.append((p, q))
 p76map = {c["mainsnak"]["datavalue"]["value"]: k for k, e in E.items() for c in (e.get("claims") or {}).get("P76", [])
@@ -265,4 +269,5 @@ for i in LOCAL:
         if sorted(shape(c) for c in e["claims"].get(p, [])) != sorted(shape(c) for c in pl["claims"] if c["mainsnak"]["property"] == p): wrong.append((p, q))
 print(f"read back: {len(cohort)} planned, {len(LOCAL)} with no Wikidata item;", "all correct" if not wrong else f"WRONG {wrong[:20]}")
 b = C.check(E); print(len(E), "entities;", len(b), "rules broken"); [print("BROKEN", x) for x in b]
+if drift: print("differs from Wikidata now (a later Wikidata edit? review):", drift)
 if wrong or b: sys.exit(1)
