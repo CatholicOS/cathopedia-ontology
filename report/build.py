@@ -32,6 +32,10 @@ G = {k: list(v) for k, v in fam.items()}
 G['mart'], G['papi'], G['gruppi'] = [], [], []
 EXTRA = {**{x: 'persone' for x in S('7533-7538,7596,7787,7945,7946')}, **{x: 'fonti' for x in S('7539,7540,7789,7790,7941,7944,7947,7958,7959')}, **{x: 'eresie' for x in S('7960-7971')},
          **{x: 'maria' for x in S('7570-7578')}, 7786: 'uomo', 7788: 'chiesa', 7942: 'mod', 7943: 'mod', 7955: 'mod', 7956: 'mod'}
+# the ranges above are the IDs the creation scripts were given; each must still be there, of its class
+for xs, c in [(S('7958,7959'), 'Q83'), (S('7960-7971'), 'Q150')]:
+    wrong = [x for x in xs if f'Q{x}' not in E or c not in ids(f'Q{x}', 'P1')]
+    assert not wrong, f"not instances of {c}: {wrong}"
 for i in mart:
     p1 = ids(i, 'P1')
     if n(i) in EXTRA: k = EXTRA[n(i)]
