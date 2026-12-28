@@ -36,29 +36,39 @@ EDITS = {
         "Labels: canonized on 18 December 2024; former labels kept as aliases"),
 }
 
-def wanted(data):
-    """What an item looks like once its edit is in: labels, aliases and P80 texts."""
-    return ({l: v["value"] for l, v in data.get("labels", {}).items()},
-            {(a["language"], a["value"]) for als in data.get("aliases", {}).values() for a in als},
-            {c["mainsnak"]["datavalue"]["value"]["text"] for c in data.get("claims", [])})
+def p80s(claims):
+    """Each P80 as (language, text, its references as sets of (property, value)), to compare a statement whole."""
+    def val(sn):
+        v = sn.get("datavalue", {}).get("value")
+        return v.get("id") if isinstance(v, dict) else v
+    out = set()
+    for c in claims:
+        v = c["mainsnak"].get("datavalue", {}).get("value", {})
+        refs = frozenset(frozenset((p, val(sn)) for p, sns in r["snaks"].items() for sn in sns) for r in c.get("references", []))
+        out.add((v.get("language"), v.get("text"), refs))
+    return out
 
 def state(e, expect, data):
-    """done: the edit is already in; pending: the item is as it was before it; conflict: anything else."""
-    labels, aliases, p80 = wanted(data)
+    """done: the edit is already in, labels kept and P80 with its CEI reference included; pending: the item is as it
+    was before it; conflict: anything else."""
+    labels = {**expect, **{l: v["value"] for l, v in data.get("labels", {}).items()}}
+    aliases = {(a["language"], a["value"]) for als in data.get("aliases", {}).values() for a in als}
+    want_p = p80s(data.get("claims", []))
     have_l = {l: e["labels"].get(l, {}).get("value") for l in set(labels) | set(expect)}
     have_a = {(a["language"], a["value"]) for als in e.get("aliases", {}).values() for a in als}
-    have_p = {c["mainsnak"].get("datavalue", {}).get("value", {}).get("text") for c in e.get("claims", {}).get("P80", [])}
-    if all(have_l[l] == v for l, v in labels.items()) and aliases <= have_a and p80 <= have_p:
+    have_p = p80s(e.get("claims", {}).get("P80", []))
+    if all(have_l[l] == v for l, v in labels.items()) and aliases <= have_a and want_p <= have_p:
         return "done"
-    if all(have_l[l] == v for l, v in expect.items()) and not (p80 & have_p):
+    if all(have_l[l] == v for l, v in expect.items()) and not ({t for _, t, _ in want_p} & {t for _, t, _ in have_p}):
         return "pending"
     return "conflict"
 
 apply = "--apply" in sys.argv
 api = Api()
 tok = api.login() if apply else None
-# Every item is read and classified before the first write: a conflict anywhere writes nothing, and an item
-# already corrected by an earlier run is skipped, so a rerun finishes what an interrupted one left pending.
+# Every item is read and classified before the first write: a conflict found then writes nothing, and an item
+# already corrected by an earlier run is skipped. A write that fails later (an edit conflict, a lost response) stops
+# the run and names the items already written; a rerun finishes the one left pending.
 base, todo = {}, []
 for q, (expect, _, data, summary) in EDITS.items():
     e = api.call(action="wbgetentities", ids=q, props="info|labels|aliases|claims")["entities"][q]
@@ -78,6 +88,11 @@ for q in todo if apply else []:
         raise SystemExit(f"{q}: {x}; written in this run: {done or 'nothing'}; rerun to finish")
     done.append(q)
 if apply:
+    unverified = []
     for q, (expect, _, data, summary) in EDITS.items():
         v = api.call(action="wbgetentities", ids=q, props="labels|aliases|claims")["entities"][q]
-        print(q, "read back:", state(v, expect, data))
+        st = state(v, expect, data); print(q, "read back:", st)
+        if st != "done":
+            unverified.append(q)
+    if unverified:
+        raise SystemExit(f"read-back does not show these as done: {unverified}")
