@@ -142,7 +142,7 @@ wd = {**{k: v[3] for k, v in NEW.items()}, **{k: v[0] for k, v in OLD.items() if
 u = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(wd.values()), "props": "sitelinks", "sitefilter": "itwiki", "format": "json"})
 W = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "wikibase-tools/1.0"}), timeout=60))["entities"]
 bad = [(k, w, W[w].get("sitelinks", {}).get("itwiki", {}).get("title")) for k, w in wd.items()
-       if W[w].get("sitelinks", {}).get("itwiki", {}).get("title") not in (ARTICLE[k], "Concili di Costantinopoli dell'869-870 e dell'879-880")]
+       if W[w].get("sitelinks", {}).get("itwiki", {}).get("title") not in ((ARTICLE[k], "Concili di Costantinopoli dell'869-870 e dell'879-880") if k == "const4" else (ARTICLE[k],))]
 if bad: sys.exit(f"STOPPED: Wikidata items whose itwiki article is not ours: {bad}")
 
 def new_payload(k, ed, P):
@@ -246,6 +246,9 @@ for k in list(NEW) + list(OLD):  # each statement as planned: value, evidence (P
 if F["Q30"]["descriptions"]["it"]["value"] != Q30_DESC["it"] or "P3" in F["Q30"]["claims"]: wrong.append("Q30")
 if live(F[q["edition"]], "P40") != collections.Counter([shape(ist("P40", q["work"]))]): wrong.append("edition P40")
 if live(F["Q79"], "P3") != collections.Counter([shape(sst("P3", Q79_P3))]): wrong.append("Q79 P3")
+# the IDs the rules, the linker and the report are written against: these records, and no others, must be the ones found
+FIXED = {"property": "P83", "work": "Q7972", "edition": "Q7973", **{k: f"Q{n}" for k, n in zip(NEW, range(7974, 7986))}}
+wrong += [f"{k} is {v}, expected {FIXED[k]}" for k, v in {"property": pid, **q}.items() if v != FIXED[k]]
 print("read back:", "all correct" if not wrong else f"WRONG {wrong}")
 print(json.dumps({"property": pid, **q}))
 if wrong: sys.exit(1)
