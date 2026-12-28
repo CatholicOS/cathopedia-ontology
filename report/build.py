@@ -34,7 +34,8 @@ EXTRA = {**{x: 'persone' for x in S('7533-7538,7596,7787,7945,7946')}, **{x: 'fo
          **{x: 'maria' for x in S('7570-7578')}, 7786: 'uomo', 7788: 'chiesa', 7942: 'mod', 7943: 'mod', 7955: 'mod', 7956: 'mod'}
 # the ranges above are the IDs the creation scripts were given; each must still be there, of its class
 for xs, c in [(S('7958,7959'), 'Q83'), (S('7960-7971'), 'Q150')]:
-    wrong = [x for x in xs if f'Q{x}' not in E or c not in ids(f'Q{x}', 'P1')]
+    active = lambda i: [val(x).get('id') for x in cl(i).get('P1', []) if x.get('rank') != 'deprecated']
+    wrong = [x for x in xs if f'Q{x}' not in E or c not in active(f'Q{x}')]
     assert not wrong, f"not instances of {c}: {wrong}"
 for i in mart:
     p1 = ids(i, 'P1')
@@ -96,13 +97,14 @@ PG = [(tr('Modello generale', 'General model'), S('1-4,24,28,29,39,40,45,55,56,6
 assert sorted(x for _, s in PG for x in s) == [n(i) for i in P], set(n(i) for i in P) ^ {x for _, s in PG for x in s}
 props = ''.join(f'<details><summary>{t} <span>{len(s)}</span></summary><ul class=cat>' + ''.join(f'<li>{q("P%d" % x)} <small>P{x}</small> {e(desc("P%d" % x))}</li>' for x in sorted(s)) + '</ul></details>' for t, s in PG)
 def row(i): a = art(i); return f'<li>{q(i)} <small>{i}</small> {e(desc(i))}' + (f' <em>{tr("Voce", "Cathopedia article")}: {w(a)}</em>' if a else '') + '</li>'
-cat = ''
+cat = ''; nlisted = 0
 for k, t, _ in FAM:
     v = G[k]; extra = ''
     if k == 'mart':
         v = [i for i in G[k] if art(i)]
         extra = '<p class=n>' + tr(f'Sono elencate qui le sole {f(len(v))} persone già collegate a una voce. Tutte le altre si trovano con la ricerca del <a href="https://data.cathopedia.org/wiki/Special:Search">repository</a>.',
                                    f'Only the {f(len(v))} persons already linked to an article are listed here. All the others can be found with the <a href="https://data.cathopedia.org/wiki/Special:Search">repository’s search</a>.') + '</p>'
+    nlisted += len(v)
     cat += f'<details id=c-{k}><summary>{t} <span>{f(len(G[k]))}</span></summary>{extra}<ul class=cat>' + ''.join(map(row, v)) + '</ul></details>'
 
 linked = {art(i) for i in Q if art(i)}
@@ -156,7 +158,7 @@ V = dict(DATE=datetime.date.today().strftime('%-d %B %Y'), NITEMS=f(len(Q)), NPR
     NNAMEP=f(ppl('P78', 'P79')), NNAMEV=f(cnt('P78') + cnt('P79')), NP80=f(cnt('P80')), NP80P=f(ppl('P80')), CER=cer,
     NHUM=f(sum('Q32' in ids(i, 'P1') for i in Q)), NCUR=f(len(G['mart']) + len(G['gruppi'])), NPRE=f(len(pre)),
     BARS=''.join(bar(*x) for x in FAM), SRC=src, RATIO=str(RATIO), PROPS=props, CAT=cat, CAND=cl_, NCAND=f(len(C)), NOART=''.join(row(i) for i in na),
-    NNA=f(len(na)), NCON=f(conc), NEW=wl(new), RED=wl(red), NLISTED=f(len(pre) + sum(bool(art(i)) for i in G['mart']) + len(G['papi']) + len(G['gruppi'])))
+    NNA=f(len(na)), NCON=f(conc), NEW=wl(new), RED=wl(red), NLISTED=f(nlisted))
 MESI = tr('gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre',
            'January February March April May June July August September October November December').split()
 d = datetime.date.today(); V['DATE'] = f'{d.day} {MESI[d.month-1]} {d.year}'

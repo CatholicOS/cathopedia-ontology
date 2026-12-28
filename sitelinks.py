@@ -2,15 +2,20 @@
 """Links items of data.cathopedia.org to their Italian Cathopedia articles, one at a time, testing a FRESH rendering of
 each article (its own wikitext parsed anew, never the parser cache) before and after the link.
 
-Used by link_heresies.py and link_councils.py (link_articles.py and the other early link scripts keep their own code): each passes (item, article title, the item's expected Italian label).
+Used by link_heresies.py and link_councils.py, each passing (item, article title, the item's expected Italian label);
+link_articles.py and the other early link scripts keep their own code.
 
 - Dry run unless --apply: no login, no write.
 - Before anything is written, every pair is checked against the live state: the item must have the expected Italian
   label, and either no it.cathopedia link or already this one; the article must not be linked to another item. A
   mismatch stops the run before the first write.
-- A pair already linked is skipped. After each link, the article is rendered fresh; if it fails, or if the render
-  cannot be done (a timeout, an interruption), the link is taken out, but only if it is still the one this run set,
-  so the item returns to what it was before (no link). --one stops after the first pair processed."""
+- A pair already linked is not written again, but its article is rendered fresh too (a link from an earlier run may
+  never have been checked); if that fails, the run stops and names it, without undoing a link it did not set.
+- Both writes carry the item's revision as just checked (baserevid), so a concurrent edit makes them fail instead of
+  being overwritten or removed. If a link write's answer is lost, the live item decides whether it went in.
+- After each link, the article is rendered fresh; if it fails, or the render cannot be done (a timeout, an
+  interruption), the link is taken out, but only if it is still the one this run set, so the item returns to what it
+  was before (no link). --one stops after the first pair processed."""
 import json, sys, time, urllib.parse, urllib.request
 from create_foundation import Api
 
@@ -39,8 +44,19 @@ def fresh(t, text):
 
 
 def state(api, q):
-    e = api.call(action="wbgetentities", ids=q, props="labels|sitelinks", languages="it")["entities"][q]
-    return e.get("labels", {}).get("it", {}).get("value"), e.get("sitelinks", {}).get(SITE, {}).get("title")
+    """the item's Italian label, its it.cathopedia link and its current revision"""
+    e = api.call(action="wbgetentities", ids=q, props="info|labels|sitelinks", languages="it")["entities"][q]
+    return e.get("labels", {}).get("it", {}).get("value"), e.get("sitelinks", {}).get(SITE, {}).get("title"), e["lastrevid"]
+
+
+def verified(q, t, text):
+    """(True, "") if the fresh render works and reads item q; else (False, why); never raises"""
+    try:
+        ok, n, x = fresh(t, text)
+        if ok and not x.get("wikibase_error") and x.get("item") == q: return True, ""
+        return False, f"render: {ok} {n} {x}"
+    except (Exception, KeyboardInterrupt) as e:
+        return False, f"render not checked: {e!r}"
 
 
 def linked_to(api, t):
@@ -51,9 +67,9 @@ def linked_to(api, t):
 def run(links):
     apply = "--apply" in sys.argv
     api = Api()
-    todo = []
+    todo, done = [], []
     for q, t, label in links:  # every pair is checked before the first write
-        have_label, have_link = state(api, q)
+        have_label, have_link, rev = state(api, q)
         other = linked_to(api, t)
         if have_label != label:
             sys.exit(f"STOPPED: {q} is «{have_label}», not «{label}»; nothing written")
@@ -61,29 +77,35 @@ def run(links):
             sys.exit(f"STOPPED: {q} is already linked to «{have_link}»; nothing written")
         if other not in (None, q):
             sys.exit(f"STOPPED: «{t}» is linked to {other}, not {q}; nothing written")
-        if have_link == t:
-            print(q, t, "already linked")
-        else:
-            todo.append((q, t))
-    print("to link:", todo or "none")
+        (done if have_link == t else todo).append((q, t, rev))
+    # a link already in place (from an earlier run, perhaps one interrupted before its check) is verified too
+    for q, t, _ in done:
+        good, why = verified(q, t, source(t))
+        print(q, t, "already linked:", "verified" if good else why)
+        if not good:
+            sys.exit(f"STOPPED: {q} {t} is linked but does not render ({why}); this run did not set it, so check it by hand")
+    print("to link:", [(q, t) for q, t, _ in todo] or "none")
     if not todo or not apply:
         sys.exit(0 if not todo else "Dry run: nothing written.")
     tok = api.login()
-    for q, t in todo:
+    for q, t, rev in todo:
         text = source(t); ok0, n0, _ = fresh(t, text)
         if not ok0: sys.exit(f"{t}: fails even before linking: {n0}")
-        api.call(True, action="wbsetsitelink", id=q, linksite=SITE, linktitle=t, token=tok, bot=1, summary="Link to the article", **B)
-        try:
-            time.sleep(4)
-            ok, n, x = fresh(t, text)
-            good = ok and not x.get("wikibase_error") and x.get("item") == q
-            why = "" if good else f"render: {ok} {n} {x}"
-        except (Exception, KeyboardInterrupt) as e:  # the render could not be checked: the link must not stay unverified
-            good, why = False, f"render not checked: {e!r}"
+        try:  # baserevid: an edit made since the check is an edit conflict, never overwritten
+            api.call(True, action="wbsetsitelink", id=q, linksite=SITE, linktitle=t, baserevid=rev, token=tok, bot=1, summary="Link to the article", **B)
+        except SystemExit:  # the API refused it (an edit conflict among others): nothing of this pair was written
+            raise
+        except (Exception, KeyboardInterrupt) as e:  # the answer was lost: what is live decides
+            if state(api, q)[1] != t:
+                sys.exit(f"STOPPED: {q} {t}: the link write got no answer ({e!r}) and is not live")
+            print(q, t, f"the link write got no answer ({e!r}) but is live; checking it")
+        time.sleep(4)
+        good, why = verified(q, t, text)
         print(t, "| before", n0, "| linked:", "verified" if good else why)
         if not good:
-            if state(api, q)[1] == t:  # only the link this run set, so the item goes back to having none
-                api.call(True, action="wbsetsitelink", id=q, linksite=SITE, token=tok, bot=1, summary="Link taken out: the article does not render", **B)
+            _, now, rev2 = state(api, q)
+            if now == t:  # only the link this run set, so the item goes back to having none; baserevid as above
+                api.call(True, action="wbsetsitelink", id=q, linksite=SITE, baserevid=rev2, token=tok, bot=1, summary="Link taken out: the article does not render", **B)
                 sys.exit(f"UNDONE: {q} {t} ({why})")
             sys.exit(f"STOPPED: {q} {t} ({why}); its link has changed since, so it was left as it is")
         if "--one" in sys.argv: break
