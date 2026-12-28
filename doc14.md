@@ -60,11 +60,11 @@ There are two scripts, run in this order.
    - the whole plan is checked against the rules first, and only the payloads that passed are sent;
    - existing items are found by their P3;
    - a create is never retried after its answer is lost;
-   - its read-back compares the labels, descriptions, P1 and P3 of every item, pending or created by an earlier run (from `create_mentioned.log`), including rank;
+   - its read-back compares the labels, descriptions, P1 and P3 of every item, pending or a target of an earlier run (from `create_mentioned_cohort.json`, tracked and written before the first write; `--verify` stops without it), including rank;
    - `--verify` runs the read-back only.
 2. **`create_person_roles.py --apply` adds the P76 statements**, each with P77 and P82 Q7956. It finds the items by their P3, and its read-back requires every P76, P77 and P82 to be as crmedr gives them.
 
-Then the report is rebuilt. The count of mentioned persons with a P76 should be 735 + 903 = 1,638 (the 883 IDs of § 2 and the 20 of § 5), and the rules check should pass.
+Then the report is rebuilt. The count of mentioned persons with a P76 should be 735 + 903 + 6 = 1,644: the 883 IDs of § 2, the 20 of § 5 and the 6 of § 8, whose P76 `create_mentioned.py` writes itself. The rules check should pass. (Before § 8 the result was 1,638.)
 
 **Later, optional:** 224 of the 288 have an Italian Wikipedia article. Where it.cathopedia has an article of the same title, a separate run of `sitelinks.py` can link it, after you've reviewed the list.
 

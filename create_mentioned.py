@@ -19,7 +19,8 @@ REVIEWED (a different person of the same name) or KNOWN, else the run stops; the
 repository, must pass the rules, and only payloads that passed are sent. Resumable: an item whose Wikidata ID is
 already some item's P3 is skipped. Creates are never retried after an answer is lost: the run then looks for the
 item by its P3 among recent creations, and stops if it is not there. Dry run unless --apply; --verify reads back only:
-each item, pending or created by an earlier run (create_mentioned.log), must carry exactly the planned labels,
+each item, pending or a target of an earlier run (create_mentioned_cohort.json, tracked, written before
+the first write; --verify stops without it), must carry exactly the planned labels,
 descriptions, P1 and P3, at their planned rank. Labels and descriptions are compared with Wikidata as it is now: on
 an item an earlier run created, a difference is reported for review (Wikidata may have changed since), not an error.
 
@@ -70,6 +71,7 @@ REVIEWED.add("mr:1122-salvator-lilli-et-socii/ieremias")  # Geremia: the prophet
 DESC_IT = "persona citata nel Martirologio Romano"
 MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
 LOG = HERE / "create_mentioned.log"
+COHORT = HERE / "create_mentioned_cohort.json"  # tracked: every Wikidata item / LOCAL person ID this script has planned for
 APPLY, VERIFY = "--apply" in sys.argv, "--verify" in sys.argv
 
 def item(q): return {"type": "wikibase-entityid", "value": {"entity-type": "item", "numeric-id": int(q[1:]), "id": q}}
@@ -102,10 +104,14 @@ def p3map(E): return {c["mainsnak"]["datavalue"]["value"]: k for k, e in E.items
                       if "datavalue" in c["mainsnak"] and c.get("rank") != "deprecated"}
 have = p3map(E)
 want = sorted((w for w in eulogies if w not in have or w in KNOWN), key=lambda w: int(w[1:]))  # what may still need a write
-# what the read-back checks: those, and every item an earlier run of this script created (its log), so a resumed
-# run or --verify still checks them all
-logged = {l.split()[3] for l in (LOG.read_text(encoding="utf-8").splitlines() if LOG.exists() else []) if l.split()[1:2] == ["created"]}
-cohort = sorted(set(want) | {w for w in logged if w in eulogies}, key=lambda w: int(w[1:]))
+# what the read-back checks: those, and every target of an earlier run, from the tracked cohort file, written before
+# any write; so a resumed run, or --verify in a fresh checkout, still checks them all
+if VERIFY and not COHORT.exists(): sys.exit(f"STOPPED: {COHORT.name} is missing; --verify cannot know what to check")
+saved = json.loads(COHORT.read_text(encoding="utf-8")) if COHORT.exists() else {"wikidata": [], "local": []}
+gone = [w for w in saved["wikidata"] if w not in eulogies]
+if gone: sys.exit(f"STOPPED: crmedr no longer links a mentioned person to {gone[:10]}; reconcile the cohort file")
+cohort = sorted(set(want) | set(saved["wikidata"]), key=lambda w: int(w[1:]))
+if set(saved["local"]) - set(LOCAL): sys.exit(f"STOPPED: cohort persons no longer in LOCAL: {sorted(set(saved['local']) - set(LOCAL))}")
 
 # Wikidata: labels and descriptions; no redirects
 W = {}
@@ -192,7 +198,9 @@ if not APPLY and not VERIFY: sys.exit("Dry run: nothing written.")
 
 def log(line):
     with open(LOG, "a", encoding="utf-8") as f: f.write(time.strftime("%Y-%m-%dT%H:%M:%S ") + line + "\n")
-if APPLY:
+if APPLY:  # the cohort is on disk before the first write
+    COHORT.write_text(json.dumps({"$comment": "create_mentioned.py: the targets its read-back checks (doc14)", "wikidata": cohort,
+                                  "local": sorted(set(saved["local"]) | set(LOCAL))}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     ok = {hashlib.sha256(json.dumps(payload(w), ensure_ascii=False).encode()).hexdigest() for w in new}
     ok |= {hashlib.sha256(json.dumps(local_payload(i), ensure_ascii=False).encode()).hexdigest() for i in local}
     guard = api.guard  # payloads that passed above go out unchecked again; anything else is checked live
