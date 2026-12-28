@@ -130,4 +130,22 @@ Decided: 1 and 2 yes; 3, the 20 without the fathers; 4, left unlinked.
   - the read-back is all correct.
 - **Cathopedia**, by `create_person_roles.py`: 903 P76 statements, each with role «persona menzionata».
 - **Italian labels:** 24 people have no Italian label on Wikidata; the script supplies one (`IT_LABEL`), with biblical names in the CEI form.
-- **Still unlinked:** 16 of 1,654 mentioned persons, the 6 fathers and the 10 of group B.
+- **Still unlinked:** 10 of 1,654 mentioned persons, the 10 of group B (the 6 fathers: § 8).
+
+## 8. The six fathers: items with no Wikidata item (approved 2026-12-28)
+
+The six fathers may not be notable for Wikidata, but they are for Cathopedia: each gets an item of its own with no P3. `create_mentioned.py` (`LOCAL`) creates them with:
+
+- labels in Italian, English and Latin, the Italian as the Italian edition prints it (Francesco Dias giovane, K’urazi, Geremia);
+- descriptions naming the blessed martyr each was the father of;
+- P1 Q32, as for the other items;
+- the P76 itself, with P77 and P82 Q7956.
+
+Since `create_person_roles.py` finds mentioned persons by their P3, it now also accepts, on an item with no P3, the P76 of a mentioned person crmedr links to no Wikidata item. It no longer reports those as stale.
+
+Created: Q8293–Q8298.
+
+- Francisco Dias the Younger: father of a girl martyred at Uruaçu, 1645.
+- Balži, father of John; Xodianin, father of K’adir; K’uraži, father of Cerun; Dimbalac, father of Vardavar; Ieremias, father of Paul: the Armenian martyrs of 1895.
+
+All are read back correct, and `create_person_roles.py` finds nothing to edit. Mentioned persons linked: 1,644 of 1,654. The 10 of group B remain.

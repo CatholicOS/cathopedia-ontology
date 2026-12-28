@@ -7,7 +7,8 @@ persons_curated.json and persons_mentioned.json). Every P76 gets exactly one rol
 This script then keeps P76 in step with crmedr, on every item:
 - commemorated persons: one P76 per eulogy in the item's P71, as create_person_ids.py did (which this replaces);
 - mentioned persons: one P76 per eulogy that names the item's P3 (data/person_items.json), with P77 as for the
-  commemorated (text or footnote);
+  commemorated (text or footnote); on an item with no P3, a P76 of a mentioned person crmedr links to no Wikidata
+  item is wanted as it stands (create_mentioned.py's LOCAL items, doc14 § 8);
 - each P76 statement carries P77 and the role crmedr gives its ID; a wrong role is corrected;
 - P71 follows enter_p71.py's sources (persons_commemorated.json, eulogy_items.json, current registry IDs) both
   ways: a value is removed where crmedr only mentions the item's person in that eulogy and those sources no longer
@@ -93,6 +94,7 @@ eulogy_items = json.loads((CRMEDR / "data/eulogy_items.json").read_text(encoding
 role_of, where_of = {}, {}
 commemorated = collections.defaultdict(set)   # (eulogy, Wikidata item) -> commemorated person IDs
 mentioned = collections.defaultdict(set)      # Wikidata item -> mentioned person IDs
+no_wikidata = set()                           # mentioned persons crmedr links to no Wikidata item (doc14 § 8)
 for mrid, ps in persons.items():
     for p in ps:
         role_of[p["id"]] = p.get("role", "commemorated")
@@ -101,6 +103,7 @@ for mrid, ps in persons.items():
         q = it.get("wikidata") if it.get("status") in ("auto", "reviewed") else None
         if q:
             (commemorated[(mrid, q)] if role_of[p["id"]] == "commemorated" else mentioned[q]).add(p["id"])
+        elif role_of[p["id"]] == "mentioned": no_wikidata.add(p["id"])
 cur = {x["id"] for x in json.loads((CRMEDR / "data/martyrology_ids.json").read_text(encoding="utf-8"))["entries"] if not x.get("deprecated")}
 p71_wanted = collections.defaultdict(set)  # Wikidata item -> eulogies, exactly as enter_p71.py gives P71
 for q, eus in json.loads((CRMEDR / "data/persons_commemorated.json").read_text(encoding="utf-8"))["items"].items():
@@ -163,6 +166,9 @@ def plan_item(qid, e, rq, report, stale, removed, unlinked=None, blocked=None):
         elif len(ids) > 1: report["ambiguous commemoration (left alone)"] += 1
     for q in p3:
         for i in mentioned.get(q, ()): want[i] = "mentioned"
+    if not p3:  # an item of its own for a mentioned person with no Wikidata item (create_mentioned.py, LOCAL): its P76 stands
+        for st in cl.get(ID_PID, []):
+            if st.get("rank") != "deprecated" and sv(st) in no_wikidata: want[sv(st)] = "mentioned"
     have = set()
     for st in cl.get(ID_PID, []):
         i = sv(st)

@@ -51,6 +51,21 @@ IT_LABEL = {  # Italian labels where Wikidata has none (biblical names in the CE
     "Q11653868": "Hasegawa Gonroku", "Q16151379": "Etelvaldo dell'Anglia orientale", "Q18279107": "Ottato", "Q19788084": "Giudaele",
     "Q28480985": "Macario", "Q60449204": "Ugo III di Chalon-Arlay", "Q106075464": "Alfeo", "Q118770218": "Odila di Laon",
     "Q129167724": "Avito II di Clermont", "Q137699169": "Giona"}
+# mentioned persons with no Wikidata item, notable for Cathopedia (doc14 § 8, approved 2026-12-28): an item of their own,
+# with no P3 and its P76 written here; Italian names as the Italian edition prints them
+F1895 = ("padre del beato {it}, martire armeno (1895)", "father of Blessed {en}, Armenian martyr (1895)", "pater beati {la}, martyris Armeni (1895)")
+def _f(it, en, la): return dict(zip(("it", "en", "la"), (t.format(it=it, en=en, la=la) for t in F1895)))
+LOCAL = {
+    "mr:1003-ambrosius-franciscus-ferro-et-socii/franciscus-dias-iunior": (
+        {"it": "Francesco Dias giovane", "en": "Francisco Dias the Younger", "la": "Franciscus Dias iunior"},
+        {"it": "padre di una beata martire di Uruaçu (1645)", "en": "father of a blessed martyr of Uruaçu (1645)", "la": "pater beatae martyris de Uruaçu (1645)"}),
+    "mr:1122-salvator-lilli-et-socii/balzi": ({"it": "Balži", "en": "Balži", "la": "Balži"}, _f("Giovanni", "John", "Ioannis")),
+    "mr:1122-salvator-lilli-et-socii/xodianin": ({"it": "Xodianin", "en": "Xodianin", "la": "Xodianin"}, _f("K’adir", "K’adir", "K’adir")),
+    "mr:1122-salvator-lilli-et-socii/k-urazi": ({"it": "K’urazi", "en": "K’uraži", "la": "K’uraži"}, _f("Cerun", "Cerun", "Cerun")),
+    "mr:1122-salvator-lilli-et-socii/dimbalac": ({"it": "Dimbalac", "en": "Dimbalac", "la": "Dimbalac"}, _f("Vardavar", "Vardavar", "Vardavar")),
+    "mr:1122-salvator-lilli-et-socii/ieremias": ({"it": "Geremia", "en": "Jeremiah", "la": "Ieremias"}, _f("Paolo", "Paul", "Pauli")),
+}
+REVIEWED.add("mr:1122-salvator-lilli-et-socii/ieremias")  # Geremia: the prophet and three martyrs of the name, other persons
 DESC_IT = "persona citata nel Martirologio Romano"
 MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
 LOG = HERE / "create_mentioned.log"
@@ -62,6 +77,9 @@ def p1(day): return {"mainsnak": snak("P1", item("Q32")), "type": "statement", "
                      "qualifiers": {"P29": [snak("P29", item("Q35"))]}, "qualifiers-order": ["P29"],
                      "references": [{"snaks": {"P4": [snak("P4", item("Q962"))], "P28": [snak("P28", {"type": "string", "value": day})]},
                                      "snaks-order": ["P4", "P28"]}]}
+def p76(i, where): return {"mainsnak": snak("P76", {"type": "string", "value": i}), "type": "statement", "rank": "normal",
+                           "qualifiers": {"P77": [snak("P77", item({"text": "Q7942", "footnote": "Q7943"}[where]))], "P82": [snak("P82", item("Q7956"))]},
+                           "qualifiers-order": ["P77", "P82"]}
 def p3(w): return {"mainsnak": snak("P3", {"type": "string", "value": w}), "type": "statement", "rank": "normal"}
 def norm(s): return unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower().strip()
 def day(mrid): return f"{int(mrid[5:7])} {MESI[int(mrid[3:5]) - 1]}"  # mr:MMDD-...
@@ -69,9 +87,10 @@ def day(mrid): return f"{int(mrid[5:7])} {MESI[int(mrid[3:5]) - 1]}"  # mr:MMDD-
 # crmedr: the Wikidata item of every mentioned person, and the eulogies that mention it
 persons = json.loads((CRMEDR / "data/persons.json").read_text(encoding="utf-8"))["editions"]["martyrologium_romanum_2004"]
 items = json.loads((CRMEDR / "data/person_items.json").read_text(encoding="utf-8"))["persons"]
-eulogies = collections.defaultdict(set)
+eulogies = collections.defaultdict(set); where_of = {}
 for mrid, ps in persons.items():
     for p in ps:
+        where_of[p["id"]] = "text" if p["where"] == "text" else "footnote"
         if p.get("role") != "mentioned": continue
         it = items.get(mrid, {}).get(person_key(p)) or {}
         if it.get("wikidata") and it.get("status") in ("auto", "reviewed"): eulogies[it["wikidata"]].add(mrid)
@@ -112,11 +131,21 @@ def payload(w):
             "descriptions": {l: {"language": l, "value": des[l]} for l in L if l in des},
             "claims": [p1(day(min(eulogies[w]))), p3(w)]}
 def known_payload(w): return {"claims": [p3(w)]}
+def local_payload(i):
+    lab, des = LOCAL[i]
+    return {"labels": {l: {"language": l, "value": v} for l, v in lab.items()}, "descriptions": {l: {"language": l, "value": v} for l, v in des.items()},
+            "claims": [p1(day(i.split("/")[0])), p76(i, where_of[i])]}
+for i in LOCAL:  # still a mentioned person crmedr links to no Wikidata item
+    it = items.get(i.split("/")[0], {}).get(next(person_key(p) for p in persons[i.split("/")[0]] if p["id"] == i)) or {}
+    if it.get("wikidata"): sys.exit(f"STOPPED: crmedr now links {i} to {it['wikidata']}; give it a P3 instead")
+p76map = {c["mainsnak"]["datavalue"]["value"]: k for k, e in E.items() for c in (e.get("claims") or {}).get("P76", [])
+          if "datavalue" in c["mainsnak"] and c.get("rank") != "deprecated"}
+local = [i for i in LOCAL if i not in p76map]
 
 new = [w for w in want if w not in KNOWN and w not in have]
 fix = [w for w in want if w in KNOWN and w not in have]
 print(f"mentioned persons' Wikidata items: {len(eulogies)}; on Cathopedia already: {len(eulogies) - len(new) - len(fix)};"
-      f" to create: {len(new)}; existing items to give their P3: {fix and [(w, KNOWN[w]) for w in fix] or 'none'}")
+      f" to create: {len(new)} + {len(local)} with no Wikidata item; existing items to give their P3: {fix and [(w, KNOWN[w]) for w in fix] or 'none'}")
 print("Italian label taken from another language (review):", [(w, texts(w)[2], texts(w)[0]["it"]) for w in new if texts(w)[2]])
 
 # labels and aliases on Cathopedia (labels|descriptions|aliases are not in C.load): uniqueness and name collisions
@@ -139,6 +168,13 @@ for w in new:
             seen.add((l, lab[l], des[l]))
     hit = sorted({k for l in ("it", "en", "la") if l in lab for k in names.get(norm(lab[l]), ())})
     if hit and w not in REVIEWED: coll.append((w, lab["it"], hit))
+for i in local:
+    lab, des = LOCAL[i]
+    for l in lab:
+        if (l, lab[l], des[l]) in pairs or (l, lab[l], des[l]) in seen: clash.append((i, l, lab[l], des[l]))
+        seen.add((l, lab[l], des[l]))
+    hit = sorted({k for l in lab for k in names.get(norm(lab[l]), ())})
+    if hit and i not in REVIEWED: coll.append((i, lab["it"], hit))
 if clash: sys.exit(f"STOPPED: label and description not unique: {clash[:10]}")
 if coll: sys.exit(f"STOPPED: names matching Cathopedia items, not reviewed: {coll[:10]}")
 print(f"labels and descriptions: unique; name collisions: {len([w for w in new if w in REVIEWED])}, all reviewed as different persons")
@@ -147,6 +183,7 @@ print(f"labels and descriptions: unique; name collisions: {len([w for w in new i
 base = set(C.check(E)); X = E
 for i, w in enumerate(new): X = C.overlay(X, f"NEW{i}", payload(w))
 for w in fix: X = C.overlay(X, KNOWN[w], known_payload(w))
+for i, x in enumerate(local): X = C.overlay(X, f"LOCAL{i}", local_payload(x))
 bad = [b for b in C.check(X) if b not in base]
 if bad: sys.exit("refused by the consistency rules: " + "; ".join(bad[:10]))
 print("rules: everything passes")
@@ -156,13 +193,16 @@ def log(line):
     with open(LOG, "a", encoding="utf-8") as f: f.write(time.strftime("%Y-%m-%dT%H:%M:%S ") + line + "\n")
 if APPLY:
     ok = {hashlib.sha256(json.dumps(payload(w), ensure_ascii=False).encode()).hexdigest() for w in new}
+    ok |= {hashlib.sha256(json.dumps(local_payload(i), ensure_ascii=False).encode()).hexdigest() for i in local}
     guard = api.guard  # payloads that passed above go out unchecked again; anything else is checked live
     api.guard = lambda k: None if k.get("action") == "wbeditentity" and k.get("new") == "item" and hashlib.sha256(k["data"].encode()).hexdigest() in ok else guard(k)
     tok = api.login()
     def recent():
         r = api.call(action="query", list="recentchanges", rcnamespace=120, rctype="new", rclimit=20, rcprop="title")["query"]["recentchanges"]
         qs = [x["title"].split(":")[-1] for x in r]
-        return p3map(api.call(action="wbgetentities", ids="|".join(qs), props="claims")["entities"]) if qs else {}
+        if not qs: return {}
+        F_ = api.call(action="wbgetentities", ids="|".join(qs), props="claims")["entities"]
+        return {**p3map(F_), **{c["mainsnak"]["datavalue"]["value"]: k for k, e in F_.items() for c in (e.get("claims") or {}).get("P76", []) if "datavalue" in c["mainsnak"]}}
     for w in fix:
         e = api.call(action="wbgetentities", ids=KNOWN[w], props="info|claims")["entities"][KNOWN[w]]
         if any(c["mainsnak"].get("datavalue", {}).get("value") == w for c in e.get("claims", {}).get("P3", [])): continue
@@ -170,8 +210,9 @@ if APPLY:
         api.call(True, action="wbeditentity", id=KNOWN[w], baserevid=e["lastrevid"], data=json.dumps(known_payload(w), ensure_ascii=False),
                  token=tok, bot=1, summary=f"Wikidata: {w} (doc14)", **{"assert": "bot"})
         log(f"edited {KNOWN[w]}"); print("edited", KNOWN[w], w)
-    for n, w in enumerate(new, 1):
-        data = json.dumps(payload(w), ensure_ascii=False)
+    jobs = [(w, payload(w)) for w in new] + [(i, local_payload(i)) for i in local]
+    for n, (w, pl) in enumerate(jobs, 1):
+        data = json.dumps(pl, ensure_ascii=False)
         log(f"creating {w}")
         for attempt in range(30):
             try:
@@ -185,7 +226,7 @@ if APPLY:
                 if got: break
                 sys.exit(f"STOPPED at {w}: the answer was lost and no new item has its P3; look before rerunning")
         else: sys.exit(f"STOPPED at {w}")
-        log(f"created {got} {w}"); print(f"{n}/{len(new)} created {got} {w}"); time.sleep(0.75)
+        log(f"created {got} {w}"); print(f"{n}/{len(jobs)} created {got} {w}"); time.sleep(0.75)
 
 # read back: every planned item, exactly as planned
 time.sleep(3); E = C.load(api); have = p3map(E); wrong = []
@@ -208,6 +249,20 @@ for w in cohort:
     if {l: v["value"] for l, v in e.get("descriptions", {}).items()} != {l: v["value"] for l, v in pl["descriptions"].items()}: wrong.append(("descriptions", q))
     for p in ("P1", "P3"):
         if sorted(shape(c) for c in e["claims"].get(p, [])) != sorted(shape(c) for c in pl["claims"] if c["mainsnak"]["property"] == p): wrong.append((p, q))
-print(f"read back: {len(cohort)} planned;", "all correct" if not wrong else f"WRONG {wrong[:20]}")
+p76map = {c["mainsnak"]["datavalue"]["value"]: k for k, e in E.items() for c in (e.get("claims") or {}).get("P76", [])
+          if "datavalue" in c["mainsnak"] and c.get("rank") != "deprecated"}
+lq = [p76map[i] for i in LOCAL if i in p76map]
+wrong += [("missing", i) for i in LOCAL if i not in p76map]
+if lq: F.update(api.call(action="wbgetentities", ids="|".join(lq), props="labels|descriptions|claims")["entities"])
+for i in LOCAL:
+    e = F.get(p76map.get(i))
+    if not e: continue
+    pl = local_payload(i); q = p76map[i]
+    if {l: v["value"] for l, v in e.get("labels", {}).items()} != LOCAL[i][0]: wrong.append(("labels", q))
+    if {l: v["value"] for l, v in e.get("descriptions", {}).items()} != LOCAL[i][1]: wrong.append(("descriptions", q))
+    if "P3" in e["claims"]: wrong.append(("P3", q))
+    for p in ("P1", "P76"):
+        if sorted(shape(c) for c in e["claims"].get(p, [])) != sorted(shape(c) for c in pl["claims"] if c["mainsnak"]["property"] == p): wrong.append((p, q))
+print(f"read back: {len(cohort)} planned, {len(LOCAL)} with no Wikidata item;", "all correct" if not wrong else f"WRONG {wrong[:20]}")
 b = C.check(E); print(len(E), "entities;", len(b), "rules broken"); [print("BROKEN", x) for x in b]
 if wrong or b: sys.exit(1)

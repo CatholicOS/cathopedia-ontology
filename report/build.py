@@ -30,10 +30,10 @@ POPE = next(i for i in Q if L(i) == 'Romano Pontefice')
 # groups for the report: the families of fam.py, the people of the Martyrology, the popes, the groups of saints
 G = {k: list(v) for k, v in fam.items()}
 G['mart'], G['menz'], G['papi'], G['gruppi'] = [], [], [], []
-EXTRA = {**{x: 'persone' for x in S('7533-7538,7596,7787,7945,7946')}, **{x: 'fonti' for x in S('7539,7540,7789,7790,7941,7944,7947,7958,7959,7972-7985')}, **{x: 'eresie' for x in S('7960-7971')}, **{x: 'menz' for x in S('7986-8292')},
+EXTRA = {**{x: 'persone' for x in S('7533-7538,7596,7787,7945,7946')}, **{x: 'fonti' for x in S('7539,7540,7789,7790,7941,7944,7947,7958,7959,7972-7985')}, **{x: 'eresie' for x in S('7960-7971')}, **{x: 'menz' for x in S('7986-8298')},
          **{x: 'maria' for x in S('7570-7578')}, 7786: 'uomo', 7788: 'chiesa', 7942: 'mod', 7943: 'mod', 7955: 'mod', 7956: 'mod'}
 # the ranges above are the IDs the creation scripts were given; each must still be there, of its class
-for xs, c in [(S('7986-8292'), 'Q32'), (S('7958,7959'), 'Q83'), (S('7960-7971'), 'Q150'), (S('7974-7985'), 'Q84')]:
+for xs, c in [(S('7986-8298'), 'Q32'), (S('7958,7959'), 'Q83'), (S('7960-7971'), 'Q150'), (S('7974-7985'), 'Q84')]:
     active = lambda i: [val(x).get('id') for x in cl(i).get('P1', []) if x.get('rank') != 'deprecated']
     wrong = [x for x in xs if f'Q{x}' not in E or c not in active(f'Q{x}')]
     assert not wrong, f"not instances of {c}: {wrong}"
@@ -42,7 +42,7 @@ assert [E[i]['labels']['it']['value'] for i in ('Q7972', 'Q7973')] == ['Geschich
 assert {('Q7962', 'Q7963'), ('Q7963', 'Q7962')} <= {(i, v) for i in ('Q7962', 'Q7963') for v in ids(i, 'P56')}, 'P56 of Q7962/Q7963 missing'
 cur = lambda i, p: [val(x).get('id') for x in cl(i).get(p, []) if x.get('rank') != 'deprecated']  # current statements only, as the rules read them
 councils = [i for i in Q if 'Q84' in cur(i, 'P1')]  # the 21, each with the popes it sat under (create_councils.py's last kind of write)
-assert not [x for x in S('7986-8292') if cl(f'Q{x}').get('P72')], 'a mentioned person has a canonization status'  # create_mentioned.py gives none
+assert not [x for x in S('7986-8298') if cl(f'Q{x}').get('P72')], 'a mentioned person has a canonization status'  # create_mentioned.py gives none
 assert len(councils) == 21 and all(cur(i, 'P30') for i in councils), [i for i in councils if not cur(i, 'P30')]
 for i in mart:
     p1 = ids(i, 'P1')
