@@ -29,11 +29,11 @@ POPE = next(i for i in Q if L(i) == 'Romano Pontefice')
 
 # groups for the report: the families of fam.py, the people of the Martyrology, the popes, the groups of saints
 G = {k: list(v) for k, v in fam.items()}
-G['mart'], G['papi'], G['gruppi'] = [], [], []
-EXTRA = {**{x: 'persone' for x in S('7533-7538,7596,7787,7945,7946')}, **{x: 'fonti' for x in S('7539,7540,7789,7790,7941,7944,7947,7958,7959,7972-7985')}, **{x: 'eresie' for x in S('7960-7971')},
+G['mart'], G['menz'], G['papi'], G['gruppi'] = [], [], [], []
+EXTRA = {**{x: 'persone' for x in S('7533-7538,7596,7787,7945,7946')}, **{x: 'fonti' for x in S('7539,7540,7789,7790,7941,7944,7947,7958,7959,7972-7985')}, **{x: 'eresie' for x in S('7960-7971')}, **{x: 'menz' for x in S('7986-8292')},
          **{x: 'maria' for x in S('7570-7578')}, 7786: 'uomo', 7788: 'chiesa', 7942: 'mod', 7943: 'mod', 7955: 'mod', 7956: 'mod'}
 # the ranges above are the IDs the creation scripts were given; each must still be there, of its class
-for xs, c in [(S('7958,7959'), 'Q83'), (S('7960-7971'), 'Q150'), (S('7974-7985'), 'Q84')]:
+for xs, c in [(S('7986-8292'), 'Q32'), (S('7958,7959'), 'Q83'), (S('7960-7971'), 'Q150'), (S('7974-7985'), 'Q84')]:
     active = lambda i: [val(x).get('id') for x in cl(i).get('P1', []) if x.get('rank') != 'deprecated']
     wrong = [x for x in xs if f'Q{x}' not in E or c not in active(f'Q{x}')]
     assert not wrong, f"not instances of {c}: {wrong}"
@@ -42,6 +42,7 @@ assert [E[i]['labels']['it']['value'] for i in ('Q7972', 'Q7973')] == ['Geschich
 assert {('Q7962', 'Q7963'), ('Q7963', 'Q7962')} <= {(i, v) for i in ('Q7962', 'Q7963') for v in ids(i, 'P56')}, 'P56 of Q7962/Q7963 missing'
 cur = lambda i, p: [val(x).get('id') for x in cl(i).get(p, []) if x.get('rank') != 'deprecated']  # current statements only, as the rules read them
 councils = [i for i in Q if 'Q84' in cur(i, 'P1')]  # the 21, each with the popes it sat under (create_councils.py's last kind of write)
+assert not [x for x in S('7986-8292') if cl(f'Q{x}').get('P72')], 'a mentioned person has a canonization status'  # create_mentioned.py gives none
 assert len(councils) == 21 and all(cur(i, 'P30') for i in councils), [i for i in councils if not cur(i, 'P30')]
 for i in mart:
     p1 = ids(i, 'P1')
@@ -52,6 +53,7 @@ for i in mart:
     else: sys.exit(f"no group for {i} {L(i)}")
     G[k].append(i)
 FAM = [('mart', tr('Persone del Martirologio Romano', 'Persons of the Roman Martyrology'), tr('Le persone commemorate nell’edizione del 2004: nome, elogio, identificativo, stato di canonizzazione; per alcune, nome religioso e secolare.', 'The persons commemorated in the 2004 edition: name, eulogy, identifier, canonization status; for some, religious and secular name.')),
+ ('menz', tr('Persone menzionate nel Martirologio Romano', 'Persons mentioned in the Roman Martyrology'), tr('Le persone che gli elogi nominano senza commemorarle, come persecutori, sovrani e figure bibliche: nome, identificativo Wikidata e identificativo nel Martirologio con il ruolo di persona menzionata; nessuno stato di canonizzazione.', 'The persons the eulogies name without commemorating them, such as persecutors, rulers and biblical figures: name, Wikidata identifier and Martyrology identifier with the role of mentioned person; no canonization status.')),
  ('papi', tr('Romani Pontefici', 'Roman Pontiffs'), tr('Tutti i papi dell’elenco della Santa Sede che non erano già tra le persone del Martirologio.', 'All the popes of the Holy See’s list who were not already among the persons of the Martyrology.')),
  ('gruppi', tr('Gruppi di santi e di martiri', 'Groups of saints and martyrs'), tr('I gruppi commemorati in un solo elogio, come i martiri di una stessa persecuzione, con i loro membri.', 'The groups commemorated in a single eulogy, such as the martyrs of one persecution, with their members.')),
  ('cel', tr('Celebrazioni e giorni liturgici', 'Celebrations and liturgical days'), tr('Domeniche, solennità, feste, memorie e ferie proprie, con grado, precedenza, colore e titolo nel Messale.', 'Sundays, solemnities, feasts, memorials and proper weekdays, with rank, precedence, colour and title in the Missal.')),
@@ -157,7 +159,7 @@ V = dict(DATE=datetime.date.today().strftime('%-d %B %Y'), NITEMS=f(len(Q)), NPR
     NST=f(len(ST)), NLINK=f(len(linked)), NCATL=f(sum(bool(art(i)) for i in G['cat'])), NWD=f(cnt('P3')), NEXT=f(sum(p_ in EXT for _, p_, _ in ST)),
     NNOREF=f(noref), NNOCL=f(sum(not cl(i) for i in Q)), NAFF=f(sum(1 for _, _, s in ST for x in s.get('qualifiers', {}).get('P29', []) if val(x).get('id') == 'Q35')),
     NDER=f(sum(1 for _, _, s in ST for x in s.get('qualifiers', {}).get('P29', []) if val(x).get('id') == 'Q36')),
-    NMART=f(len(G['mart'])), NPAPI=f(sum(POPE in ids(i, 'P1') for i in Q)), NPAPINEW=f(len(G['papi'])), NGRUPPI=f(len(G['gruppi'])),
+    NMART=f(len(G['mart'])), NMENZ=f(len(G['menz'])), NPAPI=f(sum(POPE in ids(i, 'P1') for i in Q)), NPAPINEW=f(len(G['papi'])), NGRUPPI=f(len(G['gruppi'])),
     NP72=f(sum(map(len, P72.values()))), NP72P=f(len(P72)), NSANTI=f(cur['santo'] + cur['santo canonizzato']), NCANON=f(cur['santo canonizzato']),
     NBEATI=f(cur['beato']), NHIST=f(len(hist)), NRAISED=f(NRAISED), NBULL=f(srcs({'Q7941'})),
     EXB1=exs[0][1][0], EXB2=exs[1][1][0], EXC=exs[2][1][0], EXCP=LB(EXPOPE) if EN else re.sub(r'^(.*) papa$', r'papa \1', exs[2][2][0]), EXQ=ex,

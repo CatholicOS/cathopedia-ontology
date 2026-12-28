@@ -19,7 +19,8 @@ REVIEWED (a different person of the same name) or KNOWN, else the run stops; the
 repository, must pass the rules, and only payloads that passed are sent. Resumable: an item whose Wikidata ID is
 already some item's P3 is skipped. Creates are never retried after an answer is lost: the run then looks for the
 item by its P3 among recent creations, and stops if it is not there. Dry run unless --apply; --verify reads back only:
-each item must carry exactly the planned labels, descriptions, P1 and P3.
+each item, pending or created by an earlier run (create_mentioned.log), must carry exactly the planned labels,
+descriptions, P1 and P3, at their planned rank.
 
 Usage: create_mentioned.py [--apply | --verify] [path/to/crmedr]"""
 import collections, hashlib, json, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
@@ -80,16 +81,20 @@ E = C.load(api)
 def p3map(E): return {c["mainsnak"]["datavalue"]["value"]: k for k, e in E.items() for c in (e.get("claims") or {}).get("P3", [])
                       if "datavalue" in c["mainsnak"] and c.get("rank") != "deprecated"}
 have = p3map(E)
-want = sorted((w for w in eulogies if w not in have or w in KNOWN), key=lambda w: int(w[1:]))
+want = sorted((w for w in eulogies if w not in have or w in KNOWN), key=lambda w: int(w[1:]))  # what may still need a write
+# what the read-back checks: those, and every item an earlier run of this script created (its log), so a resumed
+# run or --verify still checks them all
+logged = {l.split()[3] for l in (LOG.read_text(encoding="utf-8").splitlines() if LOG.exists() else []) if l.split()[1:2] == ["created"]}
+cohort = sorted(set(want) | {w for w in logged if w in eulogies}, key=lambda w: int(w[1:]))
 
 # Wikidata: labels and descriptions; no redirects
 W = {}
-for i in range(0, len(want), 50):
-    u = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(want[i:i + 50]),
+for i in range(0, len(cohort), 50):
+    u = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(cohort[i:i + 50]),
         "props": "labels|descriptions|info", "languages": "|".join(L), "format": "json"})
     W.update(json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "wikibase-tools/1.0"}), timeout=60))["entities"])
     time.sleep(1)
-red = [(w, W[w].get("redirects", {}).get("to")) for w in want if W[w].get("redirects") or "missing" in W[w]]
+red = [(w, W[w].get("redirects", {}).get("to")) for w in cohort if W[w].get("redirects") or "missing" in W[w]]
 if red: sys.exit(f"STOPPED: redirected or deleted Wikidata items; fix them in crmedr first: {red}")
 
 def texts(w):
@@ -184,15 +189,15 @@ if APPLY:
 
 # read back: every planned item, exactly as planned
 time.sleep(3); E = C.load(api); have = p3map(E); wrong = []
-qs = [have.get(w) for w in want]
-if None in qs: wrong.append(("missing", [w for w in want if w not in have]))
+qs = [have.get(w) for w in cohort]
+if None in qs: wrong.append(("missing", [w for w in cohort if w not in have]))
 F = {}
 qs = [q for q in qs if q]
 for i in range(0, len(qs), 50): F.update(api.call(action="wbgetentities", ids="|".join(qs[i:i + 50]), props="labels|descriptions|claims")["entities"])
 def dv(d): v = d["value"]; return v["id"] if isinstance(v, dict) and "id" in v else v
-def shape(c): return json.dumps([dv(c["mainsnak"]["datavalue"]), sorted((p, [dv(x["datavalue"]) for x in v]) for p, v in c.get("qualifiers", {}).items()),
+def shape(c): return json.dumps([c.get("rank", "normal"), dv(c["mainsnak"]["datavalue"]), sorted((p, [dv(x["datavalue"]) for x in v]) for p, v in c.get("qualifiers", {}).items()),
                                  sorted(json.dumps(sorted((p, [dv(x["datavalue"]) for x in v]) for p, v in r["snaks"].items())) for r in c.get("references", []))])
-for w in want:
+for w in cohort:
     q = have.get(w); e = F.get(q)
     if not e: continue
     if w in KNOWN:
@@ -203,6 +208,6 @@ for w in want:
     if {l: v["value"] for l, v in e.get("descriptions", {}).items()} != {l: v["value"] for l, v in pl["descriptions"].items()}: wrong.append(("descriptions", q))
     for p in ("P1", "P3"):
         if sorted(shape(c) for c in e["claims"].get(p, [])) != sorted(shape(c) for c in pl["claims"] if c["mainsnak"]["property"] == p): wrong.append((p, q))
-print(f"read back: {len(want)} planned;", "all correct" if not wrong else f"WRONG {wrong[:20]}")
+print(f"read back: {len(cohort)} planned;", "all correct" if not wrong else f"WRONG {wrong[:20]}")
 b = C.check(E); print(len(E), "entities;", len(b), "rules broken"); [print("BROKEN", x) for x in b]
 if wrong or b: sys.exit(1)
