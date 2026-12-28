@@ -39,6 +39,8 @@ EDITS = {
 apply = "--apply" in sys.argv
 api = Api()
 tok = api.login() if apply else None
+# Every item is checked before the first write, so a failed check never leaves a partial update behind.
+base = {}
 for q, (expect, _, data, summary) in EDITS.items():
     e = api.call(action="wbgetentities", ids=q, props="info|labels|aliases|claims")["entities"][q]
     got = {l: e["labels"].get(l, {}).get("value") for l in expect}
@@ -46,10 +48,18 @@ for q, (expect, _, data, summary) in EDITS.items():
         raise SystemExit(f"{q}: labels are {got}, expected {expect}; nothing written")
     if q == "Q1717" and e.get("claims", {}).get("P80"):
         raise SystemExit("Q1717 already has P80; nothing written")
+    base[q] = e["lastrevid"]
     print(q, "->", json.dumps(data, ensure_ascii=False)[:300])
-    if apply:
-        api.call(True, token=tok, bot=1, **{"assert": "bot"}, action="wbeditentity", id=q, baserevid=e["lastrevid"],
+done = []
+for q, (expect, _, data, summary) in EDITS.items():
+    if not apply:
+        break
+    try:
+        api.call(True, token=tok, bot=1, **{"assert": "bot"}, action="wbeditentity", id=q, baserevid=base[q],
                  data=json.dumps(data, ensure_ascii=False), summary=summary)
+    except (SystemExit, Exception) as x:
+        raise SystemExit(f"{q}: {x}; already written: {done or 'nothing'}")
+    done.append(q)
 if apply:
     for q in EDITS:
         v = api.call(action="wbgetentities", ids=q, props="labels|aliases|claims")["entities"][q]
