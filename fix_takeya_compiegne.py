@@ -36,33 +36,48 @@ EDITS = {
         "Labels: canonized on 18 December 2024; former labels kept as aliases"),
 }
 
+def wanted(data):
+    """What an item looks like once its edit is in: labels, aliases and P80 texts."""
+    return ({l: v["value"] for l, v in data.get("labels", {}).items()},
+            {(a["language"], a["value"]) for als in data.get("aliases", {}).values() for a in als},
+            {c["mainsnak"]["datavalue"]["value"]["text"] for c in data.get("claims", [])})
+
+def state(e, expect, data):
+    """done: the edit is already in; pending: the item is as it was before it; conflict: anything else."""
+    labels, aliases, p80 = wanted(data)
+    have_l = {l: e["labels"].get(l, {}).get("value") for l in set(labels) | set(expect)}
+    have_a = {(a["language"], a["value"]) for als in e.get("aliases", {}).values() for a in als}
+    have_p = {c["mainsnak"].get("datavalue", {}).get("value", {}).get("text") for c in e.get("claims", {}).get("P80", [])}
+    if all(have_l[l] == v for l, v in labels.items()) and aliases <= have_a and p80 <= have_p:
+        return "done"
+    if all(have_l[l] == v for l, v in expect.items()) and not (p80 & have_p):
+        return "pending"
+    return "conflict"
+
 apply = "--apply" in sys.argv
 api = Api()
 tok = api.login() if apply else None
-# Every item is checked before the first write, so a failed check never leaves a partial update behind.
-base = {}
+# Every item is read and classified before the first write: a conflict anywhere writes nothing, and an item
+# already corrected by an earlier run is skipped, so a rerun finishes what an interrupted one left pending.
+base, todo = {}, []
 for q, (expect, _, data, summary) in EDITS.items():
     e = api.call(action="wbgetentities", ids=q, props="info|labels|aliases|claims")["entities"][q]
-    got = {l: e["labels"].get(l, {}).get("value") for l in expect}
-    if got != expect:
-        raise SystemExit(f"{q}: labels are {got}, expected {expect}; nothing written")
-    if q == "Q1717" and e.get("claims", {}).get("P80"):
-        raise SystemExit("Q1717 already has P80; nothing written")
-    base[q] = e["lastrevid"]
-    print(q, "->", json.dumps(data, ensure_ascii=False)[:300])
+    st = state(e, expect, data)
+    print(q, st, "->", json.dumps(data, ensure_ascii=False)[:200] if st == "pending" else "")
+    if st == "conflict":
+        raise SystemExit(f"{q}: neither as before the edit nor as after it; nothing written")
+    if st == "pending":
+        base[q] = e["lastrevid"]; todo.append(q)
 done = []
-for q, (expect, _, data, summary) in EDITS.items():
-    if not apply:
-        break
+for q in todo if apply else []:
+    expect, _, data, summary = EDITS[q]
     try:
         api.call(True, token=tok, bot=1, **{"assert": "bot"}, action="wbeditentity", id=q, baserevid=base[q],
                  data=json.dumps(data, ensure_ascii=False), summary=summary)
     except (SystemExit, Exception) as x:
-        raise SystemExit(f"{q}: {x}; already written: {done or 'nothing'}")
+        raise SystemExit(f"{q}: {x}; written in this run: {done or 'nothing'}; rerun to finish")
     done.append(q)
 if apply:
-    for q in EDITS:
+    for q, (expect, _, data, summary) in EDITS.items():
         v = api.call(action="wbgetentities", ids=q, props="labels|aliases|claims")["entities"][q]
-        print(q, {l: x["value"] for l, x in v["labels"].items() if l in ("it", "la")},
-              {l: [a["value"] for a in x] for l, x in v.get("aliases", {}).items()},
-              [c["mainsnak"]["datavalue"]["value"] for c in v["claims"].get("P80", [])])
+        print(q, "read back:", state(v, expect, data))
