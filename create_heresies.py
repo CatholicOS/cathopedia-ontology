@@ -12,8 +12,8 @@ Pneumatomachianism are P56 «distinto da» each other (derivato: canon 1 of Cons
 
 Items are found by Italian label and description before any create, so a rerun creates nothing twice. Creates are
 never retried. The consistency rules are checked on the whole result before the first write, and by Api.guard on each
-write, against the live repository at that moment. The read-back compares every P1, P42 and P56 with the plan:
-value, evidence (P29) and references. Dry run unless --apply; --verify runs only the read-back. Article links are a separate step (link_heresies.py)."""
+write, against the live repository at that moment. The read-back requires every P1, P42 and P56, and the two councils'
+P1, to be exactly as planned: value, evidence (P29) and references, none missing and none extra. Dry run unless --apply; --verify runs only the read-back. Article links are a separate step (link_heresies.py)."""
 import json, sys, time
 from pathlib import Path
 import check_rules as C
@@ -266,9 +266,11 @@ def live(e, p): return {shape(c) for c in e["claims"].get(p, []) if c.get("rank"
 wrong = []
 for k in H:  # each P1 and P42 as planned: value, evidence (P29) and references
     d = heresy_payload(k, q)
-    if not planned(d, "P1") <= live(F[q[k]], "P1"): wrong.append(f"{k} P1")
-    if planned(d, "P42") != live(F[q[k]], "P42"): wrong.append(f"{k} P42")  # exactly the planned condemnations
+    for p in ("P1", "P42"):  # exactly the planned statements: none missing, none extra
+        if planned(d, p) != live(F[q[k]], p): wrong.append(f"{k} {p}")
+for k in COUNCILS:  # the two councils' class as well
+    if planned(council_payload(k), "P1") != live(F[q[k]], "P1"): wrong.append(f"{k} P1")
 for a, b in DISTINCT:
-    if not planned(distinct_payload(a, b, q), "P56") <= live(F[q[a]], "P56"): wrong.append(f"P56 {a}")
+    if planned(distinct_payload(a, b, q), "P56") != live(F[q[a]], "P56"): wrong.append(f"P56 {a}")
 print("read back:", "all correct" if not wrong else f"WRONG {wrong}"); print(json.dumps(q))
 if wrong: sys.exit(1)
