@@ -41,7 +41,15 @@ if __name__ == "__main__":
     only = next((a.split("=", 1)[1] if "=" in a else sys.argv[sys.argv.index(a) + 1] for a in sys.argv if a.startswith("--only")), None)
     only = set(only.split(",")) if only else None
     F = printed_forms()
-    api = Api(); E = C.load(api)
+    class Patient(Api):
+        """Rides out the network dropping: a read, or an edit that sets the same values again, is safe to repeat."""
+        def call(self, *a, **k):
+            for n in range(8):
+                try: return super().call(*a, **k)
+                except OSError as x:  # URLError is an OSError
+                    print("network:", x, "- retry", n + 1, flush=True); time.sleep(min(300, 15 * 2 ** n))
+            raise SystemExit("the network stayed down")
+    api = Patient(); E = C.load(api)
     plan = {}
     for q, e in E.items():
         if only and q not in only: continue
