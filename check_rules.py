@@ -81,7 +81,7 @@ def _fetch(api,ids,E):
     """Reads the claims of ids into E: an id the wiki no longer has (deleted, or now a redirect) leaves E."""
     for i in range(0,len(ids),50):
         part=ids[i:i+50]
-        got=api.call(action="wbgetentities",ids="|".join(part),props="claims")["entities"]
+        got=api.call(action="wbgetentities",ids="|".join(part),props="claims|info")["entities"]
         for q in part: E.pop(q,None)
         for q,e in got.items():
             if "missing" not in e and "redirects" not in e: E[q]=e
@@ -129,8 +129,10 @@ def load(api):
             E=c["entities"]; full=c["full"]
             ts=_now(api); changed=set(c.get("written",[])); k={}
             while True:
-                r=api.call(action="query",list="recentchanges",rcnamespace="120|122",rcstart=_before(c["ts"],OVERLAP),rcdir="newer",rcprop="title",rctype="edit|new|log",rclimit="max",**k)
-                changed|={x["title"].split(":")[-1] for x in r["query"]["recentchanges"]}
+                r=api.call(action="query",list="recentchanges",rcnamespace="120|122",rcstart=_before(c["ts"],OVERLAP),rcdir="newer",rcprop="title|ids",rctype="edit|new|log",rclimit="max",**k)
+                # a revision the copy already has is not read again (the overlap lists the recent ones twice)
+                changed|={q for x in r["query"]["recentchanges"] for q in [x["title"].split(":")[-1]]
+                          if not x.get("revid") or x["revid"]>E.get(q,{}).get("lastrevid",0)}
                 if "continue" not in r: break
                 k={"rccontinue":r["continue"]["rccontinue"]}
             _fetch(api,sorted(changed),E)
