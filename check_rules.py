@@ -63,7 +63,10 @@ def check(E):
                     qv=[x.get("datavalue",{}).get("value",{}).get("id",x["snaktype"]) for x in st.get("qualifiers",{}).get(p,[])]
                     if qv and sp not in q["of"]: bad.append(f"{k}: {p} qualifies only {', '.join(q['of'])}, not {sp}")
                     elif sp in q["of"]:
-                        if set(qv)-set(q["values"]): bad.append(f"{k}: {p} on {sp} may be only {', '.join(q['values'])}, not {sorted(set(qv)-set(q['values']))}")
+                        if "values" in q and set(qv)-set(q["values"]): bad.append(f"{k}: {p} on {sp} may be only {', '.join(q['values'])}, not {sorted(set(qv)-set(q['values']))}")
+                        if "languages" in q:
+                            ln={x.get("datavalue",{}).get("value",{}).get("language") for x in st.get("qualifiers",{}).get(p,[]) if x["snaktype"]=="value"}
+                            if ln-set(q["languages"]): bad.append(f"{k}: {p} on {sp} may be only in {', '.join(q['languages'])}, not {sorted(ln-set(q['languages']),key=str)}")
                         if q.get("exactly_one") and len(qv)!=1: bad.append(f"{k}: each {sp} needs exactly one {p} ({len(qv)} on {vals({'claims':{sp:[st]}},sp)})")
     for p,n in R["max_subjects"].items():
         if sum(bool(vals(e,p)) for e in E.values())>n: bad.append(f"{p}: more than {n} items have it")

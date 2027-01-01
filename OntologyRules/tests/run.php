@@ -91,6 +91,13 @@ foreach ( [ 'none' => [], 'two' => [ 'Q7955', 'Q7956' ], 'wrong value' => [ 'Q79
 }
 if ( !$c->check( '', [ 'P71' => [ $st( 'mr:x', [ 'P82' => [ 'Q7955' ] ] ) ] ], $sup ) ) { $fail( 'MISSED P82 on P71' ); }
 if ( !$c->check( '', [ 'P71' => [ $st( 'mr:x', [ 'P77' => [ 'Q7942' ] ] ) ] ], $sup ) ) { $fail( 'MISSED P77 on P71' ); }
+// P84 «testo come stampato»: any monolingual text on P76, in la or it only
+$mt = static fn ( string $t, string $l ) => json_encode( [ 'text' => $t, 'language' => $l ] );
+$ok84 = [ 'P77' => [ 'Q7942' ], 'P82' => [ 'Q7955' ] ];
+if ( $b = $c->check( '', $p76( $ok84 + [ 'P84' => [ $mt( 'Petri (Lauréntii) X', 'la' ), $mt( 'Pietro (Lorenzo) X', 'it' ) ] ] ), $sup ) ) { $fail( "WRONG P84 la and it: $b[0]" ); }
+if ( !$c->check( '', $p76( $ok84 + [ 'P84' => [ $mt( 'Peter X', 'en' ) ] ] ), $sup ) ) { $fail( 'MISSED P84 in en' ); }
+if ( !$c->check( '', [ 'P71' => [ $st( 'mr:x', [ 'P84' => [ $mt( 'X', 'la' ) ] ] ) ] ], $sup ) ) { $fail( 'MISSED P84 on P71' ); }
+if ( !$c->check( '', [ 'P84' => [ $st( $mt( 'X', 'la' ) ) ] ], $sup ) ) { $fail( 'MISSED P84 main statement' ); }
 // repairs: an edit may fix part of what was already broken, but not break more
 $q76 = static fn ( array $q ) => [ 'P1' => [ $st( 'Q32' ) ], 'P76' => [ $st( 'a/b', [ 'P77' => $q ] ) ] ];
 $nv = static fn ( array $after, array $before ) => RuleChecker::newViolations( $c->violations( 'Q1', $after, $sup ), $c->violations( 'Q1', $before, $sup ) );

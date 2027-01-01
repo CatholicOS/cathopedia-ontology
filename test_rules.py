@@ -25,3 +25,13 @@ def q77(cl): return [x for x in C.check({"Q1":{"claims":cl}}) if "P77" in x]
 assert not q77({"P76":[qst("P76","a/b",{"P77":["Q7942"]})]})
 for n,cl in [("none",{"P76":[qst("P76","a/b")]}),("two",{"P76":[qst("P76","a/b",{"P77":["Q7942","Q7943"]})]}),("wrong value",{"P76":[qst("P76","a/b",{"P77":["Q5"]})]}),("on P71",{"P71":[qst("P71","mr:x",{"P77":["Q7942"]})]}),("main statement",{"P77":[qst("P77",{"id":"Q7942"})]})]:
     r=q77(cl); print("caught" if r else "MISSED","P77",n,r[:1]); assert r
+# P84 «testo come stampato» qualifies P76 with any monolingual text, in la or it only.
+def mt(t,l): return {"snaktype":"value","property":"P84","datavalue":{"value":{"text":t,"language":l},"type":"monolingualtext"}}
+def p84(cl): return [x for x in C.check({"Q1":{"claims":cl}}) if "P84" in x]
+ok=qst("P76","a/b",{"P77":["Q7942"]}); ok["qualifiers"]["P84"]=[mt("Petri (Lauréntii) X","la"),mt("Pietro (Lorenzo) X","it")]
+assert not p84({"P76":[ok]})
+en=qst("P76","a/b",{"P77":["Q7942"]}); en["qualifiers"]["P84"]=[mt("Peter X","en")]
+on71=qst("P71","mr:x"); on71["qualifiers"]={"P84":[mt("X","la")]}
+for n,cl in [("in en",{"P76":[en]}),("on P71",{"P71":[on71]}),("main statement",{"P84":[qst("P84",{"text":"X","language":"la"})]})]:
+    r=p84(cl); print("caught" if r else "MISSED","P84",n,r[:1]); assert r
+print("P84 passes")

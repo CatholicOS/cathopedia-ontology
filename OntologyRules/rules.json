@@ -543,6 +543,16 @@
    ],
    "exactly_one": true,
    "why": "ruolo nell'elogio: whether the eulogy commemorates the person or only mentions them"
+  },
+  "P84": {
+   "of": [
+    "P76"
+   ],
+   "languages": [
+    "la",
+    "it"
+   ],
+   "why": "testo come stampato: the person as an edition prints them, la for the 2004 Latin, it for the CEI Italian; monolingual text, any value"
   }
  }
 }

@@ -354,10 +354,25 @@ class RuleChecker {
 					if ( $qv && !in_array( $sp, $q['of'], true ) ) {
 						$add( "$name: $p qualifies only " . implode( ', ', $q['of'] ) . ", not $sp", "$name: $p qualifies $sp $sid", $qv );
 					} elseif ( in_array( $sp, $q['of'], true ) ) {
-						$wrong = array_values( array_unique( array_diff( $qv, $q['values'] ) ) );
+						$wrong = isset( $q['values'] ) ? array_values( array_unique( array_diff( $qv, $q['values'] ) ) ) : [];
 						if ( $wrong ) {
 							$add( "$name: $p on $sp may be only " . implode( ', ', $q['values'] ) . ', not ' . implode( ', ', $wrong ),
 								"$name: $p values on $sp $sid", $wrong );
+						}
+						if ( isset( $q['languages'] ) ) {
+							// a monolingual text value is its JSON ({"text":..,"language":..}), see statementsFromJson
+							$ln = [];
+							foreach ( $qv as $x ) {
+								$d = json_decode( $x, true );
+								if ( is_array( $d ) && isset( $d['language'] ) ) {
+									$ln[] = $d['language'];
+								}
+							}
+							$wrongL = array_values( array_unique( array_diff( $ln, $q['languages'] ) ) );
+							if ( $wrongL ) {
+								$add( "$name: $p on $sp may be only in " . implode( ', ', $q['languages'] ) . ', not ' . implode( ', ', $wrongL ),
+									"$name: $p languages on $sp $sid", $wrongL );
+							}
 						}
 						if ( !empty( $q['exactly_one'] ) && count( $qv ) !== 1 ) {
 							$add( "$name: each $sp needs exactly one $p (" . count( $qv ) . " on {$s['v']})",
