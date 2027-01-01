@@ -3,7 +3,8 @@
 (it) print them, from crmedr's marks (data/mentions.json: offsets into martyrology-texts). A mark is the person's whole
 printed name, in its case: «Petri de Alcántara (Lauréntii) Villanueva Larráyoz». A P76 whose mark is missing in an
 edition gets no value in that language. The statement keeps its ID, value, qualifiers and references.
-Usage: enter_printed.py [--only Q1,Q2] [--apply]. Dry run unless --apply; --only limits the items."""
+Usage: enter_printed.py [--only Q1,Q2] [--apply]. Dry run unless --apply; --only limits the items. One edit every PAUSE
+seconds at most: the wiki is a small one."""
 import json, os, sys, time
 import check_rules as C
 from create_foundation import Api
@@ -12,6 +13,7 @@ CRMEDR = os.path.join(HERE, "..", "crmedr"); TEXTS = os.path.join(HERE, "..", "m
 sys.path.insert(0, os.path.join(CRMEDR, "scripts"))
 from pathlib import Path
 import extract_mentions as M
+PAUSE = 2
 EDS = {"la": "martyrologium_romanum_2004", "it": "martyrologium_romanum_2004_it_IT"}
 
 def printed_forms():
@@ -69,3 +71,4 @@ if __name__ == "__main__":
         back = api.call(action="wbgetentities", ids=q, props="claims")["entities"][q]["claims"]["P76"]
         bad = [s[1] for s in sts if {x["datavalue"]["value"]["language"]: x["datavalue"]["value"]["text"] for c in back if c["id"] == s[0] for x in c.get("qualifiers", {}).get("P84", [])} != s[2]]
         print(q, "rev", r["entity"]["lastrevid"], ("READ BACK DIFFERS: " + str(bad)) if bad else "ok", flush=True)
+        time.sleep(PAUSE)
