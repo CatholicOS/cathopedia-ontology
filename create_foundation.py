@@ -45,9 +45,14 @@ class Api:
         if "error" in out:
             raise SystemExit(f"API error: {out['error'].get('code')}: {out['error'].get('info', '')[:200]}")
         if post and API == "https://data.cathopedia.org/w/api.php" and k.get("action", "").startswith("wb"):
-            import check_rules as C  # the written entity is read again at the next load of the cached repository
-            for q in {k.get("id"), k.get("from"), k.get("to"), (out.get("entity") or {}).get("id")} - {None}:
-                C.mark_written(q)
+            import check_rules as C  # the written entities are read again at the next load of the cached repository
+            try:
+                for q in {k.get(x) for x in ("id", "from", "to", "fromid", "toid")} | {(out.get("entity") or {}).get("id")}:
+                    C.mark_written(q)
+            except (OSError, ValueError) as x:  # the write went through: report it, and drop the copy that missed it
+                print(f"warning: the cached repository could not be marked ({x}); it is downloaded again next time", file=sys.stderr)
+                try: C.forget()
+                except OSError: pass
         return out
     def existing(self, ns):
         return [p["title"] for p in self.call(action="query", list="allpages", apnamespace=ns, aplimit=10)["query"]["allpages"]]
