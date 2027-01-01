@@ -5,7 +5,7 @@ def s(p,v): return {"mainsnak":{"snaktype":"value","property":p,"datavalue":{"va
 def t(q,*c): return [x for x in C.check(C.overlay(E,q,{"claims":[{k:v for k,v in s(*k2).items() if k!="id"} for k2 in c]})) if x not in base]
 for q,c in [("Q109",("P1","Q32")),("Q109",("P1","Q6")),("Q109",("P25","Q5")),("Q109",("P12","Q10")),("NEW",("P1","Q6")),("Q5",("P1","Q6")),("Q3",("P1","Q32")),("Q3",("P1","Q13")),("Q1",("P1","Q8")),("Q1",("P10","Q2")),("NEW",("P2","Q6")),("Q33",("P1","Q32")),("NEW",("P1","Q81")),("NEW",("P1","Q111")),("Q4",("P41","Q109")),("Q2",("P39","Q1")),("Q2",("P10","Q3")),("NEW",("P1","Q112")),("NEW",("P5","Q1"))]:
     r=t(q,c); print("caught" if r else "MISSED",q,c,r[:1]); assert r
-assert not t("NEW",("P1","Q32")) and not t("NEW",("P1","Q84")); print("allowed cases pass")
+assert not t("NEW",("P1","Q32")); print("allowed cases pass")  # Q84 (ecumenical council) is a closed class since the councils were entered
 import json
 def refused(q,c):
     try: Api().guard({"action":"wbeditentity","id":q,"data":json.dumps({"claims":[{k:v for k,v in s(*c).items() if k!="id"}]})}); return None

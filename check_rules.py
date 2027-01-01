@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Consistency rules of rules.json. `check_rules.py` reads the whole live repository (read only); exit 1 when a rule is broken."""
-import json,os,sys
+import json,os,sys,time
 HERE=os.path.dirname(os.path.abspath(__file__)); R=json.load(open(HERE+"/rules.json",encoding="utf-8"))
 def vals(e,p):
     o=[]
@@ -71,16 +71,54 @@ def check(E):
         have={k for k,e in E.items() if c["class"] in vals(e,"P1")}
         if c["complete"] and have!=set(c["members"]): bad.append(f"{c['class']} {c['name']}: members are {sorted(have)}, not {c['members']}")
     return bad
+CACHE=os.path.join(os.path.dirname(os.path.abspath(__file__)),"report","cache","claims.json")
+def _fetch(api,ids,E):
+    """Reads the claims of ids into E: an id the wiki no longer has (deleted, or now a redirect) leaves E."""
+    for i in range(0,len(ids),50):
+        part=ids[i:i+50]
+        got=api.call(action="wbgetentities",ids="|".join(part),props="claims")["entities"]
+        for q in part: E.pop(q,None)
+        for q,e in got.items():
+            if "missing" not in e and "redirects" not in e: E[q]=e
+def _now(api):
+    return api.call(action="query",curtimestamp=1)["curtimestamp"]
 def load(api):
-    E={}; ids=[]; k={}
-    for ns in (120,122):
-        k={}
+    """The claims of every item and property. One full download, kept in report/cache/claims.json; after that
+    only the entities recentchanges lists since the last read, and those this process wrote (mark_written),
+    are read again: reading the whole repository at every write is a burden on the wiki."""
+    c=None
+    if os.path.exists(CACHE):
+        with open(CACHE) as f: c=json.load(f)
+        if time.time()-c.get("saved",0)>30*86400: c=None  # past what recentchanges keeps
+    if c is None:
+        ts=_now(api); E={}; ids=[]
+        for ns in (120,122):
+            k={}
+            while True:
+                r=api.call(action="query",list="allpages",apnamespace=ns,apfilterredir="nonredirects",aplimit="max",**k); ids+=[t["title"].split(":")[-1] for t in r["query"]["allpages"]]
+                if "continue" not in r: break
+                k={"apcontinue":r["continue"]["apcontinue"]}
+        _fetch(api,ids,E); written=set()
+    else:
+        E=c["entities"]; written=set(c.get("written",[]))
+        ts=_now(api); changed=set(written); k={}
         while True:
-            r=api.call(action="query",list="allpages",apnamespace=ns,apfilterredir="nonredirects",aplimit="max",**k); ids+=[t["title"].split(":")[-1] for t in r["query"]["allpages"]]
+            r=api.call(action="query",list="recentchanges",rcnamespace="120|122",rcstart=c["ts"],rcdir="newer",rcprop="title",rctype="edit|new|log",rclimit="max",**k)
+            changed|={x["title"].split(":")[-1] for x in r["query"]["recentchanges"]}
             if "continue" not in r: break
-            k={"apcontinue":r["continue"]["apcontinue"]}
-    for i in range(0,len(ids),50): E.update(api.call(action="wbgetentities",ids="|".join(ids[i:i+50]),props="claims")["entities"])
+            k={"rccontinue":r["continue"]["rccontinue"]}
+        _fetch(api,sorted(changed),E); written=set()
+    os.makedirs(os.path.dirname(CACHE),exist_ok=True)
+    with open(CACHE+".tmp","w") as f: json.dump({"ts":ts,"saved":time.time(),"written":sorted(written),"entities":E},f)
+    os.replace(CACHE+".tmp",CACHE)
     return E
+def mark_written(qid):
+    """An entity this process just wrote: read again at the next load, whatever recentchanges says."""
+    if not qid or not os.path.exists(CACHE): return
+    with open(CACHE) as f: c=json.load(f)
+    c["written"]=sorted(set(c.get("written",[]))|{qid})
+    with open(CACHE+".tmp","w") as f: json.dump(c,f)
+    os.replace(CACHE+".tmp",CACHE)
 def overlay(E,qid,data):
     """E with the claims of a wbeditentity call applied to qid ('NEW' for a new entity)."""
     import copy

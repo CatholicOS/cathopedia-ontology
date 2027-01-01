@@ -44,6 +44,10 @@ class Api:
         out = json.load(self.op.open(r, timeout=60))
         if "error" in out:
             raise SystemExit(f"API error: {out['error'].get('code')}: {out['error'].get('info', '')[:200]}")
+        if post and API == "https://data.cathopedia.org/w/api.php" and k.get("action", "").startswith("wb"):
+            import check_rules as C  # the written entity is read again at the next load of the cached repository
+            for q in {k.get("id"), k.get("from"), k.get("to"), (out.get("entity") or {}).get("id")} - {None}:
+                C.mark_written(q)
         return out
     def existing(self, ns):
         return [p["title"] for p in self.call(action="query", list="allpages", apnamespace=ns, aplimit=10)["query"]["allpages"]]

@@ -33,7 +33,7 @@ Every write script:
 | Path | What it is |
 |---|---|
 | `create_foundation.py` | The `Api` class (login, guarded `wbeditentity` calls) used by the other scripts |
-| `check_rules.py`, `rules.json` | Consistency rules for the whole repository (closed classes, forbidden statements, allowed subjects and values of properties, qualifiers); `python3 check_rules.py` checks the live data |
+| `check_rules.py`, `rules.json` | Consistency rules for the whole repository (closed classes, forbidden statements, allowed subjects and values of properties, qualifiers); `python3 check_rules.py` checks the live data. The repository is downloaded once into `report/cache/claims.json`; later loads read again only the entities `recentchanges` lists since, and those the scripts wrote |
 | `test_rules.py` | Offline tests of the rules |
 | `foundation*.json`, `draft*.txt`, `doc*.md`, `defs.tsv`, `support*.tsv` | Approved drafts: labels and descriptions in seven languages, statements and their sources |
 | `create_*.py`, `enter_*.py`, `link_*.py`, `fix_*.py` | The scripts that wrote each group, in the order of their creation |
