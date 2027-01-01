@@ -96,6 +96,9 @@ $mt = static fn ( string $t, string $l ) => json_encode( [ 'text' => $t, 'langua
 $ok84 = [ 'P77' => [ 'Q7942' ], 'P82' => [ 'Q7955' ] ];
 if ( $b = $c->check( '', $p76( $ok84 + [ 'P84' => [ $mt( 'Petri (Lauréntii) X', 'la' ), $mt( 'Pietro (Lorenzo) X', 'it' ) ] ] ), $sup ) ) { $fail( "WRONG P84 la and it: $b[0]" ); }
 if ( !$c->check( '', $p76( $ok84 + [ 'P84' => [ $mt( 'Peter X', 'en' ) ] ] ), $sup ) ) { $fail( 'MISSED P84 in en' ); }
+foreach ( [ 'somevalue', 'novalue' ] as $t ) {
+	if ( !$c->check( '', $p76( $ok84 + [ 'P84' => [ $t ] ] ), $sup ) ) { $fail( "MISSED P84 $t" ); }
+}
 if ( !$c->check( '', [ 'P71' => [ $st( 'mr:x', [ 'P84' => [ $mt( 'X', 'la' ) ] ] ) ] ], $sup ) ) { $fail( 'MISSED P84 on P71' ); }
 if ( !$c->check( '', [ 'P84' => [ $st( $mt( 'X', 'la' ) ) ] ], $sup ) ) { $fail( 'MISSED P84 main statement' ); }
 // repairs: an edit may fix part of what was already broken, but not break more

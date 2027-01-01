@@ -18,6 +18,7 @@ use Wikibase\DataModel\Statement\Statement;
 use Wikibase\DataModel\Statement\StatementListProvider;
 use Wikibase\Repo\Content\EntityContent;
 use Wikibase\Repo\WikibaseRepo;
+use DataValues\MonolingualTextValue;
 use DataValues\StringValue;
 
 class HookHandler implements EditFilterMergedContentHook {
@@ -125,6 +126,10 @@ class HookHandler implements EditFilterMergedContentHook {
 		$v = $snak->getDataValue();
 		if ( $v instanceof EntityIdValue ) {
 			return $v->getEntityId()->getSerialization();
+		}
+		if ( $v instanceof MonolingualTextValue ) {
+			// the JSON statementsFromJson() gives, so a rule can read the language
+			return json_encode( [ 'text' => $v->getText(), 'language' => $v->getLanguageCode() ] );
 		}
 		return $v instanceof StringValue ? $v->getValue() : $v->getHash();
 	}

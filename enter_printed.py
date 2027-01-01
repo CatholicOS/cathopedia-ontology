@@ -35,6 +35,10 @@ def printed_forms():
                 out.setdefault(p["id"], {})[lang] = b[2 * m["start"]:2 * m["end"]].decode("utf-16-le")
     return out
 
+def texts(st):
+    """{lang: text} of a statement's P84 values."""
+    return {x["datavalue"]["value"]["language"]: x["datavalue"]["value"]["text"] for x in st.get("qualifiers", {}).get("P84", []) if x["snaktype"] == "value"}
+
 def q84(lang, text): return {"snaktype": "value", "property": "P84", "datavalue": {"type": "monolingualtext", "value": {"text": text, "language": lang}}}
 
 if __name__ == "__main__":
@@ -56,27 +60,34 @@ if __name__ == "__main__":
         for st in e.get("claims", {}).get("P76", []):
             pid = st["mainsnak"].get("datavalue", {}).get("value")
             want = F.get(pid, {})
-            have = {x["datavalue"]["value"]["language"]: x["datavalue"]["value"]["text"] for x in st.get("qualifiers", {}).get("P84", []) if x["snaktype"] == "value"}
-            if want and want != have: plan.setdefault(q, []).append((st["id"], pid, want, have))
+            have = texts(st)
+            merged = {**have, **want}  # a value in a language with no mark (added by hand) stays
+            if want and merged != have: plan.setdefault(q, []).append((st["id"], pid, want, have))
     n = sum(len(v) for v in plan.values())
     print(f"{len(plan)} items, {n} P76 statements to qualify; persons with a printed form: {len(F)}")
     for q in list(plan)[:5]:
         for sid, pid, want, have in plan[q]: print(" ", q, pid, want, ("replacing " + str(have)) if have else "")
     if "--apply" not in sys.argv: sys.exit("Dry run: nothing written.")
-    tok = api.login()
+    tok = api.login(); failed = []
     for q, sts in plan.items():
         e = api.call(action="wbgetentities", ids=q, props="claims|info")["entities"][q]
-        claims = []
+        claims, done = [], []
         for c in e["claims"].get("P76", []):
             s = next((s for s in sts if s[0] == c["id"]), None)
             if not s: continue
-            c.setdefault("qualifiers", {})["P84"] = [q84(l, t) for l, t in s[2].items()]
+            if c["mainsnak"].get("datavalue", {}).get("value") != s[1]:  # the statement now names another person
+                print(q, "SKIPPED", c["id"], "is now", c["mainsnak"].get("datavalue", {}).get("value"), "not", s[1], flush=True); continue
+            merged = {**texts(c), **s[2]}
+            c.setdefault("qualifiers", {})["P84"] = [q84(l, t) for l, t in merged.items()]
             order = c.get("qualifiers-order", [p for p in c["qualifiers"] if p != "P84"])
             c["qualifiers-order"] = [p for p in order if p != "P84"] + ["P84"]
-            claims.append(c)
+            claims.append(c); done.append((c["id"], s[1], merged))
+        if not claims: print(q, "nothing to write (the statements have gone)", flush=True); continue
         r = api.call(True, action="wbeditentity", id=q, data=json.dumps({"claims": claims}, ensure_ascii=False), token=tok,
                      baserevid=e["lastrevid"], bot=1, summary="P84 testo come stampato: the person as the 2004 Latin and the CEI print them (issue #10)", **{"assert": "bot"})
-        back = api.call(action="wbgetentities", ids=q, props="claims")["entities"][q]["claims"]["P76"]
-        bad = [s[1] for s in sts if {x["datavalue"]["value"]["language"]: x["datavalue"]["value"]["text"] for c in back if c["id"] == s[0] for x in c.get("qualifiers", {}).get("P84", [])} != s[2]]
+        back = {c["id"]: texts(c) for c in api.call(action="wbgetentities", ids=q, props="claims")["entities"][q]["claims"]["P76"]}
+        bad = [pid for sid, pid, merged in done if back.get(sid) != merged]
+        if bad: failed.append((q, bad))
         print(q, "rev", r["entity"]["lastrevid"], ("READ BACK DIFFERS: " + str(bad)) if bad else "ok", flush=True)
         time.sleep(PAUSE)
+    if failed: sys.exit(f"{len(failed)} items read back otherwise: {failed}")

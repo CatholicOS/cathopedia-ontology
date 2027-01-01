@@ -364,9 +364,8 @@ class RuleChecker {
 							$ln = [];
 							foreach ( $qv as $x ) {
 								$d = json_decode( $x, true );
-								if ( is_array( $d ) && isset( $d['language'] ) ) {
-									$ln[] = $d['language'];
-								}
+								// a value with no language (somevalue, novalue, another type) is never in the list
+								$ln[] = is_array( $d ) && isset( $d['language'] ) ? $d['language'] : "(no language: $x)";
 							}
 							$wrongL = array_values( array_unique( array_diff( $ln, $q['languages'] ) ) );
 							if ( $wrongL ) {

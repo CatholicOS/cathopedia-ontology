@@ -32,6 +32,8 @@ ok=qst("P76","a/b",{"P77":["Q7942"]}); ok["qualifiers"]["P84"]=[mt("Petri (Laur√
 assert not p84({"P76":[ok]})
 en=qst("P76","a/b",{"P77":["Q7942"]}); en["qualifiers"]["P84"]=[mt("Peter X","en")]
 on71=qst("P71","mr:x"); on71["qualifiers"]={"P84":[mt("X","la")]}
-for n,cl in [("in en",{"P76":[en]}),("on P71",{"P71":[on71]}),("main statement",{"P84":[qst("P84",{"text":"X","language":"la"})]})]:
+sv=qst("P76","a/b",{"P77":["Q7942"]}); sv["qualifiers"]["P84"]=[{"snaktype":"somevalue","property":"P84"}]
+nv=qst("P76","a/b",{"P77":["Q7942"]}); nv["qualifiers"]["P84"]=[{"snaktype":"novalue","property":"P84"}]
+for n,cl in [("in en",{"P76":[en]}),("somevalue",{"P76":[sv]}),("novalue",{"P76":[nv]}),("on P71",{"P71":[on71]}),("main statement",{"P84":[qst("P84",{"text":"X","language":"la"})]})]:
     r=p84(cl); print("caught" if r else "MISSED","P84",n,r[:1]); assert r
 print("P84 passes")
