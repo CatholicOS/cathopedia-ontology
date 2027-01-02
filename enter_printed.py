@@ -5,7 +5,7 @@ printed name, in its case: «Petri de Alcántara (Lauréntii) Villanueva Larráy
 edition gets no value in that language. The statement keeps its ID, value, qualifiers and references.
 Usage: enter_printed.py [--only Q1,Q2] [--apply]. Dry run unless --apply; --only limits the items. One edit every PAUSE
 seconds at most: the wiki is a small one."""
-import json, os, sys, time
+import json, os, sys, time, unicodedata
 import check_rules as C
 from create_foundation import Api
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -32,7 +32,8 @@ def printed_forms():
                 src = texts.get(e) if m["where"] == "text" else (notes.get(e) or [None] * 99)[m["where"]["footnote"] - 1]
                 if not src: continue
                 b = src.encode("utf-16-le")
-                out.setdefault(p["id"], {})[lang] = b[2 * m["start"]:2 * m["end"]].decode("utf-16-le")
+                # NFC, as the wiki stores it: the texts may write «ḥ» as h and a combining dot below
+                out.setdefault(p["id"], {})[lang] = unicodedata.normalize("NFC", b[2 * m["start"]:2 * m["end"]].decode("utf-16-le"))
     return out
 
 def texts(st):
