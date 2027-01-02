@@ -91,11 +91,25 @@ foreach ( [ 'none' => [], 'two' => [ 'Q7955', 'Q7956' ], 'wrong value' => [ 'Q79
 }
 if ( !$c->check( '', [ 'P71' => [ $st( 'mr:x', [ 'P82' => [ 'Q7955' ] ] ) ] ], $sup ) ) { $fail( 'MISSED P82 on P71' ); }
 if ( !$c->check( '', [ 'P71' => [ $st( 'mr:x', [ 'P77' => [ 'Q7942' ] ] ) ] ], $sup ) ) { $fail( 'MISSED P77 on P71' ); }
+// P84 «testo come stampato»: any monolingual text on P76, in la or it only
+$mt = static fn ( string $t, string $l ) => json_encode( [ 'text' => $t, 'language' => $l ] );
+$ok84 = [ 'P77' => [ 'Q7942' ], 'P82' => [ 'Q7955' ] ];
+if ( $b = $c->check( '', $p76( $ok84 + [ 'P84' => [ $mt( 'Petri (Lauréntii) X', 'la' ), $mt( 'Pietro (Lorenzo) X', 'it' ) ] ] ), $sup ) ) { $fail( "WRONG P84 la and it: $b[0]" ); }
+if ( !$c->check( '', $p76( $ok84 + [ 'P84' => [ $mt( 'Peter X', 'en' ) ] ] ), $sup ) ) { $fail( 'MISSED P84 in en' ); }
+foreach ( [ 'somevalue', 'novalue' ] as $t ) {
+	if ( !$c->check( '', $p76( $ok84 + [ 'P84' => [ $t ] ] ), $sup ) ) { $fail( "MISSED P84 $t" ); }
+}
+if ( !$c->check( '', [ 'P71' => [ $st( 'mr:x', [ 'P84' => [ $mt( 'X', 'la' ) ] ] ) ] ], $sup ) ) { $fail( 'MISSED P84 on P71' ); }
+if ( !$c->check( '', [ 'P84' => [ $st( $mt( 'X', 'la' ) ) ] ], $sup ) ) { $fail( 'MISSED P84 main statement' ); }
 // repairs: an edit may fix part of what was already broken, but not break more
 $q76 = static fn ( array $q ) => [ 'P1' => [ $st( 'Q32' ) ], 'P76' => [ $st( 'a/b', [ 'P77' => $q ] ) ] ];
 $nv = static fn ( array $after, array $before ) => RuleChecker::newViolations( $c->violations( 'Q1', $after, $sup ), $c->violations( 'Q1', $before, $sup ) );
 if ( $b = $nv( $q76( [ 'Q7942', 'Q7943' ] ), $q76( [ 'Q7942', 'Q7943', 'Q5' ] ) ) ) { $fail( "WRONG partial qualifier repair: $b[0]" ); }
 if ( !$nv( $q76( [ 'Q7942', 'Q7943', 'Q5' ] ), $q76( [ 'Q7942', 'Q7943' ] ) ) ) { $fail( 'MISSED a qualifier added to a broken statement' ); }
+$e84 = static fn ( array $t ) => [ 'P1' => [ $st( 'Q32' ) ], 'P76' => [ $st( 'a/b', $ok84 + [ 'P84' => array_map( static fn ( $x ) => $mt( $x, 'en' ), $t ) ] ) ] ];
+if ( !$nv( $e84( [ 'Peter', 'Paul' ] ), $e84( [ 'Peter' ] ) ) ) { $fail( 'MISSED a second en P84 added beside one' ); }
+if ( $b = $nv( $e84( [ 'Peter' ] ), $e84( [ 'Peter', 'Paul' ] ) ) ) { $fail( "WRONG partial P84 repair: $b[0]" ); }
+if ( $b = $nv( $e84( [ 'Peter' ] ), $e84( [ 'Peter' ] ) ) ) { $fail( "WRONG unchanged en P84: $b[0]" ); }
 if ( !$nv( $q76( [ 'Q7942', 'Q7943' ] ), $q76( [] ) ) ) { $fail( 'MISSED two qualifiers where there were none' ); }
 if ( !$nv( $q76( [ 'Q5' ] ), $q76( [ 'Q6' ] ) ) ) { $fail( 'MISSED a different wrong qualifier' ); }
 $q33 = static fn ( array $p1 ) => [ 'P1' => array_map( $st, $p1 ) ];

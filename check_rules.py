@@ -58,12 +58,23 @@ def check(E):
         for p,q in R.get("qualifiers",{}).items():
             if vals(e,p): bad.append(f"{k}: {p} is a qualifier only (of {', '.join(q['of'])})")
             for sp,sts in e.get("claims",{}).items():
-                for st in sts:
+                for i,st in enumerate(sts):
                     if st.get("rank")=="deprecated": continue
                     qv=[x.get("datavalue",{}).get("value",{}).get("id",x["snaktype"]) for x in st.get("qualifiers",{}).get(p,[])]
                     if qv and sp not in q["of"]: bad.append(f"{k}: {p} qualifies only {', '.join(q['of'])}, not {sp}")
                     elif sp in q["of"]:
-                        if set(qv)-set(q["values"]): bad.append(f"{k}: {p} on {sp} may be only {', '.join(q['values'])}, not {sorted(set(qv)-set(q['values']))}")
+                        if "values" in q and set(qv)-set(q["values"]): bad.append(f"{k}: {p} on {sp} may be only {', '.join(q['values'])}, not {sorted(set(qv)-set(q['values']))}")
+                        if "languages" in q:
+                            # one diagnostic per offending value, with its text, so an added one is never taken for one already there;
+                            # a value with no language (somevalue, novalue, another type) is never in the list
+                            for x in st.get("qualifiers",{}).get(p,[]):
+                                v=x.get("datavalue",{}).get("value") if x["snaktype"]=="value" else None
+                                l=v.get("language") if isinstance(v,dict) else None
+                                if l not in q["languages"]:
+                                    what=f"{l} {json.dumps(v.get('text'),ensure_ascii=False)}" if l else f"(no language: {x['snaktype'] if v is None else json.dumps(v,ensure_ascii=False)})"
+                                    # the statement too: the same value on another statement is another violation
+                                    sid=st.get("id") or f"{json.dumps(st.get('mainsnak',{}).get('datavalue',{}).get('value'),ensure_ascii=False)} #{i}"
+                                    bad.append(f"{k}: {p} on {sp} {sid} may be only in {', '.join(q['languages'])}, not {what}")
                         if q.get("exactly_one") and len(qv)!=1: bad.append(f"{k}: each {sp} needs exactly one {p} ({len(qv)} on {vals({'claims':{sp:[st]}},sp)})")
     for p,n in R["max_subjects"].items():
         if sum(bool(vals(e,p)) for e in E.values())>n: bad.append(f"{p}: more than {n} items have it")
@@ -78,7 +89,7 @@ def _fetch(api,ids,E):
     """Reads the claims of ids into E: an id the wiki no longer has (deleted, or now a redirect) leaves E."""
     for i in range(0,len(ids),50):
         part=ids[i:i+50]
-        got=api.call(action="wbgetentities",ids="|".join(part),props="claims")["entities"]
+        got=api.call(action="wbgetentities",ids="|".join(part),props="claims|info")["entities"]
         for q in part: E.pop(q,None)
         for q,e in got.items():
             if "missing" not in e and "redirects" not in e: E[q]=e
@@ -126,8 +137,10 @@ def load(api):
             E=c["entities"]; full=c["full"]
             ts=_now(api); changed=set(c.get("written",[])); k={}
             while True:
-                r=api.call(action="query",list="recentchanges",rcnamespace="120|122",rcstart=_before(c["ts"],OVERLAP),rcdir="newer",rcprop="title",rctype="edit|new|log",rclimit="max",**k)
-                changed|={x["title"].split(":")[-1] for x in r["query"]["recentchanges"]}
+                r=api.call(action="query",list="recentchanges",rcnamespace="120|122",rcstart=_before(c["ts"],OVERLAP),rcdir="newer",rcprop="title|ids",rctype="edit|new|log",rclimit="max",**k)
+                # a revision the copy already has is not read again (the overlap lists the recent ones twice)
+                changed|={q for x in r["query"]["recentchanges"] for q in [x["title"].split(":")[-1]]
+                          if not x.get("revid") or x["revid"]>E.get(q,{}).get("lastrevid",0)}
                 if "continue" not in r: break
                 k={"rccontinue":r["continue"]["rccontinue"]}
             _fetch(api,sorted(changed),E)
