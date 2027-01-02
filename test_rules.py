@@ -36,4 +36,9 @@ sv=qst("P76","a/b",{"P77":["Q7942"]}); sv["qualifiers"]["P84"]=[{"snaktype":"som
 nv=qst("P76","a/b",{"P77":["Q7942"]}); nv["qualifiers"]["P84"]=[{"snaktype":"novalue","property":"P84"}]
 for n,cl in [("in en",{"P76":[en]}),("somevalue",{"P76":[sv]}),("novalue",{"P76":[nv]}),("on P71",{"P71":[on71]}),("main statement",{"P84":[qst("P84",{"text":"X","language":"la"})]})]:
     r=p84(cl); print("caught" if r else "MISSED","P84",n,r[:1]); assert r
+def e84(*t):
+    st=qst("P76","a/b",{"P77":["Q7942"]}); st["qualifiers"]["P84"]=[mt(x,"en") for x in t]; return {"Q1":{"claims":{"P76":[st]}}}
+new84=lambda a,b: [x for x in C.check(a) if x not in set(C.check(b))]
+assert new84(e84("Peter","Paul"),e84("Peter")), "MISSED a second en P84 added beside one"
+assert not new84(e84("Peter"),e84("Peter","Paul")) and not new84(e84("Peter"),e84("Peter")), "WRONG P84 repair or unchanged"
 print("P84 passes")

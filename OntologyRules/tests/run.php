@@ -106,6 +106,10 @@ $q76 = static fn ( array $q ) => [ 'P1' => [ $st( 'Q32' ) ], 'P76' => [ $st( 'a/
 $nv = static fn ( array $after, array $before ) => RuleChecker::newViolations( $c->violations( 'Q1', $after, $sup ), $c->violations( 'Q1', $before, $sup ) );
 if ( $b = $nv( $q76( [ 'Q7942', 'Q7943' ] ), $q76( [ 'Q7942', 'Q7943', 'Q5' ] ) ) ) { $fail( "WRONG partial qualifier repair: $b[0]" ); }
 if ( !$nv( $q76( [ 'Q7942', 'Q7943', 'Q5' ] ), $q76( [ 'Q7942', 'Q7943' ] ) ) ) { $fail( 'MISSED a qualifier added to a broken statement' ); }
+$e84 = static fn ( array $t ) => [ 'P1' => [ $st( 'Q32' ) ], 'P76' => [ $st( 'a/b', $ok84 + [ 'P84' => array_map( static fn ( $x ) => $mt( $x, 'en' ), $t ) ] ) ] ];
+if ( !$nv( $e84( [ 'Peter', 'Paul' ] ), $e84( [ 'Peter' ] ) ) ) { $fail( 'MISSED a second en P84 added beside one' ); }
+if ( $b = $nv( $e84( [ 'Peter' ] ), $e84( [ 'Peter', 'Paul' ] ) ) ) { $fail( "WRONG partial P84 repair: $b[0]" ); }
+if ( $b = $nv( $e84( [ 'Peter' ] ), $e84( [ 'Peter' ] ) ) ) { $fail( "WRONG unchanged en P84: $b[0]" ); }
 if ( !$nv( $q76( [ 'Q7942', 'Q7943' ] ), $q76( [] ) ) ) { $fail( 'MISSED two qualifiers where there were none' ); }
 if ( !$nv( $q76( [ 'Q5' ] ), $q76( [ 'Q6' ] ) ) ) { $fail( 'MISSED a different wrong qualifier' ); }
 $q33 = static fn ( array $p1 ) => [ 'P1' => array_map( $st, $p1 ) ];

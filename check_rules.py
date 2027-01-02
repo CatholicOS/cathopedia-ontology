@@ -65,12 +65,14 @@ def check(E):
                     elif sp in q["of"]:
                         if "values" in q and set(qv)-set(q["values"]): bad.append(f"{k}: {p} on {sp} may be only {', '.join(q['values'])}, not {sorted(set(qv)-set(q['values']))}")
                         if "languages" in q:
+                            # one diagnostic per offending value, with its text, so an added one is never taken for one already there;
                             # a value with no language (somevalue, novalue, another type) is never in the list
-                            def lang(x):
+                            for x in st.get("qualifiers",{}).get(p,[]):
                                 v=x.get("datavalue",{}).get("value") if x["snaktype"]=="value" else None
-                                return v.get("language") if isinstance(v,dict) and v.get("language") else f"(no language: {x['snaktype']})"
-                            ln={lang(x) for x in st.get("qualifiers",{}).get(p,[])}
-                            if ln-set(q["languages"]): bad.append(f"{k}: {p} on {sp} may be only in {', '.join(q['languages'])}, not {sorted(ln-set(q['languages']),key=str)}")
+                                l=v.get("language") if isinstance(v,dict) else None
+                                if l not in q["languages"]:
+                                    what=f"{l} {json.dumps(v.get('text'),ensure_ascii=False)}" if l else f"(no language: {x['snaktype'] if v is None else json.dumps(v,ensure_ascii=False)})"
+                                    bad.append(f"{k}: {p} on {sp} may be only in {', '.join(q['languages'])}, not {what}")
                         if q.get("exactly_one") and len(qv)!=1: bad.append(f"{k}: each {sp} needs exactly one {p} ({len(qv)} on {vals({'claims':{sp:[st]}},sp)})")
     for p,n in R["max_subjects"].items():
         if sum(bool(vals(e,p)) for e in E.values())>n: bad.append(f"{p}: more than {n} items have it")
