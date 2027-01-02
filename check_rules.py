@@ -58,7 +58,7 @@ def check(E):
         for p,q in R.get("qualifiers",{}).items():
             if vals(e,p): bad.append(f"{k}: {p} is a qualifier only (of {', '.join(q['of'])})")
             for sp,sts in e.get("claims",{}).items():
-                for st in sts:
+                for i,st in enumerate(sts):
                     if st.get("rank")=="deprecated": continue
                     qv=[x.get("datavalue",{}).get("value",{}).get("id",x["snaktype"]) for x in st.get("qualifiers",{}).get(p,[])]
                     if qv and sp not in q["of"]: bad.append(f"{k}: {p} qualifies only {', '.join(q['of'])}, not {sp}")
@@ -72,7 +72,9 @@ def check(E):
                                 l=v.get("language") if isinstance(v,dict) else None
                                 if l not in q["languages"]:
                                     what=f"{l} {json.dumps(v.get('text'),ensure_ascii=False)}" if l else f"(no language: {x['snaktype'] if v is None else json.dumps(v,ensure_ascii=False)})"
-                                    bad.append(f"{k}: {p} on {sp} may be only in {', '.join(q['languages'])}, not {what}")
+                                    # the statement too: the same value on another statement is another violation
+                                    sid=st.get("id") or f"{json.dumps(st.get('mainsnak',{}).get('datavalue',{}).get('value'),ensure_ascii=False)} #{i}"
+                                    bad.append(f"{k}: {p} on {sp} {sid} may be only in {', '.join(q['languages'])}, not {what}")
                         if q.get("exactly_one") and len(qv)!=1: bad.append(f"{k}: each {sp} needs exactly one {p} ({len(qv)} on {vals({'claims':{sp:[st]}},sp)})")
     for p,n in R["max_subjects"].items():
         if sum(bool(vals(e,p)) for e in E.values())>n: bad.append(f"{p}: more than {n} items have it")

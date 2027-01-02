@@ -41,4 +41,11 @@ def e84(*t):
 new84=lambda a,b: [x for x in C.check(a) if x not in set(C.check(b))]
 assert new84(e84("Peter","Paul"),e84("Peter")), "MISSED a second en P84 added beside one"
 assert not new84(e84("Peter"),e84("Peter","Paul")) and not new84(e84("Peter"),e84("Peter")), "WRONG P84 repair or unchanged"
+def two(a,b):
+    sts=[]
+    for n,t in (("1",a),("2",b)):
+        st=qst("P76","a/"+n,{"P77":["Q7942"]}); st["id"]="Q1$"+n; st["qualifiers"]["P84"]=[mt(x,"en") for x in t]; sts.append(st)
+    return {"Q1":{"claims":{"P76":sts}}}
+assert new84(two(["Peter"],["Peter"]),two(["Peter"],[])), "MISSED the same en P84 added on another statement"
+assert not new84(two(["Peter"],[]),two(["Peter"],[])), "WRONG unchanged en P84 on two statements"
 print("P84 passes")
